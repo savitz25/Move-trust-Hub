@@ -63,6 +63,23 @@
       ]
     },
     {
+      "source": "/florida/:path((?!share-og).*)",
+      "headers": [
+        {
+          "key": "X-Trust-Hub",
+          "value": "move"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "max-age=60"
+        },
+        {
+          "key": "Vercel-CDN-Cache-Control",
+          "value": "max-age=60"
+        }
+      ]
+    },
+    {
       "source": "/new-jersey",
       "headers": [
         {

@@ -109,7 +109,7 @@ export const madisonAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Madison delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on North Alabama suburban routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage storage, patio furniture, kids\' play equipment, and home-office setups common in Madison\'s family-oriented inventory. Send the same inventory to every carrier you compare.',
         'Ask about Madison subdivision and HOA logistics. The city\'s fastest-growing communities often cannot accommodate 53-foot trailers on interior cul-de-sacs in Clift\'s Cove, Rainbow Mountain, and new-build corridors west of Hughes Road. Town Madison townhome complexes may restrict move-in hours and require elevator or loading-zone reservations. HOA move-in certificates, gate codes, and COI paperwork are standard — they should be line items on your estimate, not surprises on delivery day. Builder closing-date alignment on active construction streets adds another coordination layer that reputable carriers disclose upfront.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For family relocations timed to Madison City Schools enrollment, confirm delivery dates align with school-year starts and utility activation schedules.',
@@ -118,7 +118,7 @@ export const madisonAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Madison area',
       paragraphs: [
-        'Madison County is the primary jurisdiction for Madison and Huntsville — sharing mover directories, I-565 corridor access, and Research Park commute patterns. Limestone County to the west covers Athens spillover subdivisions for households priced out of Madison\'s premium neighborhoods but still commuting to Rocket City employers. Our Madison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA-governed deliveries, cul-de-sac shuttle staging, and Town Madison corridor scheduling.',
+        'Madison County is the primary jurisdiction for Madison and Huntsville — sharing mover directories, I-565 corridor access, and Research Park commute patterns. Limestone County to the west covers Athens spillover subdivisions for households priced out of Madison\'s premium neighborhoods but still commuting to Rocket City employers. Our Madison County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with HOA-governed deliveries, cul-de-sac shuttle staging, and Town Madison corridor scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Texas, Florida, and Georgia into North Alabama. Pair a reputable interstate linehaul carrier with a Madison County local crew for final-mile shuttle service when your subdivision street, gated community, or Town Madison complex requires it. Compare Madison against Huntsville for urban employment proximity, Athens for affordable spillover, and coastal Baldwin County markets if you are weighing Alabama corridors statewide — all linked from /moving-to/alabama.',
       ],
     },
@@ -156,7 +156,7 @@ export const madisonAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

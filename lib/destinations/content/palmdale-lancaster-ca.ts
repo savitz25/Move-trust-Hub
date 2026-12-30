@@ -109,7 +109,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Antelope Valley delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on Highway 14 corridors into the Antelope Valley. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Rosedale master-planned homes, older Lancaster tract housing, and Quartz Hill semi-rural properties each create different accessorial profiles — disclose them early.',
         'Ask about Antelope Valley logistics and desert accessorials. New construction streets in Palmdale and Lancaster may prohibit 53-foot trailers, requiring shuttle trucks from Highway 14 staging areas. Summer heat (June–September) often limits crew loading to before 10 a.m. — confirm temperature scheduling in your estimate. HOA-governed communities require move-in certificates, COI paperwork, and gate codes. Dust-season conditions on unpaved driveways near Lake Los Angeles can affect equipment choice. Confirm whether your quote includes direct AV delivery or LA County warehouse consolidation. Aerospace and corporate relocations often involve tight closing-date windows — get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Antelope Valley-bound shipments.',
@@ -118,7 +118,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Antelope Valley',
       paragraphs: [
-        'Palmdale and Lancaster sit within Los Angeles County — the nation\'s most populous county — but the Antelope Valley functions as its own moving market with desert logistics distinct from coastal LA deliveries. Our Los Angeles County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides that serve Palmdale, Lancaster, and the greater AV corridor. Many carriers dispatch from San Fernando Valley or Santa Clarita hubs for final-mile Antelope Valley service.',
+        'Palmdale and Lancaster sit within Los Angeles County — the nation\'s most populous county — but the Antelope Valley functions as its own moving market with desert logistics distinct from coastal LA deliveries. Our Los Angeles County directory lists local and regional movers with public registration records where available and county cost guides that serve Palmdale, Lancaster, and the greater AV corridor. Many carriers dispatch from San Fernando Valley or Santa Clarita hubs for final-mile Antelope Valley service.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Nevada, and intrastate California into Los Angeles County including the Antelope Valley via I-5, I-15, and Highway 14. Pair a reputable interstate linehaul carrier with an LA County local crew for final-mile shuttle service when your Rosedale subdivision, Quartz Hill property, or West Lancaster new-build requires it. Compare Palmdale/Lancaster against San Diego for coastal biotech living, Ventura/Oxnard for agricultural-coastal balance, and the Inland Empire for warehouse-corridor affordability — all linked from /moving-to/california.',
       ],
     },
@@ -150,7 +150,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

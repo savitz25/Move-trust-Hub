@@ -109,7 +109,7 @@ export const norwalkCtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Norwalk delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Fairfield County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, home-office setups, and basement storage common among Metro-North commuter relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Norwalk-specific logistics. SoNo historic buildings frequently require stairwell equipment constraints, narrow loading zones, and building COI filings. Rowayton peninsula streets often need shuttle trucks on blocks that cannot accommodate 53-foot trailers. Harbor-area condos may involve flood-zone delivery planning and freight elevator reservations. Summer closing clusters (May–September) compress carrier availability on I-95 coastal routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Connecticut-bound shipments from New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const norwalkCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Norwalk corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Norwalk city (ZIP 06854), Stamford, Greenwich, Westport, Fairfield, and Danbury. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with SoNo historic-building deliveries, Rowayton peninsula shuttle protocols, and harbor-area COI staging.',
+        'Fairfield County is the primary jurisdiction for Norwalk city (ZIP 06854), Stamford, Greenwich, Westport, Fairfield, and Danbury. Our Fairfield County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with SoNo historic-building deliveries, Rowayton peninsula shuttle protocols, and harbor-area COI staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Fairfield County Gold Coast corridor. Pair a reputable interstate linehaul carrier with a Fairfield County local crew for final-mile shuttle service when your SoNo walk-up, Rowayton peninsula block, or harbor condo requires it. Households still weighing Connecticut corridors should cross-link to our Fairfield guide for university-town beach comparison, our Greenwich guide for ultra-exclusive estate logistics, our Stamford guide for Harbor Point corporate density, our Westport guide for Compo Beach prestige, our Danbury guide for western Connecticut value, our New York statewide hub, our New Jersey statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06854.',
         'Maritime Aquarium employment, SoNo arts-district appeal, and New York-New Jersey Metro-North spillover volume shape neighborhood preferences across Norwalk. Young professionals often target SoNo and Washington Street for walkable harbor energy. Families prioritizing schools gravitate toward Cranbury and East Norwalk inventory. Rowayton buyers want peninsula village character with beach association access. Wherever you land in Norwalk, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -175,7 +175,7 @@ export const norwalkCtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

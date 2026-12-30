@@ -24,7 +24,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy urban traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   utah: {
@@ -43,7 +43,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   davis: {
@@ -60,7 +60,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Salt Lake metro traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   weber: {
@@ -77,7 +77,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -96,7 +96,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Long-distance hauls to Las Vegas (Clark County, NV) are common — confirm interstate FMCSA authority.',
       'Confirm parking permits and access for seasonal properties, resort condos, and short-term rentals before move day.',
       'Book early for peak seasons (October–April snowbird influx, May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cache: {
@@ -113,7 +113,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   tooele: {
@@ -130,7 +130,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   iron: {
@@ -147,7 +147,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'box-elder': {
@@ -164,7 +164,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   summit: {
@@ -181,7 +181,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Resort-season congestion and ski-town traffic significantly impact scheduling — confirm peak-season crew availability.',
       'Mountain-home and vacation-rental logistics require route planning — confirm parking permits, elevator reservations, and driveway access.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wasatch: {
@@ -198,7 +198,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain-access roads and secondary-home logistics require route planning — confirm crew vehicle size and driveway access.',
       'Confirm coverage for mountain cabins, ski-season properties, and steep-driveway homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   uintah: {
@@ -215,7 +215,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sanpete: {
@@ -232,7 +232,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sevier: {
@@ -249,7 +249,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   duchesne: {
@@ -266,7 +266,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   carbon: {
@@ -283,7 +283,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'san-juan': {
@@ -300,7 +300,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.',
       'Confirm parking permits and access for seasonal properties, resort condos, and short-term rentals before move day.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   millard: {
@@ -317,7 +317,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   juab: {
@@ -334,7 +334,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   morgan: {
@@ -351,7 +351,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain-access roads and secondary-home logistics require route planning — confirm crew vehicle size and driveway access.',
       'Confirm coverage for mountain cabins, ski-season properties, and steep-driveway homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   emery: {
@@ -368,7 +368,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   grand: {
@@ -385,7 +385,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.',
       'Confirm parking permits and access for seasonal properties, resort condos, and short-term rentals before move day.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kane: {
@@ -402,7 +402,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.',
       'Confirm parking permits and access for seasonal properties, resort condos, and short-term rentals before move day.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   beaver: {
@@ -419,7 +419,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   garfield: {
@@ -436,7 +436,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.',
       'Confirm parking permits and access for seasonal properties, resort condos, and short-term rentals before move day.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   rich: {
@@ -453,7 +453,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wayne: {
@@ -470,7 +470,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.',
       'Confirm parking permits and access for seasonal properties, resort condos, and short-term rentals before move day.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   piute: {
@@ -487,7 +487,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   daggett: {
@@ -504,7 +504,7 @@ export const utahCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

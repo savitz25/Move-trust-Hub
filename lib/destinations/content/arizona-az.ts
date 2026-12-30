@@ -134,7 +134,7 @@ export const arizonaClusterContent: ArizonaClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Arizona delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt routes. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Arizona-specific accessorials. Summer heat scheduling, HOA move-day windows in master-planned communities, shuttle trucks in Buckeye and Queen Creek subdivisions, and monsoon-season contingency language are legitimate cost drivers — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -152,7 +152,7 @@ export const arizonaClusterContent: ArizonaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

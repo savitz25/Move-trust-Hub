@@ -84,7 +84,7 @@ export const hawaiiClusterContent: HawaiiClusterContent = {
     {
       heading: 'How to choose a mover for a Hawaii container delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every carrier coordinating mainland-to-Hawaii moves must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios.',
+        'Start with FMCSA verification. Every carrier coordinating mainland-to-Hawaii moves must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Hawaii-bound shipments. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about island-specific accessorials. Ocean container transit timelines, harbor drayage fees, inter-island barge legs, condo COI requirements, and hillside shuttle staging should appear as line items — not delivery-day surprises. Military PCS season (May–August) compresses Pacific port capacity.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable Hawaii movers do not demand large upfront wire transfers or cryptocurrency payments.',
@@ -101,7 +101,7 @@ export const hawaiiClusterContent: HawaiiClusterContent = {
     },
   ],
   resourceLinks: [
-    { title: 'Verify any mover\'s USDOT & MC number', description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.', href: '/resources/fmcsa' },
+    { title: 'Verify any mover\'s USDOT & MC number', description: 'Step-by-step FMCSA lookup and how to read the federal safety record.', href: '/resources/fmcsa' },
     { title: 'Common moving scams & how to avoid them', description: 'Eight red flags and deposit steps before booking.', href: '/resources/scams' },
     { title: 'Browse Honolulu County local movers', description: 'Oʻahu urban and suburban corridor mover directory.', href: '/local-movers/hawaii/honolulu' },
     { title: 'Browse Maui County local movers', description: 'Kihei and Wailuku Maui corridor mover directory.', href: '/local-movers/hawaii/maui' },

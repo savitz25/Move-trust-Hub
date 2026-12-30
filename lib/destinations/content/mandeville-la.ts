@@ -109,7 +109,7 @@ export const mandevilleLaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Mandeville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Gulf Coast corridors into St. Tammany Parish. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, lakefront patio furniture, and home-office setups common among Texas and Florida executive relocations. Send the same inventory to every carrier you compare.',
         'Ask about Mandeville and Northshore logistics. Lakefront estates frequently require shuttle trucks and careful staging on narrow Causeway-adjacent streets. Gated communities may need long carries from street parking and HOA move-in scheduling. Causeway bridge traffic affects delivery windows year-round, intensifying during peak commute hours. Texas and Florida corporate transfer clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Louisiana-bound shipments from Texas, Florida, California, and Mississippi.',
@@ -118,7 +118,7 @@ export const mandevilleLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Mandeville corridor',
       paragraphs: [
-        'St. Tammany Parish is the primary jurisdiction for Mandeville city (ZIP 70448) and Slidell. Our St. Tammany Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with lakefront shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'St. Tammany Parish is the primary jurisdiction for Mandeville city (ZIP 70448) and Slidell. Our St. Tammany Parish directory lists local and regional movers with public registration records where available and parish cost guides — including teams experienced with lakefront shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Mandeville Northshore corridor. Pair a reputable interstate linehaul carrier with a St. Tammany local crew for final-mile shuttle service when your lakefront property, gated community, or Causeway traffic window requires it. Households still weighing Louisiana corridors should cross-link to our Slidell guide for peaceful nature-community living, our Metairie guide for #1-ranked Jefferson Parish value, our Kenner guide for airport-accessible affordability, our Lafayette guide for Cajun Country cultural capital, our Baton Rouge guide for capital-region employment, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70448.',
         'Affluent waterfront living, top St. Tammany school reputation, and low-crime suburban prestige shape neighborhood preferences across Mandeville. Families often target Lakeshore and Beau Clair for school access and lake recreation. Healthcare and professional executives gravitate toward Old Mandeville and Causeway corridor inventory for commute flexibility. Outdoor enthusiasts frequently choose Tammany Trace-adjacent homes with bike-path connectivity. Wherever you land in Mandeville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const mandevilleLaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -109,7 +109,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Arlington Heights delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Chicagoland corridors into Cook County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, basement storage, and patio furniture common among Metra commuter relocations. Send the same inventory to every carrier you compare.',
         'Ask about Arlington Heights and Cook County logistics. Downtown Metra corridor walk-ups frequently require shuttle trucks on narrow Miner and Campbell Street blocks. Suburban cul-de-sacs may need long carries from street staging. Wisconsin cross-border closing clusters (May–September) compress carrier availability on I-90 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Arlington Heights corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Arlington Heights city (ZIP 60004), Palatine, and Mount Prospect. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Metra corridor shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
+        'Cook County is the primary jurisdiction for Arlington Heights city (ZIP 60004), Palatine, and Mount Prospect. Our Cook County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown Metra corridor shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Arlington Heights Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your downtown walk-up, narrow street, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for #1 Illinois ranking comparison, our Naperville guide for nationally ranked riverwalk living, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60004.',
         'Walkable downtown vitality, Metra commuter access, and northwest Cook County employment shape neighborhood preferences across Arlington Heights. Professionals often target downtown Metra corridor inventory for train-to-Chicago commute efficiency. Families frequently choose north neighborhood blocks for school reputation and established suburban character. South subdivision buyers gravitate toward newer inventory with expressway proximity. Wherever you land in Arlington Heights, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

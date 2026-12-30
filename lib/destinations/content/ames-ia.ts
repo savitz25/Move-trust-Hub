@@ -109,7 +109,7 @@ export const amesIaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Ames delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-35 corridor routes into Story County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, lab equipment, patio furniture, and garage contents common among university relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Story County and Ames campus-town logistics. Campustown apartments and duplexes frequently need street-parking permits and shuttle trucks when 53-foot trailers cannot access narrow blocks near Lincoln Way. Somerset and North Ames suburban streets may require long carries from staging points on Grand Avenue or South Duff. Iowa State move-in season (August) and Cyclone football weekends compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Iowa-bound shipments from Illinois, Minnesota, Wisconsin, and beyond.',
@@ -118,7 +118,7 @@ export const amesIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ames corridor',
       paragraphs: [
-        'Story County is the primary jurisdiction for Ames (ZIP 50010), Nevada, and surrounding central Iowa communities along the Iowa State corridor. Our Story County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Campustown street-access constraints, Somerset shuttle staging, and North Ames driveway logistics.',
+        'Story County is the primary jurisdiction for Ames (ZIP 50010), Nevada, and surrounding central Iowa communities along the Iowa State corridor. Our Story County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Campustown street-access constraints, Somerset shuttle staging, and North Ames driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-35 corridor lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Story County. Pair a reputable interstate linehaul carrier with a Story County local crew for final-mile shuttle service when your Campustown apartment, Somerset cul-de-sac, or North Ames narrow driveway requires it. Households still weighing Iowa destinations should cross-link to our Iowa City guide for UNESCO literary culture comparison, our Des Moines guide for capital-city corporate corridor inventory, our Cedar Rapids guide for Five Seasons manufacturing-hub affordability, our Decorah guide for Driftless Region outdoor living, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50010.',
         'University enrollment pipelines, Iowa State research hiring, and Illinois commuter demand shape neighborhood preferences across Ames. Faculty and young professionals often target Campustown and near-campus corridors for walkable density. Illinois and Minnesota spillover buyers frequently choose Somerset and North Ames colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Somerset inventory. Wherever you land in Ames, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const amesIaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

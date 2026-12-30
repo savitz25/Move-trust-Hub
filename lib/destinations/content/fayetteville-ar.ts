@@ -108,7 +108,7 @@ export const fayettevilleArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fayetteville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-49 corridors into Washington County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Fayetteville deliveries into historic square-adjacent bungalows with narrow staircases, Dickson Street apartments with limited parking, and Johnson new-builds with unfinished streets each create different accessorial profiles — disclose them early.',
         'Ask about college-town and historic-district logistics. Late July through August compresses delivery windows as thousands of university-area leases turn over simultaneously — book early and confirm spread dates in your bill of lading. Historic district properties may require smaller equipment or shuttle trucks when 53-foot trailers cannot navigate narrow streets near the square. Off-campus rentals and multi-unit buildings often need landlord coordination and elevator reservations. Fewer carriers operate dedicated Arkansas lanes than Texas routes — confirm direct Washington County delivery versus hub consolidation.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -117,7 +117,7 @@ export const fayettevilleArContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Fayetteville metro',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Fayetteville, Johnson, Elm Springs, and portions of the southern NWA corridor. Benton County, immediately north, covers Bentonville and Rogers — many Fayetteville commuters and university hires compare delivery logistics across both counties when finalizing an address. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with university-area turnover and historic-district access.',
+        'Washington County is the primary jurisdiction for Fayetteville, Johnson, Elm Springs, and portions of the southern NWA corridor. Benton County, immediately north, covers Bentonville and Rogers — many Fayetteville commuters and university hires compare delivery logistics across both counties when finalizing an address. Our Washington County directory lists local and regional movers with public registration records where available and county cost guides, including teams experienced with university-area turnover and historic-district access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your historic-square-area property or campus-adjacent rental requires it. Compare Fayetteville against Springdale for affordable NWA entry, Bentonville for corporate corridor jobs, and Rogers for family suburban balance — all linked from /moving-to/arkansas.',
       ],
     },
@@ -149,7 +149,7 @@ export const fayettevilleArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

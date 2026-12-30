@@ -108,7 +108,7 @@ export const idahoFallsIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Idaho Falls delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-15 and US-20 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about eastern Idaho-specific logistics. INL-area and restricted-facility relocations may involve security clearance timing or delivery window constraints. Rural Jefferson and Madison County addresses can require long carries from paved road endpoints. Summer Yellowstone tourism tightens regional crew availability — confirm delivery spread dates in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates protect you when your inventory is accurate and complete.',
@@ -118,7 +118,7 @@ export const idahoFallsIdContent: CityHubContent = {
       heading: 'County-level mover coverage across eastern Idaho',
       paragraphs: [
         'Bonneville County is the primary jurisdiction for Idaho Falls, Ammon, Shelley, and Iona. Jefferson County covers Rigby, Roberts, and upper-valley agricultural-residential communities between Idaho Falls and Rexburg. Madison County includes Rexburg, Sugar City, and the BYU-Idaho university corridor with distinct academic-year turnover patterns.',
-        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, Utah, and Texas into eastern Idaho via I-15 and US-20.',
+        'Our county directories list 5–10 checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, Utah, and Texas into eastern Idaho via I-15 and US-20.',
         'If your relocation is employer-sponsored through INL or a regional hospital system, confirm whether your carrier coordinates with corporate relocation timelines and whether temporary storage near Idaho Falls is available if closing dates shift. Eastern Idaho specialists understand upper-valley logistics — generic national brokers sometimes underestimate rural accessorial costs.',
       ],
     },
@@ -132,7 +132,7 @@ export const idahoFallsIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

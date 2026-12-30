@@ -107,7 +107,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Wilmington or Leland delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Carolina routes. Use our room-by-room calculator to document cubic feet and estimated weight — include patio furniture, beach gear, garage workshop equipment, and downsized retiree inventories common in coastal inbound households. Send the same inventory to every carrier you compare.',
         'Ask about coastal and spillover logistics. Wilmington historic-district properties may need shuttle trucks on narrow riverfront streets. Beach-corridor condos require elevator reservations and COI filings. Leland master-planned communities mandate HOA move-day scheduling and restrict trailer access on interior roads. Hurricane season (June–November) requires written contingency clauses for weather delays. These accessorials are standard on Cape Fear deliveries — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For retiree relocations with fixed closing dates, confirm whether your carrier offers flexible rescheduling during named storm advisories.',
@@ -116,7 +116,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Wilmington / Leland corridor',
       paragraphs: [
-        'New Hanover County is the primary jurisdiction for Wilmington, Wrightsville Beach, Carolina Beach, and the Cape Fear riverfront urban footprint. Brunswick County serves Leland, Belville, and the US-17 and US-74 master-planned growth corridor absorbing Wilmington spillover demand. Our New Hanover and Brunswick County directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district deliveries, beach-corridor condos, and Leland subdivision protocols.',
+        'New Hanover County is the primary jurisdiction for Wilmington, Wrightsville Beach, Carolina Beach, and the Cape Fear riverfront urban footprint. Brunswick County serves Leland, Belville, and the US-17 and US-74 master-planned growth corridor absorbing Wilmington spillover demand. Our New Hanover and Brunswick County directories list checked local and regional movers with public registration records where available and county cost guides — including teams experienced with historic-district deliveries, beach-corridor condos, and Leland subdivision protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Virginia, and Ohio into coastal North Carolina. Pair a reputable interstate linehaul carrier with a local Cape Fear crew for final-mile shuttle service when your Wilmington historic street, beach condo, or Leland subdivision entrance requires it. Cross-link to our Myrtle Beach and South Carolina Grand Strand guides if you are comparing coastal Carolinas markets.',
       ],
     },
@@ -162,7 +162,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

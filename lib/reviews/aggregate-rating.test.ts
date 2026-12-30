@@ -142,9 +142,8 @@ test('page graph references the shared organization and does not repeat it', () 
   assert.ok(types.some((t) => String(t).includes('LocalBusiness')));
 
   const business = findBusinessNode(schema['@graph']);
-  assert.deepEqual(business!.parentOrganization, {
-    '@id': 'https://www.movetrusthub.com/#organization',
-  });
+  // A listed mover is not part of Move Trust Hub (MOVE-GOOGLE-SEO-RECOVERY-001).
+  assert.equal(business!.parentOrganization, undefined);
   assert.equal(business!.name, 'Acme Moving LLC');
   assert.ok((business!.address as Record<string, unknown>)?.addressLocality === 'Boise');
 });

@@ -109,7 +109,7 @@ export const brunswickMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Brunswick delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Cumberland County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, studio equipment, and patio furniture common among college-town relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cumberland County and Brunswick college-town logistics. Downtown walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow Maine Street blocks. Federal Street Victorians often need long carries and careful historic-property handling. University semester closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New York, New Hampshire, and beyond.',
@@ -118,7 +118,7 @@ export const brunswickMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brunswick corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Brunswick (ZIP 04011), Portland, Falmouth, Gorham, and South Portland. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, Federal Street Victorian accessorial protocols, and college-town shuttle staging.',
+        'Cumberland County is the primary jurisdiction for Brunswick (ZIP 04011), Portland, Falmouth, Gorham, and South Portland. Our Cumberland County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown walk-up deliveries, Federal Street Victorian accessorial protocols, and college-town shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Brunswick Midcoast corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your walk-up, Victorian conversion, or narrow historic street requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Falmouth guide for affluent coastal schools, our Gorham guide for suburban USM corridors, our Kittery guide for border coastal access, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04011.',
         'Bowdoin hiring, Amtrak Downeaster commuter growth, and Massachusetts-Rhode Island creative-economy spillover shape neighborhood preferences across Brunswick. University faculty often target Federal Street and downtown corridors for campus proximity. Families frequently choose Cooks Corner for school-district value. Downtown culture buyers gravitate toward Maine Street walkable inventory. Wherever you land in Brunswick, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,7 +182,7 @@ export const brunswickMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

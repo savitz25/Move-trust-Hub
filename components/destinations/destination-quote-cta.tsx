@@ -36,7 +36,7 @@ export function DestinationQuoteCta({ market, variant = 'primary' }: Props) {
         }
       >
         <Scale className="h-4 w-4" aria-hidden="true" />
-        Browse Verified Movers
+        Browse Movers
       </Link>
     </div>
   );

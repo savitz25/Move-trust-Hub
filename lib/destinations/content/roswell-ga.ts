@@ -109,7 +109,7 @@ export const roswellGaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Roswell delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast corridors into North Fulton. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Florida and Carolinas spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Roswell and North Fulton logistics. Canton Street properties frequently require shuttle trucks and careful staging on narrow village streets. Historic Roswell homes may need long carries from limited street parking. Florida and Carolinas corporate transfer clusters (May–September) compress carrier availability on I-75 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Georgia-bound shipments from Florida, New York, California, and beyond.',
@@ -118,7 +118,7 @@ export const roswellGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Roswell corridor',
       paragraphs: [
-        'Fulton County is the primary jurisdiction for Roswell city (ZIP 30075), Johns Creek, Alpharetta, and Atlanta. Our Fulton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Canton Street shuttle deliveries, historic-district accessorial protocols, and cross-state corporate closing coordination from Florida and Carolinas origins.',
+        'Fulton County is the primary jurisdiction for Roswell city (ZIP 30075), Johns Creek, Alpharetta, and Atlanta. Our Fulton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Canton Street shuttle deliveries, historic-district accessorial protocols, and cross-state corporate closing coordination from Florida and Carolinas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and the Carolinas into the Roswell North Fulton corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your Canton Street property, historic bungalow, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Johns Creek guide for #1-in-Georgia elite comparison, our Alpharetta guide for Technology City living, our Atlanta guide for BeltLine capital-city density, our Greenville guide for Carolinas suburban comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30075.',
         'Historic river-community character, Canton Street walkability, and Chattahoochee recreation access shape neighborhood preferences across Roswell. Families often target East Roswell and GA-9 corridor subdivisions for Fulton County Schools access and greenway trail connectivity. Walkability-focused buyers gravitate toward Canton Street and Historic Roswell for restaurant and retail density. Corporate professionals frequently choose Holcomb Bridge corridor blocks with Atlanta commute flexibility. Wherever you land in Roswell, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const roswellGaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

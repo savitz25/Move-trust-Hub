@@ -10,6 +10,7 @@ import { getCountiesForState } from '@/lib/local-movers/geography/index';
 import { getMoversForCounty } from '@/lib/local-movers';
 import { localStates } from '@/lib/local-movers/states';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
+import { isIndexDeskNoindexCityHub } from '@/lib/seo/moving-to-index-desk';
 
 export type StateUrlRollup = {
   state: string;
@@ -43,7 +44,7 @@ export function cityIndexRollup(): StateUrlRollup[] {
     const state = (market.clusterParent ?? market.stateCode).toLowerCase();
     const row = byState.get(state) ?? { state, kept: [], dropped: [] };
     const url = getMarketPath(market);
-    if (evaluateCityHubIndexability(market).tier === 'index') row.kept.push(url);
+    if (!isIndexDeskNoindexCityHub(market) && evaluateCityHubIndexability(market).tier === 'index') row.kept.push(url);
     else row.dropped.push(url);
     byState.set(state, row);
   }

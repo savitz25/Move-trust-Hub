@@ -108,7 +108,7 @@ export const brokenArrowOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Broken Arrow delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 and I-44 corridors into northeast Oklahoma. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Broken Arrow deliveries into Rose District bungalows with narrow staircases, new-build streets that restrict 53-foot trailers, and gated subdivisions each create different accessorial profiles — disclose them early.',
         'Ask about Tulsa metro logistics and Oklahoma weather contingencies. Summer heat can limit loading hours June through August. Tornado season (April–June) warrants flexible delivery language in your bill of lading — reputable carriers note weather-delay policies rather than leaving you without recourse. New construction communities east along the Creek Turnpike may require shuttle trucks from a nearby staging area. HOA-governed neighborhoods often need advance move-in scheduling, gate codes, and certificate-of-insurance paperwork.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -118,7 +118,7 @@ export const brokenArrowOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Broken Arrow area',
       paragraphs: [
         'Broken Arrow sits primarily in Tulsa County, with portions extending into Wagoner County to the east. Tulsa County covers the densest suburban development and most Rose District deliveries. Wagoner County handles eastern growth corridors and rural-residential properties where gravel driveways and longer final-mile routing are common. Creek County, south and west, includes Bixby and other commute suburbs that share carrier lanes with Broken Arrow on I-44 and the Creek Turnpike.',
-        'Our Tulsa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the Tulsa metro. Compare Broken Arrow against Tulsa for urban loft and Deco District constraints, and against Jenks for upscale waterfront HOA logistics, each linked from /moving-to/oklahoma.',
+        'Our Tulsa County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the Tulsa metro. Compare Broken Arrow against Tulsa for urban loft and Deco District constraints, and against Jenks for upscale waterfront HOA logistics, each linked from /moving-to/oklahoma.',
         'Texas-origin households should confirm whether carriers run direct Tulsa metro lanes or consolidate through Oklahoma City warehouses — the difference can add transit days and storage fees. Share your exact Broken Arrow ZIP (74012 and surrounding codes) rather than quoting to Tulsa generically; last-mile drive time and subdivision access rules vary significantly across the metro.',
       ],
     },
@@ -144,7 +144,7 @@ export const brokenArrowOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -106,7 +106,7 @@ export const wildwoodFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Wildwood delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on central Florida suburban routes. Use our room-by-room calculator to document cubic feet and estimated weight — include basement storage, patio sets, and garage workshop equipment common in Midwest homes headed to Florida retirement communities. Send the same inventory to every carrier you compare.',
         'Ask about 55+ community and new-construction logistics. Gated active-adult neighborhoods near The Villages frequently require advance gate passes, weekday-only move windows, and shuttle trucks when full-size trailers cannot clear entrance roads or navigate golf-cart-path intersections. New-build subdivisions may have unpaved shoulders or construction debris that affects truck positioning. Summer heat in Sumter County limits afternoon loading — morning slots are standard. These accessorials are common in Wildwood — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how straightforward your suburban delivery may appear on a map.',
@@ -115,7 +115,7 @@ export const wildwoodFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Wildwood corridor',
       paragraphs: [
-        'Sumter County is the primary jurisdiction for Wildwood, Oxford, and Coleman, with Lake County to the east serving Leesburg and Clermont spillover and Marion County to the north covering Ocala for families comparing horse-country alternatives. Our Sumter County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with active-adult community gate protocols and new-construction suburban deliveries.',
+        'Sumter County is the primary jurisdiction for Wildwood, Oxford, and Coleman, with Lake County to the east serving Leesburg and Clermont spillover and Marion County to the north covering Ocala for families comparing horse-country alternatives. Our Sumter County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with active-adult community gate protocols and new-construction suburban deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Midwest, and Ohio Valley into central Florida. Pair a reputable interstate linehaul carrier with a Sumter County local crew for final-mile shuttle service when your gated community or narrow subdivision street requires it.',
       ],
     },
@@ -153,7 +153,7 @@ export const wildwoodFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

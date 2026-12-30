@@ -36,7 +36,10 @@ export const FLORIDA_HTML_CDN_SECONDS = 60;
 export function htmlCacheSecondsForPath(pathname: string, defaultSeconds: number): number {
   if (pathname.includes('/share-og')) return 3600;
   if (pathname === '/companies' || pathname.startsWith('/companies/')) return 300;
-  if (pathname === '/florida' || pathname === '/new-jersey') return FLORIDA_HTML_CDN_SECONDS;
+  // /florida subpages share the hub's 60s policy (MOVE-GOOGLE-SEO-RECOVERY-001); share-og above keeps 3600.
+  if (pathname === '/florida' || pathname.startsWith('/florida/') || pathname === '/new-jersey') {
+    return FLORIDA_HTML_CDN_SECONDS;
+  }
   return defaultSeconds;
 }
 

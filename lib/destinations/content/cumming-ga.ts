@@ -110,7 +110,7 @@ export const cummingGaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Cumming delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast corridors into Forsyth County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, boat and outdoor gear, and patio furniture common among Florida and California spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Cumming and Forsyth County logistics. Lake Lanier properties frequently require steep-driveway shuttle staging and seasonal access coordination. New-construction cul-de-sacs along McFarland Parkway may need long carries from street parking. Florida and California corporate transfer clusters (May–September) tighten carrier availability on GA-400 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Georgia-bound shipments from Florida, California, New York, and beyond.',
@@ -119,7 +119,7 @@ export const cummingGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cumming corridor',
       paragraphs: [
-        'Forsyth County is the primary jurisdiction for Cumming city (ZIP 30040), south Forsyth spillover, and Lake Lanier shoreline communities. Our Forsyth County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront driveway shuttle deliveries, new-construction cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Florida and California origins.',
+        'Forsyth County is the primary jurisdiction for Cumming city (ZIP 30040), south Forsyth spillover, and Lake Lanier shoreline communities. Our Forsyth County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with lakefront driveway shuttle deliveries, new-construction cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Florida and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, California, New York, and Texas into the Cumming Metro Atlanta corridor. Pair a reputable interstate linehaul carrier with a Forsyth County local crew for final-mile shuttle service when your lakefront property, steep driveway, or new-construction cul-de-sac requires it. Households still weighing Georgia corridors should cross-link to our Alpharetta guide for Technology City comparison, our Johns Creek guide for North Fulton elite schools, our Smyrna guide for Braves-corridor convenience, our Atlanta guide for capital-city BeltLine living, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30040.',
         'Lake Lanier lifestyle, low-tax appeal, and exurban acreage inventory shape neighborhood preferences across Cumming. Families often target south Forsyth subdivisions for school access and GA-400 employment reach. Outdoor enthusiasts gravitate toward Lake Lanier shoreline neighborhoods for boating and recreation. Value-focused buyers frequently choose Bethelview and McFarland Parkway new construction for modern inventory at lower per-square-foot costs than North Fulton peers. Wherever you land in Cumming, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -168,7 +168,7 @@ export const cummingGaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -107,7 +107,7 @@ export const atlanticBeachScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Atlantic Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Carolina routes. Use our room-by-room calculator to document cubic feet and estimated weight — include porch furniture, heirloom pieces, garage storage, and outdoor living contents. Send the same inventory to every carrier you compare.',
         'Ask about historic beach-town access logistics. Atlantic Beach\'s oceanfront blocks sit on a compact grid with limited truck parking, especially during summer weekends when North Myrtle Beach and Cherry Grove draw heavy traffic on US-17 and Ocean Boulevard. Many deliveries require a shuttle truck staged on US-17 with hand-carries or smaller box trucks into the neighborhood. Older oceanfront cottages may need stair carries and extra padding for narrow doorways. These accessorials are standard — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how straightforward your Atlantic Beach address may appear on a map.',
@@ -116,7 +116,7 @@ export const atlanticBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Atlantic Beach corridor',
       paragraphs: [
-        'Horry County is the primary jurisdiction for Atlantic Beach, and our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with compact beach-town shuttle delivery and oceanfront parking logistics.',
+        'Horry County is the primary jurisdiction for Atlantic Beach, and our Horry County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with compact beach-town shuttle delivery and oceanfront parking logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Mid-Atlantic, and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your street cannot accommodate a full-size trailer.',
         'Compare Atlantic Beach with sibling Grand Strand hubs — North Myrtle Beach for Main Street and Cherry Grove, Surfside Beach for Family Beach pier-town living, and Garden City Beach for pier-village charm spanning Horry and Georgetown counties — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -145,7 +145,7 @@ export const atlanticBeachScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

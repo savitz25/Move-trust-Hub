@@ -77,6 +77,8 @@ export type SaferHhgAudit = {
   lookedUpAt: string | null;
   /** SAFER's own "data as of" date for the lookup. */
   saferDataAsOf: string | null;
+  /** SAFER USDOT status as the audit recorded it (ACTIVE, OUT-OF-SERVICE), or null. */
+  usdotStatus?: string | null;
 };
 
 function stringOrNull(value: unknown): string | null {
@@ -120,5 +122,6 @@ export function saferHhgAuditFromRaw(raw: unknown, canonicalUsdot?: string | nul
     usdot: auditUsdot || null,
     lookedUpAt: stringOrNull(record.looked_up_at),
     saferDataAsOf: stringOrNull(record.safer_data_as_of),
+    usdotStatus: stringOrNull(record.usdot_status),
   };
 }

@@ -129,7 +129,7 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
     {
       heading: 'How to choose an interstate mover for a West Virginia delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-81, I-79, and I-64 corridors into West Virginia. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about West Virginia-specific accessorials. Eastern Panhandle new-build streets may prohibit 53-foot trailers. Historic Shepherdstown and Charles Town properties can require shuttle staging on narrow colonial-era streets. Morgantown\'s campus-area housing and WVU game-day traffic affect scheduling. Kanawha Valley hillside homes and mountain gravel driveways in Elkins often cannot accommodate full-size linehaul equipment — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -148,7 +148,7 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

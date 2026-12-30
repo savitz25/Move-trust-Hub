@@ -107,7 +107,7 @@ export const bendOrContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bend delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Bend deliveries into hillside custom homes, Old Mill condos, and expanding subdivisions with narrow streets each create different accessorial profiles — disclose them early.',
         'Ask about Central Oregon logistics. Foothill properties on Awbrey Butte and similar elevations may restrict 53-foot trailer access, requiring shuttle trucks or long carries from the street. New construction in Northwest Crossing and southeast Bend may have unpaved staging areas during early move-in phases. Winter deliveries over Santiam Pass or US-97 can face chain-law delays — confirm weather contingency language in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oregon-bound shipments.',
@@ -117,7 +117,7 @@ export const bendOrContent: CityHubContent = {
       heading: 'County-level mover coverage across Central Oregon',
       paragraphs: [
         'Deschutes County is the primary jurisdiction for Bend, Sisters, La Pine, and Sunriver. Redmond in adjacent Crook County serves as a more affordable commute alternative with its own growing employment base and airport access. Most interstate carriers quote Bend deliveries using Deschutes County ZIP codes — confirm whether your destination address triggers different accessorial profiles for rural acreage versus in-town subdivisions.',
-        'Our Deschutes County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate western lanes that serve Central Oregon via I-5, I-84, or US-97 corridors. Compare Bend against Portland for urban creative culture and Hillsboro–Beaverton for Silicon Forest tech employment linked from /moving-to/oregon.',
+        'Our Deschutes County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate western lanes that serve Central Oregon via I-5, I-84, or US-97 corridors. Compare Bend against Portland for urban creative culture and Hillsboro–Beaverton for Silicon Forest tech employment linked from /moving-to/oregon.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const bendOrContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

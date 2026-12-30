@@ -109,7 +109,7 @@ export const johnstownPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Johnstown delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Western PA corridors into Cambria County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and Pittsburgh spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cambria County and Johnstown riverfront logistics. Westmont and Oakmont hillside properties frequently require shuttle trucks on steep, narrow driveways where 53-foot trailers cannot safely access. Downtown Johnstown rowhomes along the Conemaugh River may need long carries from street-level staging. Rural northern Cambria townships often involve gravel-drive access and turnaround restrictions. Winter weather on Route 219 mountain corridors can compress delivery windows November–March — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from Pittsburgh, Ohio, and beyond.',
@@ -118,7 +118,7 @@ export const johnstownPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Johnstown corridor',
       paragraphs: [
-        'Cambria County is the primary jurisdiction for Johnstown city (ZIP 15901), Westmont, Richland Township, Ebensburg, and the greater Conemaugh River and Route 219 corridor. Our Cambria County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, riverfront rowhome deliveries, and rural Cambria long-carry protocols.',
+        'Cambria County is the primary jurisdiction for Johnstown city (ZIP 15901), Westmont, Richland Township, Ebensburg, and the greater Conemaugh River and Route 219 corridor. Our Cambria County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with hillside shuttle staging, riverfront rowhome deliveries, and rural Cambria long-carry protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Pittsburgh, Ohio, New York, Florida, and Pennsylvania into the Western PA mountain corridor. Pair a reputable interstate linehaul carrier with a Cambria County local crew for final-mile shuttle service when your hillside property, downtown rowhome, or rural acreage requires it. Households still weighing Western Pennsylvania corridors should cross-link to our Pittsburgh guide, our Altoona guide for Allegheny Mountains comparison, our Erie guide for lakeshore alternatives, our Harrisburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 15901.',
         'Conemaugh Health System employment, Pittsburgh metro spillover demand, and remote-work affordability seekers shape neighborhood demand across Cambria County. Healthcare professionals often target established neighborhoods near the hospital campus. Pittsburgh spillover buyers frequently choose Westmont and Richland Township for school quality and suburban inventory. Remote workers cluster in downtown Johnstown and riverfront corridors. Rural township buyers prioritize acreage and Laurel Highlands outdoor access. Wherever you land in Cambria County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const johnstownPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

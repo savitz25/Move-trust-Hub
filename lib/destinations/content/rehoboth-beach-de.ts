@@ -109,7 +109,7 @@ export const rehobothBeachDeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Rehoboth Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Mid-Atlantic routes into Sussex County. Use our room-by-room calculator to document cubic feet and estimated weight — include patio furniture, beach house contents, wine collections, and garage workshop equipment common among second-home buyers and year-round residents. Send the same inventory to every carrier you compare.',
         'Ask about boardwalk-corridor and Rehoboth Beach urban logistics. Boardwalk district condos require COI filings, freight elevator reservations, and delivery windows that avoid peak pedestrian traffic. Rehoboth Avenue walk-ups frequently involve street-parking permits and stairwell equipment constraints. North Shores narrow lanes need shuttle trucks staged from Route 1. Breezewood suburban streets may require cul-de-sac box-truck runs when 53-foot trailers cannot clear. Summer season (June–August) compresses carrier availability severely — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Delaware-bound shipments from Pennsylvania, New York, and beyond.',
@@ -118,7 +118,7 @@ export const rehobothBeachDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rehoboth Beach corridor',
       paragraphs: [
-        'Sussex County is the primary jurisdiction for Rehoboth Beach (ZIP 19971), Lewes, and Milton. Our Sussex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with boardwalk-district COI protocols, Rehoboth Avenue parking coordination, and North Shores shuttle staging.',
+        'Sussex County is the primary jurisdiction for Rehoboth Beach (ZIP 19971), Lewes, and Milton. Our Sussex County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with boardwalk-district COI protocols, Rehoboth Avenue parking coordination, and North Shores shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Northeast and Mid-Atlantic lanes from Pennsylvania, New York, New Jersey, and Florida into Sussex County. Pair a reputable interstate linehaul carrier with a Sussex County local crew for final-mile shuttle service when your boardwalk condo, Rehoboth Avenue walk-up, or Breezewood cul-de-sac requires it. Households still weighing Delaware destinations should cross-link to our Lewes guide for Cape Henlopen quiet-luxury comparison, our Milton guide for Dogfish Head craft-beer village pace, our Milford guide for Mispillion River arts-corridor value, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19971.',
         'Second-home demand, retirement migration, and tax-free shopping appeal shape neighborhood preferences across Rehoboth Beach. Seasonal and year-round residents often target the boardwalk district and Rehoboth Avenue for walkable beach access. Estate buyers gravitate toward North Shores coastal inventory. Families prioritizing schools and suburban space choose Breezewood and western Rehoboth stock. Wherever you land in Rehoboth Beach, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes — especially during June–August peak season.',
       ],
@@ -172,7 +172,7 @@ export const rehobothBeachDeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

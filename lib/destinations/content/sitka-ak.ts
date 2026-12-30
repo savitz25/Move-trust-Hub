@@ -109,7 +109,7 @@ export const sitkaAkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Sitka delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast island corridors into Sitka Borough. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, fishing gear, and home-office setups common among Washington and California spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Sitka barge and ferry logistics explicitly. Baranof Island has no road connection to the North American highway network — your shipment typically routes from a Lower 48 origin to a Pacific Northwest port (Seattle or Tacoma), then transfers via barge or Alaska Marine Highway to Sitka. Confirm whether your quote includes port-to-door service, marine insurance, terminal handling fees, and delivery spread windows. Harbor Mountain hillside properties frequently require long carries from street parking. Summer marine shipping peaks (May–September) compress barge availability — book early and confirm schedules in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alaska-bound island shipments from Washington, California, Texas, and Colorado.',
@@ -118,7 +118,7 @@ export const sitkaAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Sitka corridor',
       paragraphs: [
-        'Sitka Borough is the primary jurisdiction for Sitka city (ZIP 99835) and surrounding Baranof Island communities. Our Sitka Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with barge final-mile coordination, Harbor Mountain long carries, and cross-state marine closing coordination from Washington and California origins.',
+        'Sitka Borough is the primary jurisdiction for Sitka city (ZIP 99835) and surrounding Baranof Island communities. Our Sitka Borough directory lists local and regional movers with public registration records where available and borough cost guides — including teams experienced with barge final-mile coordination, Harbor Mountain long carries, and cross-state marine closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate Pacific Northwest lanes into Southeast Alaska with barge partners for island final-mile delivery. Pair a reputable interstate linehaul carrier with a Sitka Borough local crew for final-mile shuttle service when your property, steep driveway, or narrow street requires it. Households still weighing Alaska corridors should cross-link to our Juneau guide for state-capital government employment, our Ketchikan guide for Inside Passage tourism and maritime jobs, our Anchorage guide for Road System urban hub access, our Soldotna and Homer guides for Kenai Peninsula recreation living, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99835.',
         'Maritime heritage living, #1 statewide safety metrics, and Tongass rainforest proximity shape neighborhood preferences across Sitka. Families often target Lincoln Street and established downtown neighborhoods for school access and walkable community character. Healthcare professionals gravitate toward Japonski Island and hospital-adjacent blocks for commute flexibility. Remote workers frequently choose Harbor Mountain inventory with trail and harbor culture a short drive away. Wherever you land in Sitka, equal cubic-footage quotes and written barge final-mile disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const sitkaAkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

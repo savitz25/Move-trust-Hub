@@ -107,7 +107,7 @@ export const portlandOrContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Portland delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Portland deliveries into downtown high-rises, historic bungalows with narrow staircases, and hillside homes with steep driveways each create different accessorial profiles — disclose them early.',
         'Ask about Portland metro logistics. Narrow streets in inner-eastside neighborhoods may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. Condo buildings in the Pearl and South Waterfront require elevator reservations and certificate-of-insurance paperwork. Rainy-season moves need covered loading plans and slip-resistant walkway protection. These are legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oregon-bound shipments.',
@@ -117,7 +117,7 @@ export const portlandOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Portland metro',
       paragraphs: [
         'Multnomah County is the primary jurisdiction for Portland, Gresham, and Troutdale. Washington County covers Beaverton, Hillsboro, Tigard, and Lake Oswego — many commuters live west of Portland while working urban employers or Silicon Forest campuses. Clackamas County, south and east along the I-205 corridor, includes Oregon City, Happy Valley, and Milwaukie for families seeking suburban schools with MAX and freeway commute access.',
-        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Portland against Hillsboro and Beaverton for Silicon Forest tech employment, and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
+        'Our county directories list checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Portland against Hillsboro and Beaverton for Silicon Forest tech employment, and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const portlandOrContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

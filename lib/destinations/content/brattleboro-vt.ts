@@ -109,7 +109,7 @@ export const brattleboroVtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Brattleboro delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Windham County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, studio equipment, and patio furniture common among creative-economy relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Windham County and Brattleboro urban logistics. Main Street walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks. Farmers-market season closing clusters (May–September) compress carrier availability on I-91 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Vermont-bound shipments from Massachusetts, New York, Rhode Island, and beyond.',
@@ -118,7 +118,7 @@ export const brattleboroVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brattleboro corridor',
       paragraphs: [
-        'Windham County is the primary jurisdiction for Brattleboro town (ZIP 05301), Wilmington, Newfane, and surrounding southern Vermont communities. Our Windham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with walk-up deliveries, Main Street shuttle accessorial protocols, and Connecticut River corridor staging.',
+        'Windham County is the primary jurisdiction for Brattleboro town (ZIP 05301), Wilmington, Newfane, and surrounding southern Vermont communities. Our Windham County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with walk-up deliveries, Main Street shuttle accessorial protocols, and Connecticut River corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Brattleboro southern gateway corridor. Pair a reputable interstate linehaul carrier with a Windham County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow historic street requires it. Households still weighing Vermont corridors should cross-link to our Middlebury guide for college-town charm, our Montpelier guide for capital-city living, our Rutland guide for affordable mountain access, our Burlington guide for Champlain Valley corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05301.',
         'Progressive arts culture, creative-economy demand, and Massachusetts-Rhode Island spillover shape neighborhood preferences across Brattleboro. Creative professionals often target Main Street and West Brattleboro for walkable arts corridors. Remote-work buyers frequently choose Oak Grove and Fort Dummer inventory for quieter residential character. Connecticut River lifestyle buyers gravitate toward river-proximate properties. Wherever you land in Brattleboro, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const brattleboroVtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

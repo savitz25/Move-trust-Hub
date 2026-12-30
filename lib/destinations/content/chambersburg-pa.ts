@@ -110,7 +110,7 @@ export const chambersburgPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Chambersburg delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-81 corridors into Franklin County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and Maryland spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Franklin County and Cumberland Valley logistics. New-construction streets in Greene Township and Antrim Township subdivisions may prohibit full-size trailers until streets are complete. Historic downtown Chambersburg properties on Main Street frequently require shuttle trucks. Rural agricultural lanes east and west of the city often cannot accommodate 53-foot trailer turnaround. Maryland and Virginia spillover closing-date clusters and I-81 summer congestion (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from Maryland, Virginia, and beyond.',
@@ -119,7 +119,7 @@ export const chambersburgPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Chambersburg corridor',
       paragraphs: [
-        'Franklin County is the primary jurisdiction for Chambersburg city (ZIP 17201), Waynesboro, Greencastle, Greene Township, and the greater I-81 Cumberland Valley corridor. Our Franklin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-subdivision protocols, historic downtown shuttle staging, and agricultural-lane rural deliveries.',
+        'Franklin County is the primary jurisdiction for Chambersburg city (ZIP 17201), Waynesboro, Greencastle, Greene Township, and the greater I-81 Cumberland Valley corridor. Our Franklin County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with new-subdivision protocols, historic downtown shuttle staging, and agricultural-lane rural deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the Franklin County corridor. Pair a reputable interstate linehaul carrier with a Franklin County local crew for final-mile shuttle service when your subdivision, downtown property, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Carlisle & Mechanicsburg guide for Cumberland County comparison, our Lancaster guide, our Williamsport guide for north-central affordability, our Altoona guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 17201.',
         'Summit Health, I-81 distribution employers, and the county\'s position as a Cumberland Valley agricultural-and-logistics hub shape neighborhood demand across Franklin County. Maryland and Virginia spillover buyers frequently choose Greene Township and Greencastle subdivisions for school quality. Logistics professionals target Waynesboro and I-81 frontage corridors. Healthcare workers cluster near the hospital campus. Rural township buyers prioritize acreage and agricultural access. Wherever you land in Franklin County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -183,7 +183,7 @@ export const chambersburgPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

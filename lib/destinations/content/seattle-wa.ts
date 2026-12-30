@@ -116,7 +116,7 @@ export const seattleWaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Seattle delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on West Coast corridors into Seattle. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Seattle deliveries into hillside homes, downtown condos, and waterfront properties each create different accessorial profiles — disclose them early.',
         'Ask about King County and Puget Sound logistics. Steep driveway shuttles are standard on Queen Anne, Magnolia, and West Seattle hillsides. Condo COI filings and elevator reservations are common in South Lake Union and Capitol Hill towers. Winter Snoqualmie Pass closures can widen delivery spreads for carriers routing through Eastern Washington — confirm contingency language in your contract.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Washington-bound shipments.',
@@ -125,7 +125,7 @@ export const seattleWaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Seattle metro',
       paragraphs: [
-        'King County is the primary jurisdiction for Seattle, Bellevue spillover, and the urban Puget Sound footprint. Snohomish County to the north serves Everett and Lynnwood commuters seeking lower housing costs with I-5 access to Seattle employers. Pierce County to the south covers Tacoma and the South Sound for families comparing both sides of the metro. Our King County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'King County is the primary jurisdiction for Seattle, Bellevue spillover, and the urban Puget Sound footprint. Snohomish County to the north serves Everett and Lynnwood commuters seeking lower housing costs with I-5 access to Seattle employers. Pierce County to the south covers Tacoma and the South Sound for families comparing both sides of the metro. Our King County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, and the Midwest into Washington on I-5 and I-90. Compare Seattle against Portland for Willamette Valley lifestyle or Bend for Central Oregon outdoor living — linked from /moving-to/oregon. Pair a reputable interstate linehaul carrier with a King County local crew when your hillside property, condo tower, or permit-restricted block requires final-mile shuttle service.',
       ],
     },
@@ -157,7 +157,7 @@ export const seattleWaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

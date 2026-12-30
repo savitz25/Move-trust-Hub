@@ -109,7 +109,7 @@ export const falmouthMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Falmouth delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Cumberland County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, yachting equipment, and outdoor recreation gear common among affluent-coastal relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cumberland County and Falmouth coastal logistics. Falmouth Foreside estates frequently require driveway long carries and shuttle trucks on narrow coastal access roads. West Falmouth colonials often need careful scheduling around school-district closing clusters. Summer peak season (May–September) compresses carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New Hampshire, New York, and beyond.',
@@ -118,7 +118,7 @@ export const falmouthMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Falmouth corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Falmouth (ZIP 04105), Portland, South Portland, Brunswick, and Gorham. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Falmouth Foreside estate deliveries, waterfront driveway accessorial protocols, and coastal staging.',
+        'Cumberland County is the primary jurisdiction for Falmouth (ZIP 04105), Portland, South Portland, Brunswick, and Gorham. Our Cumberland County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Falmouth Foreside estate deliveries, waterfront driveway accessorial protocols, and coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Greater Portland corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your estate property, waterfront home, or narrow coastal access road requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our South Portland guide for waterfront commercial living, our Brunswick guide for Bowdoin college-town corridors, our Gorham guide for suburban USM corridors, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04105.',
         'Top school-district demand, Portland employment growth, and Massachusetts-New Hampshire affluent spillover shape neighborhood preferences across Falmouth. Families often target Falmouth Foreside and West Falmouth for school-district prestige. Commuters frequently choose Woods Road corridors for Portland proximity. Yachting and recreation buyers gravitate toward Falmouth Foreside waterfront inventory. Wherever you land in Falmouth, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,7 +182,7 @@ export const falmouthMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

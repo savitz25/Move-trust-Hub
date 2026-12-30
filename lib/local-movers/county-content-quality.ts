@@ -4,6 +4,15 @@ import { getCountyResearch, getRawCountyResearch } from '@/lib/local-movers/coun
 export const BATCH_FMCSA_TIP =
   'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews';
 
+/**
+ * The same batch tip after MOVE-GOOGLE-SEO-RECOVERY-001 removed the BBB claim. Copy edits do not
+ * change the template classification, so county indexing keeps its released cohort.
+ */
+export const BATCH_FMCSA_TIP_PREFIXES: readonly string[] = [
+  BATCH_FMCSA_TIP,
+  'Obtain multiple estimates and re-verify FMCSA authority and current reviews',
+];
+
 export type CountyContentTier =
   | 'runtime_programmatic_shell'
   | 'batch_template_research'
@@ -19,7 +28,8 @@ export function isBatchTemplateCountyResearch(
   if (tips.length < 4) return false;
 
   const firstVerify = tips[0]?.startsWith('Verify coverage for');
-  const lastFmcsa = tips[tips.length - 1]?.startsWith(BATCH_FMCSA_TIP);
+  const last = tips[tips.length - 1] ?? '';
+  const lastFmcsa = BATCH_FMCSA_TIP_PREFIXES.some((prefix) => last.startsWith(prefix));
   const bookEarly = tips.some((t) => /Book early for peak seasons/i.test(t));
   const insurance = tips.some((t) => /Confirm insurance for/i.test(t));
 

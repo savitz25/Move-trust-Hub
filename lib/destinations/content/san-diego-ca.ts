@@ -109,7 +109,7 @@ export const sanDiegoCaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a San Diego delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-5 corridors into San Diego County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Downtown high-rises near the Gaslamp, La Jolla cliffside homes with narrow driveways, and North County HOAs in Carlsbad each create different accessorial profiles — disclose them early.',
         'Ask about San Diego logistics and coastal accessorials. New construction streets in 4S Ranch, Carmel Valley, and Oceanside may prohibit 53-foot trailers, requiring shuttle trucks from staging areas along I-5 or I-15 frontage roads. Military housing areas near Pendleton and Miramar may require base access coordination and specific delivery windows. Coastal properties can involve long carries from street parking and elevator reservations in downtown towers. Fewer carriers operate dedicated San Diego-only lanes than Los Angeles routes — confirm whether your quote includes direct county delivery or warehouse consolidation. Corporate and PCS relocations often involve tight closing-date windows; get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for San Diego-bound shipments.',
@@ -118,7 +118,7 @@ export const sanDiegoCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the San Diego metro',
       paragraphs: [
-        'San Diego County is the primary jurisdiction for the city of San Diego, Chula Vista, Carlsbad, Oceanside, Escondido, Vista, San Marcos, and Encinitas — the full coastal-to-inland spectrum from Coronado to Ramona. Many inbound households compare quotes across North County and central San Diego before choosing a final address, and carrier pricing should reflect your exact ZIP rather than a generic metro label. Our San Diego County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'San Diego County is the primary jurisdiction for the city of San Diego, Chula Vista, Carlsbad, Oceanside, Escondido, Vista, San Marcos, and Encinitas — the full coastal-to-inland spectrum from Coronado to Ramona. Many inbound households compare quotes across North County and central San Diego before choosing a final address, and carrier pricing should reflect your exact ZIP rather than a generic metro label. Our San Diego County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Washington, and intrastate California into San Diego County. Pair a reputable interstate linehaul carrier with a San Diego County local crew for final-mile shuttle service when your Carlsbad subdivision, La Jolla hillside property, or downtown high-rise requires it. Compare San Diego against Ventura/Oxnard for coastal Ventura County living, Palmdale/Lancaster for high-desert LA County affordability, and Redding for Northern California outdoor gateway lifestyle — all linked from /moving-to/california.',
       ],
     },
@@ -150,7 +150,7 @@ export const sanDiegoCaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

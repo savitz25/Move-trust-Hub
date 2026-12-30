@@ -109,7 +109,7 @@ export const alamogordoNmContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Alamogordo delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southwest corridors into Otero County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage contents, patio furniture, and military household goods common among PCS relocations from Texas and Arizona. Send the same inventory to every carrier you compare.',
         'Ask about Alamogordo and Tularosa Basin logistics. Summer heat (June–August) frequently limits loading crews to early-morning windows. Holloman PCS relocations may involve tight delivery spread requirements aligned with government move authorizations. Desert acreage properties may require long carries from paved road access. Texas and Arizona military transfer clusters (May–September) compress carrier availability on US-54 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Mexico-bound shipments from Texas, Arizona, Colorado, and California.',
@@ -118,7 +118,7 @@ export const alamogordoNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Alamogordo corridor',
       paragraphs: [
-        'Otero County is the primary jurisdiction for Alamogordo city (ZIP 88310) and Holloman corridor addresses. Our Otero County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS deliveries, summer heat scheduling, and cross-state closing coordination from Texas and Arizona origins.',
+        'Otero County is the primary jurisdiction for Alamogordo city (ZIP 88310) and Holloman corridor addresses. Our Otero County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with military PCS deliveries, summer heat scheduling, and cross-state closing coordination from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Alamogordo Southern New Mexico corridor. Pair a reputable interstate linehaul carrier with an Otero County local crew for final-mile shuttle service when your property, desert driveway, or heat-window constraint requires it. Households still weighing New Mexico corridors should cross-link to our Las Cruces guide for southern college-town affordability, our Rio Rancho guide for Intel corridor growth, our Albuquerque guide for major-metro employment diversity, our Ruidoso guide for mountain-resort retirement living, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 88310.',
         'Military-family living, White Sands desert recreation, and Sacramento Mountain access shape neighborhood preferences across Alamogordo. Active-duty households often target Holloman corridor subdivisions for base proximity and school access. Desert-lifestyle seekers gravitate toward La Luz and basin-edge parcels for acreage and mountain views. Retirees frequently choose downtown Alamogordo inventory with museum-district culture and Cloudcroft weekend escapes. Wherever you land in Otero County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const alamogordoNmContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

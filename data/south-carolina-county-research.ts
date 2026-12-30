@@ -23,7 +23,7 @@ export const southCarolinaCountyResearch: Record<string, CuratedCountyResearch> 
         'Confirm experience with rural and equestrian property access — long driveways and gate logistics are common.',
         'Obtain multiple written estimates and confirm insurance and valuation coverage.',
         'Book early for peak moving seasons and military PCS windows near Fort Eisenhower.',
-        'Re-verify FMCSA authority, BBB rating, and current reviews before signing.',
+        'Re-verify FMCSA authority and current reviews before signing.',
       ],
     },
     dorchester: {
@@ -74,7 +74,7 @@ export const southCarolinaCountyResearch: Record<string, CuratedCountyResearch> 
         'Local traffic and medical facility access impacts scheduling — confirm crew arrival windows.',
         'Confirm insurance and valuation for high-value homes and medical equipment before booking.',
         'Book early for peak seasons and month-end lease turnover.',
-        'Obtain multiple written estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+        'Obtain multiple written estimates and re-verify FMCSA authority and current reviews.',
       ],
     },
     lancaster: {
@@ -125,7 +125,7 @@ export const southCarolinaCountyResearch: Record<string, CuratedCountyResearch> 
         'Mountain and lake access can require specialized equipment — confirm truck size and crew experience.',
         'Confirm insurance and valuation for high-value lake homes before booking.',
         'Book early for peak seasons and Clemson academic calendar windows.',
-        'Obtain multiple written estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+        'Obtain multiple written estimates and re-verify FMCSA authority and current reviews.',
       ],
     },
     orangeburg: {
@@ -210,7 +210,7 @@ export const southCarolinaCountyResearch: Record<string, CuratedCountyResearch> 
         'Coastal access and hurricane-season considerations apply — confirm weather contingency policies.',
         'Confirm insurance and valuation for high-value waterfront homes before booking.',
         'Book early for peak tourist seasons and retirement relocation windows.',
-        'Obtain multiple written estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+        'Obtain multiple written estimates and re-verify FMCSA authority and current reviews.',
       ],
     },
     darlington: {
@@ -295,7 +295,7 @@ export const southCarolinaCountyResearch: Record<string, CuratedCountyResearch> 
         'Columbia-area traffic impacts scheduling — confirm crew arrival windows.',
         'Confirm insurance and valuation for high-value historic homes before booking.',
         'Book early for peak seasons and month-end lease turnover.',
-        'Obtain multiple written estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+        'Obtain multiple written estimates and re-verify FMCSA authority and current reviews.',
       ],
     },
     colleton: {
@@ -379,7 +379,7 @@ export const southCarolinaCountyResearch: Record<string, CuratedCountyResearch> 
         'Rural access challenges are common — confirm truck size and driveway clearance before booking.',
         'Verify explicit regional service to Kingstree and surrounding Williamsburg County addresses.',
         'Local storage is very limited — plan move timing and confirm interim storage options early.',
-        'Obtain multiple written estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+        'Obtain multiple written estimates and re-verify FMCSA authority and current reviews.',
         'Confirm insurance, valuation, and credentials for rural moves before signing.',
       ],
     },

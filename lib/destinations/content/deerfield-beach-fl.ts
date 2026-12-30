@@ -106,7 +106,7 @@ export const deerfieldBeachFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Deerfield Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Family moves to Deerfield Beach often include garage workshops, patio sets, kayaks, and kids\' room contents that phone estimates miss. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about waterfront and boating logistics. Properties along the Intracoastal and near Hillsboro Inlet may have narrow driveways, dock paths, or HOA rules restricting truck size and move hours. Active-adult communities frequently limit move days to weekdays. These constraints are legitimate cost drivers — they should appear on your written estimate before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -115,7 +115,7 @@ export const deerfieldBeachFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage on the Palm Beach–Broward line',
       paragraphs: [
-        'Deerfield Beach is served primarily by Palm Beach County movers to the north and Broward County teams to the south. Our county directories list checked local and regional movers in both jurisdictions with FMCSA licensing, Google ratings, and cost guides. Browse Palm Beach County for Boca Raton–area carriers and Broward County for Pompano Beach and Deerfield Beach–adjacent teams.',
+        'Deerfield Beach is served primarily by Palm Beach County movers to the north and Broward County teams to the south. Our county directories list checked local and regional movers in both jurisdictions with public registration records where available and cost guides. Browse Palm Beach County for Boca Raton–area carriers and Broward County for Pompano Beach and Deerfield Beach–adjacent teams.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. A local Broward or Palm Beach crew can handle final-mile shuttle service when your street or community restricts full-size trailer access.',
       ],
     },
@@ -143,7 +143,7 @@ export const deerfieldBeachFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

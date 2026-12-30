@@ -140,7 +140,7 @@ export const southDakotaClusterContent: SouthDakotaClusterContent = {
     {
       heading: 'How to choose a mover for your South Dakota relocation',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-29 and I-90 routes into South Dakota. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, snow blowers, patio furniture, and home-office setups common among Upper Midwest relocations. Send the same inventory to every carrier you compare.',
         'Ask about corridor-specific logistics. Sioux Falls metro HOA move-day rules, Ellsworth AFB housing coordination, Black Hills mountain-pass winter windows, SDSU and USD semester peaks, and Harrisburg builder closing clusters are legitimate cost drivers that should appear in writing before you book. Reputable carriers disclose accessorials upfront; vague phone estimates are a red flag.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for South Dakota-bound shipments from Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida.',
@@ -185,7 +185,7 @@ export const southDakotaClusterContent: SouthDakotaClusterContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

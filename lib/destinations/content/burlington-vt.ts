@@ -109,7 +109,7 @@ export const burlingtonVtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Burlington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Chittenden County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, studio equipment, and patio furniture common among creative-economy relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Chittenden County and Burlington urban logistics. Old North End walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks. Downtown high-rises often need COI filings and freight elevator reservations. University semester closing clusters (May–September) compress carrier availability on I-89 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Vermont-bound shipments from Massachusetts, New York, Rhode Island, and beyond.',
@@ -118,7 +118,7 @@ export const burlingtonVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Burlington corridor',
       paragraphs: [
-        'Chittenden County is the primary jurisdiction for Burlington city (ZIP 05401), South Burlington, Essex, Colchester, and Williston. Our Chittenden County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with walk-up deliveries, loft accessorial protocols, and Church Street shuttle staging.',
+        'Chittenden County is the primary jurisdiction for Burlington city (ZIP 05401), South Burlington, Essex, Colchester, and Williston. Our Chittenden County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with walk-up deliveries, loft accessorial protocols, and Church Street shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Burlington capital corridor. Pair a reputable interstate linehaul carrier with a Chittenden County local crew for final-mile shuttle service when your walk-up, loft conversion, or narrow historic street requires it. Households still weighing Vermont corridors should cross-link to our South Burlington guide for suburban school comparison, our Essex guide for family-friendly village living, our Colchester guide for lakeside suburban value, our Williston guide for upscale school corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05401.',
         'UVM hiring, Champlain College enrollment, and Massachusetts-New York creative-economy spillover shape neighborhood preferences across Burlington. University faculty often target the Hill Section and Old North End for campus proximity. Creative professionals frequently choose the South End and downtown loft corridors. Food-and-culture buyers gravitate toward Church Street walkable inventory. Wherever you land in Burlington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const burlingtonVtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

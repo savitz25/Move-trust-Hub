@@ -135,7 +135,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
     {
       heading: 'How to choose an interstate mover for a New Jersey delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-95, I-78, and Garden State Parkway corridors into New Jersey. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about New Jersey-specific accessorials. Hudson Waterfront condos and high-rises need building COI filings and freight elevator reservations. Hoboken brownstones and Jersey City historic streets may require shuttle staging on narrow grids. Morris and Essex County properties near train stations face parking and loading-zone constraints. Passaic and Elizabeth gateway deliveries compete with NJ Transit hub traffic. Vineland and Cumberland County rural driveways often cannot accommodate 53-foot trailers — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -154,7 +154,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

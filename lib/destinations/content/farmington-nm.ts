@@ -109,7 +109,7 @@ export const farmingtonNmContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Farmington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Four Corners corridors into San Juan County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, outdoor recreation gear, and home-office setups common among Colorado and Arizona spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Farmington and San Juan County logistics. Acreage properties and west-side parcels frequently require long carries from street parking and careful staging on unpaved driveways. Winter-weather scheduling (November–February) may affect carrier availability and delivery spread windows on US-550 routes. Monsoon-season mud conditions (July–September) can affect unpaved final-mile access. Texas and Colorado corporate transfer clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Mexico-bound shipments from Texas, Arizona, Colorado, and California.',
@@ -118,7 +118,7 @@ export const farmingtonNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Farmington corridor',
       paragraphs: [
-        'San Juan County is the primary jurisdiction for Farmington city (ZIP 87401), Aztec, Bloomfield, and surrounding Four Corners communities. Our San Juan County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage long carries, US-550 corridor shuttle deliveries, and cross-state corporate closing coordination from Colorado and Texas origins.',
+        'San Juan County is the primary jurisdiction for Farmington city (ZIP 87401), Aztec, Bloomfield, and surrounding Four Corners communities. Our San Juan County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with acreage long carries, US-550 corridor shuttle deliveries, and cross-state corporate closing coordination from Colorado and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Farmington Four Corners corridor. Pair a reputable interstate linehaul carrier with a San Juan County local crew for final-mile shuttle service when your property, unpaved driveway, or winter-weather traffic window requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for #1-ranked master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Las Cruces guide for southern college-town affordability, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87401.',
         'Outdoor recreation access, energy-sector employment, and Four Corners affordability shape neighborhood preferences across Farmington. Families often target Country Club and East Main corridors for school access and established community character. Energy-sector professionals gravitate toward employment-center-adjacent blocks for commute flexibility. Outdoor enthusiasts frequently choose west-side acreage and Navajo Lake-adjacent inventory with rafting, hiking, and wilderness access a short drive away. Wherever you land in Farmington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const farmingtonNmContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -8,9 +8,12 @@
  * Precedence (never fabricate):
  * 1. Reviewed SAFER snapshot for this business: matching USDOT and the listing name is the
  *    snapshot's legal name or DBA (another business on the same USDOT gets none)
- * 2. Matched companies.fmcsa_raw: a carrier record that names this USDOT. A failed-lookup
+ * 2. The SAFER household-goods audit for this row (saferHhgAudit* fields), when it was looked
+ *    up no earlier than the stored census check. It confirms authority only for
+ *    authorized_hhg_mover and broker_hhg_only; other categories only withdraw a claim.
+ * 3. Matched companies.fmcsa_raw: a carrier record that names this USDOT. A failed-lookup
  *    object or another USDOT's record is not matched.
- * 3. Stored top-level columns
+ * 4. Stored top-level columns
  *
  * Authority follows interstate-authority.ts: a stored flag, check date or raw object never
  * establishes current authority alone.
@@ -72,6 +75,15 @@ export type RegulatoryEvidence = {
     | 'inactive';
   interstateHhgAuthorityLabel: string;
   interstateHhgAuthorityDetail: string;
+  /** Service-coverage copy the SAFER audit requires, or null to keep the stored coverage. */
+  saferAuditCoverage: string | null;
+  /**
+   * Out-of-service and USDOT status under the evidence that governs. The stored values, unless a
+   * fresh identity-matched SAFER audit reports the USDOT ACTIVE with no order (clears a
+   * superseded flag) or reports an out-of-service order (sets it).
+   */
+  outOfService: boolean | null;
+  usdotStatus: Company['usdotStatus'];
   serviceScope: Company['serviceScope'];
   authorityActive: boolean | null;
   authorityStatusText: string;
@@ -119,7 +131,49 @@ export type RegulatoryEvidenceInput = {
   usdotStatus?: string | null;
   /** Public DTO may carry the server-resolved value after `fmcsaRaw` is stripped. */
   interstateHhgAuthority?: RegulatoryEvidence['interstateHhgAuthority'] | null;
+  /** SAFER household-goods audit for this row's own USDOT (mapCompanyRow resolves it). */
+  saferHhgAuditCategory?: string | null;
+  saferHhgAuditOutOfService?: boolean | null;
+  saferHhgAuditLookedUpAt?: string | null;
+  /** SAFER USDOT status the audit recorded (server-side). */
+  saferHhgAuditUsdotStatus?: string | null;
 };
+
+export const SAFER_AUDIT_COVERAGE = {
+  notAuthorized: 'No active operating authority on SAFER — confirm with FMCSA before booking',
+  outOfService: 'Out-of-service order on SAFER — confirm with FMCSA before booking',
+  generalFreight: 'General freight authority only on SAFER — household-goods authority not listed',
+  forwarder: 'Household-goods freight forwarder on SAFER — arranges moves; carrier authority not listed',
+} as const;
+
+type SaferAuditDecision = {
+  category: string;
+  outOfService: boolean;
+  /** SAFER explicitly reported the USDOT ACTIVE, with no out-of-service order. */
+  reportsActive: boolean;
+  checkedLabel: string;
+};
+
+/**
+ * The audit decides only when it is at least as recent as the stored census check, so a later
+ * FMCSA refresh takes over again. No audit, an unverified one, or an older one: null.
+ */
+function freshSaferAudit(input: RegulatoryEvidenceInput): SaferAuditDecision | null {
+  const category = (input.saferHhgAuditCategory ?? '').trim().toLowerCase();
+  if (!category || category === 'unverified' || category === 'unclassified') return null;
+  const lookedUp = input.saferHhgAuditLookedUpAt ? Date.parse(input.saferHhgAuditLookedUpAt) : NaN;
+  if (Number.isNaN(lookedUp)) return null;
+  const checked = input.fmcsaLastChecked ? Date.parse(input.fmcsaLastChecked) : NaN;
+  if (!Number.isNaN(checked) && checked > lookedUp) return null;
+  const outOfService = input.saferHhgAuditOutOfService === true;
+  return {
+    category,
+    outOfService,
+    reportsActive:
+      !outOfService && /^active$/i.test((input.saferHhgAuditUsdotStatus ?? '').trim()),
+    checkedLabel: formatObservedDay(input.saferHhgAuditLookedUpAt) ?? 'an unrecorded date',
+  };
+}
 
 type CarrierLike = Record<string, unknown>;
 
@@ -670,6 +724,76 @@ export function resolveRegulatoryEvidence(
       'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate. This listing is not a current interstate household-goods carrier record.';
   }
 
+  // SAFER household-goods audit (MOVE-GOOGLE-SEO-RECOVERY-001 item 2). A reviewed snapshot wins.
+  const audit = snapshot ? null : freshSaferAudit(input);
+  let auditDetail: string | null = null;
+  let saferAuditCoverage: string | null = null;
+  let outOfService: boolean | null =
+    input.outOfService === true || input.outOfService === false ? input.outOfService : null;
+  let governedUsdotStatus = (stringOrNull(input.usdotStatus)?.toUpperCase() ?? null) as Company['usdotStatus'];
+  if (audit?.outOfService) {
+    outOfService = true;
+    governedUsdotStatus = 'OUT OF SERVICE';
+  } else if (audit?.reportsActive) {
+    // Dated, identity-matched SAFER evidence newer than the stored check: a stored
+    // out-of-service flag or status it contradicts is superseded. Authority is not granted here.
+    if (outOfService === true && authorityStatusText === 'Out-of-service order reported') {
+      authorityStatusText = 'Authority status unknown';
+      if (authorityActive === false) authorityActive = null;
+    }
+    outOfService = false;
+    governedUsdotStatus = 'ACTIVE';
+  }
+  if (audit) {
+    const checked = `SAFER household-goods check, ${audit.checkedLabel}`;
+    const clearInactiveHeadline = () => {
+      if (interstateHhg === 'inactive') {
+        roleHeadline = null;
+        roleDetail = null;
+      }
+    };
+    if (audit.outOfService || audit.category === 'not_authorized_or_oos') {
+      authorityActive = false;
+      interstateHhg = 'not_current';
+      authorityStatusText = audit.outOfService
+        ? 'Out-of-service order reported'
+        : 'No active operating authority on SAFER';
+      auditDetail = `${checked}: ${audit.outOfService ? 'out-of-service order reported' : 'no active operating authority'}.`;
+      saferAuditCoverage = audit.outOfService
+        ? SAFER_AUDIT_COVERAGE.outOfService
+        : SAFER_AUDIT_COVERAGE.notAuthorized;
+    } else if (audit.category === 'authorized_hhg_mover') {
+      clearInactiveHeadline();
+      authorityActive = true;
+      interstateHhg = 'current';
+      if (role !== 'Carrier' && role !== 'Carrier / Broker') role = 'Carrier';
+      serviceScope = 'interstate';
+      suppressIntrastate = true;
+      authorityStatusText = 'Household-goods carrier authority on SAFER';
+      operatingAuthorityText = authorityStatusText;
+      auditDetail = `${checked}: household-goods motor carrier authority listed. Confirm the current SAFER record before booking.`;
+    } else if (audit.category === 'broker_hhg_only') {
+      clearInactiveHeadline();
+      authorityActive = true;
+      interstateHhg = 'broker_record';
+      role = 'Broker';
+      authorityStatusText = 'Household-goods broker authority on SAFER';
+      operatingAuthorityText = authorityStatusText;
+      auditDetail = `${checked}: household-goods broker authority only. A broker arranges the move; carrier authority is not listed.`;
+    } else if (audit.category === 'general_freight_only' || audit.category === 'hhg_freight_forwarder') {
+      // Withdraws a household-goods claim; never grants or restores authority.
+      const forwarder = audit.category === 'hhg_freight_forwarder';
+      if (interstateHhg === 'current' || interstateHhg === 'unknown') interstateHhg = 'not_current';
+      auditDetail = forwarder
+        ? `${checked}: household-goods freight forwarder. Carrier authority is not listed.`
+        : `${checked}: general freight authority only. Household-goods authority is not listed.`;
+      saferAuditCoverage = forwarder ? SAFER_AUDIT_COVERAGE.forwarder : SAFER_AUDIT_COVERAGE.generalFreight;
+    } else if (audit.category === 'unknown_inactive_record') {
+      if (interstateHhg === 'current') interstateHhg = 'unknown';
+      auditDetail = `${checked}: no active SAFER record returned. Unknown is not inactive.`;
+    }
+  }
+
   const rawSafety = safetyFromRaw(raw);
   const storedSafety = decodeSafetyRating(input.fmcsaSafetyRating);
   const safetyRating: SafetyRatingLabel =
@@ -728,6 +852,8 @@ export function resolveRegulatoryEvidence(
     interstateHhgAuthorityDetail =
       'This profile is marked in-state. Interstate household-goods authority is not established here.';
   }
+  if (auditDetail) interstateHhgAuthorityDetail = auditDetail;
+  if (audit) refreshParts.push(`SAFER household-goods check ${audit.checkedLabel}.`);
 
   const entityType = entityTypeFromRole(role) ?? formatEntityTypeLabel(input.entityType);
 
@@ -750,6 +876,9 @@ export function resolveRegulatoryEvidence(
     interstateHhgAuthority: interstateHhg,
     interstateHhgAuthorityLabel,
     interstateHhgAuthorityDetail,
+    saferAuditCoverage,
+    outOfService,
+    usdotStatus: interstateHhg === 'inactive' ? 'INACTIVE' : governedUsdotStatus,
     serviceScope,
     authorityActive,
     authorityStatusText,
@@ -807,6 +936,10 @@ export function resolveRegulatoryEvidenceFromCompany(
     identifierIntegrity: company.identifierIntegrity,
     usdotStatus: company.usdotStatus,
     interstateHhgAuthority: company.interstateHhgAuthority,
+    saferHhgAuditCategory: company.saferHhgAuditCategory,
+    saferHhgAuditOutOfService: company.saferHhgAuditOutOfService,
+    saferHhgAuditLookedUpAt: company.saferHhgAuditLookedUpAt,
+    saferHhgAuditUsdotStatus: company.saferHhgAuditUsdotStatus,
   });
   const precomputed = company.interstateHhgAuthority;
   if (
@@ -859,8 +992,9 @@ export function applyRegulatoryEvidenceToCompany<T extends Company>(company: T):
     fmcsaSafetyRating: evidence.safetyRating,
     // The resolver's answer, unknown included. A stored flag never fills it in.
     authorityActive: evidence.authorityActive,
-    usdotStatus:
-      evidence.interstateHhgAuthority === 'inactive' ? 'INACTIVE' : company.usdotStatus,
+    usdotStatus: evidence.usdotStatus ?? company.usdotStatus,
+    // The governing evidence's out-of-service answer; a superseded stored flag is not kept.
+    outOfService: evidence.outOfService ?? company.outOfService,
     interstateHhgAuthority: evidence.interstateHhgAuthority,
     coverage: coverageCopyForRegulatoryEvidence(company.coverage, evidence) as T['coverage'],
     powerUnits: evidence.powerUnits ?? company.powerUnits ?? null,
@@ -880,9 +1014,25 @@ export function coverageCopyForRegulatoryEvidence(
   evidence: Pick<
     RegulatoryEvidence,
     'interstateHhgAuthority' | 'authorityStatusText' | 'role'
-  >,
+  > &
+    Partial<Pick<RegulatoryEvidence, 'saferAuditCoverage'>>,
 ): string {
   const raw = (coverage ?? '').trim();
+  if (evidence.saferAuditCoverage) {
+    // No authority or out of service: always. Freight-only and forwarder: only in place of
+    // authority placeholder or national service-area copy, which they cannot support.
+    const always =
+      evidence.saferAuditCoverage === SAFER_AUDIT_COVERAGE.notAuthorized ||
+      evidence.saferAuditCoverage === SAFER_AUDIT_COVERAGE.outOfService;
+    if (
+      always ||
+      !raw ||
+      INTERSTATE_HHG_COVERAGE_PLACEHOLDER.test(raw) ||
+      /^(continental us|all 50 states|nationwide|national)$/i.test(raw)
+    ) {
+      return evidence.saferAuditCoverage;
+    }
+  }
   if (evidence.interstateHhgAuthority === 'inactive') {
     if (/not allowed to operate|not authorized/i.test(evidence.authorityStatusText)) {
       return 'USDOT not authorized to operate — confirm current operating authority with FMCSA';

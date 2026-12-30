@@ -109,7 +109,7 @@ export const corralesNmContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Corrales delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southwest corridors into Bernalillo County. Use our room-by-room calculator to document cubic feet and estimated weight — include barn equipment, tack room contents, patio furniture, and home-office setups common among Texas and Colorado equestrian relocations. Send the same inventory to every carrier you compare.',
         'Ask about Corrales and Rio Grande Bosque logistics. Equestrian properties frequently require gate coordination, barn staging, and long carries from village lane parking. Narrow Corrales Road corridors may need shuttle trucks for full-size trailers. Summer monsoon season (July–September) can affect unpaved Bosque driveway access. Texas and Colorado corporate transfer clusters (May–September) compress carrier availability on I-25 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Mexico-bound shipments from Texas, Arizona, Colorado, and California.',
@@ -118,7 +118,7 @@ export const corralesNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Corrales corridor',
       paragraphs: [
-        'Bernalillo County is the primary jurisdiction for Corrales village (ZIP 87048) and adjacent Albuquerque metro addresses. Our Bernalillo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with equestrian property deliveries, Bosque long carries, narrow village lane shuttles, and cross-state closing coordination from Texas and Colorado origins.',
+        'Bernalillo County is the primary jurisdiction for Corrales village (ZIP 87048) and adjacent Albuquerque metro addresses. Our Bernalillo County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with equestrian property deliveries, Bosque long carries, narrow village lane shuttles, and cross-state closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Corrales Rio Grande Metro corridor. Pair a reputable interstate linehaul carrier with a Bernalillo County local crew for final-mile shuttle service when your property, narrow lane, or Bosque driveway requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro employment diversity, our Rio Rancho guide for Intel corridor affordability, our Santa Fe guide for arts-capital prestige, our Los Alamos guide for national-laboratory quality of life, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87048.',
         'Equestrian lifestyle, Bosque recreation, and Albuquerque employment proximity shape neighborhood preferences across Corrales. Horse families often target irrigated acreage parcels for barn access and pasture inventory. Creative professionals gravitate toward village center adobes with walkable dining and gallery culture. Remote workers frequently choose Alameda corridor lots with Sandia views and airport flexibility. Wherever you land in Corrales, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const corralesNmContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

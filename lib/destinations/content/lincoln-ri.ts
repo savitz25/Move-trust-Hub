@@ -109,7 +109,7 @@ export const lincolnRiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lincoln delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Providence County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, and basement storage common among quiet-suburb relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Providence County and Lincoln suburban logistics. Lime Rock village streets frequently require shuttle trucks and long carries from narrow blocks. Saylesville mill-village properties often need access coordination on historic corridors. Summer closing clusters (May–September) compress carrier availability on I-295 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Rhode Island-bound shipments from New York, New Jersey, Massachusetts, and beyond.',
@@ -118,7 +118,7 @@ export const lincolnRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lincoln corridor',
       paragraphs: [
-        'Providence County is the primary jurisdiction for Lincoln town (ZIP 02865), Cumberland, Providence, and Cranston. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lime Rock village deliveries, Saylesville mill-village accessorial protocols, and I-295 corridor staging.',
+        'Providence County is the primary jurisdiction for Lincoln town (ZIP 02865), Cumberland, Providence, and Cranston. Our Providence County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Lime Rock village deliveries, Saylesville mill-village accessorial protocols, and I-295 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Lincoln Providence County corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your village property, mill-village home, or narrow suburban street requires it. Households still weighing Rhode Island corridors should cross-link to our Cumberland guide for MA-border commuter value, our Providence guide for cultural capital access, our Cranston guide for Providence-border bustle, our Warwick guide for airport-corridor practicality, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02865.',
         'Providence-adjacent value demand, Lincoln Woods park appeal, and New York-New Jersey quiet-suburb inbound demand shape neighborhood preferences across Lincoln. Families often target Manville and Lincoln Woods corridors for park proximity and school access. Heritage-focused buyers gravitate toward Lime Rock and Saylesville village inventory. Providence commuters frequently choose Lonsdale for corridor convenience. Wherever you land in Lincoln, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const lincolnRiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

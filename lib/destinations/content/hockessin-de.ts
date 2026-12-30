@@ -109,7 +109,7 @@ export const hockessinDeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hockessin delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes with estate-level detail. Lowball phone estimates fail most often on Hockessin deliveries because standard suburban assumptions underestimate wine collections, workshop equipment, pool-house contents, and outdoor living inventory. Use our room-by-room calculator and extend it to every outbuilding, garage bay, and finished basement — estate households routinely exceed 7,000 cubic feet in properties that appear modest from the street.',
         'Ask about Hockessin-specific access logistics before booking. Limestone Hills and Valley Road properties frequently require shuttle trucks staged on Route 41 or Limestone Road when gravel drives, gate posts, or tree canopy prohibit 53-foot trailer access. Confirm whether your carrier has moved into Pennsylvania-border properties where Delaware and Chester County permit rules differ. Estate deliveries with gun safes, grand pianos, or oversized art may need crane or specialty rigging — these should be line items, not post-delivery surprises.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate in-home survey for estate properties, offer the strongest price protection for Delaware-bound shipments from Pennsylvania, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const hockessinDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hockessin corridor',
       paragraphs: [
-        'New Castle County is the primary jurisdiction for Hockessin (ZIP 19707), Wilmington, Newark, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Limestone Hills long-drive deliveries, Valley Road shuttle staging, and Pennsylvania-border property access.',
+        'New Castle County is the primary jurisdiction for Hockessin (ZIP 19707), Wilmington, Newark, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Limestone Hills long-drive deliveries, Valley Road shuttle staging, and Pennsylvania-border property access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 and Route 41 corridor lanes from Pennsylvania, New Jersey, New York, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Limestone Hills estate, Valley Road colonial, or Pennsylvania spillover property requires staged delivery. Households still weighing northern Delaware destinations should cross-link to our Wilmington guide for urban corporate comparison, our Newark guide for college-town walkability, our Middletown guide for master-planned family growth, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19707.',
         'Executive hiring volume, Main Line trade-down buying, and private-school family relocations shape neighborhood preferences across Hockessin. Finance and legal professionals often target Limestone Hills for gated privacy and contemporary builds. Established families frequently choose Valley Road corridor colonials for acreage and Red Clay school access. Pennsylvania spillover buyers gravitate toward Route 41 properties that straddle state-line convenience. Wherever you land in Hockessin, equal cubic-footage quotes, written driveway-access disclosure, and specialty-item line items remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const hockessinDeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

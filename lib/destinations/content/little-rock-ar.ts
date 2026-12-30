@@ -108,7 +108,7 @@ export const littleRockArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Little Rock delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-30 and I-40 corridors into central Arkansas. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Little Rock deliveries into downtown high-rises, Hillcrest historic homes with narrow stairwells, West Little Rock gated communities, and riverfront properties with limited parking each create different accessorial profiles — disclose them early.',
         'Ask about Little Rock urban and riverfront logistics. Downtown condo and apartment buildings require elevator reservations, loading dock scheduling, and certificate-of-insurance paperwork — some restrict weekend move-in hours entirely. Hillcrest and the Heights neighborhoods involve mature-tree-lined streets with limited truck parking and long carries from curb to front door. West Little Rock HOA communities require advance move-in certificates and gate codes. River Market and North Little Rock riverfront areas may need parking permits for commercial moving trucks. Summer humidity in Arkansas can limit loading hours — confirm whether your carrier schedules early-morning crews. Verify direct Little Rock delivery versus linehaul to a regional hub in Memphis or Dallas.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -118,7 +118,7 @@ export const littleRockArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Little Rock metro',
       paragraphs: [
         'Little Rock spans Pulaski County — the primary jurisdiction for Little Rock, North Little Rock, Sherwood, Maumelle, Jacksonville, and Wrightsville deliveries. Saline County immediately south covers Benton and Bryant bedroom communities where many Little Rock commuters live; Faulkner County north covers Conway along the I-40 corridor. Confirm whether your carrier prices final delivery in Pulaski, Saline, or Faulkner County when your closing address differs from your employment location.',
-        'Our Pulaski County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into central Arkansas on I-30 and I-40. Pair a reputable interstate linehaul carrier with a Pulaski County local crew for final-mile service when your downtown high-rise or Hillcrest historic home requires specialized access. Compare Little Rock against Conway for college-town affordability, Benton and Bryant for Saline County suburbs, and Northwest Arkansas cities for corporate NWA relocations — all linked from /moving-to/arkansas.',
+        'Our Pulaski County directory lists local and regional movers with public registration records where available and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into central Arkansas on I-30 and I-40. Pair a reputable interstate linehaul carrier with a Pulaski County local crew for final-mile service when your downtown high-rise or Hillcrest historic home requires specialized access. Compare Little Rock against Conway for college-town affordability, Benton and Bryant for Saline County suburbs, and Northwest Arkansas cities for corporate NWA relocations — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -155,7 +155,7 @@ export const littleRockArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

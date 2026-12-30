@@ -108,7 +108,7 @@ export const coeurDaleneIdContent: CityHubContent = {
     {
       heading: "How to choose an interstate mover for a Coeur d'Alene delivery",
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western mountain routes. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         "Ask about lakefront and mountain-access logistics. Lakefront homes on Tubbs Hill, Blackwell Island, and peninsula communities often require shuttle trucks because 53-foot trailers cannot navigate narrow roads or steep grades. Gated golf communities may need COI certificates, padded hallway protection, and limited loading windows. Winter deliveries over I-90 passes are legitimate scheduling variables — they should appear in writing before booking.",
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates protect you when your inventory is accurate and complete.',
@@ -118,7 +118,7 @@ export const coeurDaleneIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Idaho Panhandle',
       paragraphs: [
         "Kootenai County is the primary jurisdiction for Coeur d'Alene, Post Falls, Hayden, Rathdrum, and Spirit Lake. Benewah County covers St. Maries, Plummer, and rural lake communities along the lower Coeur d'Alene chain. Both counties share Spokane metro spillover demand and seasonal tourism traffic that can affect crew scheduling.",
-        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90.',
+        'Our county directories list 5–10 checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90.',
         "If your destination is a second home or seasonal property, confirm whether your carrier can accommodate off-season delivery windows and whether local storage is available near Coeur d'Alene if your closing date shifts. Panhandle movers with lake and mountain experience handle these scenarios routinely — generic national brokers sometimes underestimate accessorial costs.",
       ],
     },
@@ -132,7 +132,7 @@ export const coeurDaleneIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

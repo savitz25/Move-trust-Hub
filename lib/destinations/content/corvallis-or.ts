@@ -109,7 +109,7 @@ export const corvallisOrContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Corvallis delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Corvallis deliveries into historic bungalows with narrow staircases, OSU-area apartments with elevator protocols, and rural Benton County properties with gravel driveways each require different accessorial planning.',
         'Ask about Benton County logistics. Rainy-season covered loading is standard October through April in the Willamette Valley. OSU-area housing may have strict move-in windows aligned with the academic calendar. Downtown Corvallis streets can be narrow for 53-foot trailers, occasionally requiring shuttle trucks from a staging lot. Rural deliveries toward Alsea, Kings Valley, or the Coast Range foothills may involve longer final-mile routing off I-5 or US-20.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oregon-bound shipments.',
@@ -119,7 +119,7 @@ export const corvallisOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Corvallis area',
       paragraphs: [
         'Benton County is the primary jurisdiction for Corvallis, Philomath, Adair Village, and unincorporated valley and foothill communities. Interstate carriers serving Oregon frequently route through the central Willamette Valley on I-5, with Corvallis accessible via OR-99W from Eugene or I-5 exits north of Albany.',
-        'Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into the Willamette Valley. Compare Corvallis against Eugene for a larger university corridor or Salem for state-capital affordability, each linked from /moving-to/oregon.',
+        'Our Benton County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into the Willamette Valley. Compare Corvallis against Eugene for a larger university corridor or Salem for state-capital affordability, each linked from /moving-to/oregon.',
         'Philomath and rural western Benton County addresses should be confirmed explicitly when requesting quotes — some carriers price to Corvallis city center by default while foothill deliveries involve additional final-mile time. If your destination is near OSU, include building name and move-in office requirements in your quote request to avoid rescheduling fees.',
       ],
     },
@@ -145,7 +145,7 @@ export const corvallisOrContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

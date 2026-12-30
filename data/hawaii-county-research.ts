@@ -90,7 +90,7 @@ export const hawaiiCountyResearch: Record<string, CuratedCountyResearch> = {
       'Limited access via air or sea significantly impacts logistics — coordinate well in advance.',
       'Confirm insurance for remote island properties and restricted-access relocations.',
       'Book as early as possible due to restricted access and limited provider availability.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

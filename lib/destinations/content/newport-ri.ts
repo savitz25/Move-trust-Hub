@@ -109,7 +109,7 @@ export const newportRiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Newport delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Newport County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, dock equipment, antiques, and basement storage common among luxury-resort relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Newport County and luxury-resort logistics. Bellevue Avenue estates frequently require long carries, estate driveway clearance verification, and antique handling protocols. Thames Street waterfront properties often need shuttle trucks on narrow blocks. Summer closing clusters (May–September) compress carrier availability on Route 138 and Ocean Drive — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Rhode Island-bound shipments from New York, New Jersey, Massachusetts, and beyond.',
@@ -118,7 +118,7 @@ export const newportRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Newport corridor',
       paragraphs: [
-        'Newport County is the primary jurisdiction for Newport city (ZIP 02840), Middletown, Portsmouth, and Jamestown. Our Newport County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bellevue Avenue estate deliveries, Thames Street waterfront accessorial protocols, and Ocean Drive coastal staging.',
+        'Newport County is the primary jurisdiction for Newport city (ZIP 02840), Middletown, Portsmouth, and Jamestown. Our Newport County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Bellevue Avenue estate deliveries, Thames Street waterfront accessorial protocols, and Ocean Drive coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Newport luxury-resort corridor. Pair a reputable interstate linehaul carrier with a Newport County local crew for final-mile shuttle service when your estate driveway, waterfront property, or narrow peninsula street requires it. Households still weighing Rhode Island corridors should cross-link to our Barrington guide for East Bay prestige comparison, our Bristol guide for historic patriotic waterfront, our North Kingstown guide for Wickford Village coastal charm, our Providence guide for cultural capital access, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02840.',
         'Luxury-resort demand, yachting-culture prestige, and New York-New Jersey Hamptons-alternative inbound demand shape neighborhood preferences across Newport. Estate buyers often target Bellevue Avenue and Ocean Drive for mansion-corridor prestige. Waterfront-focused households gravitate toward Thames Street marina inventory. Hospitality professionals frequently choose downtown corridors for employment proximity. Wherever you land in Newport, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const newportRiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -119,6 +119,23 @@ function mergeDbWithSeedCatalog(db: Company, slug: string): Company {
   );
 }
 
+/** One DB read per key per request, shared by the profile lookup and its index decision. */
+const loadPublishedRow = cache((key: string) => getCompanyBySlugOrUsdotFromDb(key));
+
+/**
+ * The published database record behind a profile, before any seed or snapshot catalog
+ * fields are merged for display. Profile indexing reads this, the same basis as the profile
+ * sitemap (MOVE-GOOGLE-SEO-RECOVERY-001). Brand slugs and aliases go through the released
+ * #316 resolver with the same cached loader as getCompanyBySlugAsync; no second brand lookup.
+ */
+export const getPublishedProfileRecordAsync = cache(async function getPublishedProfileRecordAsync(
+  slug: string
+): Promise<Company | undefined> {
+  const requested = (slug || '').trim();
+  if (!requested) return undefined;
+  return (await resolveDirectOrShopperBrand(requested, loadPublishedRow)) ?? undefined;
+});
+
 /**
  * Profile lookup: prefer single-row DB (or seed) resolution before materializing
  * the full directory — avoids loading every company on cold profile/metadata paths.
@@ -130,9 +147,7 @@ export const getCompanyBySlugAsync = cache(async function getCompanyBySlugAsync(
   const requested = (slug || '').trim();
   if (!requested) return undefined;
 
-  const fromDb = await resolveDirectOrShopperBrand(requested, (key) =>
-    getCompanyBySlugOrUsdotFromDb(key)
-  );
+  const fromDb = await resolveDirectOrShopperBrand(requested, loadPublishedRow);
   // Profile routes: serve any resolvable published row. Displayability is for directory chrome.
   if (fromDb) {
     const merged = mergeDbWithSeedCatalog(fromDb, requested);

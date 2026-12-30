@@ -108,7 +108,7 @@ export const sandpointIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Sandpoint delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on northern Idaho mountain routes. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about mountain and lakefront logistics. Homes on Schweitzer Mountain Road, lakefront properties on Sand Creek and Bottle Bay, and rural Boundary County addresses often require shuttle trucks because 53-foot trailers cannot navigate switchbacks or soft shoulders. Ski-season traffic on US-95 and winter weather on mountain passes are legitimate scheduling variables — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates protect you when your inventory is accurate and complete.',
@@ -118,7 +118,7 @@ export const sandpointIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Sandpoint corridor',
       paragraphs: [
         'Bonner County is the primary jurisdiction for Sandpoint, Ponderay, Dover, Priest River, and Clark Fork. Boundary County covers Bonners Ferry, Naples, and rural communities along the northern Panhandle. Both counties share seasonal tourism traffic and mountain terrain that distinguish them from Treasure Valley mover markets.',
-        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90 and US-95.',
+        'Our county directories list 5–10 checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90 and US-95.',
         'If your destination is a Schweitzer-area vacation home or lakefront seasonal property, confirm whether your carrier can accommodate off-season delivery windows and whether local storage is available near Sandpoint if your closing date shifts. Panhandle specialists with mountain-road experience handle these scenarios routinely — generic national brokers sometimes underestimate shuttle and long-carry accessorials.',
       ],
     },
@@ -132,7 +132,7 @@ export const sandpointIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

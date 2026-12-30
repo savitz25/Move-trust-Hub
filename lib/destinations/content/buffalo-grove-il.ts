@@ -109,7 +109,7 @@ export const buffaloGroveIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Buffalo Grove delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Chicagoland corridors into Lake County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, basement storage, and patio furniture common among affluent suburban relocations. Send the same inventory to every carrier you compare.',
         'Ask about Buffalo Grove and Lake County logistics. Suburban cul-de-sacs frequently require shuttle trucks and careful driveway staging near landscaping and HOA tree-preservation zones. Wisconsin and Indiana cross-border closing clusters (May–September) compress carrier availability on I-94 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const buffaloGroveIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Buffalo Grove corridor',
       paragraphs: [
-        'Lake County is the primary jurisdiction for Buffalo Grove city (ZIP 60089), Vernon Hills, and Wheeling. Our Lake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with affluent suburban cul-de-sac shuttle deliveries, HOA driveway accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
+        'Lake County is the primary jurisdiction for Buffalo Grove city (ZIP 60089), Vernon Hills, and Wheeling. Our Lake County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with affluent suburban cul-de-sac shuttle deliveries, HOA driveway accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Buffalo Grove Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Lake County local crew for final-mile shuttle service when your cul-de-sac, narrow driveway, or estate property requires it. Households still weighing Illinois corridors should cross-link to our Naperville guide for nationally ranked riverwalk comparison, our Arlington Heights guide for walkable Metra downtown living, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60089.',
         'A+ safety ratings, top school districts, and affluent suburban stability shape neighborhood preferences across Buffalo Grove. Families often target Aptakisic corridor inventory for school reputation and park access. Professionals gravitate toward Lake-Cook Road retail adjacency for expressway commute efficiency. Estate-minded buyers frequently choose Long Grove-adjacent blocks with larger lots and green-space character. Wherever you land in Buffalo Grove, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const buffaloGroveIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

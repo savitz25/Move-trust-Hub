@@ -109,7 +109,7 @@ export const greeceNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Greece delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 corridor routes into Greece. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, basement storage, and patio furniture common among spacious-home relocations and Florida downsizing households. Send the same inventory to every carrier you compare.',
         'Ask about Monroe County and Greece suburban logistics. Suburban cul-de-sacs and park developments may prohibit 53-foot trailers, requiring shuttle trucks. Lake-effect snow November–March affects I-390 and I-490 delivery scheduling — confirm weather contingency windows in writing. Extended driveways on larger lots frequently trigger long-carry fees that should appear as line items, not delivery-day surprises.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const greeceNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Greece corridor',
       paragraphs: [
-        'Monroe County is the primary jurisdiction for Greece (ZIP 14626), Rochester, Brighton, and the greater western Finger Lakes employment corridor. Our Monroe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and spacious-home final-mile deliveries.',
+        'Monroe County is the primary jurisdiction for Greece (ZIP 14626), Rochester, Brighton, and the greater western Finger Lakes employment corridor. Our Monroe County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and spacious-home final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Rochester I-90 corridor. Pair a reputable interstate linehaul carrier with a Monroe County local crew for final-mile shuttle service when your cul-de-sac, extended driveway, or tight park development requires it. Households still weighing Upstate corridors should cross-link to our Cheektowaga guide for Buffalo-metro comparison, our Tonawanda guide for Niagara waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14626.',
         'Greece\'s Lake Ontario proximity, Greece Ridge commercial corridor, and Monroe County\'s position as Rochester\'s primary affordable suburban market shape neighborhood demand across the county. Healthcare professionals often target Greece Ridge and central Greece inventory. Space-seeking families from Florida and California cluster in North Greece and Barnard subdivisions. Remote workers frequently choose lakefront-adjacent properties with home-office capacity. Wherever you land in Monroe County, equal cubic-footage quotes and written shuttle and winter-weather disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,7 +157,7 @@ export const greeceNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

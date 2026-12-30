@@ -22,7 +22,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy urban and interstate traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value urban homes and flood coverage before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cuyahoga: {
@@ -39,7 +39,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy urban and interstate traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value urban homes and flood coverage before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hamilton: {
@@ -56,7 +56,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy urban and interstate traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value urban homes and flood coverage before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   montgomery: {
@@ -73,7 +73,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   summit: {
@@ -90,7 +90,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lucas: {
@@ -107,7 +107,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   butler: {
@@ -124,7 +124,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cincinnati-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and flood coverage before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   stark: {
@@ -141,7 +141,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lorain: {
@@ -158,7 +158,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cleveland-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and flood coverage before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   warren: {
@@ -175,7 +175,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cincinnati-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   delaware: {
@@ -192,7 +192,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Columbus-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lake: {
@@ -209,7 +209,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cleveland-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and lake-effect weather considerations before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mahoning: {
@@ -226,7 +226,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   clermont: {
@@ -243,7 +243,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cincinnati-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   trumbull: {
@@ -260,7 +260,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   licking: {
@@ -277,7 +277,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Columbus-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   medina: {
@@ -294,7 +294,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cleveland-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   greene: {
@@ -311,7 +311,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Dayton-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   fairfield: {
@@ -328,7 +328,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Columbus-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   portage: {
@@ -345,7 +345,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Akron-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wood: {
@@ -362,7 +362,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Toledo-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and student-related moves before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   clark: {
@@ -379,7 +379,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   richland: {
@@ -396,7 +396,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wayne: {
@@ -413,7 +413,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   miami: {
@@ -430,7 +430,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Dayton-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   allen: {
@@ -447,7 +447,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   columbiana: {
@@ -464,7 +464,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   ashtabula: {
@@ -481,7 +481,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   geauga: {
@@ -498,7 +498,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cleveland-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   tuscarawas: {
@@ -515,7 +515,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   muskingum: {
@@ -532,7 +532,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   ross: {
@@ -549,7 +549,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hancock: {
@@ -566,7 +566,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   union: {
@@ -583,7 +583,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Columbus-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   erie: {
@@ -600,7 +600,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak tourist seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   scioto: {
@@ -617,7 +617,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   marion: {
@@ -634,7 +634,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   knox: {
@@ -651,7 +651,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   belmont: {
@@ -668,7 +668,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pickaway: {
@@ -685,7 +685,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Columbus-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   highland: {
@@ -702,7 +702,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mercer: {
@@ -719,7 +719,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   clinton: {
@@ -736,7 +736,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   crawford: {
@@ -753,7 +753,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   fulton: {
@@ -770,7 +770,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   preble: {
@@ -787,7 +787,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   ottawa: {
@@ -804,7 +804,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak tourist seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   champaign: {
@@ -821,7 +821,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   guernsey: {
@@ -838,7 +838,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   defiance: {
@@ -855,7 +855,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   coshocton: {
@@ -872,7 +872,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   morrow: {
@@ -889,7 +889,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   williams: {
@@ -906,7 +906,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   perry: {
@@ -923,7 +923,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   putnam: {
@@ -940,7 +940,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   jackson: {
@@ -957,7 +957,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hardin: {
@@ -974,7 +974,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   gallia: {
@@ -991,7 +991,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'van-wert': {
@@ -1008,7 +1008,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   fayette: {
@@ -1025,7 +1025,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   adams: {
@@ -1042,7 +1042,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   henry: {
@@ -1059,7 +1059,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hocking: {
@@ -1076,7 +1076,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pike: {
@@ -1093,7 +1093,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   carroll: {
@@ -1110,7 +1110,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   meigs: {
@@ -1127,7 +1127,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wyandot: {
@@ -1144,7 +1144,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   paulding: {
@@ -1161,7 +1161,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   noble: {
@@ -1178,7 +1178,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   harrison: {
@@ -1195,7 +1195,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   morgan: {
@@ -1212,7 +1212,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   monroe: {
@@ -1229,7 +1229,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   vinton: {
@@ -1246,7 +1246,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   ashland: {
@@ -1263,7 +1263,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   auglaize: {
@@ -1280,7 +1280,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   brown: {
@@ -1297,7 +1297,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   darke: {
@@ -1314,7 +1314,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   holmes: {
@@ -1331,7 +1331,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   huron: {
@@ -1348,7 +1348,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   jefferson: {
@@ -1365,7 +1365,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lawrence: {
@@ -1382,7 +1382,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   logan: {
@@ -1399,7 +1399,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   madison: {
@@ -1416,7 +1416,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sandusky: {
@@ -1433,7 +1433,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   seneca: {
@@ -1450,7 +1450,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   shelby: {
@@ -1467,7 +1467,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   athens: {
@@ -1484,7 +1484,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -1501,7 +1501,7 @@ export const ohioCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 

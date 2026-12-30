@@ -109,7 +109,7 @@ export const ankenyIaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Ankeny delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-35 and I-80 corridor routes into Polk County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, and garage storage common among Illinois spillover households and new-build buyers. Send the same inventory to every carrier you compare.',
         'Ask about Polk County and Ankeny suburban logistics. Prairie Trail and newer North Ankeny subdivisions frequently require HOA move-day reservations, gate codes, and driveway weight restrictions that can add half a day to delivery coordination. Uptown mixed-use buildings may need elevator scheduling. Established North Ankeny cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns. Summer builder closing season (May–September) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Iowa-bound shipments from Illinois, Minnesota, Wisconsin, and beyond.',
@@ -118,7 +118,7 @@ export const ankenyIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ankeny corridor',
       paragraphs: [
-        'Polk County is the primary jurisdiction for Ankeny (ZIP 50023), Des Moines, West Des Moines, and surrounding metro communities. Our Polk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Prairie Trail HOA protocols, North Ankeny new-build accessorials, and Uptown mixed-use elevator scheduling.',
+        'Polk County is the primary jurisdiction for Ankeny (ZIP 50023), Des Moines, West Des Moines, and surrounding metro communities. Our Polk County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Prairie Trail HOA protocols, North Ankeny new-build accessorials, and Uptown mixed-use elevator scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Prairie Trail townhome, North Ankeny cul-de-sac, or Uptown building requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Des Moines guide for capital-city riverwalk living, our Waukee guide for Dallas County trail inventory, our Iowa City guide for university-town culture, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50023.',
         'School-district demand, Des Moines employment spillover, and Chicagoland buyer volume shape neighborhood preferences across Ankeny. Families prioritizing nationally ranked schools often target North Ankeny and Prairie Trail for walkable town-center amenities. Young professionals frequently choose Uptown Ankeny for restaurant density with short commutes to West Des Moines corporate campuses. Illinois and Minnesota spillover buyers gravitate toward new-build inventory along the I-35 corridor. Wherever you land in Ankeny, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const ankenyIaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

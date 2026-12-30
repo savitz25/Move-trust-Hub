@@ -135,8 +135,8 @@ export function StateResourceHub({
   const rowBySlug = new Map(hubRows.map((r) => [r.county.slug, r]));
   const verifiedLabel =
     totalMoverListings > 0
-      ? `${totalMoverListings}+ Verified Movers`
-      : pack.trustBar.find((t) => /mover/i.test(t)) ?? 'Verified Movers';
+      ? `${totalMoverListings}+ Movers on file`
+      : 'Movers on file';
 
   const trustBar = pack.trustBar.map((item) =>
     /verified movers/i.test(item) ? verifiedLabel : item

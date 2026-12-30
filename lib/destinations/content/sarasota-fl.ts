@@ -109,7 +109,7 @@ export const sarasotaFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Sarasota delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Gulf Coast routes. Use our room-by-room calculator to document cubic feet and estimated weight — include lanai furniture, beach chairs, art collections, and home-office equipment common in Sarasota relocations. Send the same inventory to every carrier you compare.',
         'Ask about island and downtown building logistics. Siesta Key and Lido Key deliveries often require shuttle trucks because full-size trailers cannot navigate bridge weight limits, narrow island streets, or tight condo loading zones. Downtown Sarasota towers near the opera house and Ringling Museum corridor frequently require certificates of insurance naming the building, freight elevator reservations, and padded hallway protection. Lakewood Ranch gated communities enforce vendor check-in and strict HOA move windows — share written building and community requirements with your carrier before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For waterfront condos, confirm whether your carrier provides floor runners and sand-protection materials — Siesta Key\'s powder-sand streets can damage lobby finishes when crews are unprepared.',
@@ -118,7 +118,7 @@ export const sarasotaFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Sarasota metro',
       paragraphs: [
-        'Sarasota County is the primary jurisdiction for Sarasota, Siesta Key, Longboat Key, and Palmer Ranch. Manatee County to the north serves Lakewood Ranch, Bradenton, and Palmetto for families comparing both sides of the metro — a common scenario when employers or healthcare networks span the county line. Our Sarasota County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with barrier-island protocols and downtown high-rise deliveries.',
+        'Sarasota County is the primary jurisdiction for Sarasota, Siesta Key, Longboat Key, and Palmer Ranch. Manatee County to the north serves Lakewood Ranch, Bradenton, and Palmetto for families comparing both sides of the metro — a common scenario when employers or healthcare networks span the county line. Our Sarasota County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with barrier-island protocols and downtown high-rise deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into Florida\'s Gulf Coast. Pair a reputable interstate linehaul carrier with a Sarasota County local crew for final-mile shuttle service when your Siesta Key condo or gated Lakewood Ranch community requires it. Charlotte County to the south and Hillsborough County across Tampa Bay provide regional backup when peak snowbird season books local crews months in advance.',
       ],
     },
@@ -156,7 +156,7 @@ export const sarasotaFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

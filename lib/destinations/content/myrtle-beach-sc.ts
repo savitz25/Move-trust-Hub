@@ -110,7 +110,7 @@ export const myrtleBeachScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Myrtle Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on coastal routes. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about beach-access logistics. Oceanfront high-rises in Myrtle Beach and North Myrtle Beach often require certificate of insurance (COI), elevator reservations, and limited loading dock windows. Gated communities in Brunswick and Horry counties may need shuttle trucks because 53-foot trailers cannot reach the home. These accessorials are legitimate cost drivers — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -120,7 +120,7 @@ export const myrtleBeachScContent: CityHubContent = {
       heading: 'County-level mover coverage across the Grand Strand',
       paragraphs: [
         'Horry County is the primary jurisdiction for Myrtle Beach, Surfside Beach, Conway, and Aynor. Brunswick County, NC covers Southport, Leland, and coastal communities between Wilmington and the SC border. New Hanover County includes Wilmington proper and Wrightsville Beach.',
-        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas.',
+        'Our county directories list 5–10 checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas.',
       ],
     },
     {
@@ -164,7 +164,7 @@ export const myrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

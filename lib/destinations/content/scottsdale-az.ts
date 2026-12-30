@@ -106,7 +106,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Scottsdale delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors — especially in Scottsdale, where high-value furnishings, art collections, and outdoor living sets inflate volume beyond what a phone estimate captures. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Disclose golf-community gate codes, custom-home driveway grades, and any items requiring special handling.',
         'Ask about Scottsdale-specific accessorials. Gated communities from McCormick Ranch to DC Ranch and Troon frequently prohibit 53-foot trailers on interior streets, requiring shuttle trucks from a staging area — a $300–$800 line item when quoted honestly. HOA move-in certificates, COI paperwork naming the community, and designated weekday move windows are standard across Scottsdale\'s master-planned corridors. Summer heat from June through August limits loading and unloading to early-morning slots. Long carries from street to front door on desert lots with extended driveways are common in North Scottsdale. These are legitimate cost drivers, not surprises — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For high-value Scottsdale shipments, consider binding not-to-exceed estimates supported by in-home or virtual surveys, and confirm valuation coverage for art, antiques, and premium furnishings.',
@@ -115,7 +115,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Scottsdale corridor',
       paragraphs: [
-        'Scottsdale sits entirely within Maricopa County, sharing mover directories and interstate lane access with Phoenix, Tempe, Mesa, and the broader Valley of the Sun. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many specialize in gated-community and white-glove deliveries that generic carriers mishandle.',
+        'Scottsdale sits entirely within Maricopa County, sharing mover directories and interstate lane access with Phoenix, Tempe, Mesa, and the broader Valley of the Sun. Our Maricopa County directory lists local and regional movers with public registration records where available and cost guides — many specialize in gated-community and white-glove deliveries that generic carriers mishandle.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Scottsdale against Phoenix for urban downtown logistics, Tempe for ASU campus-area moves, and Gilbert or Chandler for East Valley family suburban demand — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew experienced in Scottsdale HOA protocols when your gated community, custom estate, or Old Town high-rise requires final-mile coordination.',
       ],
     },
@@ -153,7 +153,7 @@ export const scottsdaleAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -107,7 +107,7 @@ export const fortCollinsCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fort Collins delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on northern Front Range routes into Larimer County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage bike racks, patio furniture, home-brewing equipment, and home-office setups common in Fort Collins households. Send the same inventory to every carrier you compare.',
         'Ask about Fort Collins and Larimer County logistics. Old Town historic blocks frequently need shuttle trucks on streets that cannot accommodate 53-foot trailers. Horsetooth foothill properties require long carries and graded driveway staging. CSU move-in week (mid-August) creates parking and access restrictions near Campus West. Timnath and south Fort Collins HOA subdivisions may require advance move-day scheduling. Book early and confirm delivery spread windows in writing.',
       ],
@@ -115,7 +115,7 @@ export const fortCollinsCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across northern Colorado',
       paragraphs: [
-        'Larimer County is the primary jurisdiction for Fort Collins city (ZIP 80521), Loveland, Timnath, Wellington spillover, and the full northern Front Range urban and suburban footprint. Our Larimer County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town historic-district deliveries, foothill long carries, and university-area scheduling.',
+        'Larimer County is the primary jurisdiction for Fort Collins city (ZIP 80521), Loveland, Timnath, Wellington spillover, and the full northern Front Range urban and suburban footprint. Our Larimer County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Old Town historic-district deliveries, foothill long carries, and university-area scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-25 lanes from California, Texas, Florida, and New York into the Fort Collins corridor. Pair a reputable interstate linehaul carrier with a Larimer County local crew for final-mile shuttle service when your Old Town street, Horsetooth driveway, or HOA-gated subdivision requires it.',
         'Households still weighing northern Front Range options should cross-link to our Boulder guide for Flatirons tech premiums, our Longmont guide for Boulder-adjacent affordability, and our Denver guide for urban employment diversity 65 miles south on I-25. Colorado\'s statewide hub at /moving-to/colorado offers side-by-side comparison before you commit to ZIP 80521.',
       ],
@@ -162,7 +162,7 @@ export const fortCollinsCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

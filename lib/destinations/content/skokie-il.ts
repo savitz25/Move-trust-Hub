@@ -109,7 +109,7 @@ export const skokieIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Skokie delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Midwest corridors into Cook County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among north-shore and CTA-corridor relocations. Send the same inventory to every carrier you compare.',
         'Ask about Skokie and north-shore logistics. Condo and co-op buildings along Dempster Street frequently require elevator reservations and certificate-of-insurance paperwork. Devon Avenue narrow blocks may need shuttle trucks. Old Orchard corridor deliveries can face retail-traffic staging constraints on peak weekends. Wisconsin-border closing clusters (May–September) compress carrier availability on I-94 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const skokieIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Skokie corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Skokie city (ZIP 60076), Evanston border communities, and north-shore suburban neighborhoods along the Edens Expressway. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Skokie condo and co-op elevator deliveries, Devon Avenue shuttle protocols, and Old Orchard corridor accessorial coordination.',
+        'Cook County is the primary jurisdiction for Skokie city (ZIP 60076), Evanston border communities, and north-shore suburban neighborhoods along the Edens Expressway. Our Cook County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Skokie condo and co-op elevator deliveries, Devon Avenue shuttle protocols, and Old Orchard corridor accessorial coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Skokie north-shore market. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your condo, walk-up, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Elgin guide for affordable Kane County comparison, our Schaumburg guide for corporate-retail suburb living, our Des Plaines guide for O\'Hare-proximate transit access, our Bloomington guide for central-Illinois hub comparison, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60076.',
         'CTA Yellow Line commuting, Old Orchard Center retail depth, and culturally diverse community character shape neighborhood preferences across Skokie. Transit commuters often target Dempster corridor and Yellow Line-adjacent inventory for station walkability. Old Orchard area buyers gravitate toward established subdivisions with regional amenity access. Devon Avenue corridor households value international dining and diverse community depth. Wherever you land in Skokie, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,7 +182,7 @@ export const skokieIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

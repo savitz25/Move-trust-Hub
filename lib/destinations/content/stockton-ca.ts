@@ -109,7 +109,7 @@ export const stocktonCaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate or intrastate mover for a Stockton delivery',
       paragraphs: [
-        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. For pure California intrastate moves — for example, Oakland to Stockton — verify the carrier\'s California Public Utilities Commission authority in addition to FMCSA credentials when applicable. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. For pure California intrastate moves — for example, Oakland to Stockton — verify the carrier\'s California Public Utilities Commission authority in addition to FMCSA credentials when applicable. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-5 and Highway 99 corridors into San Joaquin County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Stockton deliveries into Delta waterfront properties, Manteca new-builds, downtown Miracle Mile apartments, and port-adjacent industrial-adjacent housing each create different accessorial profiles — disclose them early.',
         'Ask about Bay Area corridor and Delta accessorials. Altamont Pass routes from the East Bay involve steep grades and commuter congestion that can affect pickup windows and carrier scheduling. Delta waterfront homes may require long carries from street to dock-adjacent residences, boat and patio furniture inventory, and narrow levee-road access. New construction in Manteca and Tracy may prohibit 53-foot trailers, requiring shuttle trucks from staging areas on I-205 or Highway 120 frontage roads. Port-adjacent neighborhoods can involve industrial traffic coordination. Confirm whether your quote includes direct San Joaquin County delivery or warehouse consolidation. Tight closing-date windows are common in competitive Tracy and Manteca subdivisions — get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Stockton-bound shipments.',
@@ -118,7 +118,7 @@ export const stocktonCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Stockton metro',
       paragraphs: [
-        'San Joaquin County is the primary jurisdiction for Stockton, Lodi, Manteca, Tracy, and Escalon. Sacramento County immediately north and Stanislaus County south share regional mover networks — many Stockton relocations compare quotes across county lines when choosing between Tracy, Manteca, and Modesto-area addresses. Our San Joaquin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'San Joaquin County is the primary jurisdiction for Stockton, Lodi, Manteca, Tracy, and Escalon. Sacramento County immediately north and Stanislaus County south share regional mover networks — many Stockton relocations compare quotes across county lines when choosing between Tracy, Manteca, and Modesto-area addresses. Our San Joaquin County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from the Bay Area, Sacramento, Los Angeles, Texas, and Arizona into the Central Valley. Pair a reputable interstate linehaul carrier with a San Joaquin County local crew for final-mile shuttle service when your Manteca subdivision or Delta waterfront property requires it. Compare Stockton against Modesto for Highway 99 agribusiness corridor value, Fresno for southern Central Valley healthcare and Clovis schools, and Sacramento for state-capital tech and government employment — all linked from /moving-to/california.',
       ],
     },
@@ -156,7 +156,7 @@ export const stocktonCaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

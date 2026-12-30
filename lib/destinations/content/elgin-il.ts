@@ -109,7 +109,7 @@ export const elginIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Elgin delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Midwest corridors into Kane County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture along Fox River properties, and home-office setups common among Wisconsin and Indiana spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Elgin and Chicagoland western-corridor logistics. Historic downtown walk-ups frequently require shuttle trucks on narrow riverfront blocks. Randall Road corridor cul-de-sacs may need long carries from staging areas. Wisconsin-border closing clusters (May–September) compress carrier availability on I-90 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const elginIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elgin corridor',
       paragraphs: [
-        'Kane County is the primary jurisdiction for Elgin city (ZIP 60120), St. Charles, and Batavia along the Fox River corridor. Our Kane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Elgin historic-downtown shuttle deliveries, riverfront condo elevator protocols, and Randall Road suburban accessorial coordination.',
+        'Kane County is the primary jurisdiction for Elgin city (ZIP 60120), St. Charles, and Batavia along the Fox River corridor. Our Kane County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Elgin historic-downtown shuttle deliveries, riverfront condo elevator protocols, and Randall Road suburban accessorial coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Elgin western-corridor market. Pair a reputable interstate linehaul carrier with a Kane County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Schaumburg guide for corporate-retail suburb comparison, our Des Plaines guide for O\'Hare-proximate transit living, our Skokie guide for CTA-accessible north-shore character, our Bloomington guide for central-Illinois hub comparison, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60120.',
         'Metra commuting, Fox River trail recreation, and affordable-entry housing shape neighborhood preferences across Elgin. Union Pacific West Line households often target Near West Side and downtown inventory for station proximity. Randall Road corridor buyers gravitate toward newer subdivisions with highway access. Families frequently choose established bungalow blocks near top-rated school zones. Wherever you land in Elgin, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,7 +182,7 @@ export const elginIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

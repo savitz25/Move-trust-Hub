@@ -107,7 +107,7 @@ export const surfsideBeachScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Surfside Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Carolina routes. Use our room-by-room calculator to document cubic feet and estimated weight — include porch furniture, beach gear, garage tools, and outdoor grills that relocating households often forget until load day. Send the same inventory to every carrier you compare.',
         'Ask about Family Beach access logistics. Surfside Beach streets are narrower than master-planned suburbs, and oceanfront blocks near the pier have limited truck parking during peak summer weekends. Many deliveries require a shuttle truck staged on US-17 Business or Kings Highway with hand-carries or smaller box trucks into the neighborhood. Raised beach cottages may need stair carries for heavy furniture. These accessorials are standard in Surfside — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how small and charming your Family Beach address may appear.',
@@ -116,7 +116,7 @@ export const surfsideBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Surfside Beach corridor',
       paragraphs: [
-        'Horry County is the sole jurisdiction for Surfside Beach, and our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with beach-town shuttle delivery and pier-adjacent parking logistics.',
+        'Horry County is the sole jurisdiction for Surfside Beach, and our Horry County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with beach-town shuttle delivery and pier-adjacent parking logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your street cannot accommodate a 53-foot trailer.',
         'Compare Surfside Beach with sibling Grand Strand hubs — North Myrtle Beach for Main Street and Cherry Grove nightlife, Atlantic Beach for historic coastal heritage, and Garden City Beach for pier-village living spanning Horry and Georgetown counties — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -145,7 +145,7 @@ export const surfsideBeachScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -110,7 +110,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fort Lauderdale delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Broward routes. Use our room-by-room calculator to document cubic feet and estimated weight — include dock furniture, lanai sets, and downsizing contents from larger Northeast homes. Send the same inventory to every carrier you compare.',
         'Ask about beach and Intracoastal logistics. A1A high-rises require elevator reservations and COI filings. Intracoastal waterfront homes may have narrow driveways requiring shuttle trucks. Las Olas area buildings enforce strict move windows. These accessorials should be line items on your estimate before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -119,7 +119,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Fort Lauderdale metro',
       paragraphs: [
-        'Broward County is the primary jurisdiction for Fort Lauderdale, Hollywood, and Pompano Beach. Miami-Dade County to the south serves Miami spillover for families comparing both metros. Palm Beach County to the north covers Boca Raton and Delray Beach. Our Broward County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Broward County is the primary jurisdiction for Fort Lauderdale, Hollywood, and Pompano Beach. Miami-Dade County to the south serves Miami spillover for families comparing both metros. Palm Beach County to the north covers Boca Raton and Delray Beach. Our Broward County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. Pair a reputable interstate linehaul carrier with a Broward County local crew for final-mile shuttle service when your property requires it.',
       ],
     },
@@ -168,7 +168,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

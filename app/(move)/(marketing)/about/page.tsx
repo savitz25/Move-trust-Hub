@@ -92,7 +92,7 @@ export default function AboutPage() {
               </div>
               <h2 className="text-4xl font-semibold tracking-tight mb-6">Transparency in an opaque industry</h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                The long-distance moving and auto transport industries are full of hidden fees, unreliable carriers, and hard-to-compare options. We aggregate FMCSA, BBB, and attributable customer reviews into clean, filterable directories so you can make confident decisions without the guesswork.
+                The long-distance moving and auto transport industries are full of hidden fees, unreliable carriers, and hard-to-compare options. We organize public FMCSA and state records into clean, filterable directories so you can make confident decisions without the guesswork.
               </p>
               <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
                 We also built free tools like the Smart Move Estimator (volume + weight) and our independent mover directory to remove friction from the research process.
@@ -215,8 +215,7 @@ export default function AboutPage() {
                 <div className="font-medium mb-2">Primary Sources</div>
                 <ul className="space-y-1 text-muted-foreground">
                   <li>• FMCSA (USDOT &amp; MC numbers, safety ratings, complaints)</li>
-                  <li>• BBB (ratings &amp; accreditation)</li>
-                  <li>• Attributable Google reviews (named reviewers only)</li>
+                  <li>• State household-goods and licensing registries, where published</li>
                 </ul>
               </div>
               <div>

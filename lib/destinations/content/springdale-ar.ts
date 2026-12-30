@@ -107,7 +107,7 @@ export const springdaleArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Springdale delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-49 and cross-country corridors into Northwest Arkansas. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Springdale deliveries into established neighborhoods with mature trees and narrow streets, new-build east-side subdivisions with construction-phase access limits, and townhomes near downtown revitalization zones each create different accessorial profiles — disclose them early.',
         'Ask about Springdale-specific logistics. New construction streets in expanding Washington County communities may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area along Emma Avenue or Crossover Road corridors. Properties near industrial zones may have delivery-hour restrictions or shared access roads with commercial traffic. Summer humidity in Northwest Arkansas can limit loading hours — confirm whether your carrier schedules early-morning crews. Fewer carriers operate dedicated Arkansas lanes than Texas routes — verify whether your quote includes direct Springdale delivery or linehaul to a regional hub.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -117,7 +117,7 @@ export const springdaleArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Springdale area',
       paragraphs: [
         'Springdale sits in Washington County alongside Fayetteville, Johnson, Elm Springs, and Greenland — the county\'s eastern NWA corridor. Many Springdale residents commute north to Bentonville and Rogers employers in Benton County or west to Fayetteville\'s university and healthcare campuses, making cross-county delivery planning common for households relocating within the metro.',
-        'Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Oklahoma, Missouri, and California into Northwest Arkansas on I-49 and I-40. Compare Springdale against Bentonville for corporate NWA premium deliveries, Rogers for balanced family suburban living, and Fayetteville for university-town access constraints — each linked from /moving-to/arkansas. Confirm Johnson and Elm Springs addresses explicitly, and disclose construction-zone or industrial access constraints before booking.',
+        'Our Washington County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Oklahoma, Missouri, and California into Northwest Arkansas on I-49 and I-40. Compare Springdale against Bentonville for corporate NWA premium deliveries, Rogers for balanced family suburban living, and Fayetteville for university-town access constraints — each linked from /moving-to/arkansas. Confirm Johnson and Elm Springs addresses explicitly, and disclose construction-zone or industrial access constraints before booking.',
       ],
     },
   ],
@@ -148,7 +148,7 @@ export const springdaleArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

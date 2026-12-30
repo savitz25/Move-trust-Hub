@@ -101,7 +101,7 @@ export function CountyJumpToMovers({
         <p className="text-xs text-muted-foreground">
           {noneListed
             ? 'This county page does not list movers. Costs, tips, and the directory search are further down.'
-            : 'Jump straight to verified listings — county costs, tips, and local rules stay below.'}
+            : 'Jump straight to the listings — county costs, tips, and local rules stay below.'}
         </p>
       </div>
 

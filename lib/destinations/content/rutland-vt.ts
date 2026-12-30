@@ -109,7 +109,7 @@ export const rutlandVtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Rutland delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Rutland County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, ski gear, home-office setups, and patio furniture common among mountain relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Rutland County and central Vermont mountain logistics. Killington corridor properties frequently require mountain-road shuttle planning and winter accessorials. Downtown walk-ups often need stairwell equipment constraints. Ski-season and summer closing clusters (May–September) compress carrier availability on Route 4 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Vermont-bound shipments from Massachusetts, New York, Rhode Island, and beyond.',
@@ -118,7 +118,7 @@ export const rutlandVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rutland corridor',
       paragraphs: [
-        'Rutland County is the primary jurisdiction for Rutland city (ZIP 05701), Killington, Mendon, and surrounding central Vermont communities. Our Rutland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, mountain-corridor accessorial protocols, and foothill staging.',
+        'Rutland County is the primary jurisdiction for Rutland city (ZIP 05701), Killington, Mendon, and surrounding central Vermont communities. Our Rutland County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown shuttle deliveries, mountain-corridor accessorial protocols, and foothill staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Rutland central Vermont corridor. Pair a reputable interstate linehaul carrier with a Rutland County local crew for final-mile shuttle service when your mountain-corridor property, downtown walk-up, or narrow foothill road requires it. Households still weighing Vermont corridors should cross-link to our Montpelier guide for capital-city comparison, our Middlebury guide for college-town charm, our St. Johnsbury guide for Northeast Kingdom gateway living, our Brattleboro guide for southern gateway corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05701.',
         'Affordable housing demand, healthcare hiring, and Massachusetts-New York mountain-lifestyle spillover shape neighborhood preferences across Rutland. Recreation-focused buyers often target Killington corridor and Mendon foothill inventory. Healthcare professionals frequently choose downtown Rutland and North Main Street corridors. Value-conscious families gravitate toward established residential streets with good school access. Wherever you land in Rutland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const rutlandVtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

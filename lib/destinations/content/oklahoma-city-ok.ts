@@ -107,7 +107,7 @@ export const oklahomaCityOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Oklahoma City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 and I-40 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. OKC deliveries into Bricktown lofts, Midtown condos with elevator reservations, historic Heritage Hills homes with narrow staircases, and fast-growing Edmond subdivisions each create different accessorial profiles — disclose them early.',
         'Ask about OKC metro logistics. MAPS revitalization districts include mixed-use buildings with loading dock rules, certificate-of-insurance requirements, and restricted street parking during event weekends. New construction streets in northern and western suburbs may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. Tornado season (April through June) warrants flexible delivery language in your bill of lading, and summer heat can limit loading hours — legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -117,7 +117,7 @@ export const oklahomaCityOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the OKC metro',
       paragraphs: [
         'Oklahoma County is the primary jurisdiction for Oklahoma City, Midwest City, Del City, and much of the urban core employers rely on. Canadian County covers Yukon, Mustang, Piedmont, and Edmond — many families live north of the capital while working OKC aerospace, energy, and healthcare employers. Cleveland County includes Norman, Moore, and south-metro communities popular with University of Oklahoma faculty, staff, and students who want campus proximity with suburban housing options.',
-        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into Oklahoma. Compare Oklahoma City against Edmond for top-ranked suburban schools, Norman for university-town lifestyle, and Tulsa for a Deco District and Gathering Place alternative linked from /moving-to/oklahoma.',
+        'Our county directories list checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into Oklahoma. Compare Oklahoma City against Edmond for top-ranked suburban schools, Norman for university-town lifestyle, and Tulsa for a Deco District and Gathering Place alternative linked from /moving-to/oklahoma.',
         'Pair a reputable interstate linehaul carrier with an Oklahoma County local crew when your destination requires final-mile shuttle service — common in Bricktown, the Plaza District, and newer Edmond streets built for residential traffic rather than tractor-trailers. Cross-link to our Edmond and Norman guides if you are still deciding between urban OKC and suburban alternatives before locking in a delivery address.',
       ],
     },
@@ -149,7 +149,7 @@ export const oklahomaCityOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

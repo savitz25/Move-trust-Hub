@@ -109,7 +109,7 @@ export const stLouisMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a St. Louis city delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-70 and I-55 corridor routes into St. Louis City. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, vintage furniture common in brick rehab projects, and patio contents from Tower Grove gardens. Send the same inventory to every carrier you compare.',
         'Ask about St. Louis City urban logistics. Central West End buildings frequently require COI filings, freight elevator reservations, and parking permit coordination that can add half a day to delivery scheduling. South City brick walk-ups in Soulard, Tower Grove, and Dutchtown often need stairwell equipment and alley shuttle trucks when 53-foot trailers cannot access narrow lanes. Summer festival seasons compress street access in Soulard and Tower Grove — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Illinois, Kansas, Texas, California, and Florida.',
@@ -118,7 +118,7 @@ export const stLouisMoContent: CityHubContent = {
     {
       heading: 'City-level mover coverage across the St. Louis urban corridor',
       paragraphs: [
-        'St. Louis City is the primary jurisdiction for Central West End (ZIP 63108), Soulard, Tower Grove, Dutchtown, and surrounding urban neighborhoods. Our St. Louis City directory lists local and regional movers with FMCSA licensing, Google ratings, and city cost guides — including teams experienced with Central West End tower protocols, South City brick walk-up deliveries, and Soulard alley shuttle staging.',
+        'St. Louis City is the primary jurisdiction for Central West End (ZIP 63108), Soulard, Tower Grove, Dutchtown, and surrounding urban neighborhoods. Our St. Louis City directory lists local and regional movers with public registration records where available and city cost guides — including teams experienced with Central West End tower protocols, South City brick walk-up deliveries, and Soulard alley shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and Florida into St. Louis City. Pair a reputable interstate linehaul carrier with a St. Louis City local crew for final-mile shuttle service when your Central West End high-rise, Soulard alley-access loft, or Tower Grove brick walk-up requires it. Households still weighing Missouri destinations should cross-link to our Chesterfield guide for west-county corporate corridor comparison, our O\'Fallon guide for master-planned family inventory, our St. Charles guide for Katy Trail river-city character, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to St. Louis city proper.',
         'Illinois cross-river volume, Barnes-Jewish employment density, and urban affordability shape neighborhood preferences across St. Louis. Medical professionals and Washington University affiliates often target Central West End for walk-to-work proximity and Forest Park access. Young professionals gravitate toward Soulard loft culture and festival-season community energy. Families prioritizing park adjacency choose Tower Grove while preserving South City brick-home character. Texas and California transferees gravitate toward Dutchtown rehab inventory for urban authenticity at dramatically lower carrying costs than coastal metros. Wherever you land in St. Louis, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const stLouisMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

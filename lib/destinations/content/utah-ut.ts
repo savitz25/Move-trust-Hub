@@ -140,7 +140,7 @@ export const utahClusterContent: UtahClusterContent = {
     {
       heading: 'How to choose a mover for your Utah relocation',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 routes into Utah. Use our room-by-room calculator to document cubic feet and estimated weight — include ski equipment, mountain bikes, patio furniture, and home-office setups common among California spillover and outdoor-recreation relocations. Send the same inventory to every carrier you compare.',
         'Ask about corridor-specific logistics. Wasatch foothill shuttle constraints, Park City mountain-pass winter windows, Silicon Slopes HOA protocols, and BYU-UVU semester peaks are legitimate cost drivers that should appear in writing before you book. Reputable carriers disclose accessorials upfront; vague phone estimates are a red flag.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Utah-bound shipments from California, Arizona, Texas, Colorado, New York, and Florida.',
@@ -190,7 +190,7 @@ export const utahClusterContent: UtahClusterContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

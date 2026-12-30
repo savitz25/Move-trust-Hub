@@ -107,7 +107,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hillsboro or Beaverton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Silicon Forest deliveries into Orenco Station condos, master-planned subdivisions with narrow streets, and multi-story townhomes each create different accessorial profiles — disclose them early.',
         'Ask about Washington County logistics. New construction streets in Hillsboro\'s expanding west-side communities may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. HOA-governed neighborhoods frequently limit move days to weekdays and require advance scheduling. Rainy-season moves need covered loading plans. These are legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oregon-bound shipments.',
@@ -117,7 +117,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Silicon Forest',
       paragraphs: [
         'Washington County is the primary jurisdiction for Hillsboro, Beaverton, Tigard, Aloha, and Lake Oswego spillover. Clackamas County to the southeast covers Happy Valley, Oregon City, and Milwaukie for families comparing south-metro suburban alternatives with I-205 and MAX commute access to Washington County employers. Multnomah County to the east serves Portland urban alternatives for households still deciding between city and suburban living.',
-        'Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — including teams experienced with Intel corridor transfers and Nike campus proximity deliveries. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Hillsboro–Beaverton against Portland for urban creative culture and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
+        'Our Washington County directory lists local and regional movers with public registration records where available and cost guides — including teams experienced with Intel corridor transfers and Nike campus proximity deliveries. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Hillsboro–Beaverton against Portland for urban creative culture and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

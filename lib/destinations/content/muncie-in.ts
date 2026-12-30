@@ -109,7 +109,7 @@ export const muncieInContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Muncie delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-69 corridors into Delaware County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Ohio spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Muncie and Delaware County logistics. Downtown walk-ups frequently require shuttle trucks and careful staging on narrow streets. Yorktown suburban cul-de-sacs may need long carries from street parking. Ball State academic-calendar peaks — especially August move-in — compress carrier availability on regional routes; book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Indiana-bound shipments from Ohio, Illinois, Kentucky, and beyond.',
@@ -118,7 +118,7 @@ export const muncieInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Muncie corridor',
       paragraphs: [
-        'Delaware County is the primary jurisdiction for Muncie city (ZIP 47302), Yorktown, and Selma. Our Delaware County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, Yorktown suburban accessorial protocols, and cross-border closing coordination from Ohio origins.',
+        'Delaware County is the primary jurisdiction for Muncie city (ZIP 47302), Yorktown, and Selma. Our Delaware County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown shuttle deliveries, Yorktown suburban accessorial protocols, and cross-border closing coordination from Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Ohio, Illinois, Kentucky, and California into the Muncie East Central Indiana corridor. Pair a reputable interstate linehaul carrier with a Delaware County local crew for final-mile shuttle service when your downtown property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Bloomington guide for IU comparison, our Evansville guide for affordable tri-state comparison, our Columbus IN and Fort Wayne guides for mid-tier markets, our Ohio statewide hub at /moving-to/ohio — including our Dayton-adjacent Cincinnati guide — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47302.',
         'Ball State hiring, healthcare network expansion, and Yorktown suburban growth shape neighborhood preferences across Muncie. Faculty and staff often target campus-adjacent and West Side neighborhoods for affordability. Healthcare professionals gravitate toward Yorktown and northwest corridors for suburban school access. Value-focused buyers frequently choose established downtown-adjacent bungalows with renovation upside. Wherever you land in Delaware County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const muncieInContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

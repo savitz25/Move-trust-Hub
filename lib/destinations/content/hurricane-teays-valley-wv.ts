@@ -109,7 +109,7 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hurricane or Teays Valley delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-64 corridors into Putnam County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and playroom contents common among family relocations and Charleston spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Putnam County and I-64 suburban logistics. New-construction subdivisions in Teays Valley and Scott Depot may prohibit 53-foot trailers until streets are complete, requiring shuttle staging on I-64 frontage roads or US-35 commercial lots. Established Hurricane neighborhoods with narrow loops frequently need smaller trucks for final-mile delivery. Summer peak season and school-calendar closing clusters (May–August) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for West Virginia-bound shipments.',
@@ -118,7 +118,7 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hurricane and Teays Valley corridor',
       paragraphs: [
-        'Putnam County is the primary jurisdiction for Hurricane (ZIP 25526), Teays Valley, Scott Depot, Buffalo, and the greater I-64 western West Virginia corridor. Our Putnam County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Teays Valley subdivision deliveries, Charleston spillover family relocations, and rural acreage shuttle staging.',
+        'Putnam County is the primary jurisdiction for Hurricane (ZIP 25526), Teays Valley, Scott Depot, Buffalo, and the greater I-64 western West Virginia corridor. Our Putnam County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Teays Valley subdivision deliveries, Charleston spillover family relocations, and rural acreage shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Kentucky, Ohio, and North Carolina into the I-64 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Putnam County local crew for final-mile shuttle service when your subdivision, new-build community, or rural property requires it. Households still weighing I-64 suburban corridors should cross-link to our Charleston guide for Kanawha County capital-city employment, our Bridgeport guide for Harrison County schools, our Morgantown guide for WVU research-market comparison, our Fredericksburg & Culpeper guide for Virginia I-64 commuter alternatives, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25526.',
         'Hurricane and Teays Valley\'s Charleston-metro commute corridor, Putnam County school reputation, and I-64 retail growth shape neighborhood demand across the county. Families with Charleston employment often target Teays Valley and Scott Depot subdivisions for school-district value. Healthcare professionals may choose Hurricane neighborhoods for I-64 hospital-campus access. Remote workers frequently select master-planned communities with fiber-ready infrastructure. Wherever you land in Putnam County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,7 +182,7 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

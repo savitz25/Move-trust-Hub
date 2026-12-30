@@ -10,7 +10,7 @@ export type CuratedCountyResearch = {
 export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   atlantic: {
     marketNotes:
-      'Atlantic County pairs a casino/boardwalk high-rise market with Downbeach towns (Ventnor, Margate, Longport), mainland suburbs (Egg Harbor Township, Galloway), and western edges around Hammonton. Logistics swing from freight elevators and COI paperwork in Atlantic City towers to shuttle trucks on narrow beach blocks and standard suburban HOAs inland. Tourism seasons and Atlantic City Expressway congestion change billable time more than raw mileage. Sources: U.S. Census Bureau county profiles; FMCSA licensing database (fmcsa.gov) for interstate legs; Move Trust Hub verified listings.',
+      'Atlantic County pairs a casino/boardwalk high-rise market with Downbeach towns (Ventnor, Margate, Longport), mainland suburbs (Egg Harbor Township, Galloway), and western edges around Hammonton. Logistics swing from freight elevators and COI paperwork in Atlantic City towers to shuttle trucks on narrow beach blocks and standard suburban HOAs inland. Tourism seasons and Atlantic City Expressway congestion change billable time more than raw mileage. Sources: U.S. Census Bureau county profiles; FMCSA licensing database (fmcsa.gov) for interstate legs; Move Trust Hub directory listings.',
     costs: {
       studioRange: '$450–$950',
       familyRange: '$1,800–$4,000',
@@ -44,7 +44,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   burlington: {
     marketNotes:
-      'Burlington County is South Jersey’s growth arc north/east of Cherry Hill — Mount Laurel planned communities, Moorestown high-value residential, Mount Holly county-seat scale, and eastern approaches toward Joint Base McGuire-Dix-Lakehurst. Turnpike / I-295 timing and HOA soft costs define more jobs than North Jersey high-rise defaults. Sources: U.S. Census Bureau QuickFacts; FMCSA licensing database (fmcsa.gov); Move Trust Hub verified listings.',
+      'Burlington County is South Jersey’s growth arc north/east of Cherry Hill — Mount Laurel planned communities, Moorestown high-value residential, Mount Holly county-seat scale, and eastern approaches toward Joint Base McGuire-Dix-Lakehurst. Turnpike / I-295 timing and HOA soft costs define more jobs than North Jersey high-rise defaults. Sources: U.S. Census Bureau QuickFacts; FMCSA licensing database (fmcsa.gov); Move Trust Hub directory listings.',
     costs: {
       studioRange: '$450–$950',
       familyRange: '$1,700–$3,800',
@@ -61,7 +61,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   camden: {
     marketNotes:
-      'Camden County is South Jersey’s Philly collar — Cherry Hill and Voorhees suburbs, Haddonfield historic streets, urban Camden multi-story stock, and bridge/PATCO logistics toward Philadelphia. It is not a North Jersey density market: Philly-direction jobs and NJ↔PA licensing matter more than GWB/PATH defaults. Sources: U.S. Census Bureau QuickFacts; FMCSA licensing database (fmcsa.gov); Move Trust Hub verified listings.',
+      'Camden County is South Jersey’s Philly collar — Cherry Hill and Voorhees suburbs, Haddonfield historic streets, urban Camden multi-story stock, and bridge/PATCO logistics toward Philadelphia. It is not a North Jersey density market: Philly-direction jobs and NJ↔PA licensing matter more than GWB/PATH defaults. Sources: U.S. Census Bureau QuickFacts; FMCSA licensing database (fmcsa.gov); Move Trust Hub directory listings.',
     costs: {
       studioRange: '$450–$950',
       familyRange: '$1,700–$3,800',
@@ -129,7 +129,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   gloucester: {
     marketNotes:
-      'Gloucester County is a South Jersey growth corridor: Deptford and Washington Township retail arterials, Glassboro’s Rowan University calendar, Mullica Hill new-construction HOAs, and still-rural southern townships with long driveways. Philadelphia job access via bridges and I-295 shapes commuting — and can turn a “local” day expensive at rush hour. Sources: U.S. Census Bureau QuickFacts and county growth patterns; FMCSA licensing database (fmcsa.gov) when either address is out of state; Move Trust Hub verified listings.',
+      'Gloucester County is a South Jersey growth corridor: Deptford and Washington Township retail arterials, Glassboro’s Rowan University calendar, Mullica Hill new-construction HOAs, and still-rural southern townships with long driveways. Philadelphia job access via bridges and I-295 shapes commuting — and can turn a “local” day expensive at rush hour. Sources: U.S. Census Bureau QuickFacts and county growth patterns; FMCSA licensing database (fmcsa.gov) when either address is out of state; Move Trust Hub directory listings.',
     costs: {
       studioRange: '$450–$900',
       familyRange: '$1,600–$3,500',
@@ -163,7 +163,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   hunterdon: {
     marketNotes:
-      'Hunterdon County is lower-density west-central New Jersey: Flemington services, Clinton and High Bridge village streets, Delaware River townships, and agricultural/equestrian edges. Moves fail when estimates ignore long driveways, soft ground, historic stair geometry, and I-78 peak commuting. Cell coverage can drop in valleys — gate codes on paper matter. Sources: U.S. Census Bureau density/population context; FMCSA licensing database (fmcsa.gov); Move Trust Hub verified listings.',
+      'Hunterdon County is lower-density west-central New Jersey: Flemington services, Clinton and High Bridge village streets, Delaware River townships, and agricultural/equestrian edges. Moves fail when estimates ignore long driveways, soft ground, historic stair geometry, and I-78 peak commuting. Cell coverage can drop in valleys — gate codes on paper matter. Sources: U.S. Census Bureau density/population context; FMCSA licensing database (fmcsa.gov); Move Trust Hub directory listings.',
     costs: {
       studioRange: '$450–$950',
       familyRange: '$1,700–$3,600',
@@ -180,7 +180,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   mercer: {
     marketNotes:
-      'Mercer County compresses New Jersey’s capital (Trenton), a global university town (Princeton), Route 1 professional parks, Hamilton suburban stock, and Hopewell-area rural lots into one county. Access friction swings from urban stairs and campus streets to HOA townhomes and western long driveways. Academic calendars and state schedules create predictable demand spikes. Sources: U.S. Census Bureau QuickFacts; FMCSA licensing database (fmcsa.gov); Move Trust Hub verified listings.',
+      'Mercer County compresses New Jersey’s capital (Trenton), a global university town (Princeton), Route 1 professional parks, Hamilton suburban stock, and Hopewell-area rural lots into one county. Access friction swings from urban stairs and campus streets to HOA townhomes and western long driveways. Academic calendars and state schedules create predictable demand spikes. Sources: U.S. Census Bureau QuickFacts; FMCSA licensing database (fmcsa.gov); Move Trust Hub directory listings.',
     costs: {
       studioRange: '$450–$950',
       familyRange: '$1,700–$3,600',
@@ -248,7 +248,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   ocean: {
     marketNotes:
-      'Ocean County (~674,000–679,000 residents) pairs barrier-island shore towns (Point Pleasant Beach, Seaside, Lavallette, Long Beach Island) with inland Toms River, Brick, Jackson, and Manchester. Lakewood is denser and demographically distinct from shore cottages or 55+ communities. Summer tourism, causeway timing (Routes 37/72), Parkway congestion, flood-zone logistics, and retirement-community HOA rules define most jobs. Sources: U.S. Census Bureau QuickFacts (Ocean County); FMCSA licensing database (fmcsa.gov); Move Trust Hub verified listings.',
+      'Ocean County (~674,000–679,000 residents) pairs barrier-island shore towns (Point Pleasant Beach, Seaside, Lavallette, Long Beach Island) with inland Toms River, Brick, Jackson, and Manchester. Lakewood is denser and demographically distinct from shore cottages or 55+ communities. Summer tourism, causeway timing (Routes 37/72), Parkway congestion, flood-zone logistics, and retirement-community HOA rules define most jobs. Sources: U.S. Census Bureau QuickFacts (Ocean County); FMCSA licensing database (fmcsa.gov); Move Trust Hub directory listings.',
     costs: {
       studioRange: '$500–$1,350+',
       familyRange: '$1,600–$4,000+',
@@ -299,7 +299,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   somerset: {
     marketNotes:
-      'Somerset County is affluent Central Jersey suburbia: Bridgewater corporate/retail core, Somerville’s walkable downtown stock, Hillsborough/Montgomery family subdivisions, and Bernards-area upscale pockets. HOA certificates, cul-de-sac geometry, and high-value packing tiers drive cost more than beach tourism. I-287 and Route 22 peak hours inflate portal-to-portal billing. Sources: U.S. Census Bureau QuickFacts; FMCSA licensing database (fmcsa.gov); Move Trust Hub verified listings.',
+      'Somerset County is affluent Central Jersey suburbia: Bridgewater corporate/retail core, Somerville’s walkable downtown stock, Hillsborough/Montgomery family subdivisions, and Bernards-area upscale pockets. HOA certificates, cul-de-sac geometry, and high-value packing tiers drive cost more than beach tourism. I-287 and Route 22 peak hours inflate portal-to-portal billing. Sources: U.S. Census Bureau QuickFacts; FMCSA licensing database (fmcsa.gov); Move Trust Hub directory listings.',
     costs: {
       studioRange: '$500–$1,000',
       familyRange: '$1,900–$4,000',
@@ -316,7 +316,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   sussex: {
     marketNotes:
-      'Sussex County is northwest New Jersey highlands living: Sparta and lake associations, Newton as a service hub, Vernon recreation belts, and western rural roads. Steep grades, winter ice, association truck limits, and longer crew travel times dominate logistics. Sources: U.S. Census Bureau density/population context for northwest NJ counties; FMCSA licensing database (fmcsa.gov); Move Trust Hub verified listings.',
+      'Sussex County is northwest New Jersey highlands living: Sparta and lake associations, Newton as a service hub, Vernon recreation belts, and western rural roads. Steep grades, winter ice, association truck limits, and longer crew travel times dominate logistics. Sources: U.S. Census Bureau density/population context for northwest NJ counties; FMCSA licensing database (fmcsa.gov); Move Trust Hub directory listings.',
     costs: {
       studioRange: '$450–$900',
       familyRange: '$1,600–$3,400',
@@ -350,7 +350,7 @@ export const newJerseyCountyResearch: Record<string, CuratedCountyResearch> = {
   },
   warren: {
     marketNotes:
-      'Warren County is northwestern New Jersey with rural and small-town character far lower-density than Bergen, Essex, Hudson, or Middlesex. County seat Belvidere; largest community Phillipsburg on the Delaware River (across from Easton, PA) creates frequent NJ–PA / Lehigh Valley move dimensions. Hackettstown, Washington, Blairstown, and townships feature long driveways, farm-adjacent lots, and thinner local crew coverage. Relative affordability draws outbound movers from higher-cost NJ counties. Elevators/high-rises are rare — access, travel time, and coverage matter most. Sources: U.S. Census Bureau county context; FMCSA licensing database (fmcsa.gov); Move Trust Hub verified listings.',
+      'Warren County is northwestern New Jersey with rural and small-town character far lower-density than Bergen, Essex, Hudson, or Middlesex. County seat Belvidere; largest community Phillipsburg on the Delaware River (across from Easton, PA) creates frequent NJ–PA / Lehigh Valley move dimensions. Hackettstown, Washington, Blairstown, and townships feature long driveways, farm-adjacent lots, and thinner local crew coverage. Relative affordability draws outbound movers from higher-cost NJ counties. Elevators/high-rises are rare — access, travel time, and coverage matter most. Sources: U.S. Census Bureau county context; FMCSA licensing database (fmcsa.gov); Move Trust Hub directory listings.',
     costs: {
       studioRange: '$450–$1,200+',
       familyRange: '$1,400–$3,600+',

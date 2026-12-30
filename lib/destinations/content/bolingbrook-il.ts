@@ -109,7 +109,7 @@ export const bolingbrookIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bolingbrook delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Chicagoland corridors into Will County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, basement storage, and patio furniture common among master-planned suburban relocations. Send the same inventory to every carrier you compare.',
         'Ask about Bolingbrook and Will County logistics. Master-planned community deliveries frequently require builder closing coordination and HOA driveway staging rules. Suburban cul-de-sacs may need long carries from street parking. I-55 logistics-corridor peak traffic (May–September) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const bolingbrookIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bolingbrook corridor',
       paragraphs: [
-        'Will County is the primary jurisdiction for Bolingbrook city (ZIP 60440), Joliet, and Romeoville. Our Will County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with master-planned community shuttle deliveries, builder closing coordination, and cross-border relocation protocols from Indiana and Wisconsin origins.',
+        'Will County is the primary jurisdiction for Bolingbrook city (ZIP 60440), Joliet, and Romeoville. Our Will County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with master-planned community shuttle deliveries, builder closing coordination, and cross-border relocation protocols from Indiana and Wisconsin origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Bolingbrook Fox Valley Southwest corridor. Pair a reputable interstate linehaul carrier with a Will County local crew for final-mile shuttle service when your master-planned cul-de-sac, narrow driveway, or new-construction community requires it. Households still weighing Illinois corridors should cross-link to our Naperville guide for nationally ranked riverwalk comparison, our Buffalo Grove guide for #1 Illinois ranking, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60440.',
         'Logistics-and-retail employment, master-planned community design, and I-55/I-355 expressway access shape neighborhood preferences across Bolingbrook. Families often target east and west subdivisions for newer construction and park programming. Professionals gravitate toward Promenade retail adjacency and I-55 corridor commute efficiency. Established-home buyers frequently choose Old Bolingbrook blocks with mature landscaping and logistics-sector proximity. Wherever you land in Bolingbrook, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const bolingbrookIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

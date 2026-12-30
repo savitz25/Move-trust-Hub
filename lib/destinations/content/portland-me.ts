@@ -109,7 +109,7 @@ export const portlandMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Portland delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Cumberland County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, studio equipment, and patio furniture common among creative-economy relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cumberland County and Portland urban logistics. Old Port walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow cobblestone blocks. Downtown high-rises often need COI filings and freight elevator reservations. Summer tourism and closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New York, New Hampshire, and beyond.',
@@ -118,7 +118,7 @@ export const portlandMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Portland corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Portland city (ZIP 04101), South Portland, Brunswick, Falmouth, Gorham, and Standish. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Port walk-up deliveries, Munjoy Hill shuttle accessorial protocols, and downtown COI staging.',
+        'Cumberland County is the primary jurisdiction for Portland city (ZIP 04101), South Portland, Brunswick, Falmouth, Gorham, and Standish. Our Cumberland County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Old Port walk-up deliveries, Munjoy Hill shuttle accessorial protocols, and downtown COI staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Portland coastal corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your walk-up, loft conversion, or narrow historic street requires it. Households still weighing Maine corridors should cross-link to our South Portland guide for Willard Beach family comparison, our Brunswick guide for Bowdoin college-town living, our Falmouth guide for elite suburban schools, our Biddeford guide for mill-district creative revival, our Kennebunk guide for coastal luxury, our Bangor guide for affordable central Maine value, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04101.',
         'Maine Medical Center hiring, culinary-economy growth, and Massachusetts-New York creative-economy spillover shape neighborhood preferences across Portland. Healthcare professionals often target the West End and Munjoy Hill for hospital proximity. Food-and-culture buyers gravitate toward Old Port walkable inventory. Creative professionals frequently choose East End and downtown loft corridors. Wherever you land in Portland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -187,7 +187,7 @@ export const portlandMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

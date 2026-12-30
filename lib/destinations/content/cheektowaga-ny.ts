@@ -109,7 +109,7 @@ export const cheektowagaNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Cheektowaga delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 corridor routes into Cheektowaga. Use our room-by-room calculator to document cubic feet and estimated weight — include basement storage, garage workshop equipment, and patio furniture common among spacious-home relocations and Florida downsizing households. Send the same inventory to every carrier you compare.',
         'Ask about Erie County and Cheektowaga suburban logistics. Suburban cul-de-sacs and post-war street grids may prohibit 53-foot trailers, requiring shuttle trucks. Lake-effect snow November–March affects I-90 and I-290 delivery scheduling — confirm weather contingency windows in writing. Airport-corridor morning traffic can compress delivery windows near Buffalo Niagara International — schedule off-peak when possible.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const cheektowagaNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cheektowaga corridor',
       paragraphs: [
-        'Erie County is the primary jurisdiction for Cheektowaga (ZIP 14225), Tonawanda, Buffalo, and the greater Niagara Frontier employment corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and Buffalo-metro final-mile deliveries.',
+        'Erie County is the primary jurisdiction for Cheektowaga (ZIP 14225), Tonawanda, Buffalo, and the greater Niagara Frontier employment corridor. Our Erie County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and Buffalo-metro final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Buffalo I-90 corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your cul-de-sac, extended driveway, or tight post-war street grid requires it. Households still weighing Upstate corridors should cross-link to our Greece guide for Rochester-area comparison, our Tonawanda guide for Niagara waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14225.',
         'Cheektowaga\'s budget-friendly housing stock, Cheektowaga Town Park recreation, and Erie County\'s position as Buffalo\'s primary affordable suburban market shape neighborhood demand across the county. Healthcare professionals often target Walden corridor and airport-adjacent inventory. Budget-conscious families from Florida and New Jersey cluster in post-war ranch neighborhoods. First-time Upstate buyers frequently choose colonials near top-rated school corridors. Wherever you land in Erie County, equal cubic-footage quotes and written shuttle and winter-weather disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,7 +157,7 @@ export const cheektowagaNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -108,7 +108,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fairhope or Gulf Shores delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on coastal Alabama corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Fairhope bluff-top homes, Gulf Shores high-rise condos, and Orange Beach canal-lot properties each create materially different accessorial profiles — disclose elevator reservations, floor level, stair counts, and beach-zone parking limits early.',
         'Ask about Baldwin County coastal accessorials. Gulf Shores and Orange Beach beachfront deliveries frequently require shuttle trucks from Highway 59 or Beach Boulevard staging areas when 53-foot trailers cannot access condo loops or narrow resort streets. Fairhope bluff properties may need long carries from street level when driveways cannot accommodate trailers. Summer peak season and hurricane contingency windows (June–November) can delay deliveries — confirm weather-delay provisions and storage-in-transit options. Condo and HOA associations often require move-in certificates, elevator time slots, and COI paperwork — share these requirements before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alabama-bound shipments.',
@@ -117,7 +117,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across Fairhope, Gulf Shores & Orange Beach',
       paragraphs: [
-        'Baldwin County is the primary jurisdiction for Fairhope, Gulf Shores, Orange Beach, Daphne, and Foley — Alabama\'s coastal migration powerhouse. Our Baldwin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Fairhope\'s established bluff neighborhoods involve different logistics than Gulf Shores\' beach towers and Orange Beach\'s canal-lot communities — compare quotes for your exact address, not just the city name.',
+        'Baldwin County is the primary jurisdiction for Fairhope, Gulf Shores, Orange Beach, Daphne, and Foley — Alabama\'s coastal migration powerhouse. Our Baldwin County directory lists local and regional movers with public registration records where available and county cost guides. Fairhope\'s established bluff neighborhoods involve different logistics than Gulf Shores\' beach towers and Orange Beach\'s canal-lot communities — compare quotes for your exact address, not just the city name.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, the Midwest, and California into coastal Alabama. Pair a reputable interstate linehaul carrier with a Baldwin County local crew for final-mile shuttle service when your Gulf Shores condo or Fairhope bluff property requires it. Compare Fairhope & Gulf Shores against Daphne for eastern Mobile Bay tranquility and Foley for inland retail-growth value — all linked from /moving-to/alabama.',
       ],
     },
@@ -143,7 +143,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

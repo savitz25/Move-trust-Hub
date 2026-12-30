@@ -109,7 +109,7 @@ export const westHartfordCtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a West Hartford delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Hartford County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, home-office setups, and basement storage common among insurance-corridor relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Hartford County and West Hartford-specific logistics. Center and Blue Back Square deliveries frequently require street parking permits, shuttle trucks on narrow blocks, and building COI filings for newer condo inventory. West End colonials often involve long driveway carries and winter ice accessorials on graded lots. August school-year closing clusters (May–September) compress carrier availability on I-84 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Connecticut-bound shipments from New York, Massachusetts, and beyond.',
@@ -118,7 +118,7 @@ export const westHartfordCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the West Hartford corridor',
       paragraphs: [
-        'Hartford County is the primary jurisdiction for West Hartford (ZIP 06107), Glastonbury, Windsor, and surrounding Capital Region communities. Our Hartford County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Center shuttle deliveries, West End driveway staging, and Blue Back Square building protocols.',
+        'Hartford County is the primary jurisdiction for West Hartford (ZIP 06107), Glastonbury, Windsor, and surrounding Capital Region communities. Our Hartford County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Center shuttle deliveries, West End driveway staging, and Blue Back Square building protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Massachusetts, Florida, California, and Texas into the Hartford Valley corridor. Pair a reputable interstate linehaul carrier with a Hartford County local crew for final-mile shuttle service when your Center street, West End driveway, or Elmwood cul-de-sac requires it. Households still weighing Connecticut destinations should cross-link to our Glastonbury guide for eastern Hartford County comparison, our Stamford guide for Metro-North corporate corridors, our Fairfield guide for coastal college-town living, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06107.',
         'Insurance-corridor hiring, prestigious school demand, and New York-Massachusetts spillover volume shape neighborhood preferences across West Hartford. Hartford professionals often target West End and Center for walkable dinner culture. New York and Massachusetts spillover buyers frequently choose Bishops Corner and Elmwood for single-family value with strong academics. Families prioritizing top school districts gravitate toward West End inventory near established catchments. Wherever you land in West Hartford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -170,7 +170,7 @@ export const westHartfordCtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

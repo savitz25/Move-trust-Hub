@@ -109,7 +109,7 @@ export const cranstonRiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Cranston delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Providence County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, and basement storage common among suburban relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Providence County and Cranston urban-suburban logistics. Pawtuxet Village narrow streets frequently require shuttle trucks and long carries. Edgewood multi-family units often need stairwell equipment constraints. Summer closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Rhode Island-bound shipments from New York, New Jersey, Massachusetts, and beyond.',
@@ -118,7 +118,7 @@ export const cranstonRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cranston corridor',
       paragraphs: [
-        'Providence County is the primary jurisdiction for Cranston city (ZIP 02910), Providence, Cumberland, and Lincoln. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pawtuxet Village shuttle deliveries, multi-family stairwell accessorial protocols, and Garden City corridor staging.',
+        'Providence County is the primary jurisdiction for Cranston city (ZIP 02910), Providence, Cumberland, and Lincoln. Our Providence County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Pawtuxet Village shuttle deliveries, multi-family stairwell accessorial protocols, and Garden City corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Cranston Providence County corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your village property, multi-family unit, or narrow suburban street requires it. Households still weighing Rhode Island corridors should cross-link to our Providence guide for cultural capital comparison, our Warwick guide for airport-corridor practicality, our Lincoln guide for peaceful historic value, our Barrington guide for East Bay prestige, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02910.',
         'Providence employment spillover, Pawtuxet Village revitalization, and New York-New Jersey inbound demand shape neighborhood preferences across Cranston. Healthcare and education professionals often target Edgewood and Auburn for Providence proximity. Families frequently choose Oaklawn for suburban school access. Walkability-focused buyers gravitate toward Pawtuxet Village waterfront inventory. Wherever you land in Cranston, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const cranstonRiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

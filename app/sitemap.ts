@@ -27,8 +27,13 @@ import {
 } from '@/lib/seo/sitemap-priority';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
+import { isIndexDeskNoindexCityHub } from '@/lib/seo/moving-to-index-desk';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
 import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
+import {
+  isRedirectedAutoTransportSlug,
+  isUnresolvedAutoTransportSlug,
+} from '@/lib/seo/auto-transport-profile-redirects';
 import { readProfileSitemapRows, type ProfileSitemapPage } from '@/lib/seo/profile-sitemap-rows';
 import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 
@@ -188,7 +193,8 @@ async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   // Only the two Quote Check tools are indexable. A pasted report is not a URL.
-  const indexableCoreRoutes = coreStaticRoutes.filter((route) => {
+  // One entry per URL: the guide list and the explicit list both carry /resources/routes.
+  const indexableCoreRoutes = [...new Set(coreStaticRoutes)].filter((route) => {
     if (!route.startsWith('/tools/move-quote-check')) return true;
     return route === '/tools/move-quote-check' || route === '/tools/move-quote-check/compare';
   });
@@ -231,6 +237,8 @@ async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
     .map((slug) => getMarketBySlug(slug))
     .filter((market): market is NonNullable<typeof market> => Boolean(market))
     .filter((market) => market.isClusterParent || evaluateCityHubIndexability(market).tier === 'index')
+    // Index Desk noindex URLs are not listed (MOVE-GOOGLE-SEO-RECOVERY-001 item 6).
+    .filter((market) => !isIndexDeskNoindexCityHub(market))
     .map((market) => ({
       url: `${SITE}${getMarketPath(market)}`,
       lastModified: CITY_HUBS_CONTENT_UPDATED,
@@ -238,8 +246,15 @@ async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
       priority: getCityHubSitemapPriority(market.priority, market.slug),
     }));
 
+  // Redirected duplicates and deferred unresolved pages (MOVE-GOOGLE-SEO-RECOVERY-001) are not
+  // listed: a sitemap URL must resolve.
   const autoTransportPages = autoTransportCompanies
-    .filter((company) => isSeoIndexableCompany(company))
+    .filter(
+      (company) =>
+        isSeoIndexableCompany(company) &&
+        !isRedirectedAutoTransportSlug(company.slug) &&
+        !isUnresolvedAutoTransportSlug(company.slug)
+    )
     .map((company) => ({
     url: `${SITE}/auto-transport/${company.slug}`,
     lastModified: new Date(company.lastUpdated),

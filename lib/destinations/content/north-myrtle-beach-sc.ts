@@ -111,7 +111,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a North Myrtle Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Carolina routes. Use our room-by-room calculator to document cubic feet and estimated weight — include porch rockers, beach chairs, garage storage, and outdoor grills that Northeast homes often accumulate. Send the same inventory to every carrier you compare.',
         'Ask about Grand Strand access logistics. Oceanfront condos along Ocean Boulevard and Cherry Grove frequently require certificates of insurance naming the building, freight elevator reservations, and time-limited loading zones. Barefoot Resort and similar gated communities may need shuttle trucks because full-size trailers cannot clear entrance gates or navigate cul-de-sacs behind golf courses. Canal-front homes often have limited street parking during peak summer weekends — confirm your carrier\'s plan before booking a Friday delivery in July.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how straightforward your Cherry Grove or Main Street address may appear on a map.',
@@ -120,7 +120,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the North Myrtle Beach corridor',
       paragraphs: [
-        'Horry County is the primary jurisdiction for North Myrtle Beach, Cherry Grove, Ocean Drive, and the Barefoot Resort communities. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with oceanfront condo protocols and gated-community shuttle delivery.',
+        'Horry County is the primary jurisdiction for North Myrtle Beach, Cherry Grove, Ocean Drive, and the Barefoot Resort communities. Our Horry County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with oceanfront condo protocols and gated-community shuttle delivery.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your building or HOA requires it. If your closing is near the North Carolina border, also review movers serving Brunswick and New Hanover counties for spillover coverage into the Little River and Calabash corridor.',
         'Compare North Myrtle Beach with sibling Grand Strand hubs — Surfside Beach for quieter Family Beach living, Atlantic Beach for historic coastal heritage, and Garden City Beach for pier-village charm spanning Horry and Georgetown counties — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -165,7 +165,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -110,7 +110,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Phoenix delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Phoenix deliveries into downtown high-rises, historic neighborhoods with narrow access, and master-planned HOA communities each create different accessorial profiles — disclose them early.',
         'Ask about Valley of the Sun logistics. Summer heat from June through August routinely limits loading and unloading to early-morning windows when pavement and truck interiors exceed safe working temperatures — this is a legitimate scheduling constraint, not an excuse for poor service, but it should appear in your estimate. HOA-governed subdivisions across Maricopa County require move-in certificates, certificate-of-insurance paperwork naming the community, designated move-day time slots, and sometimes shuttle trucks when streets prohibit 53-foot trailers. Downtown Phoenix condos need elevator reservations and building COI requirements. Monsoon-season contingency language protects both parties when July–September storms delay delivery.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arizona-bound shipments.',
@@ -119,7 +119,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Phoenix metro',
       paragraphs: [
-        'Maricopa County is the primary jurisdiction for Phoenix, Scottsdale, Tempe, Mesa, Glendale, and the full Valley of the Sun urban footprint. Pinal County to the south — including Maricopa and Casa Grande — serves commuters seeking lower housing costs with I-10 access to Phoenix employers. Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides.',
+        'Maricopa County is the primary jurisdiction for Phoenix, Scottsdale, Tempe, Mesa, Glendale, and the full Valley of the Sun urban footprint. Pinal County to the south — including Maricopa and Casa Grande — serves commuters seeking lower housing costs with I-10 access to Phoenix employers. Our county directories list checked local and regional movers per county with public registration records where available and cost guides.',
         'For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Midwest, Pacific Northwest, and Texas into Arizona on I-10 and I-17. Compare Phoenix against Scottsdale for luxury and golf-community deliveries, Tempe for ASU campus-area logistics, and Gilbert or Chandler for East Valley family suburban demand — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your gated community, downtown high-rise, or new-build subdivision requires final-mile shuttle service.',
       ],
     },
@@ -173,7 +173,7 @@ export const phoenixAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

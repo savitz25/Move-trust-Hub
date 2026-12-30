@@ -110,7 +110,7 @@ export const wailukuHiContent: CityHubContent = {
     {
       heading: 'How to choose a mover for a Wailuku container delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every carrier coordinating mainland-to-Hawaii moves must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every carrier coordinating mainland-to-Hawaii moves must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Hawaii-bound container shipments. Use our room-by-room calculator to document cubic feet and estimated weight — include garage contents, lanai furniture, and outdoor living setups common in island relocations. Send the same inventory to every carrier you compare.',
         'Ask about Wailuku and Maui logistics. Maui container routing via Kahului Harbor and potential Honolulu transshipment require explicit inter-island leg disclosure. Historic town-center narrow streets and hillside grades affect final-mile shuttle requirements. Reputable carriers disclose ocean transit timelines, port scheduling, and destination accessorial protocols upfront rather than treating them as delivery-day surprises.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable Hawaii movers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wailuku-bound container shipments.',
@@ -120,7 +120,7 @@ export const wailukuHiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Wailuku corridor',
       paragraphs: [
-        'Maui County is the primary jurisdiction for Wailuku (ZIP 96793) and surrounding Maui communities. Our Maui County directory lists local movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Maui harbor drayage, condo COI protocols, and mainland container coordination.',
+        'Maui County is the primary jurisdiction for Wailuku (ZIP 96793) and surrounding Maui communities. Our Maui County directory lists local movers with public registration records where available and county cost guides — including teams experienced with Maui harbor drayage, condo COI protocols, and mainland container coordination.',
         'For mainland-to-Hawaii moves, browse our national directory of major long-distance carriers — many operate Pacific container lanes from California, Washington, and inland origins into Maui harbors. Pair a reputable container coordinator with a Maui County local crew for final-mile shuttle service when your property requires it. Cross-link to our Hawaii statewide hub at /moving-to/hawaii and other island guides before committing to ZIP 96793.',
         'Historic creative charm · mountain base · county seat shapes neighborhood preferences across Wailuku. Document your inventory accurately, verify carriers on FMCSA.gov, and compare equal cubic-footage quotes before booking — especially during PCS season and summer peak windows when Pacific port capacity tightens across all Hawaiʻi corridors.',
       ],
@@ -169,7 +169,7 @@ export const wailukuHiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

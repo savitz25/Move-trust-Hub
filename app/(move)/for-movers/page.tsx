@@ -32,7 +32,7 @@ const FEATURES = [
   {
     icon: RefreshCw,
     title: 'Sync public evidence',
-    body: 'Refresh Google, BBB, and FMCSA public data once every 30 days. There is no rank to buy.',
+    body: 'Your profile reflects public FMCSA records. There is no rank to buy.',
   },
   {
     icon: MapPin,

@@ -107,7 +107,7 @@ export const charlotteNcContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Charlotte delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Charlotte routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, porch furniture, home-office setups, and patio furniture common in lakefront spillover households. Send the same inventory to every carrier you compare.',
         'Ask about urban, historic, and suburban logistics. Uptown towers require COI filings, freight elevator reservations, and loading-dock scheduling. South End and Dilworth historic homes may need shuttle trucks on narrow streets. Union County gated communities often prohibit 53-foot trailers on interior cul-de-sacs. These accessorials are standard in the Charlotte metro — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const charlotteNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Charlotte metro',
       paragraphs: [
-        'Mecklenburg County is the primary jurisdiction for Charlotte, Uptown, South End, NoDa, Myers Park, SouthPark, Ballantyne, and the city\'s full urban and inner-suburban footprint. Union County to the southeast serves Waxhaw, Weddington, and Indian Trail spillover for families prioritizing top-rated schools and new-construction master-plans. Gaston County to the west covers Belmont and the Lake Wylie corridor for households comparing Charlotte proper against more affordable western suburban inventory. Our Mecklenburg County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Uptown high-rise protocols and historic-district deliveries.',
+        'Mecklenburg County is the primary jurisdiction for Charlotte, Uptown, South End, NoDa, Myers Park, SouthPark, Ballantyne, and the city\'s full urban and inner-suburban footprint. Union County to the southeast serves Waxhaw, Weddington, and Indian Trail spillover for families prioritizing top-rated schools and new-construction master-plans. Gaston County to the west covers Belmont and the Lake Wylie corridor for households comparing Charlotte proper against more affordable western suburban inventory. Our Mecklenburg County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Uptown high-rise protocols and historic-district deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and California into the Piedmont. Pair a reputable interstate linehaul carrier with a Mecklenburg County local crew for final-mile shuttle service when your South End street, gated community, or Uptown loft requires it. Cross-link to our Mooresville and Raleigh–Durham guides if you are still deciding between urban Charlotte, Lake Norman lakefront, and Research Triangle alternatives.',
       ],
     },
@@ -167,7 +167,7 @@ export const charlotteNcContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

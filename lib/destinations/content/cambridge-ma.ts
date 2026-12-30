@@ -109,7 +109,7 @@ export const cambridgeMaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Cambridge delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Middlesex County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, lab equipment, and patio furniture common among biotech relocations and California tech spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Middlesex County and Cambridge urban logistics. Kendall Square high-rises frequently require COI filings and freight elevator reservations. Inman Square and Central Square walk-ups often need stairwell equipment constraints and shuttle trucks on narrow blocks. Academic-year and biotech hiring closing clusters (May–September) compress carrier availability on Red Line corridor routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Massachusetts-bound shipments from New York, New Jersey, California, and beyond.',
@@ -118,7 +118,7 @@ export const cambridgeMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cambridge corridor',
       paragraphs: [
-        'Middlesex County is the primary jurisdiction for Cambridge city (ZIP 02139), Somerville, Newton, Waltham, and Lexington. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI deliveries, Victorian walk-up accessorial protocols, and Kendall Square shuttle staging.',
+        'Middlesex County is the primary jurisdiction for Cambridge city (ZIP 02139), Somerville, Newton, Waltham, and Lexington. Our Middlesex County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with high-rise COI deliveries, Victorian walk-up accessorial protocols, and Kendall Square shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, California, and Florida into the Kendall Square Cambridge corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your high-rise, walk-up, or narrow square property requires it. Households still weighing Greater Boston innovation corridors should cross-link to our Somerville guide for GLX urban comparison, our Brookline guide for prestigious urban-suburban schools, our Newton guide for Garden City villages, our Waltham guide for Route 128 employment, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02139.',
         'Kendall Square biotech hiring, Harvard and MIT faculty appointments, and California-New York tech spillover demand shape neighborhood preferences across Cambridge. Biotech professionals often target Kendall Square and East Cambridge for campus proximity. University faculty frequently choose Porter Square and North Cambridge for quieter residential inventory. New York and California spillover buyers gravitate toward Central Square and Inman Square walkable corridors. Wherever you land in Cambridge, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const cambridgeMaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -85,7 +85,7 @@ export function CountyEditorialTrust({
       <div className="flex flex-wrap gap-3 mb-4">
         <span className="inline-flex items-center gap-1.5 rounded-full border bg-background px-3 py-1 text-xs font-medium">
           <Shield className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
-          FMCSA-verified listings
+          Public-record listings
         </span>
         <span className="inline-flex items-center gap-1.5 rounded-full border bg-background px-3 py-1 text-xs font-medium">
           <Calendar className="h-3.5 w-3.5 text-primary" aria-hidden="true" />

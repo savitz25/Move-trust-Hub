@@ -113,7 +113,7 @@ export const knoxvilleTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Knoxville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on East Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, porch furniture, basement storage, and home-office setups common in Midwest homes headed to Knoxville\'s suburban inventory. Send the same inventory to every carrier you compare.',
         'Ask about university, research, and mountain logistics. UT campus-area housing involves stairs, limited parking, and summer turnover peaks May–August. Oak Ridge assignments may require security-coordination windows and specific delivery protocols. Farragut and rural Knox County hillside homes frequently need shuttle trucks or long carries when 53-foot trailers cannot navigate grades. Fort Sanders and downtown historic streets may limit trailer access. These accessorials are standard in Knox County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Confirm binding or not-to-exceed estimate terms in writing before your load leaves origin.',
@@ -122,7 +122,7 @@ export const knoxvilleTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Knoxville metro',
       paragraphs: [
-        'Knox County is the primary jurisdiction for Knoxville, Farragut, Powell, and West Knoxville communities along the I-40 and I-75 corridors. Anderson County to the northwest covers Oak Ridge, Clinton, and eastern Anderson addresses tied to ORNL and the Department of Energy research complex. Our Knox County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university-area protocols, suburban Farragut deliveries, and mountain-access final-mile logistics.',
+        'Knox County is the primary jurisdiction for Knoxville, Farragut, Powell, and West Knoxville communities along the I-40 and I-75 corridors. Anderson County to the northwest covers Oak Ridge, Clinton, and eastern Anderson addresses tied to ORNL and the Department of Energy research complex. Our Knox County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with university-area protocols, suburban Farragut deliveries, and mountain-access final-mile logistics.',
         'Anderson County movers serve Oak Ridge science and defense-sector relocations with familiarity for research-campus delivery windows. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Chicago, Detroit, Atlanta, and the Northeast into East Tennessee. Pair a reputable interstate linehaul carrier with a Knox or Anderson County local crew for final-mile shuttle service when your hillside driveway, historic downtown street, or gated Farragut community requires it.',
       ],
     },
@@ -168,7 +168,7 @@ export const knoxvilleTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

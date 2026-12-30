@@ -62,7 +62,7 @@ function extractLocalChallenges(
   const topSpecialty = [...specialtyCounts.entries()].sort((a, b) => b[1] - a[1])[0];
   if (topSpecialty) {
     challenges.push(
-      `${topSpecialty[0]} is a common specialty among verified movers serving this market.`
+      `${topSpecialty[0]} is a common specialty among listed movers serving this market.`
     );
   }
 

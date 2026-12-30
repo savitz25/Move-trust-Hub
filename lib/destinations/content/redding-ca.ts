@@ -109,7 +109,7 @@ export const reddingCaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Redding delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-5 corridors into Shasta County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Include boats, ATVs, camp gear, and workshop equipment — Redding households routinely exceed generic bedroom-count estimates. Downtown Redding apartments, Palo Cedro foothill homes, and Anderson lake-community properties each create different accessorial profiles — disclose them early.',
         'Ask about Shasta County logistics and northern California accessorials. Foothill neighborhoods in Palo Cedro, Shingletown-bound access roads, and lake-community streets may prohibit 53-foot trailers, requiring shuttle trucks from I-5 staging areas. Wildfire season (August through October) may affect delivery scheduling on northern California corridors — confirm contingency and rescheduling language in your bill of lading. Summer heat in the Sacramento Valley north of Redding can affect transit timing for southern-origin shipments. Confirm whether your quote includes direct Shasta County delivery or Sacramento warehouse consolidation. Healthcare and corporate relocations often involve tight start-date windows — get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Redding-bound shipments.',
@@ -118,7 +118,7 @@ export const reddingCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Redding metro',
       paragraphs: [
-        'Shasta County is the primary jurisdiction for Redding, Anderson, Shasta Lake City, Palo Cedro, Cottonwood, and mountain-gateway communities toward Burney and Mount Shasta. Tehama County to the south and Siskiyou County to the north share I-5 corridor carrier lanes that many Redding-bound shipments traverse. Our Shasta County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Shasta County is the primary jurisdiction for Redding, Anderson, Shasta Lake City, Palo Cedro, Cottonwood, and mountain-gateway communities toward Burney and Mount Shasta. Tehama County to the south and Siskiyou County to the north share I-5 corridor carrier lanes that many Redding-bound shipments traverse. Our Shasta County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate I-5 lanes from the Bay Area, Sacramento, Pacific Northwest, and Texas into Northern California. Pair a reputable interstate linehaul carrier with a Shasta County local crew for final-mile shuttle service when your Palo Cedro foothill property, lake-community home, or downtown Redding delivery requires it. Compare Redding against Sacramento for capital-region tech and government jobs, San Diego for coastal biotech living, and Ventura/Oxnard for Southern California coastal balance — all linked from /moving-to/california.',
       ],
     },
@@ -150,7 +150,7 @@ export const reddingCaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -56,7 +56,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'carson-city': {
@@ -107,7 +107,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-80 corridor and long regional travel impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and ranch properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   douglas: {
@@ -141,7 +141,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and agricultural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   humboldt: {
@@ -159,7 +159,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Confirm insurance for high-value homes and ranch properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
       'Ask about cross-border scheduling if your move involves Harney or Malheur County, OR.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'white-pine': {
@@ -176,7 +176,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain-road and long regional travel impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and remote properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pershing: {
@@ -193,7 +193,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and agricultural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lander: {
@@ -210,7 +210,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-80 corridor and long regional travel impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and mining-community properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   storey: {
@@ -227,7 +227,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist and mountain-road traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value hillside and historic properties.',
       'Book early for peak tourist seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mineral: {
@@ -244,7 +244,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Long desert-road travel impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and lakefront properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lincoln: {
@@ -262,7 +262,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Confirm insurance for high-value homes and ranch properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
       'Ask about cross-border scheduling if your move involves Clark County, NV or Washington County, UT.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   eureka: {
@@ -279,7 +279,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Remote highway travel impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and mining-community properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   esmeralda: {
@@ -297,7 +297,7 @@ export const nevadaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Confirm insurance for high-value homes and remote properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
       'Ask about cross-border scheduling if your move involves Inyo County, CA.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

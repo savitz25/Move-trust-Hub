@@ -134,7 +134,7 @@ export const missouriClusterContent: MissouriClusterContent = {
     {
       heading: 'How to choose an interstate mover for a Missouri delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-70, I-44, and I-55 corridors into Missouri. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Missouri-specific accessorials. St. Louis historic brick homes frequently require stairwell equipment and shuttle trucks. Chesterfield and Lee\'s Summit cul-de-sacs often need HOA move-day coordination. Ozark hillside properties in Republic/Nixa may restrict trailer access. Summer corporate closing peaks and university semester windows compress schedules — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',

@@ -107,7 +107,7 @@ export const conwayArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Conway delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-40 and I-30 corridors into central Arkansas. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Conway deliveries into historic neighborhoods near downtown, new-build west-side subdivisions with unfinished streets, and lake-area properties with long gravel driveways each create different accessorial profiles — disclose them early.',
         'Ask about Conway-specific logistics. New construction streets in expanding Faulkner County communities may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area on Harkrider Road or Dave Ward Drive corridors. College-town apartment complexes near UCA and Hendrix often have limited elevator windows, narrow stairwells, and strict move-in scheduling during orientation weeks. Summer humidity in Arkansas can limit loading hours — confirm whether your carrier schedules early-morning crews. Fewer carriers operate dedicated Arkansas lanes than Texas routes — verify whether your quote includes direct Conway delivery or linehaul to a regional hub.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -117,7 +117,7 @@ export const conwayArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Conway area',
       paragraphs: [
         'Conway sits in Faulkner County — the primary jurisdiction for Conway, Greenbrier, Mayflower, Vilonia, and Enola-area deliveries. Many Conway commuters work in Little Rock along I-40, Northwest Arkansas along US-65, or at regional healthcare and tech campuses within Faulkner County itself, making dual-location planning common for households storing goods between closings.',
-        'Our Faulkner County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Missouri, Tennessee, and California into central Arkansas on I-40 and I-30. Compare Conway against Little Rock for state-capital riverfront employment, Springdale for affordable Northwest Arkansas entry, and Rogers for #1-ranked NWA family living — each linked from /moving-to/arkansas. Confirm Greenbrier and Mayflower addresses explicitly when quoting, and disclose driveway grade or gate access on acreage properties.',
+        'Our Faulkner County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Missouri, Tennessee, and California into central Arkansas on I-40 and I-30. Compare Conway against Little Rock for state-capital riverfront employment, Springdale for affordable Northwest Arkansas entry, and Rogers for #1-ranked NWA family living — each linked from /moving-to/arkansas. Confirm Greenbrier and Mayflower addresses explicitly when quoting, and disclose driveway grade or gate access on acreage properties.',
       ],
     },
   ],
@@ -148,7 +148,7 @@ export const conwayArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

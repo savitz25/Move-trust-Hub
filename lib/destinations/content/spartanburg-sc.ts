@@ -108,7 +108,7 @@ export const spartanburgScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Spartanburg delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-85 corridor routes into Spartanburg County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Greer BMW-adjacent deliveries, downtown Spartanburg loft conversions, and Boiling Springs new-construction streets each create different accessorial profiles — disclose them early.',
         'Ask about Upstate logistics and corporate relocation accessorials. New-build subdivisions in Greer, Duncan, and western Spartanburg County may prohibit 53-foot trailers on interior cul-de-sacs, requiring shuttle trucks from I-85 or Highway 29 staging areas. HOA-governed communities often need move-in certificates, COI paperwork, and gate codes. Corporate relocations tied to BMW or supplier employers may involve tight closing-date windows — get delivery spread language in writing and confirm whether your carrier coordinates with employer relocation vendors.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for South Carolina-bound shipments.',
@@ -118,7 +118,7 @@ export const spartanburgScContent: CityHubContent = {
       heading: 'County-level mover coverage across the Spartanburg corridor',
       paragraphs: [
         'Spartanburg County is the primary jurisdiction for Spartanburg, Greer, Boiling Springs, Duncan, Lyman, Wellford, and the full I-85 automotive and logistics belt. Cherokee County to the east covers Gaffney and additional industrial spillover where Spartanburg and Greenville regional crews frequently cross county lines. Greenville County neighbors Spartanburg to the west — many households commute between counties, and interstate carriers often stage deliveries from shared Upstate hubs serving both markets.',
-        'Our Spartanburg County directory lists 5–10 checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides experienced with BMW-corridor corporate relocations and Greer subdivision deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Ohio into the Carolinas Piedmont. Pair a reputable interstate linehaul carrier with a Spartanburg County local crew for final-mile shuttle service when your Greer subdivision or gated community requires it. Cross-link to our Greenville, Myrtle Beach, and Hilton Head guides if you are still deciding between Upstate manufacturing affordability, Grand Strand coastal living, and Lowcountry island retirement.',
+        'Our Spartanburg County directory lists 5–10 checked local and regional movers with public registration records where available and county cost guides experienced with BMW-corridor corporate relocations and Greer subdivision deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Ohio into the Carolinas Piedmont. Pair a reputable interstate linehaul carrier with a Spartanburg County local crew for final-mile shuttle service when your Greer subdivision or gated community requires it. Cross-link to our Greenville, Myrtle Beach, and Hilton Head guides if you are still deciding between Upstate manufacturing affordability, Grand Strand coastal living, and Lowcountry island retirement.',
       ],
     },
   ],
@@ -149,7 +149,7 @@ export const spartanburgScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

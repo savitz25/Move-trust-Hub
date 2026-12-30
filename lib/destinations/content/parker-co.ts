@@ -108,7 +108,7 @@ export const parkerCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Parker delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Douglas County routes into Parker. Use our room-by-room calculator to document cubic feet and estimated weight — include barn and outbuilding contents for Pinery properties, three-car garage equipment, patio and deck furniture, and home-office setups common among California and Texas spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Douglas County and Parker-specific logistics. Stonegate and Pinery HOAs frequently require advance move-day scheduling, gate access coordination, and shuttle-truck staging when full-size trailers cannot reach interior lots. Pinery acreage driveways may need long carries from street parking. Mainstreet corridor deliveries can involve narrow access and event-weekend traffic restrictions. Summer family relocation season (May–August) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Colorado-bound shipments from California, Texas, Illinois, and Florida.',
@@ -117,7 +117,7 @@ export const parkerCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Parker corridor',
       paragraphs: [
-        'Douglas County is the primary jurisdiction for Parker (ZIP 80134), Mainstreet Parker, Stonegate, the Pinery, and surrounding south-metro communities including Castle Rock and Lone Tree spillover. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, acreage long carries, and equestrian-property inventory surveys from California and Texas origins.',
+        'Douglas County is the primary jurisdiction for Parker (ZIP 80134), Mainstreet Parker, Stonegate, the Pinery, and surrounding south-metro communities including Castle Rock and Lone Tree spillover. Our Douglas County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with HOA move-day coordination, acreage long carries, and equestrian-property inventory surveys from California and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Illinois, and Florida into the I-25 south-metro corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your Pinery acreage driveway, Stonegate cul-de-sac, or Mainstreet narrow block requires it. Households still weighing Colorado corridors should cross-link to our Castle Rock guide for master-planned comparison, our Centennial guide for DTC-proximate Arapahoe County alternatives, our Denver guide for urban options, and our Colorado statewide hub at /moving-to/colorado for side-by-side comparison before you commit to ZIP 80134.',
         'Upscale commuter preferences shape relocation logistics across Parker. Families often target Stonegate and the Pinery for Douglas County schools and suburban space. Professionals drawn to Mainstreet walkability accept longer commutes for community character. Equestrian households in the Pinery require barn, tack-room, and outbuilding disclosure that standard inventory surveys miss. Wherever you land in Parker, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -169,7 +169,7 @@ export const parkerCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

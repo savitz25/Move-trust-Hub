@@ -107,7 +107,7 @@ export const littleRiverScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Little River delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Carolina routes. Use our room-by-room calculator to document cubic feet and estimated weight — include patio furniture, garage workshop contents, and boating gear that Northeast homes often accumulate. Send the same inventory to every carrier you compare.',
         'Ask about Intracoastal and waterfront logistics. Properties along the Waterway and near Calabash seafood districts may require shuttle trucks because full-size trailers cannot navigate narrow dock roads or tight marina entrances. Gated golf communities in the River Hills area may need guardhouse coordination and time-limited delivery windows. These accessorials are standard in northern Horry County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how straightforward your Little River destination may appear on a map.',
@@ -116,7 +116,7 @@ export const littleRiverScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Little River corridor',
       paragraphs: [
-        'Horry County is the primary jurisdiction for Little River, with northern Strand communities sharing regional carrier networks with North Myrtle Beach and Calabash, NC spillover. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Intracoastal access and NC-border delivery logistics.',
+        'Horry County is the primary jurisdiction for Little River, with northern Strand communities sharing regional carrier networks with North Myrtle Beach and Calabash, NC spillover. Our Horry County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Intracoastal access and NC-border delivery logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your waterfront or gated community requires it.',
         'If your closing spans the SC–NC border, confirm which ZIP code and county your destination falls under — Little River (29566) is firmly in Horry County, but nearby Brunswick County, NC communities use different local mover networks and may affect carrier routing for final delivery.',
       ],
@@ -145,7 +145,7 @@ export const littleRiverScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -1,6 +1,7 @@
 import { captureStatementTimeout } from '@/lib/observability/pg-timeout-capture';
 import { associationIntegrity, projectCompanyAssociation } from '@/lib/fmcsa/association-integrity';
 import 'server-only';
+import { saferHhgAuditForRow } from '@/lib/fmcsa/safer-hhg-audit-20261223';
 
 import { cache } from 'react';
 import { unstable_cache } from 'next/cache';
@@ -26,7 +27,6 @@ import {
 import {
   householdGoodsCargoListedFromRaw,
   SAFER_HHG_AUDIT_UNVERIFIED,
-  saferHhgAuditFromRaw,
 } from '@/lib/fmcsa/household-goods-cargo';
 import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
@@ -232,21 +232,32 @@ function noteProjectionOutcome(columns: string, error: { message?: string; code?
 function saferHhgAuditFields(
   raw: unknown,
   usdot: string | null | undefined,
-  rawMatchesCanonical: boolean
-): Pick<Company, 'saferHhgAuditCategory' | 'saferHhgAuditOutOfService' | 'saferHhgAuditLookedUpAt'> {
-  const audit = saferHhgAuditFromRaw(raw, usdot ?? null);
+  rawMatchesCanonical: boolean,
+  listing?: { name?: string | null; fmcsaLegalName?: string | null }
+): Pick<
+  Company,
+  | 'saferHhgAuditCategory'
+  | 'saferHhgAuditOutOfService'
+  | 'saferHhgAuditLookedUpAt'
+  | 'saferHhgAuditUsdotStatus'
+> {
+  // No stored audit: the bundled Dec 23 SAFER audit, for this USDOT's own business only
+  // (MOVE-GOOGLE-SEO-RECOVERY-001).
+  const audit = saferHhgAuditForRow({ usdot, fmcsaRaw: raw, ...listing });
   // An audit with no USDOT of its own takes the carrier record's. Another carrier's is unverified.
   if (audit && !audit.usdot && !rawMatchesCanonical) {
     return {
       saferHhgAuditCategory: SAFER_HHG_AUDIT_UNVERIFIED,
       saferHhgAuditOutOfService: false,
       saferHhgAuditLookedUpAt: null,
+      saferHhgAuditUsdotStatus: null,
     };
   }
   return {
     saferHhgAuditCategory: audit?.category ?? null,
     saferHhgAuditOutOfService: audit?.outOfService === true,
     saferHhgAuditLookedUpAt: audit?.lookedUpAt ?? audit?.saferDataAsOf ?? null,
+    saferHhgAuditUsdotStatus: audit?.usdotStatus ?? null,
   };
 }
 
@@ -365,7 +376,11 @@ export function mapCompanyRow(
     ...saferHhgAuditFields(
       row.fmcsa_raw,
       row.usdot_number as string | null | undefined,
-      rawMatchesCanonical
+      rawMatchesCanonical,
+      {
+        name: typeof row.name === 'string' ? row.name : null,
+        fmcsaLegalName: typeof row.fmcsa_legal_name === 'string' ? row.fmcsa_legal_name : null,
+      }
     ),
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,

@@ -108,7 +108,7 @@ export const bellaVistaArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bella Vista delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on NWA corridors into Benton County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Bella Vista deliveries into lake-area homes with steep driveways, golf-course community streets with limited truck parking, and established neighborhoods with mature landscaping each create different accessorial profiles — disclose them early.',
         'Ask about Bella Vista POA and lake-area logistics. POA-managed communities require advance move-in scheduling, gate codes, and certificate-of-insurance paperwork. Lake Windsor, Loch Lomond, and similar areas often involve narrow roads, limited turnaround space, and restrictions on 53-foot trailers — shuttle trucks from Highway 71 or US-71B staging areas are common. Retiree relocations frequently include pianos, gun safes, and workshop equipment that affect weight calculations. Summer humidity and Saturday golf-traffic windows can affect crew scheduling — confirm policies in your estimate. Fewer carriers operate dedicated Arkansas lanes than Texas routes; verify direct Benton County delivery versus regional hub consolidation.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -118,7 +118,7 @@ export const bellaVistaArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Bella Vista area',
       paragraphs: [
         'Bella Vista sits in Benton County alongside Bentonville, Rogers, Centerton, and Pea Ridge — all sharing carrier lanes on I-49, Highway 71, and the US-71B Bentonville connector. Washington County, south and east, covers Fayetteville and Springdale where some Bella Vista commuters work; confirm whether your carrier prices final delivery in Benton or Washington County when your employment address differs from your home closing.',
-        'Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Bella Vista lake-area or golf-community destination requires it. Compare Bella Vista against Bentonville for corporate corridor proximity, Rogers for Pinnacle Hills retail and healthcare jobs, and Centerton for affordable new-build entry — all linked from /moving-to/arkansas.',
+        'Our Benton County directory lists local and regional movers with public registration records where available and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Bella Vista lake-area or golf-community destination requires it. Compare Bella Vista against Bentonville for corporate corridor proximity, Rogers for Pinnacle Hills retail and healthcare jobs, and Centerton for affordable new-build entry — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -155,7 +155,7 @@ export const bellaVistaArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

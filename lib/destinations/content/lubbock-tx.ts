@@ -107,7 +107,7 @@ export const lubbockTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lubbock delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Lubbock routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, home-office setups, and outdoor gear common in West Texas households. Send the same inventory to every carrier you compare.',
         'Ask about prairie and university logistics. Tech Terrace and older central Lubbock streets may need shuttle trucks on narrow blocks. South Lubbock new-build cul-de-sacs sometimes prohibit 53-foot trailers. Hockley County ranch properties frequently require long-driveway shuttles and wind-contingency scheduling. August Texas Tech move-in compresses delivery windows across the metro. These accessorials are standard in Lubbock — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For university and healthcare relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const lubbockTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Lubbock metro',
       paragraphs: [
-        'Lubbock County is the primary jurisdiction for downtown Lubbock, Tech Terrace, South Lubbock, Wolfforth, Shallowater, and the Hub City\'s full urban and suburban footprint. Hockley County to the west covers Levelland and prairie communities for households comparing Lubbock proper against more rural West Texas inventory. Our Lubbock County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university move-in protocols and prairie property deliveries.',
+        'Lubbock County is the primary jurisdiction for downtown Lubbock, Tech Terrace, South Lubbock, Wolfforth, Shallowater, and the Hub City\'s full urban and suburban footprint. Hockley County to the west covers Levelland and prairie communities for households comparing Lubbock proper against more rural West Texas inventory. Our Lubbock County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with university move-in protocols and prairie property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Oklahoma, New Mexico, and Texas into West Texas. Pair a reputable interstate linehaul carrier with a Lubbock County local crew for final-mile shuttle service when your Tech Terrace street, new-build cul-de-sac, or Hockley County ranch requires it. Cross-link to our Midland–Odessa and El Paso guides if you are still deciding between West Texas energy corridors and Lubbock\'s university anchor.',
       ],
     },
@@ -172,7 +172,7 @@ export const lubbockTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

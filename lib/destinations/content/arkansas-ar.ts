@@ -133,7 +133,7 @@ export const arkansasClusterContent: ArkansasClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Arkansas delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-49 and I-40 corridors into NWA. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Arkansas-specific accessorials. New construction streets in Bentonville, Centerton, and Rogers may require shuttle trucks. Ozark foothill driveways in Bella Vista and Pea Ridge can limit trailer turnaround. Little Rock riverfront condos may need elevator scheduling. Fewer carriers serve Arkansas directly — confirm whether your quote includes linehaul to a regional hub or direct delivery.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -150,7 +150,7 @@ export const arkansasClusterContent: ArkansasClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

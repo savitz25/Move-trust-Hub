@@ -106,7 +106,7 @@ export const boiseIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Boise delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Boise deliveries into downtown high-rises, historic North End bungalows with narrow staircases, and foothills homes with steep gravel driveways each create different accessorial profiles — disclose them early.',
         'Ask about Treasure Valley logistics. New construction streets in expanding subdivisions may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. Gated communities and custom builds in the foothills may need smaller equipment or long carries from the street to the front door. Downtown Boise condos can require elevator reservations and certificate-of-insurance paperwork. These are legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Idaho-bound shipments.',
@@ -116,7 +116,7 @@ export const boiseIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Boise metro',
       paragraphs: [
         'Ada County is the primary jurisdiction for Boise, Garden City, Meridian, Eagle, and Star. Canyon County covers Nampa, Caldwell, and Middleton — many commuters live west of Boise while working Ada County employers. Gem County, east of Boise along the Boise River corridor, includes smaller communities like Emmett that attract buyers seeking rural acreage within an hour of the capital.',
-        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Pacific Northwest, and Texas into Idaho. Compare Boise against Meridian for family suburban demand, Eagle for premium properties, and Nampa–Caldwell for value-focused entry points linked from /moving-to/idaho.',
+        'Our county directories list checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Pacific Northwest, and Texas into Idaho. Compare Boise against Meridian for family suburban demand, Eagle for premium properties, and Nampa–Caldwell for value-focused entry points linked from /moving-to/idaho.',
       ],
     },
   ],
@@ -141,7 +141,7 @@ export const boiseIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

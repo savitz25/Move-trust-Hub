@@ -107,7 +107,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Franklin or Brentwood delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on premium Middle Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include wine collections, gym equipment, outdoor kitchen setups, and designer furnishings common in Williamson County\'s luxury inventory. Send the same inventory to every carrier you compare.',
         'Ask about gated-community and estate logistics. Brentwood estates and Franklin gated communities often require advance COI filings, security gate coordination, and shuttle trucks when 53-foot trailers cannot navigate long curved driveways. Historic Main Street properties may need extra handling for antiques and tight stairwells. Cool Springs high-rises require elevator reservations and loading-dock scheduling. These accessorials are standard in Williamson County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations with employer reimbursement, confirm whether your carrier provides detailed inventory documentation and weight tickets compatible with your relocation policy.',
@@ -116,7 +116,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Franklin / Brentwood metro',
       paragraphs: [
-        'Williamson County is the primary jurisdiction for Franklin, Brentwood, Fairview, Thompson\'s Station, and the Cool Springs commercial corridor. Davidson County to the north serves households commuting into Nashville or requiring staging coordination from a closer urban hub. Our Williamson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated-estate protocols, white-glove handling, and historic-property deliveries.',
+        'Williamson County is the primary jurisdiction for Franklin, Brentwood, Fairview, Thompson\'s Station, and the Cool Springs commercial corridor. Davidson County to the north serves households commuting into Nashville or requiring staging coordination from a closer urban hub. Our Williamson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with gated-estate protocols, white-glove handling, and historic-property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, California, New York, and Texas into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Williamson County local crew for final-mile shuttle service when your estate driveway, gated community, or Main Street historic property requires it.',
       ],
     },
@@ -162,7 +162,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

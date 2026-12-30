@@ -107,7 +107,7 @@ export const tulsaOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Tulsa delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-44 and I-35 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Tulsa deliveries into Deco District lofts, Brookside bungalows with narrow staircases, Jenks Riverwalk condos, and Broken Arrow new-build subdivisions each create different accessorial profiles — disclose them early.',
         'Ask about Tulsa metro logistics. Historic Art Deco buildings downtown may have freight elevator restrictions, loading dock hour limits, and certificate-of-insurance requirements. Arkansas River corridor neighborhoods in Jenks and south Tulsa can involve bridge traffic and HOA move-in scheduling. New construction streets in Broken Arrow and Owasso may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. Tornado season (April through June) warrants flexible delivery language in your bill of lading, and summer heat can limit loading hours — legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -117,7 +117,7 @@ export const tulsaOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Tulsa metro',
       paragraphs: [
         'Tulsa County is the primary jurisdiction for Tulsa, Owasso, Bixby, and much of the urban core employers and remote workers rely on. Wagoner County covers Broken Arrow — the state\'s largest suburb and a major inbound destination for families seeking Rose District walkability and manufacturing-sector employment. Creek County includes Jenks and Sapulpa, popular with households who want Arkansas River waterfront access, top-rated schools, and upscale suburban amenities without downtown price premiums.',
-        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into northeast Oklahoma. Compare Tulsa against Broken Arrow for family-focused suburban value, Jenks for Riverwalk and aquarium-corridor lifestyle, and Oklahoma City for capital-city aerospace and MAPS revitalization alternatives linked from /moving-to/oklahoma.',
+        'Our county directories list checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into northeast Oklahoma. Compare Tulsa against Broken Arrow for family-focused suburban value, Jenks for Riverwalk and aquarium-corridor lifestyle, and Oklahoma City for capital-city aerospace and MAPS revitalization alternatives linked from /moving-to/oklahoma.',
         'Pair a reputable interstate linehaul carrier with a Tulsa County local crew when your destination requires final-mile shuttle service — common in the Deco District, Brookside\'s oak-lined streets, and newer Broken Arrow cul-de-sacs built for residential traffic rather than tractor-trailers. Cross-link to our Broken Arrow and Jenks guides if you are still deciding between urban Tulsa and suburban alternatives before locking in a delivery address.',
       ],
     },
@@ -149,7 +149,7 @@ export const tulsaOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

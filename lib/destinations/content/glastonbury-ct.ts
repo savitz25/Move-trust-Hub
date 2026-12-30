@@ -109,7 +109,7 @@ export const glastonburyCtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Glastonbury delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Hartford County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, barn and shed contents, patio furniture, basement storage, and home-office setups common among Hartford corporate transferees and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Hartford County and Glastonbury suburban logistics. Glastonbury Hills ridge roads frequently require long carries from driveways that cannot accommodate 53-foot trailers. Naubuc Valley horse-country properties often involve barn outbuilding inventory and gravel driveway staging. September school-year closing clusters (May–September) compress carrier availability on I-84 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Connecticut-bound shipments from Massachusetts, New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const glastonburyCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Glastonbury corridor',
       paragraphs: [
-        'Hartford County is the primary jurisdiction for Glastonbury town (ZIP 06033), West Hartford, Hartford, Manchester, and surrounding capital-region communities. Our Hartford County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage driveway deliveries, barn outbuilding inventory, and Glastonbury Hills ridge long-carry staging.',
+        'Hartford County is the primary jurisdiction for Glastonbury town (ZIP 06033), West Hartford, Hartford, Manchester, and surrounding capital-region communities. Our Hartford County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with acreage driveway deliveries, barn outbuilding inventory, and Glastonbury Hills ridge long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, New Jersey, and Florida into the Hartford Valley corridor. Pair a reputable interstate linehaul carrier with a Hartford County local crew for final-mile long-carry service when your ridge-road property, Naubuc Valley barn parcel, or South Glastonbury acreage driveway requires it. Households still weighing Connecticut corridors should cross-link to our West Hartford guide for Blue Back Square walkability comparison, our Hartford guide for capital-city employment access, our Danbury guide for western Connecticut value, our Norwalk guide for affordable coastal Gold Coast living, our Massachusetts statewide hub, our New York statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06033.',
         'School district demand, Hartford employment corridor hiring, and Massachusetts family spillover volume shape neighborhood preferences across Glastonbury. School-focused families often target South Glastonbury for feeder patterns and lot size. Horse-country buyers gravitate toward Naubuc Valley inventory. Hartford professionals frequently choose Glastonbury Center and East Glastonbury for village proximity with suburban quiet. Wherever you land in Glastonbury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -170,7 +170,7 @@ export const glastonburyCtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
