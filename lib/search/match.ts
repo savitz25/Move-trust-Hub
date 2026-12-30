@@ -215,17 +215,23 @@ export function matchCompanyIdentity(
 
   const textScore = Math.max(textualIdentityScore(company.name, query), textualIdentityScore(legalName(company), query));
 
-  if (options?.namespace === 'DOT' && digits && usdot === digits) {
-    return { type: 'exact_usdot', tier: 1, explanation: explainMatch('exact_usdot'), score: 1200, textScore };
-  }
-  if (options?.namespace === 'MC' && digits && official.length) {
-    if (official.includes(queryMc)) {
-      return { type: 'exact_mc', tier: 2, explanation: explainMatch('exact_mc'), score: 1190, textScore };
+  if (options?.namespace === 'DOT') {
+    if (digits && usdot === digits) {
+      return { type: 'exact_usdot', tier: 1, explanation: explainMatch('exact_usdot'), score: 1200, textScore };
     }
     return null;
   }
-  if (options?.namespace === 'MC' && digits && mc === digits) {
-    return { type: 'exact_mc', tier: 2, explanation: explainMatch('exact_mc'), score: 1190, textScore };
+  if (options?.namespace === 'MC') {
+    if (digits && official.length) {
+      if (official.includes(queryMc)) {
+        return { type: 'exact_mc', tier: 2, explanation: explainMatch('exact_mc'), score: 1190, textScore };
+      }
+      return null;
+    }
+    if (digits && mc === digits) {
+      return { type: 'exact_mc', tier: 2, explanation: explainMatch('exact_mc'), score: 1190, textScore };
+    }
+    return null;
   }
   if (options?.namespace === 'BARE' && digits) {
     if (usdot === digits) {

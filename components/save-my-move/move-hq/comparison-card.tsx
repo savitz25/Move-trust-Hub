@@ -1,10 +1,10 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowRight, GitCompare, Trash2, TrendingDown, TrendingUp } from 'lucide-react';
+import { ArrowRight, GitCompare, Trash2, TrendingDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import type { CompanySummary } from '@/lib/save-my-move/dashboard-types';
-import { formatPriceDelta, formatRatingDelta } from '@/lib/save-my-move/dashboard-utils';
+import { formatPriceDelta } from '@/lib/save-my-move/dashboard-utils';
 
 type ComparisonCardProps = {
   id: string;
@@ -27,15 +27,10 @@ export function ComparisonCard({
 }: ComparisonCardProps) {
   const summaries = slugs.map((slug) => companySummaries[slug]).filter(Boolean) as CompanySummary[];
   const prices = summaries.map((s) => s.avgPricePerMove).filter((p) => p > 0);
-  const ratings = summaries.map((s) => s.overallRating).filter((r) => r > 0);
 
   const minPrice = prices.length ? Math.min(...prices) : 0;
   const maxPrice = prices.length ? Math.max(...prices) : 0;
   const priceDelta = maxPrice - minPrice;
-
-  const maxRating = ratings.length ? Math.max(...ratings) : 0;
-  const minRating = ratings.length ? Math.min(...ratings) : 0;
-  const ratingDelta = maxRating - minRating;
 
   const compareHref = `/compare?${slugs.map((s) => `add=${s}`).join('&')}`;
   const title = name ?? `Comparison (${slugs.length} movers)`;
@@ -51,10 +46,10 @@ export function ComparisonCard({
 
           <div className="mt-3 flex flex-wrap gap-2">
             {slugs.map((slug) => {
+              const label = companyNames[slug];
+              if (!label) return null;
               const summary = companySummaries[slug];
-              const label = companyNames[slug] ?? slug.replace(/-/g, ' ');
               const isCheapest = summary && summary.avgPricePerMove === minPrice && prices.length > 1;
-              const isTopRated = summary && summary.overallRating === maxRating && ratings.length > 1;
 
               return (
                 <div
@@ -69,32 +64,18 @@ export function ComparisonCard({
                         {isCheapest && ' · lowest'}
                       </p>
                     ) : null}
-                    {summary?.overallRating ? (
-                      <p className={isTopRated ? 'text-primary font-semibold' : undefined}>
-                        {summary.overallRating.toFixed(1)}★
-                        {isTopRated && ' · top'}
-                      </p>
-                    ) : null}
                   </div>
                 </div>
               );
             })}
           </div>
 
-          {(priceDelta > 0 || ratingDelta > 0) && (
+          {priceDelta > 0 && (
             <div className="mt-3 flex flex-wrap gap-3 text-[11px] font-medium">
-              {priceDelta > 0 && (
-                <span className="inline-flex items-center gap-1 text-[#E04410]">
-                  <TrendingDown className="h-3 w-3" aria-hidden="true" />
-                  Up to {formatPriceDelta(priceDelta)} spread
-                </span>
-              )}
-              {ratingDelta > 0 && (
-                <span className="inline-flex items-center gap-1 text-primary">
-                  <TrendingUp className="h-3 w-3" aria-hidden="true" />
-                  {formatRatingDelta(ratingDelta)} gap
-                </span>
-              )}
+              <span className="inline-flex items-center gap-1 text-[#E04410]">
+                <TrendingDown className="h-3 w-3" aria-hidden="true" />
+                Up to {formatPriceDelta(priceDelta)} spread
+              </span>
             </div>
           )}
         </div>

@@ -14,9 +14,11 @@ import {
   selectProfilePeers,
   type ProfilePeer,
 } from '@/components/company/profile-facts-copy';
+import { IDENTITY_HOLD_USDOT_MATCH, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 
 const PEER_LIMIT = 40;
 const VISIBLE_PUBLICATION = 'publication_state.is.null,publication_state.not.in.(REVIEW_REQUIRED,INACTIVE,INGESTED,CLASSIFIED)';
+const HELD_USDOT_OR = `usdot_number.is.null,usdot_number.eq.,usdot_number.not.match."${IDENTITY_HOLD_USDOT_MATCH}"`;
 
 const PEER_COLUMNS = [
   'id',
@@ -73,11 +75,13 @@ async function loadCityPeers(company: Pick<Company, 'slug' | 'headquarters'>): P
     .eq('authority_active', true)
     .eq('out_of_service', false)
     .or(VISIBLE_PUBLICATION)
+    .or(HELD_USDOT_OR)
     .order('name', { ascending: true })
     .limit(PEER_LIMIT);
 
   if (error || !data) return [];
   const peers = (data as unknown as Record<string, unknown>[])
+    .filter((row) => !isIdentityHeldUsdot(typeof row.usdot_number === 'string' ? row.usdot_number : null))
     .map(rowToPeer)
     .filter((peer): peer is ProfilePeer => peer != null);
   return selectProfilePeers(peers, company.slug, 6);

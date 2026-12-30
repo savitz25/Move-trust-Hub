@@ -14,8 +14,7 @@ import { CompanyCatalogUnavailableError, seedDataEnabled } from '@/lib/companies
 import { normalizeCompanyForDisplay } from '@/lib/directory/normalize-company';
 import { isCompaniesTableUnavailableError } from '@/lib/suggestions/companies-table-error';
 import { getDirectoryCompanyViaRpc } from '@/lib/suggestions/publish-company-rpc';
-import { buildCompanySlugBase, normalizeCompanyUsdot } from '@/lib/utils/company-slug';
-import { slugifyCompanyName } from '@/lib/utils/slugify';
+import { normalizeCompanyUsdot } from '@/lib/utils/company-slug';
 import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import { resolveGoogleDataFromRow } from '@/lib/verification/display-enrichment';
@@ -52,6 +51,7 @@ import {
 } from '@/lib/verification/rating-provenance';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
+import { isIdentityHeldCompany, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 import type { PublicationState } from '@/lib/provider/types';
 
 function createAnonSupabaseClient() {
@@ -148,15 +148,15 @@ const COMPANY_PUBLICATION_COLUMNS = 'publication_state, indexable, legacy_direct
 
 const COMPANY_LIST_PROJECTIONS = [
   `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, email, physical_address, ${COMPANY_PUBLICATION_COLUMNS}`,
-  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, email, physical_address`,
-  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, physical_address`,
-  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone`,
-  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}`,
-  `${COMPANY_LIST_BASE_COLUMNS}, phone, email, physical_address`,
-  `${COMPANY_LIST_BASE_COLUMNS}, phone, physical_address`,
-  `${COMPANY_LIST_BASE_COLUMNS}, phone`,
-  `${COMPANY_LIST_BASE_COLUMNS}, physical_address`,
-  COMPANY_LIST_BASE_COLUMNS,
+  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, email, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, phone, email, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, phone, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, phone, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, publication_state`,
 ] as const;
 
 const COMPANY_LIST_CORE_COLUMNS = COMPANY_LIST_PROJECTIONS[0];
@@ -344,7 +344,13 @@ export function mapCompanyRow(
     fmcsaDataHash: (row.data_hash as string) || null,
     bbbRating: 'NR',
     bbbAccredited: false,
-    complaintsLast36m: (row.complaints_last_36m as number) ?? 0,
+    complaintsLast36m:
+      typeof row.complaints_last_36m === 'number' &&
+      Number.isFinite(row.complaints_last_36m) &&
+      row.complaints_last_36m > 0 &&
+      verifiedComplaints != null
+        ? row.complaints_last_36m
+        : undefined,
     overallRating: 0,
     reviewCount: 0,
     reputationScore: (row.reputation_score as number) || 0,
@@ -759,7 +765,7 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
   }
   if (!isSupabaseConfigured()) {
     return seedCompanies
-      .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug))
+      .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug) && !isIdentityHeldCompany(company))
       .map((company) => ({ slug: company.slug, lastUpdated: company.lastUpdated }));
   }
   const supabase = createAnonSupabaseClient();
@@ -768,7 +774,7 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
       throw new CompanyCatalogUnavailableError('company sitemap entries: no database client');
     }
     return seedCompanies
-      .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug))
+      .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug) && !isIdentityHeldCompany(company))
       .map((company) => ({ slug: company.slug, lastUpdated: company.lastUpdated }));
   }
   const entries: CompanySitemapEntry[] = [];
@@ -777,7 +783,7 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
     const to = from + COMPANIES_LIST_PAGE_SIZE - 1;
     const page = await supabase
       .from('companies')
-      .select('slug, last_updated, publication_state, indexable')
+      .select('slug, last_updated, publication_state, indexable, usdot_number')
       .order('id', { ascending: true })
       .range(from, to);
     captureStatementTimeout(page.error, 'companies');
@@ -792,6 +798,7 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
       last_updated: string | null;
       publication_state: string | null;
       indexable: boolean | null;
+      usdot_number: string | null;
     }>) {
       if (
         !isSeoIndexableCompany({
@@ -802,6 +809,7 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
         continue;
       }
       if (!row.slug?.trim() || isSitemapExcludedHoldProfile(row.slug)) continue;
+      if (isIdentityHeldUsdot(row.usdot_number)) continue;
       entries.push({
         slug: row.slug,
         lastUpdated: row.last_updated?.slice?.(0, 10) || new Date().toISOString().slice(0, 10),
@@ -1095,33 +1103,6 @@ async function resolveCompanyBySlugOrUsdotInner(
     if (byUsdot) return mapProfileCompanyRow(supabase, byUsdot);
   }
 
-  const nameFromSlug = input.includes('-') ? input.replace(/-/g, ' ') : input;
-  const byName = await selectOne((cols) =>
-    supabase.from('companies').select(cols).ilike('name', nameFromSlug).limit(1).maybeSingle()
-  );
-  if (byName) return mapProfileCompanyRow(supabase, byName);
-
-  const predictedSlug = buildCompanySlugBase({ name: nameFromSlug, usdot: null });
-  if (predictedSlug && predictedSlug !== input) {
-    const byPredicted = await selectOne((cols) =>
-      supabase.from('companies').select(cols).eq('slug', predictedSlug).maybeSingle()
-    );
-    if (byPredicted) return mapProfileCompanyRow(supabase, byPredicted);
-  }
-
-  const collapsedSlug = slugifyCompanyName(nameFromSlug);
-  if (collapsedSlug && collapsedSlug !== input && collapsedSlug !== predictedSlug) {
-    const byCollapsed = await selectOne((cols) =>
-      supabase.from('companies').select(cols).eq('slug', collapsedSlug).maybeSingle()
-    );
-    if (byCollapsed) return mapProfileCompanyRow(supabase, byCollapsed);
-  }
-
-  const viaRpc = await getDirectoryCompanyViaRpc(supabase, input);
-  if (viaRpc) {
-    return mapProfileCompanyRow(supabase, viaRpc);
-  }
-
   return undefined;
 }
 
@@ -1170,16 +1151,6 @@ function mcStorageVariants(digits: string): string[] {
   return [...new Set([digits, `MC ${digits}`, `MC-${digits}`, `MC${digits}`])];
 }
 
-function carrierLookupKeys(parsed: ParsedCarrierNumber): string[] {
-  const keys = new Set<string>([parsed.value]);
-  if (parsed.type === 'DOT') {
-    keys.add(`dot-${parsed.value}`);
-  } else {
-    keys.add(`mc-${parsed.value}`);
-  }
-  return [...keys];
-}
-
 function companyMatchesCarrier(parsed: ParsedCarrierNumber, company: Company): boolean {
   if (parsed.type === 'DOT') {
     const usdot = normalizeUsdot(company.usdotNumber);
@@ -1210,74 +1181,33 @@ async function queryCompanyByColumnVariants(
 }
 
 /**
- * Resolve a directory company from a USDOT/MC search — same strategies as profile pages.
- * Bypasses the directory list cache for accurate verify-dot duplicate detection.
+ * Resolve a directory company from the identifier column only.
+ * A USDOT is read from usdot_number. An MC is read from mc_number.
+ * A row that does not carry the asked identifier is rejected.
+ * Company name is not a lookup key.
  */
 export async function getCompanyByCarrierFromDb(
   parsed: ParsedCarrierNumber,
   legalNameHint?: string
 ): Promise<Company | undefined> {
+  void legalNameHint;
   if (!isSupabaseConfigured()) return undefined;
 
   const supabase = createAnonSupabaseClient();
   if (!supabase) return undefined;
 
-  for (const key of carrierLookupKeys(parsed)) {
-    const bySlugOrUsdot = await getCompanyBySlugOrUsdotFromDb(key);
-    if (bySlugOrUsdot) return bySlugOrUsdot;
-  }
-
-  if (parsed.type === 'DOT') {
-    const byUsdot = await queryCompanyByColumnVariants(
-      supabase,
-      'usdot_number',
-      usdotStorageVariants(parsed.value)
-    );
-    if (byUsdot) return byUsdot;
-  } else {
-    const byMc = await queryCompanyByColumnVariants(
-      supabase,
-      'mc_number',
-      mcStorageVariants(parsed.value)
-    );
-    if (byMc) return byMc;
-  }
-
-  const hint = legalNameHint?.trim();
-  if (hint) {
-    const slugGuess = slugifyCompanyName(hint);
-    if (slugGuess) {
-      const bySlugGuess = await getCompanyBySlugOrUsdotFromDb(slugGuess);
-      if (bySlugGuess) return bySlugGuess;
-
-      const predictedSlug = buildCompanySlugBase({ name: hint, usdot: parsed.type === 'DOT' ? parsed.value : null });
-      if (predictedSlug && predictedSlug !== slugGuess) {
-        const byPredicted = await getCompanyBySlugOrUsdotFromDb(predictedSlug);
-        if (byPredicted) return byPredicted;
-      }
-    }
-
-    const { data: byNameRows, error: nameError } = await supabase
-      .from('companies')
-      .select('*')
-      .ilike('name', hint)
-      .limit(5);
-
-    captureStatementTimeout(nameError, 'companies');
-    const nameRows = (byNameRows ?? []) as Record<string, unknown>[];
-    if (!nameError && nameRows.length) {
-      const exactName = nameRows.find(
-        (row) => String(row.name ?? '').trim().toLowerCase() === hint.toLowerCase()
-      );
-      if (exactName) return mapCompanyRow(exactName);
-
-      const fuzzy = nameRows.find((row) => {
-        const company = mapCompanyRow(row);
-        return companyMatchesCarrier(parsed, company);
-      });
-      if (fuzzy) return mapCompanyRow(fuzzy);
-    }
-  }
-
-  return undefined;
+  const found =
+    parsed.type === 'DOT'
+      ? await queryCompanyByColumnVariants(
+          supabase,
+          'usdot_number',
+          usdotStorageVariants(parsed.value)
+        )
+      : await queryCompanyByColumnVariants(
+          supabase,
+          'mc_number',
+          mcStorageVariants(parsed.value)
+        );
+  if (!found || !companyMatchesCarrier(parsed, found)) return undefined;
+  return found;
 }

@@ -343,7 +343,6 @@
     "refresh:fmcsa": "tsx scripts/run-fmcsa-refresh.ts",
     "refresh:fmcsa:batch": "tsx --require ./scripts/stub-server-only.cjs scripts/refresh-fmcsa-batch.ts",
     "refresh:fmcsa:all-entity-types": "tsx --require ./scripts/stub-server-only.cjs scripts/refresh-all-fmcsa-entity-types.ts",
-    "refresh:bbb": "tsx scripts/run-bbb-refresh.ts",
     "enrich:container-auto": "tsx --require ./scripts/stub-server-only.cjs scripts/enrich-container-and-auto-transport.ts",
     "enrich:auto-transport": "tsx --require ./scripts/stub-server-only.cjs scripts/enrich-auto-transport.ts",
     "verify:auto-transport-places": "tsx --require ./scripts/stub-server-only.cjs scripts/verify-auto-transport-places.ts",

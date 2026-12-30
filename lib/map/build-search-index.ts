@@ -1,5 +1,5 @@
 import { getCountiesForState } from '@/lib/local-movers/geography/index';
-import { getCountyPath, getStatePath } from '@/lib/local-movers/index';
+import { getCountyPath, getStatePath } from '@/lib/local-movers/paths';
 import { isCuratedState } from '@/lib/local-movers/curated-states';
 import { localStates } from '@/lib/local-movers/states';
 import type { MapSearchResult, MapStateMeta } from '@/lib/map/types';

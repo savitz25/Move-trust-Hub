@@ -33,9 +33,38 @@ import { authorityLabel, researchRole } from '@/lib/company/research-profile';
 import { formatAuthorityStatus } from '@/lib/fmcsa/carrier-fields';
 import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 import { fmcsaRawBelongsToCanonicalUsdot } from '@/lib/companies/public-display-name';
+import { IDENTITY_HOLD_USDOT_MATCH, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
+import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 
 const INTERNAL_PUBLICATION_STATES = 'REVIEW_REQUIRED,INACTIVE,INGESTED,CLASSIFIED';
 const VISIBLE_OR = `publication_state.is.null,publication_state.not.in.(${INTERNAL_PUBLICATION_STATES})`;
+const HELD_USDOT_OR = `usdot_number.is.null,usdot_number.eq.,usdot_number.not.match."${IDENTITY_HOLD_USDOT_MATCH}"`;
+const ASK_HIDDEN_PUBLICATION = new Set(['REVIEW_REQUIRED', 'INACTIVE', 'INGESTED', 'CLASSIFIED']);
+
+export function isAskListRowVisible(row: {
+  publication_state?: string | null;
+  usdot_number?: string | null;
+}): boolean {
+  if (row.publication_state && ASK_HIDDEN_PUBLICATION.has(row.publication_state)) return false;
+  return !isIdentityHeldUsdot(row.usdot_number);
+}
+
+/** Publication and identity holds apply before the page slice and the total. */
+export function pageAskIdentities<T extends { id: string; name?: string | null; publication_state?: string | null; usdot_number?: string | null }>(
+  ids: string[],
+  rows: T[],
+  page: number,
+  pageSize: number,
+): { rows: T[]; total: number } {
+  const visible = new Map(
+    rows.filter((row) => ids.includes(row.id) && isAskListRowVisible(row)).map((row) => [row.id, row]),
+  );
+  const ordered = [...visible.values()].sort(
+    (a, b) => (a.name ?? '').localeCompare(b.name ?? '') || a.id.localeCompare(b.id),
+  );
+  const from = Math.max(0, page - 1) * pageSize;
+  return { rows: ordered.slice(from, from + pageSize), total: ordered.length };
+}
 
 export type AskCard = {
   identifierIntegrity?: AssociationIntegrity;
@@ -260,6 +289,16 @@ function cardFromCompany(row: CompanyRow, why: string, extra?: Partial<AskCard>)
   };
 }
 
+/** Missing FMCSA complaint evidence is Not available. A column default of 0 is not a stored count. */
+function complaintsNoteForAsk(row: CompanyRow, evidenceFamily: string | undefined): string | null {
+  if (evidenceFamily !== 'complaint') return null;
+  const count = directoryComplaintEvidence(row.fmcsa_raw)?.count;
+  if (typeof count !== 'number' || !Number.isFinite(count)) {
+    return 'FMCSA complaints: Not available.';
+  }
+  return `FMCSA complaints: ${count}. These are not findings of wrongdoing.`;
+}
+
 export async function executeMoveAsk(raw: string, page = 1): Promise<MoveAskResult> {
   return executeMoveRequest({ q: raw, page });
 }
@@ -318,12 +357,13 @@ async function lookupName(parsed: ParsedMoveAsk, started: number): Promise<MoveA
   }
   let rows: CompanyRow[] = [];
   if (ids.length) {
-    const response = await db().from('companies').select(`${COMPANY_COLS},sourceDba:fmcsa_raw->>dbaName`).or(VISIBLE_OR).in('id', ids).limit(NAME_RETRIEVAL_LIMIT * 2);
+    const response = await db().from('companies').select(`${COMPANY_COLS},sourceDba:fmcsa_raw->>dbaName`).or(VISIBLE_OR).or(HELD_USDOT_OR).in('id', ids).limit(NAME_RETRIEVAL_LIMIT * 2);
     if (!Array.isArray(response.data)) throw new Error('Name identity source unavailable');
     rows = response.data as CompanyRow[];
   }
   const candidates = new Map<string, {row: CompanyRow; evidence: NameEvidence}>();
   for (const row of rows) {
+    if (isIdentityHeldUsdot(row.usdot_number)) continue;
     if (!ids.includes(row.id) || !row.name || ['REVIEW_REQUIRED','INACTIVE','INGESTED','CLASSIFIED'].includes(row.publication_state ?? '')) throw new Error('Name publication invariant failed');
     const evidence = matchSourceName(name, row);
     if (!evidence) continue; // RPC recall is deliberately broader than a justified name match.
@@ -372,15 +412,15 @@ async function lookupName(parsed: ParsedMoveAsk, started: number): Promise<MoveA
 async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise<MoveAskResult> {
   const ids = parsed.query.identifiers ?? [{ ...parsed.query.identifier!, normalization: [] }];
   const select = `${COMPANY_COLS}, fmcsa_raw${parsed.query.evidenceFamily === 'complaint' ? ', fmcsa_complaints, complaints_last_12m' : ''}`;
-  let query = db().from('companies').select(select, { count: 'exact' }).or(VISIBLE_OR);
+  let query = db().from('companies').select(select, { count: 'exact' }).or(VISIBLE_OR).or(HELD_USDOT_OR);
   for (const id of ids) query = query.in(id.type === 'usdot' ? 'usdot_number' : 'mc_number', identifierVariants(id));
   const { data, count } = await query.order('name', { ascending: true }).order('id', { ascending: true }).range((parsed.query.page - 1) * MOVE_ASK_PAGE_SIZE, parsed.query.page * MOVE_ASK_PAGE_SIZE);
-  let rows = [...new Map(((data ?? []) as CompanyRow[]).map((row) => [row.id, row])).values()];
+  let rows = [...new Map(((data ?? []) as CompanyRow[]).map((row) => [row.id, row])).values()].filter((row) => isAskListRowVisible(row));
   const mcId = ids.find((id) => id.type === 'mc');
   if (mcId) {
     const dots = usdotsForOfficialMc(mcId.value);
     if (dots.length) {
-      const extra = await db().from('companies').select(select).or(VISIBLE_OR).in('usdot_number', dots);
+      const extra = await db().from('companies').select(select).or(VISIBLE_OR).or(HELD_USDOT_OR).in('usdot_number', dots);
       for (const row of (extra.data ?? []) as CompanyRow[]) {
         if (row?.id && !rows.some((existing) => existing.id === row.id)) rows.push(row);
       }
@@ -408,12 +448,11 @@ async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise
     const labels = fields.map((f) => `${f.field === 'usdot_number' ? 'USDOT' : 'MC'} ${f.returned}`).join(' and ');
     const id = ids[0]!;
     const why = `Exact identifier match: the published directory identity records ${labels}. ${ids.length > 1 ? 'Both identifiers are recorded on this same identity. ' : ''}Identifier equality does not establish service territory, authority eligibility or a recommendation.`;
-    const complaint = row.fmcsa_complaints ?? row.complaints_last_12m;
     return cardFromCompany(row, why, {
       ...(official?.length ? { mc: official.join(', ') } : {}),
       matchEvidence: { method: 'exact_identifier', fields, normalization: ids.flatMap((v) => v.normalization) },
       officialVerificationUrl: buildSaferLookupUrl({ type: id.type === 'usdot' ? 'DOT' : 'MC', value: id.value, display: labels }),
-      complaintsNote: parsed.query.evidenceFamily === 'complaint' ? complaint == null ? 'No stored complaint observation is available. Missing is not no complaints or a clean record.' : `Stored complaint observations: ${complaint}. These are not findings of wrongdoing.` : null,
+      complaintsNote: complaintsNoteForAsk(row, parsed.query.evidenceFamily),
     });
   });
   for (const constraint of parsed.query.constraints ?? []) {
@@ -487,7 +526,7 @@ async function counts(parsed: ParsedMoveAsk, started: number): Promise<MoveAskRe
 
 async function countTypes(types: string[], state?: string, current?: boolean): Promise<number> {
   const resolveCurrent = current !== undefined;
-  let query = db().from('companies').select(resolveCurrent || state ? COMPANY_COLS : 'id', { count: 'exact', head: !state && !resolveCurrent }).or(VISIBLE_OR).in('entity_type', types);
+  let query = db().from('companies').select(resolveCurrent || state ? COMPANY_COLS : 'id', { count: 'exact', head: !state && !resolveCurrent }).or(VISIBLE_OR).or(HELD_USDOT_OR).in('entity_type', types);
   if (state || resolveCurrent) query = query.order('id', { ascending: true }).limit(1000);
   if (state) query = query.ilike('headquarters', hqPattern(state));
   const { data, count } = await query;
@@ -527,6 +566,7 @@ async function listCompanies(parsed: ParsedMoveAsk, started: number): Promise<Mo
     .from('companies')
     .select(COMPANY_COLS, { count: 'exact' })
     .or(VISIBLE_OR)
+    .or(HELD_USDOT_OR)
     .order('name', { ascending: true })
     .order('usdot_number', { ascending: true })
     .order('id', { ascending: true })
@@ -536,6 +576,7 @@ async function listCompanies(parsed: ParsedMoveAsk, started: number): Promise<Mo
   const { data, count } = await query;
   const sourceRows = clientFilter ? await collectHeadquartersRows(query, data, count) : (data ?? []) as CompanyRow[];
   const candidates = sourceRows.filter((row) =>
+    isAskListRowVisible(row) &&
     (!q.jurisdiction?.state || extractStateCodeFromHeadquarters(row.headquarters ?? '') === q.jurisdiction.state) &&
     (!q.recordedCity || recordedCitiesMatch(q.recordedCity, extractCityFromHeadquarters(row.headquarters ?? ''))) &&
     matchesResolvedAuthority(row, q.authorityCurrent)
@@ -640,24 +681,20 @@ async function listOverlap(parsed: ParsedMoveAsk, started: number): Promise<Move
   if (!ids.length) {
     return finish(parsed, [], 0, started, 'VERIFIED FMCSA + FDACS overlap (none in current extract)');
   }
-  const page = parsed.query.page;
-  const from = (page - 1) * MOVE_ASK_PAGE_SIZE;
-  const slice = ids.slice(from, from + MOVE_ASK_PAGE_SIZE);
   const { data: companies } = await db()
     .from('companies')
     .select(COMPANY_COLS)
-    .in('id', slice)
-    .or(VISIBLE_OR)
-    .order('name', { ascending: true });
+    .in('id', ids);
+  const paged = pageAskIdentities(ids, (companies ?? []) as CompanyRow[], parsed.query.page, MOVE_ASK_PAGE_SIZE);
   const imByCompany = new Map(links.map((l) => [l.company_id, l.authority_number]));
-  const results = ((companies ?? []) as CompanyRow[]).map((row) =>
+  const results = paged.rows.map((row) =>
     cardFromCompany(
       row,
       `This company matches because a VERIFIED company_id link connects an active FDACS Intrastate Mover registration (${imByCompany.get(row.id) ?? 'IM'}) to this FMCSA identity. The link is not a name merge and does not mean the company only serves Florida.`,
       { floridaIm: imByCompany.get(row.id) ?? null },
     ),
   );
-  return finish(parsed, results, ids.length, started, 'VERIFIED company_id overlap only');
+  return finish(parsed, results, paged.total, started, 'VERIFIED company_id overlap only');
 }
 
 function emptyBase(parsed: ParsedMoveAsk, started: number): MoveAskResult {
@@ -695,7 +732,12 @@ function finish(
   grain: string,
   counts: AskCountRow[] = [],
 ): MoveAskResult {
+  const visible = results.filter((row) => !isIdentityHeldUsdot(row.usdot));
+  const dropped = results.length - visible.length;
   const page = parsed.query.page;
+  const nextTotal = Math.max(0, total - dropped);
+  results = visible;
+  total = nextTotal;
   return {
     contract: MOVE_ASK_CONTRACT,
     queryText: parsed.raw,

@@ -23,7 +23,7 @@ export const JOURNEY_STEPS: {
   {
     id: 'research',
     label: 'Browse movers',
-    coachTip: 'Look beyond star ratings. FMCSA complaint ratios tell the real story.',
+    coachTip: 'Open each mover’s public record before you ask for an estimate.',
     href: '/companies',
   },
   {

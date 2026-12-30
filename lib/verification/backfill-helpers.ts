@@ -3,6 +3,7 @@ import type {
   GooglePlacesData,
   PublicScrapeData,
 } from '@/lib/verification/types';
+import { preserveStoredBbbInScrape } from '@/lib/verification/bbb-ingestion';
 import { isUsableGoogleSnapshot } from '@/lib/verification/google-places';
 import {
   decidePlaceAttachment,
@@ -190,8 +191,12 @@ export function buildVerificationBackfillUpdate(
     }
   }
 
-  if (refreshScrape && enrichment.publicScrape) {
-    nextSources.public_scrape = enrichment.publicScrape;
+  if (refreshScrape && enrichment.publicScrape && scrapeHasObservation(enrichment.publicScrape)) {
+    const existingScrape = publicScrapeFromVerificationSources(row.verification_sources);
+    nextSources.public_scrape = mergeScrapeKeepingHistory(
+      existingScrape,
+      enrichment.publicScrape
+    );
     changed = true;
   }
 
@@ -201,6 +206,40 @@ export function buildVerificationBackfillUpdate(
   updates.verification_last_synced_at = new Date().toISOString();
   updates.last_updated = new Date().toISOString().slice(0, 10);
   return { updates, review };
+}
+
+function scrapeHasObservation(scrape: PublicScrapeData): boolean {
+  if (scrape.bbb_rating || scrape.trustpilot_rating != null || scrape.yelp_rating != null) return true;
+  const sources = scrape.sources ?? {};
+  return (['bbb', 'trustpilot', 'yelp'] as const).some((key) => sources[key]?.status === 'ok');
+}
+
+function mergeScrapeKeepingHistory(
+  existing: PublicScrapeData | null,
+  incoming: PublicScrapeData
+): PublicScrapeData {
+  const merged = preserveStoredBbbInScrape(existing, incoming);
+  if (!existing) return merged;
+  return {
+    ...merged,
+    trustpilot_rating: merged.trustpilot_rating ?? existing.trustpilot_rating,
+    trustpilot_review_count: merged.trustpilot_review_count ?? existing.trustpilot_review_count,
+    yelp_rating: merged.yelp_rating ?? existing.yelp_rating,
+    yelp_review_count: merged.yelp_review_count ?? existing.yelp_review_count,
+    sources: {
+      ...existing.sources,
+      ...merged.sources,
+      bbb: existing.sources?.bbb ?? merged.sources?.bbb,
+      trustpilot:
+        merged.sources?.trustpilot?.status === 'ok'
+          ? merged.sources.trustpilot
+          : existing.sources?.trustpilot ?? merged.sources?.trustpilot,
+      yelp:
+        merged.sources?.yelp?.status === 'ok'
+          ? merged.sources.yelp
+          : existing.sources?.yelp ?? merged.sources?.yelp,
+    },
+  };
 }
 
 /** FMCSA + authority fields — explicitly excluded from backfill updates. */

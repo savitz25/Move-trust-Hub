@@ -63,6 +63,7 @@ export function CompareClient({ allCompanies }: Props) {
   const [appliedQuery, setAppliedQuery] = useState(false);
   const [liveBySlug, setLiveBySlug] = useState<Record<string, Company>>({});
   const [liveLoading, setLiveLoading] = useState(false);
+  const [successfulLiveSlugs, setSuccessfulLiveSlugs] = useState<string[] | null>(null);
 
   // Finish hydration if persist already completed before mount
   useEffect(() => {
@@ -140,6 +141,7 @@ export function CompareClient({ allCompanies }: Props) {
       preliminary.length < slugs.length || preliminary.some((c) => isThinCompanyMetrics(c));
 
     let cancelled = false;
+    setSuccessfulLiveSlugs(null);
     if (needsBlocking) setLiveLoading(true);
 
     const qs = encodeURIComponent(slugs.join(','));
@@ -153,16 +155,28 @@ export function CompareClient({ allCompanies }: Props) {
       .then((data) => {
         if (cancelled) return;
         const companies = Array.isArray(data.companies) ? data.companies : [];
-        if (companies.length === 0) return;
-        hydrateCompanies(companies);
-        const map: Record<string, Company> = {};
-        for (const c of companies) {
-          if (c?.slug) map[c.slug.toLowerCase()] = c;
-        }
-        setLiveBySlug((prev) => ({ ...prev, ...map }));
+        const returned = companies
+          .map((company) => company?.slug?.trim().toLowerCase())
+          .filter((slug): slug is string => Boolean(slug));
+        const returnedSet = new Set(returned);
+        const omitted = slugs
+          .map((slug) => slug.trim().toLowerCase())
+          .filter((slug) => slug && !returnedSet.has(slug));
+        useCompareStore.getState().dropOmittedSnapshots(omitted);
+        if (companies.length > 0) hydrateCompanies(companies);
+        setLiveBySlug((prev) => {
+          const next = { ...prev };
+          for (const slug of omitted) delete next[slug];
+          for (const company of companies) {
+            if (company?.slug) next[company.slug.toLowerCase()] = company;
+          }
+          return next;
+        });
+        setSuccessfulLiveSlugs(returned);
       })
       .catch((e) => {
         console.warn('[CompareClient] live hydrate failed', e);
+        if (!cancelled) setSuccessfulLiveSlugs([]);
       })
       .finally(() => {
         if (!cancelled) setLiveLoading(false);
@@ -183,12 +197,17 @@ export function CompareClient({ allCompanies }: Props) {
         ...liveList,
         ...(Array.isArray(allCompanies) ? allCompanies : []),
       ];
-      return resolveCompareCompanies(selectedSlugs, pool, snapshots);
+      return resolveCompareCompanies(
+        selectedSlugs,
+        pool,
+        snapshots,
+        successfulLiveSlugs ? { successfulLiveSlugs } : undefined
+      );
     } catch (e) {
       console.error('[CompareClient] resolve failed', e);
       return [];
     }
-  }, [hasHydrated, selectedSlugs, allCompanies, snapshots, liveBySlug]);
+  }, [hasHydrated, selectedSlugs, allCompanies, snapshots, liveBySlug, successfulLiveSlugs]);
 
   if (!hasHydrated || (liveLoading && selected.length === 0 && selectedSlugs.length > 0)) {
     return (
@@ -196,6 +215,19 @@ export function CompareClient({ allCompanies }: Props) {
         <p className="text-sm text-muted-foreground">
           {liveLoading ? 'Loading company metrics…' : 'Loading your compare list…'}
         </p>
+      </Card>
+    );
+  }
+
+  if (selected.length === 0 && selectedSlugs.length > 0) {
+    return (
+      <Card className="p-8 text-center">
+        <p className="mb-4 text-muted-foreground">
+          Saved companies stay hidden until a live public listing confirms them.
+        </p>
+        <Link href="/companies">
+          <Button>Browse the Directory and Add Companies</Button>
+        </Link>
       </Card>
     );
   }

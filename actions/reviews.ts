@@ -12,6 +12,7 @@ import {
 } from '@/lib/reviews/companies';
 import { resolveCarrierPreview } from '@/lib/verify-dot/fmcsa';
 import { getCompanyByCarrierFromDb, getCompanySlugById } from '@/lib/supabase/queries/companies';
+import { isContainedPublicCompany, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 import { checkReviewRateLimit } from '@/lib/reviews/rate-limit';
 import { hashEmail } from '@/lib/reviews/hash';
 import { uploadReviewPhotos } from '@/lib/reviews/photos';
@@ -82,8 +83,25 @@ export async function lookupCarrierForReview(
     };
   }
 
+  const directoryCompany = await getCompanyByCarrierFromDb(parsed);
+  if (
+    (directoryCompany && !isContainedPublicCompany(directoryCompany)) ||
+    isIdentityHeldUsdot(parsed.type === 'DOT' ? parsed.value : directoryCompany?.usdotNumber)
+  ) {
+    return {
+      success: false,
+      error: 'That carrier is not available for a public review.',
+    };
+  }
+
   const existing = await findMovingCompanyByCarrier(parsed);
   if (existing) {
+    if (isIdentityHeldUsdot(existing.dot_number)) {
+      return {
+        success: false,
+        error: 'That carrier is not available for a public review.',
+      };
+    }
     return {
       success: true,
       displayNumber: parsed.display,
@@ -103,7 +121,7 @@ export async function lookupCarrierForReview(
     };
   }
 
-  const legacy = await getCompanyByCarrierFromDb(parsed);
+  const legacy = directoryCompany;
 
   const { preview: fmcsaPreview } = await resolveCarrierPreview(parsed, null);
   const slug = `${parsed.type.toLowerCase()}-${parsed.value}`;

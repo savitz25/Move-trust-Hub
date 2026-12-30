@@ -17,6 +17,7 @@ import {
   isOwnerSelectedAssignmentSource,
 } from '@/lib/local-movers/county-coverage-evidence';
 import { isPublishableCountyCompany } from '@/lib/local-movers/county-publication';
+import { isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 import { companyToLocalMover } from '@/lib/local-movers/company-to-local-mover';
 import { canonicalEvidenceCompanyIds } from '@/lib/local-movers/evidence-company-ids';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
@@ -1175,6 +1176,7 @@ export async function recheckPublishedCompanySlugs(
 export type ProfileFacts = {
   publicationState: string | null;
   headquarters: string | null;
+  usdotNumber: string | null;
 };
 
 export async function loadProfileFacts(slugs: string[]): Promise<Map<string, ProfileFacts>> {
@@ -1187,7 +1189,7 @@ export async function loadProfileFacts(slugs: string[]): Promise<Map<string, Pro
     const chunk = unique.slice(i, i + IN_CHUNK);
     const { data, error } = await client
       .from('companies')
-      .select('slug, publication_state, headquarters')
+      .select('slug, publication_state, headquarters, usdot_number')
       .in('slug', chunk);
     if (error) {
       captureStatementTimeout(error, 'companies');
@@ -1203,6 +1205,7 @@ export async function loadProfileFacts(slugs: string[]): Promise<Map<string, Pro
       facts.set(slug, {
         publicationState: (row as { publication_state?: string | null }).publication_state ?? null,
         headquarters: (row as { headquarters?: string | null }).headquarters ?? null,
+        usdotNumber: (row as { usdot_number?: string | null }).usdot_number ?? null,
       });
     }
   }
@@ -1228,8 +1231,11 @@ export function applyProfilePublicationMap(
     return value ?? null;
   };
   return movers.flatMap((mover) => {
-    if (mover.listingSource === 'directory') return [mover];
+    if (isIdentityHeldUsdot(mover.usdotNumber)) return [];
     const slug = mover.profileSlug?.trim();
+    const facts = slug ? publication.get(slug) : undefined;
+    const profileUsdot = facts && typeof facts === 'object' ? facts.usdotNumber : undefined;
+    if (isIdentityHeldUsdot(profileUsdot)) return [];
     const state = slug ? stateFor(slug) : undefined;
     if (!slug || state === undefined) return [{ ...mover, profilePublished: false }];
     if (!isPublishableCountyCompany(state)) return [];

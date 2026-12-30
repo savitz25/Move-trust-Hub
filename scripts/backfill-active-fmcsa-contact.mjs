@@ -91,18 +91,7 @@ function extractContact(carrier) {
 }
 
 function phoneFromGoogle(google) {
-  if (!google || typeof google !== 'object') return null;
-  const direct = stringOrNull(google.phone);
-  if (direct) return direct;
-  const raw = google.raw_response;
-  if (raw && typeof raw === 'object') {
-    return (
-      stringOrNull(raw.nationalPhoneNumber) ||
-      stringOrNull(raw.internationalPhoneNumber) ||
-      stringOrNull(raw.formattedPhoneNumber) ||
-      stringOrNull(raw.phone)
-    );
-  }
+  void google;
   return null;
 }
 

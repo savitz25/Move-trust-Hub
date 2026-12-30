@@ -12,6 +12,7 @@ import { buildMarketMoverEntries } from '@/lib/destinations/get-movers-for-marke
 import { countyKeysForHubMarket } from '@/lib/destinations/hub-adjacent-counties';
 import type { Market } from '@/lib/destinations/types';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
 import { getMoversForCountyAsync } from '@/lib/local-movers/get-movers-for-county-async';
 
 export async function getMoversForMarketAsync(
@@ -88,7 +89,9 @@ export async function getEnrichedMoversForCaHub(
         }
       })
     )
-  ).filter((c): c is NonNullable<typeof c> => Boolean(c));
+  ).filter((company): company is NonNullable<typeof company> =>
+    Boolean(company && isContainedPublicCompany(company))
+  );
 
   const stateCarrierEntries = stateCompanies.map((company) =>
     companyToStateCarrierEntry(company, market)

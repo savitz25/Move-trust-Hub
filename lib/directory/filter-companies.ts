@@ -13,6 +13,7 @@ import { scoreCompanySearch } from '@/lib/directory/search-scoring';
 import { compareIdentityCompanies, matchCompanyIdentity } from '@/lib/search/match';
 import { companyMatchesServiceFilter } from '@/lib/directory/service-filter';
 import { canShowVerifiedBadge } from '@/lib/trust/company-display-policy';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 import type { Company, DirectoryFilters, ServiceType } from '@/types';
 
 export type DirectoryFilterInput = Partial<DirectoryFilters> & {
@@ -93,7 +94,10 @@ export function filterCompanies(
   companies: Company[],
   filters: DirectoryFilterInput
 ): Company[] {
-  let result = applyScopeToCompanies([...companies], filters.scope);
+  let result = applyScopeToCompanies(
+    companies.filter((company) => !isIdentityHeldCompany(company)),
+    filters.scope
+  );
   const searchQuery = filters.search?.trim() ?? '';
 
   const searchScores = new Map<string, number>();

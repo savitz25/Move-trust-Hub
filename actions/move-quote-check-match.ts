@@ -63,7 +63,7 @@ async function lookupCarrier(
 ): Promise<QuoteCheckDirectoryMatch | null> {
   const parsed = parseCarrierNumber(kind === 'MC' ? `MC ${digits}` : digits);
   if (!parsed || parsed.type !== kind) return null;
-  const verifyDotHref = `/verify-dot?q=${encodeURIComponent(parsed.value)}`;
+  const verifyDotHref = `/verify-dot?q=${encodeURIComponent(parsed.display)}`;
   try {
     const hit = await findCompanyByCarrierNumber(parsed);
     if (hit.slug && hit.name) {
@@ -79,7 +79,7 @@ async function lookupCarrier(
       const complaints =
         typeof hit.complaintsLast12m === 'number'
           ? ` Complaints in the last 12 months: ${hit.complaintsLast12m}.`
-          : '';
+          : ' FMCSA complaints: Not available.';
       return {
         matched: true,
         slug: hit.slug,

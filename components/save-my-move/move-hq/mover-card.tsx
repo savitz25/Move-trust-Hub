@@ -93,22 +93,7 @@ export function MoverCard({
                     FMCSA
                   </span>
                 )}
-                {summary && summary.overallRating > 0 && (
-                  <span className="inline-flex items-center gap-1 tabular-nums">
-                    <Star className="h-3 w-3 text-amber-500 fill-amber-500" aria-hidden="true" />
-                    {summary.overallRating.toFixed(1)}
-                    <span className="text-muted-foreground">
-                      ({summary.reviewCount.toLocaleString()})
-                    </span>
-                  </span>
-                )}
-
               </div>
-              {summary && summary.overallRating > 0 && (
-                <div className="mt-1.5">
-                  <StarRating rating={summary.overallRating} size="sm" showNumber={false} />
-                </div>
-              )}
             </div>
 
             <Button

@@ -55,6 +55,60 @@ import { useCompareStore } from '@/store/compare-store';
 import { trackPdfDownloaded } from '@/components/ga-events';
 import { toast } from 'sonner';
 
+const EMPTY_NAMES: Record<string, string> = {};
+const HIDDEN_SAVED =
+  'Saved companies stay hidden until a live public listing confirms them.';
+
+function useLivePublicNames(slugs: string[]) {
+  const key = slugs.join('\n');
+  const [result, setResult] = useState<{
+    key: string;
+    names: Record<string, string>;
+    status: 'pending' | 'ready' | 'failed';
+  }>({ key: '', names: EMPTY_NAMES, status: 'ready' });
+  useEffect(() => {
+    const needed = key ? key.split('\n') : [];
+    if (needed.length === 0) {
+      setResult({ key, names: EMPTY_NAMES, status: 'ready' });
+      return;
+    }
+    let cancelled = false;
+    const run = async () => {
+      const found: Record<string, string> = {};
+      for (let index = 0; index < needed.length; index += 8) {
+        const chunk = needed.slice(index, index + 8);
+        const response = await fetch(
+          `/api/compare/companies?slugs=${chunk.map((slug) => encodeURIComponent(slug)).join(',')}`,
+        );
+        if (!response.ok) throw new Error('live listing failed');
+        const body = (await response.json()) as {
+          companies?: Array<{ slug?: string; name?: string }>;
+        };
+        for (const company of body.companies ?? []) {
+          if (company.slug && company.name) found[company.slug] = company.name;
+        }
+      }
+      return found;
+    };
+    run().then(
+      (found) => {
+        if (!cancelled) setResult({ key, names: found, status: 'ready' });
+      },
+      () => {
+        if (!cancelled) setResult({ key, names: EMPTY_NAMES, status: 'failed' });
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [key]);
+  const current = result.key === key;
+  return {
+    names: current ? result.names : EMPTY_NAMES,
+    status: current ? result.status : key ? 'pending' : 'ready',
+  } as const;
+}
+
 type Props = {
   initialData: MyMoveDashboardPayload | null;
   demo?: boolean;
@@ -98,7 +152,6 @@ export function MyMoveDashboard({
   const [planCount, setPlanCount] = useState(0);
   const [localMoversTick, setLocalMoversTick] = useState(0);
   const compareSlugs = useCompareStore((s) => s.selectedSlugs);
-  const compareSnapshots = useCompareStore((s) => s.snapshots);
   const compareHydrated = useCompareStore((s) => s.hasHydrated);
   const plansPrimary = planCount > 0;
 
@@ -269,11 +322,23 @@ export function MyMoveDashboard({
         : null;
 
   const accountListKnown = Boolean(user) && !demo && viewerChoice.showUserId === user?.id && !cloudWarning && !data?.cloudSyncWarning && !dataLoading;
+  const serverNames = viewData?.companyNames ?? EMPTY_NAMES;
+  const liveLookupSlugs = useMemo(() => {
+    const slugs = [...localMovers.map((mover) => mover.companySlug), ...compareSlugs];
+    return [
+      ...new Set(slugs.map((slug) => slug.trim()).filter((slug) => slug && !serverNames[slug])),
+    ].sort();
+  }, [localMovers, compareSlugs, serverNames]);
+  const liveNames = useLivePublicNames(liveLookupSlugs);
+  const confirmedDeviceName = (slug: string) => {
+    if (serverNames[slug]) return serverNames[slug];
+    if (liveNames.status !== 'ready') return null;
+    return liveNames.names[slug] ?? null;
+  };
   const displayMovers = useMemo(() => {
     const cloud = (viewData?.movers ?? []).map((m) => ({
       ...m,
       _local: false as const,
-      _localName: undefined as string | undefined,
       sourceLabel: 'Account' as const,
     }));
     const localRows = localMovers.map((m) => ({
@@ -282,7 +347,6 @@ export function MyMoveDashboard({
       notes: m.notes ?? null,
       created_at: m.savedAt,
       updated_at: m.savedAt,
-      _localName: m.companyName,
       _local: true as const,
       sourceLabel: 'This device' as const,
       origin: m.origin,
@@ -353,16 +417,24 @@ export function MyMoveDashboard({
           ctaLabel="Browse movers" ctaHref="/companies" />
       ) : (
         <ul className="space-y-3">
-          {localMovers.map((mover) => (
+          {localMovers.map((mover) => {
+            const companyName = confirmedDeviceName(mover.companySlug);
+            return (
             <li key={mover.companySlug} className="flex items-center justify-between gap-4 rounded-xl border p-4">
               <span className="min-w-0">
-                <Link href={`/companies/${mover.companySlug}`} className="font-medium hover:underline">
-                  {mover.companyName || mover.companySlug}
-                </Link>
+                {companyName ? (
+                  <Link href={`/companies/${mover.companySlug}`} className="font-medium hover:underline">
+                    {companyName}
+                  </Link>
+                ) : (
+                  <span className="text-sm text-muted-foreground">
+                    {liveNames.status === 'pending' ? 'Checking live public listings…' : HIDDEN_SAVED}
+                  </span>
+                )}
                 <span className="mt-1 block text-xs text-muted-foreground">This device</span>
               </span>
               <Button type="button" variant="outline" size="sm"
-                aria-label={`Remove ${mover.companyName || mover.companySlug} from this device`}
+                aria-label={companyName ? `Remove ${companyName} from this device` : 'Remove a saved company that is not on a live public listing'}
                 onClick={() => {
                   try {
                     removeLocalSavedMover(mover.companySlug);
@@ -374,7 +446,8 @@ export function MyMoveDashboard({
                   }
                 }}>Remove</Button>
             </li>
-          ))}
+            );
+          })}
         </ul>
       )}
     </section>
@@ -833,19 +906,20 @@ export function MyMoveDashboard({
                 {accountListKnown && displayMovers.account.length === 0 ? (
                   <p className="text-sm text-muted-foreground">None saved in this Move account.</p>
                 ) : null}
-                {[...displayMovers.account, ...displayMovers.deviceOnly].map((mover, index) => (
+                {[...displayMovers.account, ...displayMovers.deviceOnly].map((mover, index) => {
+                  const companyName = mover._local
+                    ? confirmedDeviceName(mover.company_slug)
+                    : serverNames[mover.company_slug] ?? null;
+                  return (
                   <div key={mover.id}>
                     {index === displayMovers.account.length && displayMovers.deviceOnly.length > 0 ? (
                       <h3 className="pb-3 pt-2 text-sm font-semibold text-muted-foreground">On this device only</h3>
                     ) : null}
+                    {companyName ? (
                     <MoverCard
                       id={mover.id}
                       companySlug={mover.company_slug}
-                      companyName={
-                        mover._localName ??
-                        shell.companyNames[mover.company_slug] ??
-                        mover.company_slug.replace(/-/g, ' ')
-                      }
+                      companyName={companyName}
                       summary={shell.companySummaries[mover.company_slug]}
                       notes={mover.notes}
                       sourceLabel={mover.sourceLabel}
@@ -884,8 +958,36 @@ export function MyMoveDashboard({
                       }}
                       demo={isDemoMode}
                     />
+                    ) : (
+                      <div className="flex items-center justify-between gap-4 rounded-xl border p-4">
+                        <p className="text-sm text-muted-foreground">
+                          {mover._local && liveNames.status === 'pending'
+                            ? 'Checking live public listings…'
+                            : HIDDEN_SAVED}
+                        </p>
+                        <Button
+                          type="button"
+                          variant="outline"
+                          size="sm"
+                          aria-label="Remove a saved company that is not on a live public listing"
+                          onClick={() => {
+                            if (String(mover.id).startsWith('local:')) {
+                              const origin = mover.id.includes(':account:') ? 'account' : 'guest';
+                              removeLocalSavedMover(mover.company_slug, origin);
+                              setLocalMoversTick((n) => n + 1);
+                              toast.success('Removed from this device');
+                              return;
+                            }
+                            void refreshAfter(() => removeSavedMoverAction(mover.id));
+                          }}
+                        >
+                          Remove
+                        </Button>
+                      </div>
+                    )}
                   </div>
-                ))}
+                  );
+                })}
               </div>
             )}
           </section>
@@ -910,13 +1012,19 @@ export function MyMoveDashboard({
                 </Button>
               </div>
               <ul className="rounded-xl border bg-card divide-y text-sm">
-                {compareSlugs.map((slug) => (
+                {compareSlugs.map((slug) => {
+                  const companyName = confirmedDeviceName(slug);
+                  return (
                   <li key={slug} className="px-3 py-2 flex justify-between gap-2">
-                    <Link href={`/companies/${slug}`} className="text-primary hover:underline truncate">
-                      {compareSnapshots[slug]?.name ??
-                        shell.companyNames[slug] ??
-                        slug.replace(/-/g, ' ')}
-                    </Link>
+                    {companyName ? (
+                      <Link href={`/companies/${slug}`} className="text-primary hover:underline truncate">
+                        {companyName}
+                      </Link>
+                    ) : (
+                      <span className="text-muted-foreground">
+                        {liveNames.status === 'pending' ? 'Checking live public listings…' : HIDDEN_SAVED}
+                      </span>
+                    )}
                     <button
                       type="button"
                       className="text-xs text-muted-foreground hover:text-foreground shrink-0"
@@ -925,7 +1033,8 @@ export function MyMoveDashboard({
                       Remove
                     </button>
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </section>
           ) : null}

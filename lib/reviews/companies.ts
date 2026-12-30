@@ -3,6 +3,7 @@ import 'server-only';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
 import { getCompanyByCarrierFromDb } from '@/lib/supabase/queries/companies';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import { resolvedMovingCompanyName } from '@/lib/reviews/moving-company-name';
 import { slugFromCarrier } from '@/lib/reviews/schema';
@@ -27,7 +28,9 @@ export type MovingCompanyRecord = {
 };
 
 async function lookupLegacyCompany(parsed: ParsedCarrierNumber) {
-  return (await getCompanyByCarrierFromDb(parsed)) ?? null;
+  const company = (await getCompanyByCarrierFromDb(parsed)) ?? null;
+  if (!company || !isContainedPublicCompany(company)) return null;
+  return company;
 }
 
 export async function findMovingCompanyByCarrier(

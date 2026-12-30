@@ -38,8 +38,6 @@ const NOT_AN_OVERWRITE: Record<string, string> = {
   "lib/suggestions/submit-payload.ts|fmcsa_raw: toJsonbColumn(fmcsa?.fmcsaRaw ?? null, { label: 'fmcsa_raw', maxBytes: 80_000, })":
     'company_suggestions row, not public.companies',
   'lib/supabase/queries/companies.ts|fmcsa_raw: null': 'read-side mapping copy (mapCompanyRow), never written',
-  'scripts/repair-company-enrichment.ts|fmcsa_raw: company.fmcsa_raw':
-    'suggestion-shaped input to resolveApprovalEnrichment; the write goes through applyPublishedEnrichment',
   'scripts/restore-authorized-companies.ts|fmcsa_raw: snapshot.raw':
     'INSERT of a deleted company via insertCompanyWithFallback; an existing row is not updated',
   "scripts/generate-safer-hhg-backfill-sql.mjs|*": 'the backfill SQL generator itself (NOT APPLIED drafts)',

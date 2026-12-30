@@ -2,11 +2,7 @@ import 'server-only';
 
 import type { SupabaseClient } from '@supabase/supabase-js';
 import {
-  googleFromVerificationSources,
-  parseGoogleData,
-  parsePublicScrapeData,
   parseVerificationSources,
-  publicScrapeFromVerificationSources,
   type VerificationSources,
 } from '@/lib/verification/backfill-helpers';
 import {
@@ -19,7 +15,6 @@ import { toJsonbColumn } from '@/lib/suggestions/jsonb-payload';
 import { logger } from '@/lib/logging/logger';
 import type { Database } from '@/types/supabase';
 import type { Json } from '@/types/supabase';
-import { mergeGoogleSnapshots } from '@/lib/verification/google-places';
 import type { GooglePlacesData, PublicScrapeData } from '@/lib/verification/types';
 import {
   guardedCompanyFmcsaUpdate,
@@ -80,61 +75,15 @@ function stripKeys<T extends Record<string, unknown>>(row: T, keys: string[]): T
   return next;
 }
 
-function readExistingEnrichment(row: Record<string, unknown> | null) {
-  if (!row) {
-    return { google: null as GooglePlacesData | null, scrape: null as PublicScrapeData | null };
-  }
-  return {
-    google: parseGoogleData(row.google_data) ?? googleFromVerificationSources(parseVerificationSources(row.verification_sources)),
-    scrape:
-      parsePublicScrapeData(row.public_scrape_data) ??
-      publicScrapeFromVerificationSources(parseVerificationSources(row.verification_sources)),
-  };
+function withoutThirdPartySources(sources: VerificationSources): VerificationSources {
+  const next = { ...sources };
+  delete next.google;
+  delete next.public_scrape;
+  return next;
 }
 
-function mergeGoogle(
-  existing: GooglePlacesData | null,
-  incoming: GooglePlacesData | null
-): GooglePlacesData | null {
-  return mergeGoogleSnapshots(existing, incoming);
-}
-
-function mergePublicScrape(
-  existing: PublicScrapeData | null,
-  incoming: PublicScrapeData | null
-): PublicScrapeData | null {
-  if (!incoming) return existing;
-  if (!existing) return incoming;
-  if (existing.bbb_rating && !incoming.bbb_rating) return existing;
-  return { ...existing, ...incoming };
-}
-
-function buildMergedSources(
-  input: PublishedEnrichmentInput,
-  existing: { google: GooglePlacesData | null; scrape: PublicScrapeData | null }
-): VerificationSources {
-  const google = mergeGoogle(existing.google, input.googleData);
-  const scrape = mergePublicScrape(existing.scrape, input.publicScrape);
-
-  return {
-    ...input.verificationSources,
-    ...(google ? { google } : {}),
-    ...(scrape ? { public_scrape: scrape } : {}),
-  };
-}
-
-function ratingsFromGoogle(
-  google: GooglePlacesData | null,
-  fallbackRating: number,
-  fallbackCount: number
-): { overallRating: number; reviewCount: number } {
-  if (google?.status === 'ok' && google.rating && google.rating > 0) {
-    return {
-      overallRating: google.rating,
-      reviewCount: google.review_count ?? fallbackCount,
-    };
-  }
-  return { overallRating: fallbackRating, reviewCount: fallbackCount };
+function buildMergedSources(input: PublishedEnrichmentInput): VerificationSources {
+  return withoutThirdPartySources(input.verificationSources);
 }
 
 /**
@@ -252,34 +201,18 @@ export async function applyPublishedEnrichment(
     return log;
   }
 
-  const existing = readExistingEnrichment(
-    (existingRow as Record<string, unknown> | null) ?? null
-  );
-
-  const sources = buildMergedSources(input, existing);
-  const google = sources.google ?? null;
-  const scrape = sources.public_scrape ?? null;
-  const { overallRating, reviewCount } = ratingsFromGoogle(
-    google,
-    input.overallRating,
-    input.reviewCount
-  );
-
   const existingRecord = existingRow as Record<string, unknown>;
+  const storedSources = parseVerificationSources(existingRecord.verification_sources);
+  const sources = buildMergedSources(input);
   const publishesFmcsa = planPublishedFmcsa(existingRecord, input) !== null;
-  if (!publishesFmcsa) {
-    const storedFmcsaSource = parseVerificationSources(existingRecord.verification_sources).fmcsa;
-    if (storedFmcsaSource) sources.fmcsa = storedFmcsaSource;
-  }
+  if (!publishesFmcsa && storedSources.fmcsa) sources.fmcsa = storedSources.fmcsa;
+  if (storedSources.google) sources.google = storedSources.google;
+  if (storedSources.public_scrape) sources.public_scrape = storedSources.public_scrape;
   const verificationSourcesJson = toJsonbColumn(sources, { label: 'verification_sources' });
 
   const verificationSourcesPatch: Record<string, unknown> = {
     verification_sources: verificationSourcesJson,
     verification_last_synced_at: new Date().toISOString(),
-    overall_rating: overallRating,
-    review_count: reviewCount,
-    bbb_rating: scrape?.bbb_rating ?? input.bbbRating,
-    bbb_accredited: scrape?.bbb_accredited ?? input.bbbAccredited,
     reputation_score: input.reputationScore,
     coverage: input.coverage,
     last_updated: new Date().toISOString().slice(0, 10),
@@ -287,8 +220,6 @@ export async function applyPublishedEnrichment(
 
   const legacyPatch: Record<string, unknown> = {
     ...verificationSourcesPatch,
-    google_data: google ? toJsonbColumn(google, { label: 'google_data' }) : null,
-    public_scrape_data: scrape ? toJsonbColumn(scrape, { label: 'public_scrape_data' }) : null,
   };
 
   const attempts: Array<{
@@ -359,12 +290,12 @@ export async function applyPublishedEnrichment(
     if (!error) {
       log.storageMode = attempt.mode;
       log.copied.verification_sources = 'verification_sources' in attempt.patch;
-      log.copied.google_data = Boolean(google);
-      log.copied.public_scrape_data = Boolean(scrape);
+      log.copied.google_data = false;
+      log.copied.public_scrape_data = false;
       log.copied.fmcsa_raw = writesFmcsa;
-      log.copied.overall_rating = overallRating > 0;
-      log.copied.review_count = reviewCount > 0;
-      log.copied.bbb_rating = Boolean(scrape?.bbb_rating && scrape.bbb_rating !== 'NR');
+      log.copied.overall_rating = false;
+      log.copied.review_count = false;
+      log.copied.bbb_rating = false;
 
       logger.info('approve.enrichment_copied', {
         companyKey,
@@ -374,8 +305,8 @@ export async function applyPublishedEnrichment(
         googleRating: log.googleRating,
         googleReviewCount: log.googleReviewCount,
         bbbRating: log.bbbRating,
-        hasGoogleInSources: Boolean(google),
-        hasScrapeInSources: Boolean(scrape),
+        hasGoogleInSources: Boolean(storedSources.google),
+        hasScrapeInSources: Boolean(storedSources.public_scrape),
       });
 
       return log;

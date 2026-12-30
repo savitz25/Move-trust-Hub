@@ -1,7 +1,6 @@
 import type { Company } from '@/types';
 import { DirectoryVerifiedBadge } from '@/components/trust/directory-verified-badge';
 import { FmcsaVerificationBadge } from '@/components/fmcsa/fmcsa-verification-badge';
-import { BbbVerificationBadge } from '@/components/bbb/bbb-verification-badge';
 import { getCompanyVerificationStatus } from '@/lib/trust/verification-status';
 import type { VerificationBadgeSize } from '@/components/trust/verification-badge-styles';
 import { cn } from '@/lib/utils';
@@ -16,7 +15,7 @@ type CompanyVerificationBadgesProps = {
 };
 
 /**
- * Renders factual directory, FMCSA, and BBB record badges.
+ * Renders factual directory and FMCSA record badges.
  * Never shows “Unverified” on listed carriers — that contradicts directory trust claims.
  */
 export function CompanyVerificationBadges({
@@ -31,9 +30,8 @@ export function CompanyVerificationBadges({
   const showDirectory = status.directoryVerified;
   // Hide unknown; only verified / warning / critical
   const showFmcsa = status.fmcsa === 'verified' || status.fmcsa === 'warning' || status.fmcsa === 'critical';
-  const showBbb = status.bbb === 'verified';
 
-  if (!showDirectory && !showFmcsa && !showBbb) {
+  if (!showDirectory && !showFmcsa) {
     return null;
   }
 
@@ -48,14 +46,6 @@ export function CompanyVerificationBadges({
           linkToLegend={linkToLegend}
           size={resolvedSize}
           status={status.fmcsa}
-        />
-      ) : null}
-      {showBbb ? (
-        <BbbVerificationBadge
-          company={company}
-          linkToLegend={linkToLegend}
-          size={resolvedSize}
-          status="verified"
         />
       ) : null}
     </div>

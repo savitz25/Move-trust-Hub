@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
-import { isAnonymousPublicProfileAllowed } from '@/lib/provider/publication';
+import { isApiComparePublishable } from '@/lib/provider/api-publication';
+import { omitUnrecordedPublicComplaints } from '@/lib/provider/public-complaints';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
@@ -38,17 +40,19 @@ export async function GET(request: Request) {
     slugs.map(async (slug) => {
       try {
         const company = await getCompanyBySlugAsync(slug);
+        // publicationState is read here. The public payload strip drops it.
         if (
-          company &&
-          isAnonymousPublicProfileAllowed(company) &&
-          isPubliclyDisplayableCompany(company)
+          !company ||
+          !isApiComparePublishable(company) ||
+          isIdentityHeldCompany(company) ||
+          !isPubliclyDisplayableCompany(company)
         ) {
-          const finalized = finalizeCompanyEnrichmentForDisplay(company);
-          // Strip huge county arrays from compare payload (profile has full row)
-          const { coverageCounties: _c, ...rest } = finalized;
-          return stripPublicReputationScore(rest) as Company;
+          return null;
         }
-        return null;
+        const finalized = finalizeCompanyEnrichmentForDisplay(company);
+        // Strip huge county arrays from compare payload (profile has full row)
+        const { coverageCounties: _c, ...rest } = finalized;
+        return omitUnrecordedPublicComplaints(stripPublicReputationScore(rest)) as Company;
       } catch (e) {
         console.error('[api/compare/companies]', slug, e);
         return null;

@@ -50,6 +50,39 @@ export function shopperBrandFor(
   );
 }
 
+/** A requested profile slug, not a USDOT. Aliases count. */
+export function shopperBrandForRequestedSlug(slug: string | null | undefined): ShopperBrand | null {
+  const key = (slug ?? '').trim().toLowerCase();
+  if (!key) return null;
+  return SHOPPER_BRANDS.find((brand) => brand.slug === key || brand.aliases.includes(key)) ?? null;
+}
+
+export function companyMatchesShopperBrandUsdot(
+  company: { usdotNumber?: string | null },
+  brand: ShopperBrand
+): boolean {
+  return usdotKey(company.usdotNumber) === brand.usdot;
+}
+
+/**
+ * Direct slug lookup wins. A brand slug or alias with no row loads `dot-<usdot>`
+ * and is kept only when that row's USDOT is the brand's USDOT.
+ */
+export async function resolveDirectOrShopperBrand<T extends { usdotNumber?: string | null }>(
+  requestedSlug: string,
+  load: (slug: string) => Promise<T | null | undefined>
+): Promise<T | null | undefined> {
+  const requested = requestedSlug.trim();
+  if (!requested) return undefined;
+  const direct = await load(requested);
+  if (direct) return direct;
+  const brand = shopperBrandForRequestedSlug(requested);
+  if (!brand) return undefined;
+  const stored = await load(`dot-${brand.usdot}`);
+  if (!stored || !companyMatchesShopperBrandUsdot(stored, brand)) return undefined;
+  return stored;
+}
+
 /** Display name and canonical slug. Does not replace the FMCSA legal name. */
 export function applyShopperBrand<T extends Pick<Company, 'name' | 'slug' | 'usdotNumber'>>(
   company: T

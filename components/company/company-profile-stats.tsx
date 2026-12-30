@@ -56,20 +56,24 @@ export function CompanyProfileStats({ company }: CompanyProfileStatsProps) {
         </p>
       </Card>
 
-      {complaintEvidence.status === 'recorded' ? (
-        <Card className="p-4 flex flex-col gap-1">
-          <MetricLabel
-            label="FMCSA complaints"
-            tooltip={PROFILE_METRIC_TOOLTIPS.complaintEvidence}
-          />
-          <p className="text-2xl font-semibold mt-1 tabular-nums leading-none">
-            {complaintEvidence.complaints.toLocaleString()}
-          </p>
-          <p className="text-[11px] text-muted-foreground leading-snug">
-            {formatComplaintEvidenceLabel(complaintEvidence)}
-          </p>
-        </Card>
-      ) : null}
+      <Card className="p-4 flex flex-col gap-1">
+        <MetricLabel
+          label="FMCSA complaints"
+          tooltip={PROFILE_METRIC_TOOLTIPS.complaintEvidence}
+        />
+        {complaintEvidence.status === 'recorded' ? (
+          <>
+            <p className="text-2xl font-semibold mt-1 tabular-nums leading-none">
+              {complaintEvidence.complaints.toLocaleString()}
+            </p>
+            <p className="text-[11px] text-muted-foreground leading-snug">
+              {formatComplaintEvidenceLabel(complaintEvidence)}
+            </p>
+          </>
+        ) : (
+          <p className="text-2xl font-semibold mt-1 leading-none">Not available</p>
+        )}
+      </Card>
 
       <Card className="p-4 flex flex-col gap-1">
         <MetricLabel label="Service coverage" tooltip={PROFILE_METRIC_TOOLTIPS.coverage} />

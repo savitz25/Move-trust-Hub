@@ -40,7 +40,10 @@ import {
 } from '@/lib/supabase/queries/companies';
 import type { Company, ServiceType } from '@/types';
 import type { Database } from '@/types/supabase';
-import { isConsumerVisibleCompany } from '@/lib/provider/publication';
+import {
+  IDENTITY_HOLD_USDOT_MATCH,
+  isDirectoryListedCompany,
+} from '@/lib/verification/identity-hold';
 import {
   DIRECTORY_BROKER_ENTITY_TYPES,
   DIRECTORY_CARRIER_ENTITY_TYPES,
@@ -68,8 +71,9 @@ export type DbDirectoryQueryDiagnostics = {
 
 let lastDiagnostics: DbDirectoryQueryDiagnostics | null = null;
 
-const INTERNAL_PUBLICATION_STATES = 'REVIEW_REQUIRED,INACTIVE,INGESTED,CLASSIFIED';
-const VISIBLE_OR = `publication_state.is.null,publication_state.not.in.(${INTERNAL_PUBLICATION_STATES})`;
+const DIRECTORY_PUBLICATION_OR =
+  'publication_state.is.null,publication_state.in.(PUBLISHABLE,INDEXABLE,VERIFIED)';
+const HELD_USDOT_OR = `usdot_number.is.null,usdot_number.eq.,usdot_number.not.match."${IDENTITY_HOLD_USDOT_MATCH}"`;
 
 export function getLastDbDirectoryDiagnostics(): DbDirectoryQueryDiagnostics | null {
   return lastDiagnostics;
@@ -195,7 +199,7 @@ async function fetchSourceBackedAutoTransportCompanies(): Promise<Company[]> {
     for (const row of rows) {
       try {
         const company = mapCompanyRow(row);
-        if (!isConsumerVisibleCompany(company)) continue;
+        if (!isDirectoryListedCompany(company)) continue;
         if (company.serviceScope === 'intrastate') continue;
         if (!companyMatchesServiceFilter(company, 'Auto Transport')) continue;
         unique.set(company.id, company);
@@ -310,7 +314,8 @@ async function queryRecordedHqPage(options: {
   let query = supabase
     .from('companies')
     .select('id, headquarters', { count: 'exact' })
-    .or(VISIBLE_OR)
+    .or(DIRECTORY_PUBLICATION_OR)
+    .or(HELD_USDOT_OR)
     .ilike('headquarters', `%, ${state}%`)
     .order('name', { ascending: true })
     .order('usdot_number', { ascending: true })
@@ -353,7 +358,7 @@ async function queryRecordedHqPage(options: {
   const fetched = await fetchCompaniesByIds(ids);
   const companies = fetched.filter(
     (company) =>
-      isConsumerVisibleCompany(company) &&
+      isDirectoryListedCompany(company) &&
       extractStateCodeFromHeadquarters(company.headquarters) === state &&
       (!city || recordedCitiesMatch(city, extractCityFromHeadquarters(company.headquarters)))
   );
@@ -383,12 +388,6 @@ async function queryRecordedHqPage(options: {
   };
 }
 
-type RpcRow = {
-  total_count: number | string;
-  company_id: string;
-  row_offset: number;
-};
-
 function resolveOptionalDatabaseUrl(): string | null {
   const direct =
     process.env.SUPABASE_DB_URL?.trim() ||
@@ -416,9 +415,7 @@ async function queryViaPg(options: {
   if (!connectionString) return null;
 
   const { filters, offset, limit, excludeLocal, usdot, mc } = options;
-  const role = pickRoleFilter(filters.services);
-  const search = filters.search?.trim() || null;
-  const isTextSearch = Boolean(search) && !usdot && !mc;
+  if (!isPlainReputationListing({ filters, excludeLocal, usdot, mc })) return null;
 
   try {
     const pg = await import('pg');
@@ -430,51 +427,15 @@ async function queryViaPg(options: {
     });
     await client.connect();
     try {
-      if (isPlainReputationListing({ filters, excludeLocal, usdot, mc })) {
-        const narrow = await client.query<{
-          company_id: string | null;
-          total_count: number | string | null;
-        }>(PLAIN_REPUTATION_LISTING_SQL, [offset, limit]);
-        const page = readPlainListingPage(narrow.rows);
-        return {
-          total: page.total,
-          ids: page.ids,
-          path: 'pg',
-        };
-      }
-
-      const result = await client.query<RpcRow>(
-        `SELECT total_count, company_id, row_offset
-           FROM public.directory_query_page(
-             $1::int, $2::int, $3::text, $4::text, $5::numeric, $6::numeric,
-             $7::boolean, $8::boolean, $9::boolean, $10::text, $11::text, $12::text,
-             $13::text, $14::text, $15::int
-           )`,
-        [
-          isTextSearch ? 0 : offset,
-          isTextSearch ? Math.max(limit, 250) : limit,
-          isTextSearch ? search : null,
-          effectiveDirectorySort(filters.sort),
-          filters.minRating && filters.minRating > 0 ? filters.minRating : null,
-          filters.maxPrice && filters.maxPrice < 12000 ? filters.maxPrice : null,
-          excludeLocal,
-          Boolean(filters.onlyFullService),
-          Boolean(filters.onlyVerified),
-          filters.bbbMin || null,
-          role,
-          filters.state || null,
-          usdot,
-          mc,
-          250,
-        ]
-      );
-      const rows = result.rows;
-      const total = rows.length ? Number(rows[0]!.total_count) : 0;
-      const ids = rows.map((r) => r.company_id).filter(Boolean);
+      const narrow = await client.query<{
+        company_id: string | null;
+        total_count: number | string | null;
+      }>(PLAIN_REPUTATION_LISTING_SQL, [offset, limit]);
+      const page = readPlainListingPage(narrow.rows);
       return {
-        total,
-        ids,
-        path: isTextSearch ? 'search-rerank' : 'pg',
+        total: page.total,
+        ids: page.ids,
+        path: 'pg',
       };
     } finally {
       await client.end().catch(() => undefined);
@@ -511,50 +472,7 @@ async function queryViaRpc(options: {
     if (narrow) return narrow;
   }
 
-  const supabase = createAnonClient();
-  if (!supabase) return null;
-
-  const { filters, offset, limit, excludeLocal, usdot, mc } = options;
-  const role = pickRoleFilter(filters.services);
-  const search = filters.search?.trim() || null;
-  const isTextSearch = Boolean(search) && !usdot && !mc;
-
-  const { data, error } = await supabase.rpc('directory_query_page' as never, {
-    p_offset: isTextSearch ? 0 : offset,
-    p_limit: isTextSearch ? Math.max(limit, 250) : limit,
-    p_search: isTextSearch ? search : null,
-    p_sort: effectiveDirectorySort(filters.sort),
-    p_min_rating: filters.minRating && filters.minRating > 0 ? filters.minRating : null,
-    p_max_price:
-      filters.maxPrice && filters.maxPrice < 12000 ? filters.maxPrice : null,
-    p_exclude_local: excludeLocal,
-    p_only_full_service: Boolean(filters.onlyFullService),
-    p_only_verified: Boolean(filters.onlyVerified),
-    p_bbb_min: filters.bbbMin || null,
-    p_role: role,
-    p_state: filters.state || null,
-    p_usdot: usdot,
-    p_mc: mc,
-    p_candidate_limit: 250,
-  } as never);
-
-  if (error) {
-    captureStatementTimeout(error, 'directory_query_page');
-    logger.warn('directory.db_engine.rpc_failed', {
-      message: error.message,
-      code: error.code,
-    });
-    return null;
-  }
-
-  const rows = (data ?? []) as RpcRow[];
-  const total = rows.length ? Number(rows[0]!.total_count) : 0;
-  const ids = rows.map((r) => r.company_id).filter(Boolean);
-  return {
-    total,
-    ids,
-    path: isTextSearch ? 'search-rerank' : 'rpc',
-  };
+  return null;
 }
 
 /**
@@ -573,7 +491,8 @@ async function queryPlainReputationViaPostgrest(options: {
   const { data, error, count } = await supabase
     .from('companies')
     .select('id', { count: 'exact' })
-    .or('publication_state.is.null,publication_state.in.(PUBLISHABLE,INDEXABLE,VERIFIED)')
+    .or(DIRECTORY_PUBLICATION_OR)
+    .or(HELD_USDOT_OR)
     .or('service_scope.is.null,service_scope.neq.intrastate')
     .order('name', { ascending: true })
     .order('id', { ascending: true })
@@ -618,9 +537,8 @@ async function queryViaPostgrest(options: {
   let query = supabase
     .from('companies')
     .select(columns, { count: 'exact' })
-    .or(
-      'publication_state.is.null,publication_state.in.(PUBLISHABLE,INDEXABLE,VERIFIED)'
-    );
+    .or(DIRECTORY_PUBLICATION_OR)
+    .or(HELD_USDOT_OR);
 
   if (excludeLocal) {
     // Match `service_scope IS DISTINCT FROM 'intrastate'`, including null and other scopes.
@@ -716,7 +634,8 @@ function applySearchRerank(
   limit: number
 ): DbDirectoryPageResult {
   const search = filters.search?.trim() ?? '';
-  const scored = companies
+  const visible = companies.filter(isDirectoryListedCompany);
+  const scored = visible
     .map((company) => ({
       company,
       score: scoreCompanySearch(company, search, filters.scope),
@@ -800,7 +719,7 @@ export async function queryDbDirectoryPage(options: {
   if (filters.services?.includes('Auto Transport')) {
     const startedAt = Date.now();
     const candidates = await fetchSourceBackedAutoTransportCompanies();
-    const filtered = filterCompanies(candidates, filters);
+    const filtered = filterCompanies(candidates, filters).filter(isDirectoryListedCompany);
     const page = filtered.slice(offset, offset + limit);
     lastDiagnostics = {
       engine: 'db',
@@ -869,7 +788,7 @@ export async function queryDbDirectoryPage(options: {
         )
       )
       .map((row) => row.company);
-    const refined = refineClientFilters(scored, filters);
+    const refined = refineClientFilters(scored, filters).filter(isDirectoryListedCompany);
     const page = refined.slice(offset, offset + limit);
     lastDiagnostics = {
       engine: 'db',
@@ -932,7 +851,7 @@ export async function queryDbDirectoryPage(options: {
     const mapped = await fetchCompaniesByIds(post.ids);
     const mapMs = Date.now() - tMap;
     const prepared = prepareCompaniesForDirectoryClient(mapped);
-    const filtered = filterCompanies(prepared, filters);
+    const filtered = filterCompanies(prepared, filters).filter(isDirectoryListedCompany);
     const page = filtered.slice(offset, offset + limit);
     lastDiagnostics = {
       engine: 'db',
@@ -1006,9 +925,11 @@ export async function queryDbDirectoryPage(options: {
     return page;
   }
 
-  // SQL already applied publication / scope / role / sort. Only light refine remains
-  // (non-role services, specialties). Avoid dropping rows that would break pagination.
-  let companies = refineClientFilters(mapped, filters);
+  // Publication state and identity holds are already excluded before LIMIT.
+  // Drop a row that still fails that gate, and keep it out of this page's total.
+  const listed = mapped.filter(isDirectoryListedCompany);
+  const dropped = mapped.length - listed.length;
+  let companies = refineClientFilters(listed, filters);
   const prepared = prepareCompaniesForDirectoryClient(companies).slice(0, limit);
 
   lastDiagnostics = {
@@ -1028,7 +949,7 @@ export async function queryDbDirectoryPage(options: {
 
   // When we filtered out rows client-side, prefer DB total for pagination continuity
   // unless we dropped enough that page is short — then use prepared length for this page.
-  const total = Math.max(result.total, prepared.length);
+  const total = Math.max(result.total - dropped, prepared.length);
   return {
     companies: prepared,
     total,

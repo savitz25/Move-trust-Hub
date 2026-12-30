@@ -48,6 +48,10 @@ export const enrichmentSnapshotSchema = z
     fetchedAt: z.string().optional(),
   })
   .optional()
-  .nullable();
+  .nullable()
+  .transform((snapshot) => {
+    if (!snapshot) return snapshot;
+    return { ...snapshot, google: null, publicScrape: null };
+  });
 
 export type EnrichmentSnapshotInput = z.infer<typeof enrichmentSnapshotSchema>;

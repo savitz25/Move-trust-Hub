@@ -118,11 +118,23 @@ test('/compare, /auto-transport and the compare and company APIs send none of th
 });
 
 test('GET /api/companies sends none of the keys', async () => {
-  const { GET } = await import('@/app/api/companies/route');
-  for (const fields of ['full', 'directory']) {
-    const body = await (await GET(new Request(`http://localhost/api/companies?limit=50&fields=${fields}`))).text();
-    assert.ok(JSON.parse(body).companies.length > 0, fields);
-    assert.doesNotMatch(body, FORBIDDEN, fields);
+  const loader = Module as unknown as { _load: (request: string, ...rest: unknown[]) => unknown };
+  const original = loader._load;
+  loader._load = function (request, ...rest) {
+    if (request === '@/lib/data-server' || /lib[\\/]data-server(\.ts)?$/.test(request)) {
+      return { getAllCompanies: async () => [loaded] };
+    }
+    return original.call(this, request, ...rest);
+  };
+  try {
+    const { GET } = require('../../app/api/companies/route') as typeof import('@/app/api/companies/route');
+    for (const fields of ['full', 'directory']) {
+      const body = await (await GET(new Request(`http://localhost/api/companies?limit=50&fields=${fields}`))).text();
+      assert.ok(JSON.parse(body).companies.length > 0, fields);
+      assert.doesNotMatch(body, FORBIDDEN, fields);
+    }
+  } finally {
+    loader._load = original;
   }
 });
 

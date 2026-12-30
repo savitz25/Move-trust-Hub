@@ -1,8 +1,8 @@
 import 'server-only';
 
 import { hasConfirmedInterstateAuthority } from '@/lib/fmcsa/interstate-authority';
-import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
 import { getUnifiedDirectoryCompanies } from '@/lib/directory/unified-directory';
+import { companiesForHomeRoute } from '@/lib/home/home-route-companies';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import {
   resolveCountyFromCoords,
@@ -162,7 +162,7 @@ export async function buildStateRouteResult(
   from: UsZipPlace,
   to: UsZipPlace | null
 ): Promise<HomeRouteResult> {
-  const all = prepareCompaniesForDirectoryClient(await getUnifiedDirectoryCompanies());
+  const all = companiesForHomeRoute(await getUnifiedDirectoryCompanies());
   const { collectShortlist } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const pools = collectShortlist(all, from, null, {
@@ -208,9 +208,7 @@ export async function buildHomeRouteResult(
   calcParams.set('toCity', to?.city ?? '');
   const calculatorHref = `/moving-calculator?${calcParams.toString()}`;
 
-  const all = prepareCompaniesForDirectoryClient(
-    await getUnifiedDirectoryCompanies()
-  );
+  const all = companiesForHomeRoute(await getUnifiedDirectoryCompanies());
 
   // Prefer companies assigned to this county when available (true "local" set).
   let localSlugs: Set<string> | undefined;

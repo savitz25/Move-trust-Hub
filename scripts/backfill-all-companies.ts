@@ -1,8 +1,8 @@
 /**
  * Production backfill — all ~392 unified directory movers.
  *
- * Enriches Google Places + BBB public scrape (and Trustpilot/Yelp scrape).
- * NEVER overwrites FMCSA or official BBB table columns.
+ * Enriches Google Places and Trustpilot/Yelp scrape.
+ * NEVER overwrites FMCSA or official BBB table columns. BBB ingestion is disabled.
  *
  * Usage:
  *   # 1. Preview first batch
@@ -20,7 +20,7 @@
  *   NEXT_PUBLIC_SUPABASE_URL
  *   SUPABASE_SERVICE_ROLE_KEY
  *   GOOGLE_PLACES_API_KEY
- *   BBB_API_KEY (optional — improves BBB match rate)
+ *   BBB_API_KEY (unused — BBB ingestion is disabled)
  */
 import { loadEnvLocal } from '../lib/verification/load-env-local';
 import {

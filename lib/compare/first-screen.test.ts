@@ -56,6 +56,7 @@ const row = (id: string, name: string, extra: Row = {}): Row => ({
   name,
   usdot_number: '2247505',
   mc_number: '',
+  publication_state: 'PUBLISHABLE',
   ...extra,
 });
 
@@ -225,7 +226,8 @@ describe('/compare first screen', () => {
     enableSeedMode();
     const { getCompareFirstScreen } = load<FirstScreen>('./first-screen');
     const screen = await getCompareFirstScreen();
-    assert.equal(screen.status === 'ok' && screen.companies.length, 12);
+    assert.equal(screen.status, 'ok');
+    assert.equal(screen.status === 'ok' && screen.companies.length, 0);
     assert.deepEqual(stored, []);
   });
 

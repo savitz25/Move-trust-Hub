@@ -13,14 +13,14 @@ const digitsOnly = (raw: string) => raw.replace(/\D/g, '');
 
 /**
  * Parse user input as USDOT or MC docket number.
- * Accepts: "1234567", "DOT 1234567", "MC-123456", "MC 123456"
+ * Accepts: "1234567", "DOT 1234567", "MC-123456", "MC 123456", "MC: 123", "MC#123"
  */
 export function parseCarrierNumber(input: string): ParsedCarrierNumber | null {
   const trimmed = input.trim();
   if (!trimmed) return null;
 
   const upper = trimmed.toUpperCase();
-  const mcMatch = upper.match(/^MC[-\s]?(\d{3,8})$/);
+  const mcMatch = upper.match(/^MC(?:[-\s:#]+)?(\d{3,8})$/);
   if (mcMatch) {
     return {
       type: 'MC',

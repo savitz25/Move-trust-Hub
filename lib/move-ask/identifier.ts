@@ -4,11 +4,11 @@ export type IdentifierParse = { identifiers: MoveIdentifier[]; error?: string };
 
 export function parseMoveIdentifiers(raw: string): IdentifierParse {
   const identifiers: MoveIdentifier[] = [];
-  const labels = [...raw.matchAll(/\b(USDOT|DOT|MC)(?=\s|#|-|\d|$)/gi)];
+  const labels = [...raw.matchAll(/\b(USDOT|DOT|MC)(?=\s|#|-|:|\d|$)/gi)];
   for (const label of labels) {
     const start = label.index!;
     const tail = raw.slice(start + label[0].length);
-    const span = tail.match(/^\s*(?:#\s*|-\s*)?(\d+(?:\s+\d+)*)/);
+    const span = tail.match(/^\s*(?:[#:-]\s*)?(\d+(?:\s+\d+)*)/);
     if (!span) return { identifiers, error: 'Enter a labelled USDOT or MC number (3–8 digits).' };
     const numeric = span[1]!;
     const groups = numeric.split(/\s+/);
@@ -29,7 +29,7 @@ export function parseMoveIdentifiers(raw: string): IdentifierParse {
     const type = label[1]!.toUpperCase() === 'MC' ? 'mc' : 'usdot';
     identifiers.push({ type, value, rawSpan: raw.slice(start, end), start, end,
       normalization: [ ...(groups.length > 1 ? ['Removed formatting whitespace within the labelled number'] : []),
-        ...(/[#-]/.test(span[0]) ? ['Removed label separator'] : []),
+        ...(/[#:-]/.test(span[0]) ? ['Removed label separator'] : []),
         ...(label[1] !== (type === 'usdot' ? 'USDOT' : 'MC') ? ['Standardized identifier label'] : []) ] });
   }
   if (identifiers.length > 2 || new Set(identifiers.map((id) => id.type)).size !== identifiers.length) {

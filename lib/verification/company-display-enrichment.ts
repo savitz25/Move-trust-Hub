@@ -11,14 +11,12 @@ import { applyRegulatoryEvidenceToCompany } from '@/lib/fmcsa/regulatory-evidenc
  * Card and profile scalars go through rating-provenance so a stored column
  * cannot outrank a different location listing.
  *
- * BBB: never invent grades; only pass through publicScrapeData / bbbRating as mapped.
+ * Stored BBB grades are stripped for display.
  */
 import type { Company } from '@/types';
 import type { GooglePlacesData } from '@/lib/verification/types';
 import { isDisplayableGooglePlacesRating } from '@/lib/verification/google-places';
-import { hasBbbPublicScrapeData } from '@/lib/verification/bbb-public-display';
 import {
-  SHOW_SCRAPED_BBB_CONTENT,
   SHOW_STORED_GOOGLE_PLACES_CONTENT,
   googleMapsReviewsUrl,
 } from '@/lib/verification/third-party-content';
@@ -93,9 +91,7 @@ function applyThirdPartyDisplayGates(
     googleData: SHOW_STORED_GOOGLE_PLACES_CONTENT
       ? googleData
       : stripStoredGooglePlacesFields(googleData),
-    publicScrapeData: SHOW_SCRAPED_BBB_CONTENT
-      ? company.publicScrapeData ?? null
-      : stripScrapedBbbFields(company.publicScrapeData ?? null),
+    publicScrapeData: stripScrapedBbbFields(company.publicScrapeData ?? null),
   };
 }
 
@@ -145,19 +141,10 @@ export function getGoogleDisplayMeta(company: Company): GoogleDisplayMeta & {
   };
 }
 
-export function getBbbDisplaySafe(company: Company): {
+export function getBbbDisplaySafe(_company: Company): {
   confirmed: boolean;
   rating: string | null;
   accredited: boolean;
 } {
-  // Strict: only confirmed bbb.org profile matches (never bare column letter grades).
-  const confirmed =
-    SHOW_SCRAPED_BBB_CONTENT && hasBbbPublicScrapeData(company.publicScrapeData);
-  return {
-    confirmed,
-    rating: confirmed ? company.publicScrapeData?.bbb_rating ?? null : null,
-    accredited: confirmed
-      ? Boolean(company.bbbAccredited || company.publicScrapeData?.bbb_accredited)
-      : false,
-  };
+  return { confirmed: false, rating: null, accredited: false };
 }

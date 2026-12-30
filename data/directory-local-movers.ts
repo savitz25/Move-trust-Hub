@@ -1,6 +1,7 @@
 import { seedCompanies } from '@/data/seed-companies';
 import { assessLicense } from '@/lib/trust/license-verification';
 import type { LocalMover } from '@/lib/local-movers/types';
+import { isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 
 /** Existing catalog IDs that already map to interstate directory profiles */
 const EXISTING_DIRECTORY_CATALOG_IDS = new Set([
@@ -27,7 +28,9 @@ export const directoryLocalMovers: Record<string, LocalMover> = Object.fromEntri
   seedCompanies
     .filter(
       (company) =>
-        company.isVerified && assessLicense(company.usdotNumber, company.mcNumber).isDisplayable
+        company.isVerified &&
+        assessLicense(company.usdotNumber, company.mcNumber).isDisplayable &&
+        !isIdentityHeldUsdot(company.usdotNumber)
     )
     .filter((company) => !EXISTING_DIRECTORY_CATALOG_IDS.has(company.slug))
     .map((company) => {
@@ -39,15 +42,12 @@ export const directoryLocalMovers: Record<string, LocalMover> = Object.fromEntri
           id,
           name: company.name,
           profileSlug: company.slug,
-          rating: company.overallRating,
-          reviewCount: company.reviewCount ?? 0,
           shortDescription: company.shortDescription,
           services: mapServices(company.services),
           specialties: company.specialties,
           usdotNumber: company.usdotNumber,
           mcNumber: company.mcNumber,
           fmcsaSafetyRating: company.fmcsaSafetyRating,
-          bbbRating: company.bbbRating,
           city,
         } satisfies LocalMover,
       ];
@@ -58,7 +58,9 @@ export const directoryLocalMovers: Record<string, LocalMover> = Object.fromEntri
 export const directoryMoverIdsByReputation: string[] = seedCompanies
   .filter(
     (company) =>
-      company.isVerified && assessLicense(company.usdotNumber, company.mcNumber).isDisplayable
+      company.isVerified &&
+      assessLicense(company.usdotNumber, company.mcNumber).isDisplayable &&
+      !isIdentityHeldUsdot(company.usdotNumber)
   )
   .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
   .map((company) =>

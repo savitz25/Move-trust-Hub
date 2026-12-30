@@ -25,6 +25,7 @@ import { supportsEntityTypeColumn } from '@/lib/fmcsa/refresh/entity-type-column
 import { resolvePublicCompanyNameFromSources } from '@/lib/companies/public-display-name';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { guardedCompanyFmcsaUpdate, type BuiltFmcsaPatch } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
+import { fmcsaRefreshPause } from '@/lib/fmcsa/refresh/pause';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
 import type { ServiceType } from '@/types';
 
@@ -201,6 +202,30 @@ export async function runFmcsaBatchRefresh(
   const dryRun = Boolean(options.dryRun);
   const outcomes: BatchCompanyOutcome[] = [];
   const errors: string[] = [];
+
+  // Pause before any database or FMCSA access. Dry-run and force do not bypass it.
+  const pause = fmcsaRefreshPause('full');
+  if (pause.paused) {
+    return {
+      batch,
+      offset,
+      dryRun,
+      totalWithUsdot: 0,
+      companiesSelected: 0,
+      companiesProcessed: 0,
+      companiesUpdated: 0,
+      companiesUnchanged: 0,
+      companiesFailed: 0,
+      companiesRemoved: 0,
+      companiesDotCorrected: 0,
+      changesDetected: 0,
+      errors: [pause.reason],
+      removals: [],
+      durationMs: Date.now() - started,
+      outcomes,
+      nextOffset: offset,
+    };
+  }
 
   if (!isSupabaseAdminConfigured()) {
     return {

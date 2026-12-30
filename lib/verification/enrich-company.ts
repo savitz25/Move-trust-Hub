@@ -2,7 +2,6 @@ import 'server-only';
 
 import { fetchGooglePlacesData } from '@/lib/verification/google-places';
 import { isGooglePlacesIngestionEnabled } from '@/lib/verification/third-party-content';
-import { fetchPublicScrapeData } from '@/lib/verification/public-scrape';
 import type { CompanyEnrichmentInput, CompanyEnrichmentResult } from '@/lib/verification/types';
 
 /**
@@ -12,16 +11,13 @@ import type { CompanyEnrichmentInput, CompanyEnrichmentResult } from '@/lib/veri
 export async function enrichCompanySources(
   input: CompanyEnrichmentInput
 ): Promise<CompanyEnrichmentResult> {
-  const [google, publicScrape] = await Promise.all([
-    isGooglePlacesIngestionEnabled()
-      ? fetchGooglePlacesData(input)
-      : Promise.resolve(null),
-    fetchPublicScrapeData(input),
-  ]);
+  const google = isGooglePlacesIngestionEnabled()
+    ? await fetchGooglePlacesData(input)
+    : null;
 
   return {
     google: google && google.status !== 'skipped' ? google : null,
-    publicScrape,
+    publicScrape: null,
     fetchedAt: new Date().toISOString(),
   };
 }
