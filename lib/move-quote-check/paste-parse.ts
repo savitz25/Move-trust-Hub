@@ -567,6 +567,59 @@ function moneyCandidates(text: string): number[] {
   return out;
 }
 
+const FVP_TERM = /\bfull\s+value\s+protection\b|\bfvp\b/i;
+const RELEASED_TERM = /\breleased\s+value(?:\s+protection)?\b|\b60\s*¢\b|\b\.60\s*per\s*pound\b/i;
+const VALUATION_CONDITIONAL =
+  /\b(?:unless|if you|if the (?:customer|shipper)|provided that|only if|may elect|may select|you may|is available|is offered|available upon|option to|option for|can be selected)\b/i;
+
+function valuationHits(text: string, term: RegExp): Array<{ index: number; length: number }> {
+  const flags = term.flags.includes('g') ? term.flags : `${term.flags}g`;
+  const re = new RegExp(term.source, flags);
+  const hits: Array<{ index: number; length: number }> = [];
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(text))) {
+    hits.push({ index: match.index, length: match[0].length });
+    if (match[0].length === 0) break;
+  }
+  return hits;
+}
+
+function valuationAffirmed(text: string, term: RegExp): boolean {
+  for (const hit of valuationHits(text, term)) {
+    const window = text.slice(Math.max(0, hit.index - 90), Math.min(text.length, hit.index + hit.length + 90));
+    if (VALUATION_CONDITIONAL.test(window)) continue;
+    if (
+      /\b(?:selected|elected|chosen|applies|in effect)\b/i.test(window) ||
+      /\b(?:selects|elects|chooses|has selected)\b/i.test(window) ||
+      new RegExp(`(?:valuation|coverage)\\s*[:\\-]\\s*(?:${term.source})`, 'i').test(window)
+    ) {
+      return true;
+    }
+  }
+  return false;
+}
+
+/**
+ * Selected valuation only. "Released value applies unless Full Value Protection
+ * is selected" stays released. Mentioning both options without a choice stays unknown.
+ */
+export function readValuationChoice(text: string): ValuationType | null {
+  const flat = text.replace(/\s+/g, ' ');
+  const fullSelected = valuationAffirmed(flat, FVP_TERM);
+  const releasedSelected = valuationAffirmed(flat, RELEASED_TERM);
+  if (fullSelected && releasedSelected) return null;
+  if (fullSelected) return 'full_value';
+  if (releasedSelected) return 'released';
+  const releasedApplies =
+    /\breleased\s+value(?:\s+protection)?\b[^.]{0,180}\b(?:applies|included|is included)\b/i.test(flat) ||
+    /\breleased\s+value(?:\s+protection)?\b[^.]{0,180}\bunless\b[^.]{0,100}\b(?:full\s+value\s+protection|\bfvp\b)\b/i.test(
+      flat
+    );
+  if (releasedApplies) return 'released';
+  if (RELEASED_TERM.test(flat) && !FVP_TERM.test(flat)) return 'released';
+  return null;
+}
+
 /**
  * Scan pasted estimate text for high-confidence prefills.
  */
@@ -662,23 +715,24 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     });
   }
 
-  // Valuation
-  if (/\bfull\s+value\s+protection\b|\bfvp\b/i.test(text)) {
+  // Valuation. A conditional mention is not a selected option.
+  const valuation = readValuationChoice(text);
+  if (valuation === 'full_value') {
     suggestions.push({
       field: 'valuation',
       value: 'full_value' satisfies ValuationType,
-      note: 'Full Value Protection wording found',
+      note: 'Full Value Protection is selected on the estimate',
       confidence: 'high',
     });
-    notices.push('Full Value Protection wording');
-  } else if (/\breleased\s+value\b|\b60\s*¢\b|\b\.60\s*per\s*pound\b/i.test(text)) {
+    notices.push('Full Value Protection selected');
+  } else if (valuation === 'released') {
     suggestions.push({
       field: 'valuation',
       value: 'released' satisfies ValuationType,
-      note: 'Released value wording found',
+      note: 'Released value applies on the estimate',
       confidence: 'high',
     });
-    notices.push('Released value wording');
+    notices.push('Released value applies');
   }
 
   // Subject to change / blanks
