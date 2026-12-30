@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import {
   Shield,
-  Award,
   Users,
   BarChart3,
   Clock,
@@ -9,7 +8,6 @@ import {
   ArrowRight,
   Target,
   Zap,
-  TrendingUp,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -35,8 +33,6 @@ const FACTOR_ICONS: Record<(typeof REPUTATION_SCORE_FACTORS)[number]['id'], Luci
   reviews: BarChart3,
   fmcsa: Shield,
   longevity: Clock,
-  bbb: Award,
-  trend: TrendingUp,
 };
 
 export default function AboutPage() {
@@ -57,6 +53,17 @@ export default function AboutPage() {
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mb-8">
               We make it easy to research and compare interstate movers and auto transport companies using real data — no paid placements, no hidden agendas.
+            </p>
+            <p className="text-base text-muted-foreground max-w-3xl mb-8">
+              The{' '}
+              <Link href="/evidence" className="text-primary font-medium hover:underline">
+                evidence inventory
+              </Link>{' '}
+              lists the official records behind the state pages. The{' '}
+              <Link href="/about/methodology" className="text-primary font-medium hover:underline">
+                methodology
+              </Link>{' '}
+              explains what we show, what we do not score, and how corrections work.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/companies">
@@ -85,7 +92,7 @@ export default function AboutPage() {
               </div>
               <h2 className="text-4xl font-semibold tracking-tight mb-6">Transparency in an opaque industry</h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                The long-distance moving and auto transport industries are full of hidden fees, unreliable carriers, and hard-to-compare options. We aggregate FMCSA, BBB, and attributable customer reviews into clean, filterable directories so you can make confident decisions without the guesswork.
+                The long-distance moving and auto transport industries are full of hidden fees, unreliable carriers, and hard-to-compare options. We organize public FMCSA and state records into clean, filterable directories so you can make confident decisions without the guesswork.
               </p>
               <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
                 We also built free tools like the Smart Move Estimator (volume + weight) and our independent mover directory to remove friction from the research process.
@@ -104,7 +111,7 @@ export default function AboutPage() {
                   <div className="mt-1 text-primary"><Shield className="h-6 w-6" /></div>
                   <div>
                     <div className="font-semibold mb-1">Real, aggregated data</div>
-                    <p className="text-sm text-muted-foreground">FMCSA safety ratings, complaint ratios, BBB, and attributable reviews only.</p>
+                    <p className="text-sm text-muted-foreground">FMCSA safety ratings, FMCSA complaint counts where recorded, and attributable reviews only.</p>
                   </div>
                 </div>
                 <div className="flex gap-4">
@@ -208,8 +215,7 @@ export default function AboutPage() {
                 <div className="font-medium mb-2">Primary Sources</div>
                 <ul className="space-y-1 text-muted-foreground">
                   <li>• FMCSA (USDOT &amp; MC numbers, safety ratings, complaints)</li>
-                  <li>• BBB (ratings &amp; accreditation)</li>
-                  <li>• Attributable Google reviews (named reviewers only)</li>
+                  <li>• State household-goods and licensing registries, where published</li>
                 </ul>
               </div>
               <div>

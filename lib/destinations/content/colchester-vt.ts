@@ -7,7 +7,7 @@ export const colchesterVtContent: CityHubContent = {
     title:
       'Moving to Colchester, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Colchester in Chittenden County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside suburban, outdoor recreation, good value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Colchester in Chittenden County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside suburban, outdoor recreation, good value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to colchester vt',
       'colchester vt movers',
@@ -109,7 +109,7 @@ export const colchesterVtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Colchester delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Chittenden County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, boat gear, ski equipment, and patio furniture common among lakeside relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Chittenden County and Colchester lakeside logistics. Malletts Bay lakefront streets frequently require shuttle trucks and long carries on narrow access roads. West Lakeshore Drive properties often need seasonal access planning. Summer boating-season closing clusters (May–September) compress carrier availability on I-89 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Vermont-bound shipments from Massachusetts, New York, Rhode Island, and beyond.',
@@ -118,7 +118,7 @@ export const colchesterVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Colchester corridor',
       paragraphs: [
-        'Chittenden County is the primary jurisdiction for Colchester town (ZIP 05446), South Burlington, Burlington, Essex, and Williston. Our Chittenden County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront shuttle deliveries, village accessorial protocols, and Malletts Bay staging.',
+        'Chittenden County is the primary jurisdiction for Colchester town (ZIP 05446), South Burlington, Burlington, Essex, and Williston. Our Chittenden County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with lakefront shuttle deliveries, village accessorial protocols, and Malletts Bay staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Champlain Valley corridor. Pair a reputable interstate linehaul carrier with a Chittenden County local crew for final-mile shuttle service when your lakefront property, village home, or narrow lakeshore street requires it. Households still weighing Vermont corridors should cross-link to our South Burlington guide for suburban school comparison, our Burlington guide for college-town living, our Essex guide for family-friendly village corridors, our Williston guide for upscale school districts, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05446.',
         'Lake Champlain recreation demand, remote-work lifestyle appeal, and Massachusetts-New York suburban spillover shape neighborhood preferences across Colchester. Outdoor lifestyle buyers often target Malletts Bay and West Lakeshore Drive for waterfront access. Families frequently choose Colchester Center and Fort Ethan Allen corridors for good-value inventory. Commuters gravitate toward I-89-adjacent properties for Burlington employment access. Wherever you land in Colchester, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const colchesterVtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const colchesterVtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Colchester?',
       answer:
-        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakefront or village accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakefront or village accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Colchester compare to South Burlington for moving costs?',

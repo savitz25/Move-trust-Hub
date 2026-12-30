@@ -7,7 +7,7 @@ export const grandPrairieTxContent: CityHubContent = {
     title:
       'Moving to Grand Prairie, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Grand Prairie? Compare FMCSA-verified movers serving Dallas and Tarrant counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Grand Prairie? Compare movers’ FMCSA records for Dallas and Tarrant counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to grand prairie tx',
       'grand prairie movers',
@@ -25,7 +25,7 @@ export const grandPrairieTxContent: CityHubContent = {
       '2026 interstate moving costs to Grand Prairie TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Grand Prairie — a value-oriented DFW suburb straddling the Dallas–Tarrant county line between Irving, Arlington, and Dallas — combines family-friendly neighborhoods, Joe Pool Lake recreation, and housing affordability relative to Frisco, Plano, and Las Colinas premium corridors. California, Illinois, Louisiana, and Oklahoma consistently rank among the largest origin states for young families, first-time buyers, and households seeking central DFW access without north-suburb price premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Dallas and Tarrant County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Grand Prairie — a value-oriented DFW suburb straddling the Dallas–Tarrant county line between Irving, Arlington, and Dallas — combines family-friendly neighborhoods, Joe Pool Lake recreation, and housing affordability relative to Frisco, Plano, and Las Colinas premium corridors. California, Illinois, Louisiana, and Oklahoma consistently rank among the largest origin states for young families, first-time buyers, and households seeking central DFW access without north-suburb price premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Dallas and Tarrant County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from California for DFW affordability, moving a young family from Illinois into a lake-area subdivision, or downsizing from Louisiana into a south Grand Prairie ranch home, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Grand Prairie moves involve central DFW logistics that generic state guides overlook: Joe Pool Lake area narrow streets, new-build community shuttle trucks, I-20 and SH-360 corridor congestion, and summer family relocation season (May–August) that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const grandPrairieTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Grand Prairie delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Grand Prairie routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and kids\' play equipment common in family households. Send the same inventory to every carrier you compare.',
         'Ask about lake-area, new-build, and suburban logistics. Joe Pool Lake neighborhoods may need shuttle trucks on narrow winding streets. New-build master-planned communities often prohibit 53-foot trailers on interior cul-de-sacs. Established south Grand Prairie neighborhoods typically allow straightforward trailer access but still require HOA move-in scheduling. These accessorials are standard in central DFW suburbs — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For family relocations timed to the school year, confirm delivery windows in writing and understand binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const grandPrairieTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Grand Prairie metro',
       paragraphs: [
-        'Grand Prairie spans both Dallas County and Tarrant County — placing households within reach of Dallas County movers serving Irving and Dallas proper, and Tarrant County movers serving Arlington and Fort Worth corridors. Ellis County to the south serves far-south suburban spillover for households in growing master-planned communities. Our Dallas and Tarrant County directories list vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lake-area shuttles and new-build community deliveries.',
+        'Grand Prairie spans both Dallas County and Tarrant County — placing households within reach of Dallas County movers serving Irving and Dallas proper, and Tarrant County movers serving Arlington and Fort Worth corridors. Ellis County to the south serves far-south suburban spillover for households in growing master-planned communities. Our Dallas and Tarrant County directories list checked local and regional movers with public registration records where available and county cost guides — including teams experienced with lake-area shuttles and new-build community deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, Louisiana, and Oklahoma into north Texas. Pair a reputable interstate linehaul carrier with a Dallas or Tarrant County local crew for final-mile shuttle service when your lake-area street, new-build cul-de-sac, or HOA-gated community requires it. Cross-link to our Arlington and Irving guides if you are still deciding between central DFW alternatives.',
       ],
     },
@@ -167,12 +167,12 @@ export const grandPrairieTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

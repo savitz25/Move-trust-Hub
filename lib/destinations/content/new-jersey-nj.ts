@@ -31,7 +31,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
     title:
       'Moving to New Jersey (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore New Jersey inbound moving guides for Jersey City, Hoboken, Clifton, Morristown, Montclair, Princeton, Bayonne, Vineland, Union City, and Passaic & Elizabeth. NYC proximity, PATH/NJ Transit access, diverse lifestyles from urban waterfront to upscale suburbs. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore New Jersey inbound moving guides for Jersey City, Hoboken, Clifton, Morristown, Montclair, Princeton, Bayonne, Vineland, Union City, and Passaic & Elizabeth. NYC proximity, PATH/NJ Transit access, diverse lifestyles from urban waterfront to upscale suburbs. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to new jersey',
       'new jersey movers',
@@ -47,7 +47,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
     canonicalPath: '/moving-to/new-jersey',
   },
   heroSubheadline:
-    'New Jersey ranks among the nation\'s most strategically positioned inbound relocation markets for 2026 — a tri-state corridor where Manhattan skyline views, PATH and NJ Transit commuter access, and dramatically different lifestyle options coexist within a single state. Hudson Waterfront cities like Jersey City, Hoboken, Bayonne, and Union City deliver urban density and fast New York commutes at prices below many outer-borough listings. Gateway communities in Clifton and Passaic/Elizabeth balance suburban space with regional transit hubs. Morristown, Montclair, and Princeton anchor upscale suburban corridors with direct Midtown train service, top schools, and walkable downtown culture. Vineland captures affordable South Jersey value for households prioritizing space over skyline proximity. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'New Jersey ranks among the nation\'s most strategically positioned inbound relocation markets for 2026 — a tri-state corridor where Manhattan skyline views, PATH and NJ Transit commuter access, and dramatically different lifestyle options coexist within a single state. Hudson Waterfront cities like Jersey City, Hoboken, Bayonne, and Union City deliver urban density and fast New York commutes at prices below many outer-borough listings. Gateway communities in Clifton and Passaic/Elizabeth balance suburban space with regional transit hubs. Morristown, Montclair, and Princeton anchor upscale suburban corridors with direct Midtown train service, top schools, and walkable downtown culture. Vineland captures affordable South Jersey value for households prioritizing space over skyline proximity. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a finance or tech role in Jersey City\'s Gold Coast towers, relocating to Hoboken\'s walkable young-professional grid, settling Clifton\'s suburban-urban parks-and-schools mix, commuting from Morristown or Montclair on Midtown Direct service, enrolling near Princeton\'s Ivy League campus, downsizing to Bayonne\'s peaceful peninsula waterfront, seeking Vineland\'s South Jersey acreage and farm-to-table appeal, or joining Union City\'s high-energy diverse Bergenline corridor, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. New Jersey moves involve tri-state logistics that generic Northeast guides overlook: Hudson Waterfront high-rise COI filings and freight elevator reservations, Hoboken and Jersey City narrow-street shuttle trucks, PATH and NJ Transit commuter peak windows affecting delivery scheduling, Morris and Essex County train-station parking constraints, and South Jersey rural driveway protocols in Cumberland County — factors our city guides surface so you can plan with confidence.',
@@ -135,7 +135,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
     {
       heading: 'How to choose an interstate mover for a New Jersey delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-95, I-78, and Garden State Parkway corridors into New Jersey. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about New Jersey-specific accessorials. Hudson Waterfront condos and high-rises need building COI filings and freight elevator reservations. Hoboken brownstones and Jersey City historic streets may require shuttle staging on narrow grids. Morris and Essex County properties near train stations face parking and loading-zone constraints. Passaic and Elizabeth gateway deliveries compete with NJ Transit hub traffic. Vineland and Cumberland County rural driveways often cannot accommodate 53-foot trailers — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -154,12 +154,12 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -6,13 +6,14 @@ import {
   type FdacsListKind,
 } from '@/lib/intelligence/florida-fdacs-routes';
 import type { FdacsListPayload } from '@/lib/intelligence/florida-fdacs-list';
+import { CredentialCountBreakdown } from './CredentialCountBreakdown';
 
 const number = new Intl.NumberFormat('en-US');
 
 const VIEWS: Array<{ kind: FdacsListKind; href: string; label: string }> = [
   { kind: 'florida_fdacs_im_registrations', href: FDACS_LIST_ROUTES.florida_fdacs_im_registrations, label: 'All IM registrations' },
-  { kind: 'florida_fdacs_im_active_registrations', href: FDACS_LIST_ROUTES.florida_fdacs_im_active_registrations, label: 'Active IM registrations' },
-  { kind: 'florida_fdacs_mb_active_registrations', href: FDACS_LIST_ROUTES.florida_fdacs_mb_active_registrations, label: 'Active moving brokers' },
+  { kind: 'florida_fdacs_im_active_registrations', href: FDACS_LIST_ROUTES.florida_fdacs_im_active_registrations, label: 'IM registrations recorded as active' },
+  { kind: 'florida_fdacs_mb_active_registrations', href: FDACS_LIST_ROUTES.florida_fdacs_mb_active_registrations, label: 'Moving brokers recorded as active' },
   { kind: 'florida_fdacs_verified_identity_links', href: FDACS_LIST_ROUTES.florida_fdacs_verified_identity_links, label: 'Verified identity links' },
 ];
 
@@ -23,14 +24,14 @@ const COPY: Record<FdacsListKind, { title: string; countLabel: string; scope: st
     scope: 'This table is every stored FDACS Intrastate Mover registration row.',
   },
   florida_fdacs_im_active_registrations: {
-    title: 'Active Florida FDACS intrastate mover registrations',
-    countLabel: 'active intrastate mover registration rows',
-    scope: 'This table keeps only stored rows whose status is active.',
+    title: 'Florida FDACS intrastate mover registrations recorded as active',
+    countLabel: 'intrastate mover registration rows recorded as active',
+    scope: 'This table keeps only rows that FDACS listed as active when they were last checked. Some of their terms have ended since then.',
   },
   florida_fdacs_mb_active_registrations: {
-    title: 'Active Florida FDACS moving-broker registrations',
-    countLabel: 'active moving-broker registration rows',
-    scope: 'This table is the stored active FDACS Moving Broker registration rows. Broker rows are not intrastate mover registrations.',
+    title: 'Florida FDACS moving-broker registrations recorded as active',
+    countLabel: 'moving-broker registration rows recorded as active',
+    scope: 'This table keeps only Moving Broker rows that FDACS listed as active when they were last checked. Some of their terms have ended since then. Broker rows are not intrastate mover registrations.',
   },
   florida_fdacs_verified_identity_links: {
     title: 'Florida FDACS verified state-to-profile links',
@@ -81,17 +82,22 @@ export function FloridaFdacsRegistrationList({ list }: { list: FdacsListPayload 
           <h2 id="fdacs-list-heading" className="text-xl font-semibold tracking-tight">
             <span data-fdacs-list={list.kind} data-fdacs-row-count={list.total}>{number.format(list.total)}</span> {copy.countLabel}
           </h2>
+          <div className="max-w-md">
+            <CredentialCountBreakdown counts={list.counts} totalLabel="All rows in this list" />
+          </div>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Name, registration status, and identifier are the stored FDACS row. City is shown when the registration record has one. A company profile appears only when a verified identity link points at a public research profile.
+            Name, identifier, expiration date, and last check are the stored FDACS row. Status compares the expiration date with today. City is shown when the registration record has one. A company profile appears only when a verified identity link points at a public research profile.
           </p>
           <div className="mt-4 overflow-x-auto rounded-xl border">
-            <table className="w-full min-w-[760px] text-left text-sm">
+            <table className="w-full min-w-[960px] text-left text-sm">
               <caption className="sr-only">{copy.title}</caption>
               <thead className="bg-muted/40 text-xs uppercase tracking-wide text-muted-foreground">
                 <tr>
                   <th scope="col" className="px-3 py-2">Name</th>
                   <th scope="col" className="px-3 py-2">Registration</th>
                   <th scope="col" className="px-3 py-2">Status</th>
+                  <th scope="col" className="px-3 py-2">Expires</th>
+                  <th scope="col" className="px-3 py-2">Last checked</th>
                   <th scope="col" className="px-3 py-2">City</th>
                   <th scope="col" className="px-3 py-2">Company profile</th>
                 </tr>
@@ -105,6 +111,8 @@ export function FloridaFdacsRegistrationList({ list }: { list: FdacsListPayload 
                     </td>
                     <td className="px-3 py-2 font-mono">{row.identifier}</td>
                     <td className="px-3 py-2">{row.status}</td>
+                    <td className="px-3 py-2">{row.expires ?? 'Not recorded'}</td>
+                    <td className="px-3 py-2">{row.lastChecked ?? 'Not recorded'}</td>
                     <td className="px-3 py-2">{row.city ?? 'Not recorded'}</td>
                     <td className="px-3 py-2">
                       {row.profileHref ? (

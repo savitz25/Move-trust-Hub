@@ -7,7 +7,7 @@ export const kennebunkMeContent: CityHubContent = {
     title:
       'Moving to Kennebunk, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kennebunk in York County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic coastal luxury, Kennebunkport beaches, summer estates, Dock Square, Gooch\'s Beach. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kennebunk in York County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic coastal luxury, Kennebunkport beaches, summer estates, Dock Square, Gooch\'s Beach. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kennebunk me',
       'kennebunk maine movers',
@@ -109,7 +109,7 @@ export const kennebunkMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Kennebunk delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast and cross-country corridors into York County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, antique collections, boating gear, patio furniture, and outdoor recreation equipment common among estate-market relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about York County and Kennebunk coastal-luxury logistics. Kennebunkport waterfront properties frequently require driveway long carries and shuttle trucks on narrow Ocean Avenue and coastal access roads. Dock Square village deliveries often need Route 9 shuttle staging with limited truck access during summer tourism peaks. Estate-property closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New Hampshire, New York, California, Texas, Florida, and beyond.',
@@ -118,7 +118,7 @@ export const kennebunkMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Kennebunk corridor',
       paragraphs: [
-        'York County is the primary jurisdiction for Kennebunk (ZIP 04043), Kennebunkport, and surrounding Seacoast Maine communities. Our York County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kennebunkport waterfront deliveries, Ocean Avenue estate accessorial protocols, and Dock Square village shuttle staging.',
+        'York County is the primary jurisdiction for Kennebunk (ZIP 04043), Kennebunkport, and surrounding Seacoast Maine communities. Our York County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Kennebunkport waterfront deliveries, Ocean Avenue estate accessorial protocols, and Dock Square village shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into The Kennebunks corridor, with California, Texas, and Florida cross-country routes serving estate-market relocations seasonally. Pair a reputable interstate linehaul carrier with a York County local crew for final-mile shuttle service when your summer estate, Kennebunkport waterfront home, or Dock Square village property requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Falmouth guide for affluent-suburban comparison, our South Portland guide for waterfront commercial corridors, our Brunswick guide for Bowdoin college-town living, our Bangor guide for central Maine value, our Biddeford guide for mill-district comeback comparison, our Camden guide for harbor-village Midcoast comparison, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our Texas statewide hub, our Florida statewide hub, our California statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04043.',
         'Portland executive employment spillover, Kennebunkport summer-estate demand, and Massachusetts-Florida coastal-luxury relocations shape neighborhood preferences across Kennebunk. Executive professionals often target Ocean Avenue and Lower Village for Portland commute proximity. Waterfront buyers gravitate toward Kennebunkport harbor inventory and Gooch\'s Beach corridors. Retirees from Florida and California frequently choose captain\'s homes for Dock Square walkability. Families target Lower Village colonials with beach and school access. Wherever you land in Kennebunk, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -187,12 +187,12 @@ export const kennebunkMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -245,7 +245,7 @@ export const kennebunkMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kennebunk?',
       answer:
-        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, estate or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, estate or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kennebunk compare to Portland for moving costs?',

@@ -7,7 +7,7 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
     title:
       'Moving to Apex & Fuquay-Varina, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Apex or Fuquay-Varina? Compare FMCSA-verified movers serving Wake County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Apex or Fuquay-Varina? Compare movers’ FMCSA records for Wake County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to apex nc',
       'moving to fuquay varina nc',
@@ -25,7 +25,7 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
       '2026 interstate moving costs to Apex and Fuquay-Varina NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Apex and Fuquay-Varina — southwest Wake County\'s family-oriented Research Triangle suburbs and among NC\'s highest-rated communities for safety and schools in 2026 — combine top Wake County school districts, master-planned subdivisions, and RTP employment access 20–30 minutes north. New York, New Jersey, California, and Florida consistently rank among the largest origin states for corporate transferees, remote workers, and young families prioritizing education and neighborhood safety over closer-in Raleigh density. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Wake County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Apex and Fuquay-Varina — southwest Wake County\'s family-oriented Research Triangle suburbs and among NC\'s highest-rated communities for safety and schools in 2026 — combine top Wake County school districts, master-planned subdivisions, and RTP employment access 20–30 minutes north. New York, New Jersey, California, and Florida consistently rank among the largest origin states for corporate transferees, remote workers, and young families prioritizing education and neighborhood safety over closer-in Raleigh density. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wake County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from California into an Apex new-build with top-rated school zoning, moving a young family from New York into a Fuquay-Varina master-planned subdivision, or accepting a Research Triangle corporate transfer while targeting southwest Wake County\'s safety ratings, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Apex and Fuquay-Varina moves involve southwest Wake County logistics that generic Raleigh guides overlook: master-planned HOA move-day scheduling, US-1 and NC-540 corridor congestion, new-construction shuttle trucks on subdivision entrances, and late-spring tech hiring peaks that compress May–August delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Apex or Fuquay-Varina delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on southwest Wake County routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage gym equipment, patio setups, playroom furniture, and home-office configurations common in family-oriented Triangle households. Send the same inventory to every carrier you compare.',
         'Ask about subdivision and HOA logistics. Apex and Fuquay-Varina master-planned communities often require advance HOA move-day scheduling, restrict delivery hours to weekdays, and mandate shuttle trucks when 53-foot trailers cannot navigate cul-de-sac turnarounds. Downtown Apex historic homes may need extra handling on tight stairwells. These accessorials are standard in southwest Wake County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Apex / Fuquay-Varina corridor',
       paragraphs: [
-        'Wake County is the primary jurisdiction for Apex, Fuquay-Varina, Holly Springs spillover, and southwest Wake County\'s full suburban footprint. Our Wake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with master-planned subdivision protocols, HOA move-day coordination, and downtown Apex historic deliveries.',
+        'Wake County is the primary jurisdiction for Apex, Fuquay-Varina, Holly Springs spillover, and southwest Wake County\'s full suburban footprint. Our Wake County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with master-planned subdivision protocols, HOA move-day coordination, and downtown Apex historic deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, California, and Florida into the Research Triangle. Pair a reputable interstate linehaul carrier with a Wake County local crew for final-mile shuttle service when your subdivision entrance, HOA-restricted street, or downtown Apex property requires it. Cross-link to our Raleigh & Durham and Wendell guides if you are still deciding between southwest Wake and other Triangle alternatives.',
       ],
     },
@@ -137,7 +137,7 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
     },
     {
       title: 'Browse Wake County local movers',
-      description: '10+ vetted companies with southwest Wake subdivision and HOA move experience.',
+      description: '10+ checked companies with southwest Wake subdivision and HOA move experience.',
       href: '/local-movers/north-carolina/wake',
     },
     {
@@ -157,12 +157,12 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

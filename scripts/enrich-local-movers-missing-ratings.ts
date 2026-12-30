@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Backfill Google Places + BBB for Local Movers missing enrichment.
  *
@@ -31,7 +32,6 @@ import {
   isUsableGoogleSnapshot,
   mergeGoogleSnapshots,
 } from '../lib/verification/google-places';
-import { fetchBbbPublicScrape } from '../lib/verification/bbb-public-scrape';
 import type { GooglePlacesData, PublicScrapeData } from '../lib/verification/types';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
 import {
@@ -411,57 +411,14 @@ async function main() {
         console.log(`  google: keep existing ${google.rating}★ / ${google.review_count}`);
       }
 
-      await sleep(Math.min(delayMs, 450));
       let scrape: PublicScrapeData | null = resolvePublicScrapeFromRow(
         row as unknown as Record<string, unknown>
       );
-      const needsBbb = force || !hasUsableBbb(row);
-      if (needsBbb) {
-        try {
-          const hq = row.headquarters || '';
-          const parts = hq.split(',').map((s) => s.trim());
-          const statePart =
-            parts.length > 1
-              ? parts[parts.length - 1]?.replace(/\d+/g, '').trim()
-              : undefined;
-          const bbbHit = await fetchBbbPublicScrape({
-            companyName: row.name,
-            city: parts[0] || undefined,
-            state: statePart,
-            headquarters: hq,
-            usdotNumber: row.usdot_number?.replace(/\D/g, '') || undefined,
-          });
-          if (bbbHit.listed && bbbHit.meta.status === 'ok') {
-            scrape = {
-              bbb_rating: bbbHit.bbb_rating,
-              bbb_review_count: bbbHit.bbb_review_count,
-              bbb_accredited: bbbHit.bbb_accredited,
-              bbb_details: bbbHit.bbb_details,
-              bbb_accreditation_status: bbbHit.bbb_accreditation_status,
-              bbb_file_opened: bbbHit.bbb_file_opened,
-              bbb_accredited_since: bbbHit.bbb_accredited_since,
-              bbb_profile_url: bbbHit.bbb_profile_url,
-              bbb_recent_reviews: bbbHit.bbb_recent_reviews,
-              trustpilot_rating: null,
-              trustpilot_review_count: null,
-              yelp_rating: null,
-              yelp_review_count: null,
-              last_scraped_at: new Date().toISOString(),
-              sources: { bbb: bbbHit.meta },
-            };
-            bbbOkCount++;
-            console.log(
-              `  bbb: ok grade=${scrape.bbb_rating ?? '—'} accredited=${scrape.bbb_accredited ?? '—'}`
-            );
-          } else {
-            console.log(`  bbb: ${bbbHit.meta.status}`);
-          }
-        } catch (err) {
-          console.log(`  bbb: error ${err instanceof Error ? err.message : String(err)}`);
-        }
-      } else {
-        console.log(`  bbb: keep existing ${row.bbb_rating}`);
-      }
+      console.log(
+        scrape?.bbb_rating
+          ? `  bbb: keep existing ${scrape.bbb_rating} (ingestion disabled)`
+          : '  bbb: skipped (ingestion disabled; historical records unchanged)'
+      );
 
       if (!google && !scrape?.bbb_rating) {
         console.log('  skip save (no Google + no BBB)');

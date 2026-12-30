@@ -113,7 +113,7 @@ function buildCountyPack(countySlug: string, metro: string | undefined, target: 
     .sort((a, b) => {
       const ma = fullMoversCatalog[a]!;
       const mb = fullMoversCatalog[b]!;
-      return mb.reviewCount - ma.reviewCount || mb.rating - ma.rating;
+      return (mb.reviewCount ?? 0) - (ma.reviewCount ?? 0) || (mb.rating ?? 0) - (ma.rating ?? 0);
     });
   for (const id of countyMoverIds) {
     if (ids.length >= target) break;

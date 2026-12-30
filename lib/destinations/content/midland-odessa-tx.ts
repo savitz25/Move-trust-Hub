@@ -7,7 +7,7 @@ export const midlandOdessaTxContent: CityHubContent = {
     title:
       'Moving to Midland–Odessa, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Midland or Odessa? Compare FMCSA-verified movers serving Midland and Ector counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Midland or Odessa? Compare movers’ FMCSA records for Midland and Ector counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to midland odessa tx',
       'midland odessa movers',
@@ -25,7 +25,7 @@ export const midlandOdessaTxContent: CityHubContent = {
       '2026 interstate moving costs to Midland Odessa TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Midland and Odessa — the twin anchors of the Permian Basin energy corridor — combine oil-and-gas job growth, no state income tax, and West Texas prairie living in a metro that cycles with energy markets yet consistently draws inbound professionals from California, Oklahoma, Louisiana, and across Texas. Energy-sector transferees, field-service crews, and families relocating for housing affordability relative to Houston and DFW rank among the largest inbound groups in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Midland and Ector County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Midland and Odessa — the twin anchors of the Permian Basin energy corridor — combine oil-and-gas job growth, no state income tax, and West Texas prairie living in a metro that cycles with energy markets yet consistently draws inbound professionals from California, Oklahoma, Louisiana, and across Texas. Energy-sector transferees, field-service crews, and families relocating for housing affordability relative to Houston and DFW rank among the largest inbound groups in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Midland and Ector County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a Permian Basin energy-sector transfer, relocating from California or Louisiana for West Texas employment, or moving a family into a Greenwood or west Odessa suburban home during a housing upswing, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Midland–Odessa moves involve Permian Basin logistics that generic state guides overlook: I-20 corridor routing between the twin cities, energy-boom housing-cycle carrier crunches, limited inventory during boom periods, and dust-storm loading delays on prairie properties — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const midlandOdessaTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Midland–Odessa delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Permian Basin routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, field-gear storage, patio furniture, and home-office setups common in energy-sector households. Send the same inventory to every carrier you compare.',
         'Ask about energy-corridor and prairie logistics. West Odessa and Greenwood new-build streets may need shuttle trucks on narrow cul-de-sacs. Older oil-field housing stock in both cities can have limited trailer turnaround. Martin County ranch properties frequently require long-driveway shuttles. Boom-cycle periods compress carrier availability — confirm scheduling flexibility and weather contingency clauses for dust-storm delays. These accessorials are standard in the Permian Basin — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For energy-sector relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules during housing-cycle volatility.',
@@ -116,7 +116,7 @@ export const midlandOdessaTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Midland–Odessa metro',
       paragraphs: [
-        'Midland County covers downtown Midland, the Wadley corridor, Greenwood, and north-side suburban growth along the I-20 energy-corridor spine. Ector County serves Odessa, west Odessa, and the twin-city\'s southern and western suburban footprint — the two counties function as a single relocation market despite separate municipal boundaries. Martin County to the east covers Gardendale, Stanton, and prairie communities for households comparing twin-city proper against more rural Permian Basin inventory. Our Midland and Ector County directories list vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with energy-sector relocation timelines and prairie property deliveries.',
+        'Midland County covers downtown Midland, the Wadley corridor, Greenwood, and north-side suburban growth along the I-20 energy-corridor spine. Ector County serves Odessa, west Odessa, and the twin-city\'s southern and western suburban footprint — the two counties function as a single relocation market despite separate municipal boundaries. Martin County to the east covers Gardendale, Stanton, and prairie communities for households comparing twin-city proper against more rural Permian Basin inventory. Our Midland and Ector County directories list checked local and regional movers with public registration records where available and county cost guides — including teams experienced with energy-sector relocation timelines and prairie property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Oklahoma, Louisiana, and Texas into the Permian Basin. Pair a reputable interstate linehaul carrier with a Midland or Ector County local crew for final-mile shuttle service when your west Odessa street, new-build subdivision, or Martin County ranch requires it. Cross-link to our Lubbock and Houston guides if you are still deciding between West Texas university stability, Permian Basin energy employment, and Gulf Coast metro alternatives.',
       ],
     },
@@ -137,7 +137,7 @@ export const midlandOdessaTxContent: CityHubContent = {
     },
     {
       title: 'Browse Midland County local movers',
-      description: '10+ vetted companies with energy-corridor, suburban, and prairie move experience.',
+      description: '10+ checked companies with energy-corridor, suburban, and prairie move experience.',
       href: '/local-movers/texas/midland',
     },
     {
@@ -172,12 +172,12 @@ export const midlandOdessaTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

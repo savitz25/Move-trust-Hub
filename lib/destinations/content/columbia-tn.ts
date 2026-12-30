@@ -7,7 +7,7 @@ export const columbiaTnContent: CityHubContent = {
     title:
       'Moving to Columbia, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbia? Compare FMCSA-verified movers serving Maury County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbia? Compare movers’ FMCSA records for Maury County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbia tn',
       'columbia tennessee movers',
@@ -25,7 +25,7 @@ export const columbiaTnContent: CityHubContent = {
       '2026 interstate moving costs to Columbia TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Columbia — historic Mule Town on the Duck River, 45 minutes south of Nashville — offers one of Middle Tennessee\'s most affordable inbound markets in 2026, with walkable downtown charm, Maury County acreage, and housing costs well below Davidson and Williamson counties. Illinois, Georgia, Ohio, and Kentucky households increasingly choose Columbia as a value alternative to Nashville metro premiums while keeping I-65 corridor access to Music City jobs. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Maury County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Columbia — historic Mule Town on the Duck River, 45 minutes south of Nashville — offers one of Middle Tennessee\'s most affordable inbound markets in 2026, with walkable downtown charm, Maury County acreage, and housing costs well below Davidson and Williamson counties. Illinois, Georgia, Ohio, and Kentucky households increasingly choose Columbia as a value alternative to Nashville metro premiums while keeping I-65 corridor access to Music City jobs. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Maury County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from Chicago into a Columbia historic-district bungalow, relocating a family from Atlanta into a new-build subdivision off Bear Creek Pike, or moving a full household from Ohio to a Maury County property with barn and workshop space, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Columbia moves involve Middle Tennessee logistics that generic Nashville guides overlook: narrow streets in the historic Mule Town square, rural gravel driveways in southern Maury County, I-65 and I-840 interchange traffic, and Williamson County spillover for families comparing both sides of the Nashville corridor — all legitimate cost drivers that should appear in writing before you book.',
@@ -34,22 +34,22 @@ export const columbiaTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Chicago → Columbia',
-      href: '/from-chicago-to-columbia-tn',
+      href: '/moving-to/tennessee/columbia-tn',
       miles: '≈480 miles',
     },
     {
       label: 'Atlanta → Columbia',
-      href: '/from-atlanta-to-columbia-tn',
+      href: '/moving-to/tennessee/columbia-tn',
       miles: '≈280 miles',
     },
     {
       label: 'Ohio → Columbia',
-      href: '/from-ohio-to-columbia-tn',
+      href: '/moving-to/tennessee/columbia-tn',
       miles: '≈520 miles',
     },
     {
       label: 'Kentucky → Columbia',
-      href: '/from-kentucky-to-columbia-tn',
+      href: '/moving-to/tennessee/columbia-tn',
       miles: '≈200 miles',
     },
   ],
@@ -107,7 +107,7 @@ export const columbiaTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Columbia delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Middle Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include barn equipment, workshop tools, porch furniture, and basement storage common in Midwest homes headed to Maury County acreage. Send the same inventory to every carrier you compare.',
         'Ask about historic-district and rural logistics. Downtown Columbia\'s Mule Town square features narrow streets and mature trees that may require shuttle trucks when 53-foot trailers cannot navigate safely. Rural Maury County properties often have gravel driveways, gate access, and limited turnaround space. Spring Hill spillover subdivisions may have HOA move-day restrictions. These accessorials are standard in the Columbia corridor — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Confirm binding or not-to-exceed estimate terms in writing before your load leaves origin.',
@@ -116,7 +116,7 @@ export const columbiaTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Columbia corridor',
       paragraphs: [
-        'Maury County is the primary jurisdiction for Columbia, Mount Pleasant, and southern Middle Tennessee communities along the Duck River. Williamson County to the north serves Spring Hill spillover and families comparing Franklin and Brentwood against Columbia\'s affordability — our Maury County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with historic-district shuttle protocols and rural property deliveries.',
+        'Maury County is the primary jurisdiction for Columbia, Mount Pleasant, and southern Middle Tennessee communities along the Duck River. Williamson County to the north serves Spring Hill spillover and families comparing Franklin and Brentwood against Columbia\'s affordability — our Maury County directory lists local and regional movers with public registration records where available and county cost guides, including teams experienced with historic-district shuttle protocols and rural property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, Georgia, Ohio, and Kentucky into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Maury County local crew for final-mile shuttle service when your historic downtown street, gated subdivision, or rural driveway requires it.',
       ],
     },
@@ -137,7 +137,7 @@ export const columbiaTnContent: CityHubContent = {
     },
     {
       title: 'Browse Maury County local movers',
-      description: 'Vetted companies with historic-district, suburban, and rural move experience.',
+      description: 'Checked companies with historic-district, suburban, and rural move experience.',
       href: '/local-movers/tennessee/maury',
     },
     {
@@ -162,12 +162,12 @@ export const columbiaTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

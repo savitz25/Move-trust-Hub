@@ -7,7 +7,7 @@ export const hicksvilleNyContent: CityHubContent = {
     title:
       'Moving to Hicksville, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hicksville in Nassau County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Long Island transit hub, robust economy, excellent shopping, LIRR junction. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hicksville in Nassau County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Long Island transit hub, robust economy, excellent shopping, LIRR junction. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hicksville ny',
       'hicksville ny movers',
@@ -109,7 +109,7 @@ export const hicksvilleNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hicksville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Long Island corridor routes into Hicksville. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, retail-corridor apartment contents, and home-office setups common among commuter and remote-work relocations. Send the same inventory to every carrier you compare.',
         'Ask about Nassau County and Hicksville transit-hub logistics. Northern State Parkway truck restrictions often require off-parkway shuttle staging. LIRR station-adjacent blocks have strict parking and loading windows. Retail-corridor traffic on Route 106 and Broadway affects morning and evening delivery scheduling. Month-end lease turnover May–September compresses central LI availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const hicksvilleNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hicksville corridor',
       paragraphs: [
-        'Nassau County is the primary jurisdiction for Hicksville (ZIP 11801), Massapequa Park, and the greater central-and-South Shore LIRR corridor. Our Nassau County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with LIRR-adjacent parking protocols, parkway shuttle staging, and retail-corridor final-mile deliveries.',
+        'Nassau County is the primary jurisdiction for Hicksville (ZIP 11801), Massapequa Park, and the greater central-and-South Shore LIRR corridor. Our Nassau County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with LIRR-adjacent parking protocols, parkway shuttle staging, and retail-corridor final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Long Island NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Nassau County local crew for final-mile shuttle service when your LIRR station block, parkway routing, or retail-corridor address requires it. Households still weighing Long Island corridors should cross-link to our Massapequa Park guide for quiet village alternatives, our Lindenhurst guide for maritime South Shore comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 11801.',
         'Hicksville\'s LIRR junction connectivity, Broadway Mall retail economy, and Nassau County\'s position as central Long Island\'s primary transit hub shape neighborhood demand across the county. Commuters often target station-adjacent and parkway-access inventory. Retail-and-healthcare workers cluster near Route 106 commercial corridors. Remote workers from Florida and California frequently choose townhouses with home-office space and quick LIRR access. Wherever you land in Nassau County, equal cubic-footage quotes and written parking and shuttle disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,12 +157,12 @@ export const hicksvilleNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const hicksvilleNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hicksville?',
       answer:
-        'From New Jersey, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, LIRR-adjacent and parkway accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New Jersey, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, LIRR-adjacent and parkway accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hicksville compare to Massapequa Park for moving costs?',

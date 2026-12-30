@@ -7,7 +7,7 @@ export const inclineVillageNvContent: CityHubContent = {
     title:
       'Moving to Incline Village, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Incline Village on Lake Tahoe\'s north shore? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-luxury alpine paradise, ski-in access, Crystal Bay, Tahoe Rim Trail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Incline Village on Lake Tahoe\'s north shore? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-luxury alpine paradise, ski-in access, Crystal Bay, Tahoe Rim Trail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to incline village nv',
       'incline village nevada movers',
@@ -109,7 +109,7 @@ export const inclineVillageNvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Incline Village delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80, US-50, and Sierra Nevada corridor routes into Incline Village. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, ski equipment, garage workshop tools, patio furniture, and outdoor recreation gear common among California downsizers and Reno-Tahoe corporate relocations. Send the same inventory to every carrier you compare.',
         'Ask about Washoe County and Incline Village logistics. Crystal Bay lakefront addresses frequently require shuttle trucks and staging on narrow alpine roads when 53-foot trailers cannot navigate steep lakefront approaches. Ski-in-access neighborhoods often need mountain-pass winter contingency language and HOA move-day reservations during December–February ski-season peaks. Washoe County school-year closing clusters (May and August) and California spillover volume (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Alpine HOA move-day reservations and gate coordination are standard in north-shore subdivisions — disclose HOA requirements and driveway grade before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nevada-bound shipments from California, Arizona, Texas, Utah, New York, and Florida.',
@@ -118,7 +118,7 @@ export const inclineVillageNvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Incline Village corridor',
       paragraphs: [
-        'Washoe County is the primary jurisdiction for Incline Village (ZIP 89451), Reno, Sparks, and surrounding Reno-Tahoe metro communities. Our Washoe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crystal Bay lakefront shuttle deliveries, ski-in-access steep-driveway protocols, and Tahoe Rim corridor mountain-home accessorial requirements.',
+        'Washoe County is the primary jurisdiction for Incline Village (ZIP 89451), Reno, Sparks, and surrounding Reno-Tahoe metro communities. Our Washoe County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Crystal Bay lakefront shuttle deliveries, ski-in-access steep-driveway protocols, and Tahoe Rim corridor mountain-home accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Sierra Nevada lanes from California, Arizona, and Utah into the Incline Village north-shore corridor. Pair a reputable interstate linehaul carrier with a Washoe County local crew for final-mile shuttle service when your Crystal Bay lakefront home, ski-in-access chalet, or Tahoe Rim mountain property requires it. Households still weighing Nevada destinations should cross-link to our Reno guide for Biggest Little City tech-hub comparison, our Sparks guide for East-Reno accessibility, our Carson City guide for Eagle Valley capital stability, our Henderson guide for Clark County family gold standard, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89451.',
         'Lake Tahoe north-shore lifestyle demand, California tax-spillover volume, and ski-resort employment shape neighborhood preferences across Incline Village. Affluent downsizers often target Crystal Bay for lakefront prestige and deliberate Tahoe Rim Trail recreation access. Ski-resort professionals gravitate toward ski-in-access neighborhoods while preserving north-shore catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Tahoe Rim corridor homes for mountain inventory at lower carrying costs than coastal metros — though still at Washoe-Tahoe ultra-premium tiers versus Reno alternatives. Wherever you land in Incline Village, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const inclineVillageNvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -220,7 +220,7 @@ export const inclineVillageNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Incline Village?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Crystal Bay or ski-in-access accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Crystal Bay or ski-in-access accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Incline Village compare to Reno for moving costs?',

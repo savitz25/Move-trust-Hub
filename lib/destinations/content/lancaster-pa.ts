@@ -7,7 +7,7 @@ export const lancasterPaContent: CityHubContent = {
     title:
       'Moving to Lancaster, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lancaster in Lancaster County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Top livability, food and arts scene, Amish farmland, strong NJ/NY inbound. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lancaster in Lancaster County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Top livability, food and arts scene, Amish farmland, strong NJ/NY inbound. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lancaster pa',
       'lancaster pa movers',
@@ -110,7 +110,7 @@ export const lancasterPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lancaster delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Lancaster County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Lancaster County and Amish Country logistics. Historic downtown Lancaster properties on King Street and Prince Street may need shuttle trucks on narrower blocks. Amish Country townships frequently involve long carries from paved roads to farmhouse driveways where 53-foot trailers cannot turn around. New-construction streets in Manheim Township and East Lampeter subdivisions may prohibit full-size trailers until streets are complete. Summer peak season and New Jersey spillover closing-date clusters (May–September) compress carrier availability on US-30 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from New York, New Jersey, and beyond.',
@@ -119,7 +119,7 @@ export const lancasterPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lancaster corridor',
       paragraphs: [
-        'Lancaster County is the primary jurisdiction for Lancaster city (ZIP 17602), Lititz, Ephrata, Manheim, Willow Street, Denver, and the greater Route 30 and US-222 corridor. Our Lancaster County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Amish Country rural deliveries, downtown Lancaster shuttle staging, and new-subdivision protocols in Manheim Township and Hempfield.',
+        'Lancaster County is the primary jurisdiction for Lancaster city (ZIP 17602), Lititz, Ephrata, Manheim, Willow Street, Denver, and the greater Route 30 and US-222 corridor. Our Lancaster County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Amish Country rural deliveries, downtown Lancaster shuttle staging, and new-subdivision protocols in Manheim Township and Hempfield.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the Lancaster County corridor. Pair a reputable interstate linehaul carrier with a Lancaster County local crew for final-mile shuttle service when your subdivision, downtown property, or Amish Country acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Harrisburg Capital Region guide, our Reading & York guide, our Phoenixville guide for Chester County comparison, our Hatfield & Spring City guide for Philadelphia-orbit affordability, our Montgomery Main Line guide, our Bucks & Delaware guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 17602.',
         'Lancaster General Health, Armstrong World Industries heritage, and the county\'s position as a Central Pennsylvania commercial hub shape neighborhood demand across Lancaster County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Manheim Township, Lititz, and Hempfield subdivisions for school quality. Remote workers cluster in downtown Lancaster and walkable boroughs. Amish Country and southern township buyers prioritize acreage and rural access. Wherever you land in Lancaster County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -198,12 +198,12 @@ export const lancasterPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -256,7 +256,7 @@ export const lancasterPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lancaster?',
       answer:
-        'From New York, New Jersey, Maryland, Virginia, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural or subdivision accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Maryland, Virginia, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural or subdivision accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lancaster compare to Philadelphia suburbs for moving costs?',

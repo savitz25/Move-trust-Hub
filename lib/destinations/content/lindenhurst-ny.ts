@@ -7,7 +7,7 @@ export const lindenhurstNyContent: CityHubContent = {
     title:
       'Moving to Lindenhurst, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lindenhurst in Suffolk County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Classic maritime village, South Shore beaches, brewery revival, downtown reinvestment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lindenhurst in Suffolk County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Classic maritime village, South Shore beaches, brewery revival, downtown reinvestment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lindenhurst ny',
       'lindenhurst ny movers',
@@ -109,7 +109,7 @@ export const lindenhurstNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lindenhurst delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Long Island corridor routes into Suffolk County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, kayaks and marine gear common among South Shore waterfront relocations, and home-office setups. Send the same inventory to every carrier you compare.',
         'Ask about Suffolk County and Lindenhurst South Shore logistics. Venetian Shores canal-side streets frequently prohibit 53-foot trailers, requiring shuttle trucks staged on main corridors. Southern State Parkway and Sunrise Highway low-bridge routing may affect carrier approach paths and add mileage. LIRR station-adjacent parking permit limits near Lindenhurst station affect staging. Month-end lease turnover and summer beach-season moves compress delivery scheduling May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const lindenhurstNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lindenhurst corridor',
       paragraphs: [
-        'Suffolk County is the primary jurisdiction for Lindenhurst (ZIP 11757), Babylon, West Islip, Copiague, and the greater South Shore LIRR Babylon Branch corridor. Our Suffolk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with canal-side shuttle protocols, parkway bridge routing, and South Shore final-mile deliveries.',
+        'Suffolk County is the primary jurisdiction for Lindenhurst (ZIP 11757), Babylon, West Islip, Copiague, and the greater South Shore LIRR Babylon Branch corridor. Our Suffolk County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with canal-side shuttle protocols, parkway bridge routing, and South Shore final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Pennsylvania into the Long Island South Shore corridor. Pair a reputable interstate linehaul carrier with a Suffolk County local crew for final-mile shuttle service when your canal-side street, parkway-restricted approach, or tight suburban block requires it. Households still weighing Downstate corridors should cross-link to our Hicksville guide for Long Island transit-hub comparison, our Massapequa Park guide for Nassau village alternatives, our New Rochelle guide for Westchester coastal comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 11757.',
         'Lindenhurst\'s Great South Bay waterfront, downtown brewery revival, and LIRR Babylon Branch station shape neighborhood demand across Suffolk County. NYC spillover professionals often target Venetian Shores canal communities and LIRR-adjacent blocks. Waterfront-lifestyle households cluster near Great South Bay and West Gilgo corridor access. Families seeking cape-and-ranch inventory choose North Lindenhurst and surrounding South Shore suburbs. Wherever you land in Suffolk County, equal cubic-footage quotes and written canal-side and parkway-routing accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const lindenhurstNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const lindenhurstNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lindenhurst?',
       answer:
-        'From New York, New Jersey, Florida, and Pennsylvania origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canal-side or parkway-routing accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and Pennsylvania origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canal-side or parkway-routing accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lindenhurst compare to Hicksville for moving costs?',

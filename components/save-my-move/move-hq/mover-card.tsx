@@ -20,6 +20,7 @@ type MoverCardProps = {
   onNotesChange: (id: string, notes: string) => Promise<void>;
   onRemove: (id: string) => Promise<void>;
   demo?: boolean;
+  sourceLabel?: 'This device' | 'Account';
 };
 
 function companyInitials(name: string): string {
@@ -40,6 +41,7 @@ export function MoverCard({
   onNotesChange,
   onRemove,
   demo = false,
+  sourceLabel,
 }: MoverCardProps) {
   const [notesOpen, setNotesOpen] = useState(Boolean(notes?.trim()));
 
@@ -81,6 +83,9 @@ export function MoverCard({
                   <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
                 </Link>
               )}
+              {sourceLabel ? (
+                <p className="mt-1 text-xs font-medium text-muted-foreground">{sourceLabel}</p>
+              ) : null}
               <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                 {summary?.isVerified && (
                   <span className="inline-flex items-center gap-1 rounded-full bg-primary/50/10 px-2 py-0.5 text-[#E04410] font-medium">
@@ -88,22 +93,7 @@ export function MoverCard({
                     FMCSA
                   </span>
                 )}
-                {summary && summary.overallRating > 0 && (
-                  <span className="inline-flex items-center gap-1 tabular-nums">
-                    <Star className="h-3 w-3 text-amber-500 fill-amber-500" aria-hidden="true" />
-                    {summary.overallRating.toFixed(1)}
-                    <span className="text-muted-foreground">
-                      ({summary.reviewCount.toLocaleString()})
-                    </span>
-                  </span>
-                )}
-
               </div>
-              {summary && summary.overallRating > 0 && (
-                <div className="mt-1.5">
-                  <StarRating rating={summary.overallRating} size="sm" showNumber={false} />
-                </div>
-              )}
             </div>
 
             <Button
@@ -133,7 +123,8 @@ export function MoverCard({
           </button>
           {notesOpen && (
             <Input
-              className="mt-2 text-sm"
+              className="ph-no-capture mt-2 text-sm"
+              data-ph-mask=""
               placeholder="Only you can see these notes"
               defaultValue={notes ?? ''}
               disabled={demo}

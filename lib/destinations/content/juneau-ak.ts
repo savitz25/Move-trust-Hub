@@ -7,7 +7,7 @@ export const juneauAkContent: CityHubContent = {
     title:
       'Moving to Juneau, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Juneau, Alaska\'s state capital? Compare FMCSA-verified movers, estimate barge and ferry final-mile costs with our free calculator, and research carriers in our independent directory. State capital, government jobs, Tongass National Forest. No road access — shipments route via PNW ports. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Juneau, Alaska\'s state capital? Compare movers’ FMCSA records, estimate barge and ferry final-mile costs with our free calculator, and research carriers in our independent directory. State capital, government jobs, Tongass National Forest. No road access — shipments route via PNW ports. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to juneau ak',
       'juneau ak movers',
@@ -113,7 +113,7 @@ export const juneauAkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Juneau delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on mainland-to-Juneau marine corridors. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, outdoor gear, and home-office setups common among Washington and California spillover relocations to Southeast Alaska. Send the same inventory to every carrier you compare.',
         'Ask about Juneau and Southeast Alaska marine logistics. Mainland shipments consolidate at Pacific Northwest ports (Seattle, Tacoma) and transit by commercial barge or Alaska Marine Highway ferry — there is no overland trucking to Juneau. Confirm whether your quote includes Lower 48 linehaul to PNW port, port staging fees, barge or ferry sailing scheduling, and Juneau final-mile drayage. Mendenhall Valley properties typically receive truck delivery after marine arrival; downtown hillside homes frequently require shuttle trucks on narrow roads. Book early during May–September peak marine season and confirm delivery spread windows that account for 14–30 day multi-leg transit.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alaska-bound marine shipments from Washington, California, Texas, and Colorado.',
@@ -124,7 +124,7 @@ export const juneauAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Juneau corridor',
       paragraphs: [
-        'The City and Borough of Juneau is the primary jurisdiction for Juneau city (ZIP 99801), Douglas, Mendenhall Valley, and Auke Bay. Our Juneau Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with PNW port-to-barge coordination, hillside shuttle deliveries, and state-government transfer closing alignment from Washington and California origins.',
+        'The City and Borough of Juneau is the primary jurisdiction for Juneau city (ZIP 99801), Douglas, Mendenhall Valley, and Auke Bay. Our Juneau Borough directory lists local and regional movers with public registration records where available and borough cost guides — including teams experienced with PNW port-to-barge coordination, hillside shuttle deliveries, and state-government transfer closing alignment from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled marine-shipping lanes from Washington, California, Texas, and Colorado into the Juneau Southeast Alaska corridor via Seattle and Tacoma PNW ports. Pair a reputable interstate linehaul carrier with a Juneau Borough local crew for final-mile shuttle service when your hillside property, narrow road, or downtown staging window requires it. Households still weighing Alaska corridors should cross-link to our Anchorage guide for Road System urban hub comparison, our Fairbanks guide for Interior affordability, our Sitka guide for maritime heritage community living, our Ketchikan guide for Inside Passage tourism corridors, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99801.',
         'State-capital government employment, Tongass outdoor lifestyle, and Inside Passage community character shape neighborhood preferences across Juneau. Families often target Mendenhall Valley for school access and practical post-barge final-mile logistics. Government professionals gravitate toward downtown Juneau and Douglas for walkable capital-city employment proximity. Outdoor-oriented households frequently choose Auke Bay and north-end corridors for rainforest trail and waterfront access despite hillside accessorial requirements. Wherever you land in Juneau, equal cubic-footage quotes and written PNW port-to-barge-to-door transit disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -173,12 +173,12 @@ export const juneauAkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const juneauAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Juneau?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $12,000 to $22,000 for full-service interstate and marine transport in 2026. Final price depends on exact volume, packing services, PNW port routing, barge or ferry sailing, hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $12,000 to $22,000 for full-service interstate and marine transport in 2026. Final price depends on exact volume, packing services, PNW port routing, barge or ferry sailing, hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Juneau compare to Anchorage for moving costs?',

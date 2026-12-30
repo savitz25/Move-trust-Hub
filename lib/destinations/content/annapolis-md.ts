@@ -7,7 +7,7 @@ export const annapolisMdContent: CityHubContent = {
     title:
       'Moving to Annapolis, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Annapolis in Anne Arundel County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Sailing capital, Naval Academy, colonial waterfront, Eastport, Ego Alley. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Annapolis in Anne Arundel County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Sailing capital, Naval Academy, colonial waterfront, Eastport, Ego Alley. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to annapolis md',
       'annapolis md movers',
@@ -109,7 +109,7 @@ export const annapolisMdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Annapolis delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on US-50 and I-97 corridor routes into Anne Arundel County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, nautical equipment, and patio furniture common among Virginia spillover households and waterfront relocations. Send the same inventory to every carrier you compare.',
         'Ask about Anne Arundel County and Annapolis Chesapeake logistics. Historic Annapolis and Eastport buildings frequently require cobblestone shuttle staging, stairwell long carries, and harbor parking permits that can add half a day to delivery scheduling. Murray Hill and newer subdivisions often need HOA move-day reservations and gate coordination. Ego Alley corridor deliveries frequently require off-peak scheduling when summer sailing events compress downtown traffic. Naval Academy graduation season (May) and summer tourism (June–August) compress carrier availability along West Street — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maryland-bound shipments from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins.',
@@ -118,7 +118,7 @@ export const annapolisMdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Annapolis corridor',
       paragraphs: [
-        'Anne Arundel County is the primary jurisdiction for Annapolis (ZIP 21401), Eastport, Historic Annapolis, Murray Hill, the Ego Alley corridor, and surrounding Chesapeake communities. Our Anne Arundel County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic Annapolis cobblestone shuttle staging, Eastport waterfront long carries, and Murray Hill HOA move-day reservations.',
+        'Anne Arundel County is the primary jurisdiction for Annapolis (ZIP 21401), Eastport, Historic Annapolis, Murray Hill, the Ego Alley corridor, and surrounding Chesapeake communities. Our Anne Arundel County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Historic Annapolis cobblestone shuttle staging, Eastport waterfront long carries, and Murray Hill HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover into Anne Arundel County. Pair a reputable interstate linehaul carrier with an Anne Arundel County local crew for final-mile shuttle service when your Eastport condo, Historic Annapolis brick home, Murray Hill cul-de-sac, or Ego Alley corridor estate requires it. Households still weighing Maryland destinations should cross-link to our Severna Park guide for Severn River peninsula prestige, our Baltimore guide for Fells Point urban value, our Frederick guide for Catoctin mountain-town culture, our Easton guide for Eastern Shore arts pace, our Bethesda guide for NIH corridor employment, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21401.',
         'Naval Academy employment, sailing-culture lifestyle demand, and Virginia spillover volume shape neighborhood preferences across Annapolis. Defense contractors and maritime professionals often target Eastport and Historic Annapolis for walkable amenities and waterfront character. Families prioritizing established school catchments gravitate toward Murray Hill while preserving Anne Arundel County access. Sailing enthusiasts frequently choose Ego Alley corridor inventory with deliberate harbor-event scheduling. New York and California spillover households gravitate toward Historic Annapolis colonials for space at lower per-square-foot costs than coastal metros. Wherever you land in Annapolis, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const annapolisMdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const annapolisMdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Annapolis?',
       answer:
-        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic Annapolis or Eastport accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic Annapolis or Eastport accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Annapolis compare to Severna Park for moving costs?',

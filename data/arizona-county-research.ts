@@ -25,7 +25,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Snowbird and retirement downsizing moves often need storage and seasonal scheduling — confirm flexible timing.',
       'Confirm insurance for high-value suburban and golf-community homes.',
       'Book early for peak seasons (October–April snowbird influx, May–September heat) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pima: {
@@ -44,7 +44,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value retirement-community and foothills homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pinal: {
@@ -61,7 +61,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Phoenix metro traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   yavapai: {
@@ -78,7 +78,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mohave: {
@@ -96,7 +96,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Extreme summer heat affects loading schedules — confirm early-morning crew windows.',
       'Confirm insurance for high-value riverfront and retirement-community homes.',
       'Book early for peak snowbird seasons (October–April) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   yuma: {
@@ -114,7 +114,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Extreme summer heat severely limits outdoor loading — confirm early-morning scheduling.',
       'Agricultural and military (MCAS Yuma) relocations may need specialized scheduling — confirm experience.',
       'Book early for winter snowbird influx (October–March) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   coconino: {
@@ -131,7 +131,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak tourist seasons (May–September).',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cochise: {
@@ -149,7 +149,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Border-region long-distance hauls may need interstate FMCSA authority — confirm licensing.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   navajo: {
@@ -166,7 +166,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   apache: {
@@ -183,7 +183,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   gila: {
@@ -200,7 +200,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'santa-cruz': {
@@ -217,7 +217,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   graham: {
@@ -234,7 +234,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'la-paz': {
@@ -251,7 +251,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   greenlee: {
@@ -269,7 +269,7 @@ export const arizonaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Remote mountain roads affect truck access and scheduling — confirm vehicle size and route planning.',
       'Long-distance hauls to Tucson or Phoenix are common — confirm interstate FMCSA authority.',
       'Book early — limited local crew availability in rural Greenlee County.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

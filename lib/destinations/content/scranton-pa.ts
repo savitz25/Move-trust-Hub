@@ -7,7 +7,7 @@ export const scrantonPaContent: CityHubContent = {
     title:
       'Moving to Scranton, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Scranton in Lackawanna County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Electric City, affordable housing, up-and-coming downtown, East Coast commutable. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Scranton in Lackawanna County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic Electric City, affordable housing, up-and-coming downtown, East Coast commutable. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to scranton pa',
       'scranton pa movers',
@@ -109,7 +109,7 @@ export const scrantonPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Scranton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Lackawanna County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among remote-work relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Lackawanna County and Scranton urban logistics. Hill Section and Green Ridge properties frequently require shuttle trucks on steep, narrow streets where 53-foot trailers cannot safely access. Downtown loft conversions on Wyoming Avenue and Linden Street may need long carries from street-level staging and building COI coordination. Historic rowhomes in Dunmore and West Scranton often involve stairwell equipment constraints. Summer peak season and New York spillover closing-date clusters (May–September) compress carrier availability on I-81 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const scrantonPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Scranton corridor',
       paragraphs: [
-        'Lackawanna County is the primary jurisdiction for Scranton city (ZIP 18503), Dunmore, Clarks Summit, South Abington Township, and the greater I-81 Northeast PA corridor. Our Lackawanna County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, downtown loft deliveries, and historic rowhome accessorial protocols.',
+        'Lackawanna County is the primary jurisdiction for Scranton city (ZIP 18503), Dunmore, Clarks Summit, South Abington Township, and the greater I-81 Northeast PA corridor. Our Lackawanna County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with hillside shuttle staging, downtown loft deliveries, and historic rowhome accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Pennsylvania, Maryland, and Florida into the I-81 Scranton corridor. Pair a reputable interstate linehaul carrier with a Lackawanna County local crew for final-mile shuttle service when your hillside property, downtown loft, or suburban cul-de-sac requires it. Households still weighing Northeast Pennsylvania corridors should cross-link to our Bethlehem guide for Lehigh Valley comparison, our Philadelphia guide, our Elmira guide for Southern Tier alternatives, our New Jersey statewide hub, our New York statewide hub, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18503.',
         'Geisinger Commonwealth hiring, University of Scranton employment, and New York-New Jersey spillover demand shape neighborhood preferences across Lackawanna County. Healthcare professionals often target neighborhoods near the medical campus. New York and New Jersey spillover buyers frequently choose Clarks Summit and South Abington for school quality and suburban inventory. Downtown revitalization attracts loft buyers and remote workers seeking walkable Electric City amenities. Northern township buyers prioritize acreage and Pocono outdoor access. Wherever you land in Lackawanna County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const scrantonPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const scrantonPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Scranton?',
       answer:
-        'From New York, New Jersey, Pennsylvania, Maryland, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or loft accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Pennsylvania, Maryland, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or loft accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Scranton compare to Bethlehem for moving costs?',

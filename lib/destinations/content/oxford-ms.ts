@@ -7,7 +7,7 @@ export const oxfordMsContent: CityHubContent = {
     title:
       'Moving to Oxford, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Oxford in Lafayette County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Sophisticated Ole Miss college town, culinary scene, outdoor recreation. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Oxford in Lafayette County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Sophisticated Ole Miss college town, culinary scene, outdoor recreation. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to oxford ms',
       'oxford ms movers',
@@ -110,7 +110,7 @@ export const oxfordMsContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Oxford delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast corridors into Lafayette County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, and outdoor recreation gear common among Louisiana and Tennessee spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Oxford and Lafayette County logistics. Historic Square properties frequently require shuttle trucks and careful staging on narrow streets. Faculty estates may need long carries from street parking and HOA move-in scheduling. Ole Miss semester closing clusters (especially August) compress carrier availability on I-55 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Mississippi-bound shipments from Louisiana, Tennessee, Alabama, and beyond.',
@@ -119,7 +119,7 @@ export const oxfordMsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Oxford corridor',
       paragraphs: [
-        'Lafayette County is the primary jurisdiction for Oxford city (ZIP 38655) and surrounding North Mississippi communities. Our Lafayette County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle deliveries, faculty-estate accessorial protocols, and cross-state university closing coordination from Louisiana and Tennessee origins.',
+        'Lafayette County is the primary jurisdiction for Oxford city (ZIP 38655) and surrounding North Mississippi communities. Our Lafayette County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic-district shuttle deliveries, faculty-estate accessorial protocols, and cross-state university closing coordination from Louisiana and Tennessee origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Tennessee, Alabama, Texas, and Florida into the Oxford North Mississippi corridor. Pair a reputable interstate linehaul carrier with a Lafayette County local crew for final-mile shuttle service when your historic property, narrow street, or campus-adjacent address requires it. Households still weighing Mississippi corridors should cross-link to our Jackson guide for state-capital employment comparison, our Madison guide for A+ school suburb living, our Hattiesburg guide for Hub City university economy context, our Gulfport guide for Gulf Coast coastal comparison, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 38655.',
         'Sophisticated college-town living, Ole Miss employment, and culinary-scene reputation shape neighborhood preferences across Oxford. Faculty households often target College Hill and Old Taylor Road for campus proximity and Lafayette County school access. Remote workers gravitate toward Square-adjacent walkable inventory for restaurant and retail density. Outdoor enthusiasts frequently choose subdivisions near Sardis Lake and Holly Springs National Forest with weekend recreation flexibility. Wherever you land in Oxford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -173,12 +173,12 @@ export const oxfordMsContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const oxfordMsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Oxford?',
       answer:
-        'From Louisiana, Tennessee, Alabama, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Louisiana, Tennessee, Alabama, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Oxford compare to Jackson for moving costs?',

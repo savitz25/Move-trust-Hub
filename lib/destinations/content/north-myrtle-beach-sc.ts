@@ -7,7 +7,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     title:
       'Moving to North Myrtle Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to North Myrtle Beach? Compare FMCSA-verified movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Cherry Grove, Barefoot Resort, and Main Street neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to North Myrtle Beach? Compare movers’ FMCSA records for Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Cherry Grove, Barefoot Resort, and Main Street neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to north myrtle beach sc',
       'north myrtle beach movers',
@@ -24,7 +24,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
       '2026 interstate moving costs to North Myrtle Beach SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'North Myrtle Beach anchors the northern Grand Strand — where shag dance halls line Main Street, Cherry Grove Pier stretches into the Atlantic, and family-friendly beaches draw retirees and second-home buyers from the Northeast and Midwest. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers serving Cherry Grove, Ocean Drive, Barefoot Resort, and the Little River corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'North Myrtle Beach anchors the northern Grand Strand — where shag dance halls line Main Street, Cherry Grove Pier stretches into the Atlantic, and family-friendly beaches draw retirees and second-home buyers from the Northeast and Midwest. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers serving Cherry Grove, Ocean Drive, Barefoot Resort, and the Little River corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a Cherry Grove oceanfront condo, downsizing from a Pennsylvania rowhouse into a Barefoot Resort villa, or moving a full household into a Main Street-adjacent neighborhood, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where summer rental turnover, gated-community shuttle rules, and shag-festival weekend traffic can complicate delivery scheduling if your carrier has not planned for Grand Strand logistics.',
@@ -111,7 +111,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a North Myrtle Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Carolina routes. Use our room-by-room calculator to document cubic feet and estimated weight — include porch rockers, beach chairs, garage storage, and outdoor grills that Northeast homes often accumulate. Send the same inventory to every carrier you compare.',
         'Ask about Grand Strand access logistics. Oceanfront condos along Ocean Boulevard and Cherry Grove frequently require certificates of insurance naming the building, freight elevator reservations, and time-limited loading zones. Barefoot Resort and similar gated communities may need shuttle trucks because full-size trailers cannot clear entrance gates or navigate cul-de-sacs behind golf courses. Canal-front homes often have limited street parking during peak summer weekends — confirm your carrier\'s plan before booking a Friday delivery in July.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how straightforward your Cherry Grove or Main Street address may appear on a map.',
@@ -120,7 +120,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the North Myrtle Beach corridor',
       paragraphs: [
-        'Horry County is the primary jurisdiction for North Myrtle Beach, Cherry Grove, Ocean Drive, and the Barefoot Resort communities. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with oceanfront condo protocols and gated-community shuttle delivery.',
+        'Horry County is the primary jurisdiction for North Myrtle Beach, Cherry Grove, Ocean Drive, and the Barefoot Resort communities. Our Horry County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with oceanfront condo protocols and gated-community shuttle delivery.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your building or HOA requires it. If your closing is near the North Carolina border, also review movers serving Brunswick and New Hanover counties for spillover coverage into the Little River and Calabash corridor.',
         'Compare North Myrtle Beach with sibling Grand Strand hubs — Surfside Beach for quieter Family Beach living, Atlantic Beach for historic coastal heritage, and Garden City Beach for pier-village charm spanning Horry and Georgetown counties — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -150,7 +150,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and Grand Strand delivery experience.',
+      description: '10+ checked companies with ratings, services, and Grand Strand delivery experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {
@@ -165,12 +165,12 @@ export const northMyrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -243,7 +243,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to North Myrtle Beach?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, beach-access accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, beach-access accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect North Myrtle Beach condo and HOA moves?',

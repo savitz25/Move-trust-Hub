@@ -135,3 +135,31 @@ test('license how-to opens Verify DOT and ranking stays with research', () => {
   assert.equal(routeConsumerIntent('What is the best mover in Florida?'), null);
   assert.equal(routeConsumerIntent('Cheapest mover from Florida to New York'), null);
 });
+
+test('city-to-city moves open Move Plan even without "I am"', () => {
+  const city = routeConsumerIntent('moving from chicago to denver');
+  assert.equal(city?.kind, 'move_plan');
+  if (city?.kind === 'move_plan') {
+    assert.equal(city.origin, 'chicago');
+    assert.equal(city.destination, 'denver');
+    assert.equal(city.href, '/my-move?from=chicago&to=denver');
+  }
+
+  const titled = routeConsumerIntent('Moving from Chicago to Denver');
+  assert.equal(titled?.kind, 'move_plan');
+  if (titled?.kind === 'move_plan') {
+    assert.equal(titled.origin, 'Chicago');
+    assert.equal(titled.destination, 'Denver');
+  }
+});
+
+test('an unnamed broker or carrier question explains the role instead of listing companies', () => {
+  assert.deepEqual(routeConsumerIntent('is my mover a broker'), {
+    kind: 'role_guide',
+    href: '/resources/carrier-vs-broker?check=one',
+  });
+  assert.equal(routeConsumerIntent('is this company a carrier?')?.kind, 'role_guide');
+  assert.equal(routeConsumerIntent('is allied van lines a broker'), null);
+  assert.equal(routeConsumerIntent('is american van lines legit')?.kind, 'company');
+});
+

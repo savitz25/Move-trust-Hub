@@ -9,6 +9,7 @@
  */
 import { mkdirSync, writeFileSync } from 'fs';
 import { resolve } from 'path';
+import { pathToFileURL } from 'url';
 import { computeReputationScore } from '@/data/seed-companies';
 import { mergeServicesWithEntityType } from '@/lib/fmcsa/derive-directory-services';
 import {
@@ -16,11 +17,17 @@ import {
   extractDisplayFieldsFromSnapshot,
 } from '@/lib/fmcsa/refresh/batch-fields';
 import { fetchFmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/fetch-carrier-core';
+import {
+  normalizeFmcsaUsdot,
+  planSnapshotRaw,
+  verifiedComplaintCount,
+} from '@/lib/fmcsa/complaint-evidence';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
-import type { CompanyRefreshRow } from '@/lib/fmcsa/refresh/types';
+import type { CompanyRefreshRow, FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 import { buildVerificationSourcesFromOnboarding } from '@/lib/suggestions/build-verification-sources';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -35,7 +42,7 @@ const REMOVAL_TARGETS = [
 ] as const;
 
 const COMPANY_SELECT =
-  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, verification_sources';
+  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, verification_sources, updated_at';
 
 type ChangeLog = {
   executedAt: string;
@@ -67,6 +74,68 @@ async function countRelatedData(admin: ReturnType<typeof createAdminClient>, com
   return counts;
 }
 
+/** JK Moving's company USDOT changes. Previous-carrier raw, cargo, audit, and complaint columns are not carried over. */
+export function buildJkMovingFmcsaUpdate(
+  company: CompanyRefreshRow,
+  snapshot: FmcsaCarrierSnapshot,
+  checkedAt: string
+): Record<string, unknown> {
+  const oldDot = normalizeFmcsaUsdot(company.usdot_number);
+  const rawPlan = planSnapshotRaw(company.fmcsa_raw, snapshot, {
+    currentUsdot: oldDot,
+    resultingUsdot: JK_NEW_DOT,
+  });
+  if (!rawPlan.writeRaw) {
+    throw new Error(`FMCSA record does not match USDOT ${JK_NEW_DOT}`);
+  }
+
+  const displayFields = extractDisplayFieldsFromSnapshot(snapshot);
+  const existingServices = (company.services ?? []) as import('@/types').ServiceType[];
+  const services = mergeServicesWithEntityType(existingServices, displayFields.entityType);
+  const nextMc = snapshot.mcNumber?.replace(/\D/g, '') || company.mc_number;
+  const verificationSources = buildVerificationSourcesFromOnboarding({
+    fmcsaSnapshot: snapshot,
+    fmcsaRaw: rawPlan.raw,
+    google: null,
+    publicScrape: null,
+  });
+  const reputationScore = computeReputationScore({
+    overallRating: company.overall_rating ?? 0,
+    reviewCount: company.review_count,
+    fmcsaComplaints: rawPlan.droppedStoredCarrier
+      ? verifiedComplaintCount(snapshot)
+      : verifiedComplaintCount(snapshot) ?? company.fmcsa_complaints,
+    fmcsaShipments: snapshot.shipments,
+    bbbRating: (company.bbb_rating as 'NR') ?? 'NR',
+    bbbAccredited: company.bbb_accredited,
+    isVerified: company.is_verified,
+    yearsInBusiness: company.years_in_business ?? 0,
+  });
+
+  return {
+    usdot_number: JK_NEW_DOT,
+    mc_number: nextMc,
+    fmcsa_safety_rating: snapshot.safetyRating,
+    ...(rawPlan.setComplaintColumns
+      ? { fmcsa_complaints: rawPlan.complaintCount, complaints_last_12m: rawPlan.complaintCount }
+      : {}),
+    fmcsa_shipments: snapshot.shipments,
+    authority_active: snapshot.authorityActive,
+    out_of_service: snapshot.outOfService,
+    revocation_date: snapshot.revocationDate,
+    data_hash: computeFmcsaDataHash(snapshot),
+    fmcsa_last_checked: checkedAt,
+    fmcsa_legal_name: snapshot.legalName ?? null,
+    fmcsa_raw: rawPlan.raw,
+    services,
+    reputation_score: reputationScore,
+    verification_sources: verificationSources,
+    verification_last_synced_at: checkedAt,
+    last_updated: checkedAt,
+    updated_at: checkedAt,
+  };
+}
+
 async function refreshJkMovingFmcsa(
   admin: ReturnType<typeof createAdminClient>,
   company: CompanyRefreshRow,
@@ -79,56 +148,27 @@ async function refreshJkMovingFmcsa(
     throw new Error(`FMCSA lookup failed for DOT ${JK_NEW_DOT}`);
   }
 
-  const dataHash = computeFmcsaDataHash(snapshot);
+  const checkedAt = new Date().toISOString();
+  buildJkMovingFmcsaUpdate(company, snapshot, checkedAt); // throws on a USDOT mismatch, dry run included
   const fieldChanges = detectBatchFieldChanges(company, snapshot);
   const displayFields = extractDisplayFieldsFromSnapshot(snapshot);
-  const existingServices = (company.services ?? []) as import('@/types').ServiceType[];
-  const services = mergeServicesWithEntityType(existingServices, displayFields.entityType);
-
-  const reputationScore = computeReputationScore({
-    overallRating: company.overall_rating ?? 0,
-    reviewCount: company.review_count,
-    fmcsaComplaints: snapshot.complaintsLast12m,
-    fmcsaShipments: snapshot.shipments,
-    bbbRating: (company.bbb_rating as any) ?? 'NR',
-    bbbAccredited: company.bbb_accredited,
-    isVerified: company.is_verified,
-    yearsInBusiness: company.years_in_business ?? 0,
-  });
-
-  const nextMc = snapshot.mcNumber?.replace(/\D/g, '') || company.mc_number;
-  const verificationSources = buildVerificationSourcesFromOnboarding({
-    fmcsaSnapshot: snapshot,
-    fmcsaRaw: snapshot.raw,
-    google: null,
-    publicScrape: null,
-  });
-
-  const updatePayload = {
-    usdot_number: JK_NEW_DOT,
-    mc_number: nextMc,
-    fmcsa_safety_rating: snapshot.safetyRating,
-    fmcsa_complaints: snapshot.complaintsLast12m,
-    fmcsa_shipments: snapshot.shipments,
-    complaints_last_12m: snapshot.complaintsLast12m,
-    authority_active: snapshot.authorityActive,
-    out_of_service: snapshot.outOfService,
-    revocation_date: snapshot.revocationDate,
-    data_hash: dataHash,
-    fmcsa_last_checked: new Date().toISOString(),
-    fmcsa_legal_name: snapshot.legalName ?? null,
-    fmcsa_raw: snapshot.raw,
-    services,
-    reputation_score: reputationScore,
-    verification_sources: verificationSources,
-    verification_last_synced_at: new Date().toISOString(),
-    last_updated: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
-  };
 
   if (!dryRun) {
-    const { error } = await admin.from('companies').update(updatePayload).eq('id', company.id);
-    if (error) throw new Error(`JK Moving update failed: ${error.message}`);
+    // USDOT changes here, so the shared writer drops any _safer_hhg_audit for the old DOT.
+    const write = await guardedCompanyFmcsaUpdate({
+      client: admin,
+      companyId: company.id,
+      initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+      buildPatch: (current) => {
+        const { fmcsa_raw: nextRaw, ...patch } = buildJkMovingFmcsaUpdate(
+          current as CompanyRefreshRow,
+          snapshot,
+          checkedAt
+        );
+        return { patch, nextRaw, nextUsdot: JK_NEW_DOT };
+      },
+    });
+    if (!write.ok) throw new Error(`JK Moving update failed: ${write.error ?? write.status}`);
   }
 
   return {
@@ -320,7 +360,12 @@ async function main() {
   console.log('\nDone. Directory corrections applied.');
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+const invokedDirectly =
+  Boolean(process.argv[1]) && import.meta.url === pathToFileURL(resolve(process.argv[1])).href;
+
+if (invokedDirectly) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

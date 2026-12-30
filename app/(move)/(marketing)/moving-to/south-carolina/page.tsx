@@ -154,7 +154,7 @@ export default function SouthCarolinaClusterPage() {
               sourcePage="/moving-to/south-carolina"
               scope={{ stateCode: 'SC', stateName: 'South Carolina' }}
               heading="Search movers for your South Carolina move"
-              description="One search across our full FMCSA-verified directory — not limited to a single destination page."
+              description="One search across our full directory — not limited to a single destination page."
             />
           </div>
         </section>

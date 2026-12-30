@@ -7,7 +7,7 @@ export const austinTxContent: CityHubContent = {
     title:
       'Moving to Austin, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Austin? Compare FMCSA-verified movers serving Travis County, estimate interstate costs with our free calculator, and research carriers in our independent directory. South Congress, Domain, and Hill Country neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Austin? Compare movers’ FMCSA records for Travis County, estimate interstate costs with our free calculator, and research carriers in our independent directory. South Congress, Domain, and Hill Country neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to austin tx',
       'austin movers',
@@ -25,7 +25,7 @@ export const austinTxContent: CityHubContent = {
       '2026 interstate moving costs to Austin TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Austin — Silicon Hills tech hub and the Live Music Capital of the World — combines venture-backed employment, Hill Country outdoor lifestyle, and a young-professional demographic with no state income tax in 2026. California, New York, Illinois, and Washington consistently rank among the largest origin states for tech transferees, remote workers, and creatives priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Travis County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Austin — Silicon Hills tech hub and the Live Music Capital of the World — combines venture-backed employment, Hill Country outdoor lifestyle, and a young-professional demographic with no state income tax in 2026. California, New York, Illinois, and Washington consistently rank among the largest origin states for tech transferees, remote workers, and creatives priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Travis County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a tech transfer into Austin\'s Silicon Hills corridor, relocating from San Francisco or Seattle for lower taxes and Hill Country access, or moving a young family from Brooklyn into a Round Rock or Cedar Park suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Austin moves involve Central Texas logistics that generic state guides overlook: I-35 corridor congestion, downtown high-rise COI requirements, Hill Country driveway access on steep grades, and SXSW-and-summer festival traffic that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -111,7 +111,7 @@ export const austinTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Austin delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Austin routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, home-office setups, and musical instruments common in Live Music Capital households. Send the same inventory to every carrier you compare.',
         'Ask about urban and Hill Country logistics. Downtown towers require COI filings, freight elevator reservations, and loading-dock scheduling. East Austin historic homes may need shuttle trucks on narrow streets. Hill Country properties on steep grades often require long carries and smaller shuttle vehicles. Williamson County gated communities frequently prohibit 53-foot trailers on interior roads. These accessorials are standard in the Austin metro — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For tech relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -120,7 +120,7 @@ export const austinTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Austin metro',
       paragraphs: [
-        'Travis County is the primary jurisdiction for Austin, the Domain, South Congress, East Austin, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the north serves Round Rock, Cedar Park, Georgetown, and Leander spillover for families prioritizing top-rated schools and suburban inventory north of the tech corridor. Hays County to the south covers San Marcos, Kyle, Buda, and Dripping Springs for households comparing Austin proper against Hill Country lifestyle and more affordable southern suburban options. Our Travis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and Hill Country deliveries.',
+        'Travis County is the primary jurisdiction for Austin, the Domain, South Congress, East Austin, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the north serves Round Rock, Cedar Park, Georgetown, and Leander spillover for families prioritizing top-rated schools and suburban inventory north of the tech corridor. Hays County to the south covers San Marcos, Kyle, Buda, and Dripping Springs for households comparing Austin proper against Hill Country lifestyle and more affordable southern suburban options. Our Travis County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown high-rise protocols and Hill Country deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, New York, Illinois, and Washington into Central Texas. Pair a reputable interstate linehaul carrier with a Travis or Williamson County local crew for final-mile shuttle service when your Hill Country driveway, gated community, or downtown loft requires it. Cross-link to our Dallas–Fort Worth and Houston guides if you are still deciding between Austin tech culture and other Texas metros.',
       ],
     },
@@ -157,7 +157,7 @@ export const austinTxContent: CityHubContent = {
     },
     {
       title: 'Browse Travis County local movers',
-      description: '10+ vetted companies with downtown, East Austin, and Domain move experience.',
+      description: '10+ checked companies with downtown, East Austin, and Domain move experience.',
       href: '/local-movers/texas/travis',
     },
     {
@@ -187,12 +187,12 @@ export const austinTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

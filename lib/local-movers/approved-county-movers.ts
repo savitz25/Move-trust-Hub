@@ -17,6 +17,7 @@ import {
   isOwnerSelectedAssignmentSource,
 } from '@/lib/local-movers/county-coverage-evidence';
 import { isPublishableCountyCompany } from '@/lib/local-movers/county-publication';
+import { isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 import { companyToLocalMover } from '@/lib/local-movers/company-to-local-mover';
 import { canonicalEvidenceCompanyIds } from '@/lib/local-movers/evidence-company-ids';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
@@ -37,10 +38,10 @@ export { APPROVED_COUNTY_MOVERS_TAG };
 // USDOT registration is read from fmcsa_raw.statusCode. For-hire authority and
 // out-of-service stay on their own columns.
 const COMPANY_MOVER_SELECT_FULL =
-  'id, slug, name, short_description, headquarters, usdot_number, mc_number, fmcsa_safety_rating, bbb_rating, overall_rating, review_count, services, specialties, is_verified, service_scope, entity_type, coverage_counties, last_updated, fmcsa_legal_name, fmcsa_raw, out_of_service, authority_active, publication_state';
+  'id, slug, name, short_description, headquarters, usdot_number, mc_number, fmcsa_safety_rating, services, specialties, is_verified, service_scope, entity_type, coverage_counties, last_updated, fmcsa_legal_name, fmcsa_raw, out_of_service, authority_active, publication_state';
 
 const COMPANY_MOVER_SELECT_CORE =
-  'id, slug, name, short_description, headquarters, usdot_number, mc_number, fmcsa_safety_rating, bbb_rating, overall_rating, review_count, services, specialties, is_verified, last_updated, fmcsa_legal_name, fmcsa_raw, out_of_service, authority_active, publication_state';
+  'id, slug, name, short_description, headquarters, usdot_number, mc_number, fmcsa_safety_rating, services, specialties, is_verified, last_updated, fmcsa_legal_name, fmcsa_raw, out_of_service, authority_active, publication_state';
 
 const PAGE_SIZE = 1000;
 const IN_CHUNK = 100;
@@ -74,9 +75,6 @@ type CompanyMoverRow = {
   usdot_number?: string | null;
   mc_number?: string | null;
   fmcsa_safety_rating?: string | null;
-  bbb_rating?: string | null;
-  overall_rating?: number | null;
-  review_count?: number | null;
   services?: unknown;
   specialties?: unknown;
   is_verified?: boolean | null;
@@ -392,16 +390,9 @@ function isLocalAssignmentSource(source: string | null | undefined): boolean {
 
 function sortMoversForCounty(movers: LocalMover[]): LocalMover[] {
   return [...movers].sort((a, b) => {
-    if (Boolean(a.isLocalOnly) !== Boolean(b.isLocalOnly)) {
-      return a.isLocalOnly ? -1 : 1;
-    }
-    if (Boolean(a.recentlyAdded) !== Boolean(b.recentlyAdded)) {
-      return a.recentlyAdded ? -1 : 1;
-    }
-    const aTime = a.lastUpdated ? Date.parse(a.lastUpdated) : 0;
-    const bTime = b.lastUpdated ? Date.parse(b.lastUpdated) : 0;
-    if (aTime !== bTime) return bTime - aTime;
-    return (b.rating || 0) - (a.rating || 0);
+    const nameDiff = a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+    if (nameDiff !== 0) return nameDiff;
+    return a.id.localeCompare(b.id);
   });
 }
 
@@ -1067,7 +1058,7 @@ let nationalApprovedFailure: { at: number; error: Error } | null = null;
 const getAllApprovedMoversByCountyCached = unstable_cache(
   fetchAllApprovedMoversByCounty,
   // v12: a failed or partial load throws and is not stored as an empty map
-  ['approved-county-movers-all-v12-complete'],
+  ['approved-county-movers-all-v13-no-third-party'],
   { tags: [APPROVED_COUNTY_MOVERS_TAG], revalidate: 60 }
 );
 
@@ -1120,7 +1111,7 @@ async function fetchApprovedMoversForState(stateSlug: string): Promise<Record<st
 function getApprovedMoversForStateCached(stateSlug: string) {
   return unstable_cache(
     () => fetchApprovedMoversForState(stateSlug),
-    ['approved-county-movers-state-v12', stateSlug],
+    ['approved-county-movers-state-v14-authority-contract', stateSlug],
     { tags: [APPROVED_COUNTY_MOVERS_TAG], revalidate: 60 }
   )();
 }
@@ -1185,6 +1176,7 @@ export async function recheckPublishedCompanySlugs(
 export type ProfileFacts = {
   publicationState: string | null;
   headquarters: string | null;
+  usdotNumber: string | null;
 };
 
 export async function loadProfileFacts(slugs: string[]): Promise<Map<string, ProfileFacts>> {
@@ -1197,7 +1189,7 @@ export async function loadProfileFacts(slugs: string[]): Promise<Map<string, Pro
     const chunk = unique.slice(i, i + IN_CHUNK);
     const { data, error } = await client
       .from('companies')
-      .select('slug, publication_state, headquarters')
+      .select('slug, publication_state, headquarters, usdot_number')
       .in('slug', chunk);
     if (error) {
       captureStatementTimeout(error, 'companies');
@@ -1213,6 +1205,7 @@ export async function loadProfileFacts(slugs: string[]): Promise<Map<string, Pro
       facts.set(slug, {
         publicationState: (row as { publication_state?: string | null }).publication_state ?? null,
         headquarters: (row as { headquarters?: string | null }).headquarters ?? null,
+        usdotNumber: (row as { usdot_number?: string | null }).usdot_number ?? null,
       });
     }
   }
@@ -1238,8 +1231,11 @@ export function applyProfilePublicationMap(
     return value ?? null;
   };
   return movers.flatMap((mover) => {
-    if (mover.listingSource === 'directory') return [mover];
+    if (isIdentityHeldUsdot(mover.usdotNumber)) return [];
     const slug = mover.profileSlug?.trim();
+    const facts = slug ? publication.get(slug) : undefined;
+    const profileUsdot = facts && typeof facts === 'object' ? facts.usdotNumber : undefined;
+    if (isIdentityHeldUsdot(profileUsdot)) return [];
     const state = slug ? stateFor(slug) : undefined;
     if (!slug || state === undefined) return [{ ...mover, profilePublished: false }];
     if (!isPublishableCountyCompany(state)) return [];
@@ -1262,7 +1258,7 @@ function getApprovedMoversForCountyCached(stateSlug: string, countySlug: string)
   return unstable_cache(
     () => fetchApprovedMoversForCountyUncached(stateSlug, countySlug),
     // v10 per-county: publication gate and county-coverage evidence
-    ['approved-county-movers-one-v12', stateSlug, countySlug],
+    ['approved-county-movers-one-v13', stateSlug, countySlug],
     { tags: [APPROVED_COUNTY_MOVERS_TAG], revalidate: 60 }
   )();
 }

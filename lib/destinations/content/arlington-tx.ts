@@ -7,7 +7,7 @@ export const arlingtonTxContent: CityHubContent = {
     title:
       'Moving to Arlington, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Arlington? Compare FMCSA-verified movers serving Tarrant County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Arlington? Compare movers’ FMCSA records for Tarrant County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to arlington tx',
       'arlington movers',
@@ -25,7 +25,7 @@ export const arlingtonTxContent: CityHubContent = {
       '2026 interstate moving costs to Arlington TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Arlington — the entertainment capital of the Dallas–Fort Worth metro and home to AT&T Stadium, Globe Life Field, and Six Flags — combines central Tarrant County affordability, DFW spillover demand, and a family-friendly suburban core between Dallas and Fort Worth. California, Illinois, Louisiana, and Oklahoma consistently rank among the largest origin states for corporate transferees, entertainment-industry professionals, and households seeking DFW access without Plano or Frisco price premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Tarrant County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Arlington — the entertainment capital of the Dallas–Fort Worth metro and home to AT&T Stadium, Globe Life Field, and Six Flags — combines central Tarrant County affordability, DFW spillover demand, and a family-friendly suburban core between Dallas and Fort Worth. California, Illinois, Louisiana, and Oklahoma consistently rank among the largest origin states for corporate transferees, entertainment-industry professionals, and households seeking DFW access without Plano or Frisco price premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Tarrant County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into the DFW entertainment corridor, relocating from Los Angeles or Chicago for lower taxes and stronger purchasing power, or moving a young family from Louisiana into a south Arlington subdivision, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Arlington moves involve central DFW logistics that generic state guides overlook: stadium-event weekend traffic near the entertainment district, I-20 and I-30 merge congestion, new-construction shuttle trucks on narrow suburban streets, and corporate relocation season (May–August) that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const arlingtonTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Arlington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Arlington routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common in suburban DFW households. Send the same inventory to every carrier you compare.',
         'Ask about entertainment-district, suburban, and event-traffic logistics. Properties near AT&T Stadium may face parking and access restrictions during game weekends. New-build subdivisions in north Arlington may need shuttle trucks on narrow streets. Established south Arlington neighborhoods often allow straightforward trailer access but still require HOA move-in scheduling. These accessorials are standard in central DFW — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const arlingtonTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Arlington metro',
       paragraphs: [
-        'Tarrant County is the primary jurisdiction for Arlington, the entertainment district, south and north Arlington, and central DFW\'s suburban footprint. Dallas County to the east serves Irving and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Tarrant County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with entertainment-district scheduling and suburban new-build deliveries.',
+        'Tarrant County is the primary jurisdiction for Arlington, the entertainment district, south and north Arlington, and central DFW\'s suburban footprint. Dallas County to the east serves Irving and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Tarrant County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with entertainment-district scheduling and suburban new-build deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, Louisiana, and Oklahoma into north Texas. Pair a reputable interstate linehaul carrier with a Tarrant County local crew for final-mile shuttle service when your new-build street, HOA-gated community, or entertainment-district property requires it. Cross-link to our Irving and Grand Prairie guides if you are still deciding between central Tarrant County alternatives.',
       ],
     },
@@ -137,7 +137,7 @@ export const arlingtonTxContent: CityHubContent = {
     },
     {
       title: 'Browse Tarrant County local movers',
-      description: '10+ vetted companies with entertainment-district, suburban, and DFW move experience.',
+      description: '10+ checked companies with entertainment-district, suburban, and DFW move experience.',
       href: '/local-movers/texas/tarrant',
     },
     {
@@ -167,12 +167,12 @@ export const arlingtonTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

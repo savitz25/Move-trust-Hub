@@ -22,7 +22,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-80 and I-29 corridor traffic and winter weather impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September), military PCS windows, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lancaster: {
@@ -39,7 +39,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'University-area turnover (semester start/end) may affect scheduling — confirm peak-season crew availability.',
       'Confirm coverage for student housing, off-campus apartments, and family homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sarpy: {
@@ -56,7 +56,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Omaha metro south-bank suburban growth and I-80 corridor traffic impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September), military PCS windows, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hall: {
@@ -73,7 +73,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   buffalo: {
@@ -90,7 +90,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'University-area turnover (semester start/end) may affect scheduling — confirm peak-season crew availability.',
       'Confirm coverage for student housing, off-campus apartments, and family homes before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dodge: {
@@ -107,7 +107,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   madison: {
@@ -124,7 +124,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   platte: {
@@ -141,7 +141,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'scotts-bluff': {
@@ -158,7 +158,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lincoln: {
@@ -175,7 +175,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   adams: {
@@ -192,7 +192,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cass: {
@@ -209,7 +209,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dawson: {
@@ -226,7 +226,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   saunders: {
@@ -243,7 +243,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dakota: {
@@ -260,7 +260,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   gage: {
@@ -277,7 +277,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -294,7 +294,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   seward: {
@@ -311,7 +311,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   otoe: {
@@ -328,7 +328,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   saline: {
@@ -345,7 +345,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   york: {
@@ -362,7 +362,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   colfax: {
@@ -379,7 +379,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   custer: {
@@ -396,7 +396,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'box-butte': {
@@ -413,7 +413,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'red-willow': {
@@ -430,7 +430,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wayne: {
@@ -447,7 +447,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   holt: {
@@ -464,7 +464,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hamilton: {
@@ -481,7 +481,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cheyenne: {
@@ -498,7 +498,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   phelps: {
@@ -515,7 +515,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cuming: {
@@ -532,7 +532,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   butler: {
@@ -549,7 +549,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cedar: {
@@ -566,7 +566,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   knox: {
@@ -583,7 +583,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   keith: {
@@ -600,7 +600,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   merrick: {
@@ -617,7 +617,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dawes: {
@@ -634,7 +634,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   richardson: {
@@ -651,7 +651,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pierce: {
@@ -668,7 +668,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   nemaha: {
@@ -685,7 +685,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   jefferson: {
@@ -702,7 +702,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   thurston: {
@@ -719,7 +719,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kearney: {
@@ -736,7 +736,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   burt: {
@@ -753,7 +753,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   howard: {
@@ -770,7 +770,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   antelope: {
@@ -787,7 +787,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   clay: {
@@ -804,7 +804,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   stanton: {
@@ -821,7 +821,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dixon: {
@@ -838,7 +838,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cherry: {
@@ -855,7 +855,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   fillmore: {
@@ -872,7 +872,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   boone: {
@@ -889,7 +889,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   polk: {
@@ -906,7 +906,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   johnson: {
@@ -923,7 +923,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   thayer: {
@@ -940,7 +940,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   arthur: {
@@ -957,7 +957,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   banner: {
@@ -974,7 +974,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   blaine: {
@@ -991,7 +991,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   boyd: {
@@ -1008,7 +1008,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   brown: {
@@ -1025,7 +1025,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   chase: {
@@ -1042,7 +1042,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   deuel: {
@@ -1059,7 +1059,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dundy: {
@@ -1076,7 +1076,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   franklin: {
@@ -1093,7 +1093,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   frontier: {
@@ -1110,7 +1110,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   furnas: {
@@ -1127,7 +1127,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   garden: {
@@ -1144,7 +1144,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   garfield: {
@@ -1161,7 +1161,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   gosper: {
@@ -1178,7 +1178,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   grant: {
@@ -1195,7 +1195,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   greeley: {
@@ -1212,7 +1212,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   harlan: {
@@ -1229,7 +1229,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hayes: {
@@ -1246,7 +1246,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hitchcock: {
@@ -1263,7 +1263,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hooker: {
@@ -1280,7 +1280,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'keya-paha': {
@@ -1297,7 +1297,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kimball: {
@@ -1314,7 +1314,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   logan: {
@@ -1331,7 +1331,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   loup: {
@@ -1348,7 +1348,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mcpherson: {
@@ -1365,7 +1365,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   morrill: {
@@ -1382,7 +1382,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   nance: {
@@ -1399,7 +1399,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   nuckolls: {
@@ -1416,7 +1416,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pawnee: {
@@ -1433,7 +1433,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   perkins: {
@@ -1450,7 +1450,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   rock: {
@@ -1467,7 +1467,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sheridan: {
@@ -1484,7 +1484,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sherman: {
@@ -1501,7 +1501,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sioux: {
@@ -1518,7 +1518,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   thomas: {
@@ -1535,7 +1535,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   valley: {
@@ -1552,7 +1552,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   webster: {
@@ -1569,7 +1569,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wheeler: {
@@ -1586,7 +1586,7 @@ export const nebraskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.',
       'Confirm coverage for ranch properties, long driveways, and outbuildings before booking.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

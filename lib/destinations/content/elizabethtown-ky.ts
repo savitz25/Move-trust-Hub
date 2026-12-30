@@ -7,7 +7,7 @@ export const elizabethtownKyContent: CityHubContent = {
     title:
       'Moving to Elizabethtown, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elizabethtown in Hardin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Reshaped I-65 Hub City, EV battery corridor, Freeman Lake lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elizabethtown in Hardin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Reshaped I-65 Hub City, EV battery corridor, Freeman Lake lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elizabethtown ky',
       'elizabethtown ky movers',
@@ -109,7 +109,7 @@ export const elizabethtownKyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Elizabethtown delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-65, I-71, and Western Kentucky Parkway routes into Hardin County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop contents, and patio furniture common among manufacturing relocations and Ohio spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Hardin County and Elizabethtown corridor logistics. Downtown E-town historic districts frequently require shuttle trucks when 53-foot trailers cannot navigate narrow streets or tight corner radii. Freeman Lake and Radcliff spillover subdivisions often need HOA move-day gate coordination and cul-de-sac staging that can add half a day to delivery scheduling. Summer EV battery plant closing season (May–September) and military PCS windows compress carrier availability along I-65 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kentucky-bound shipments from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const elizabethtownKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elizabethtown corridor',
       paragraphs: [
-        'Hardin County is the primary jurisdiction for Elizabethtown (ZIP 42701), Radcliff, Vine Grove, and surrounding I-65 western Kentucky communities. Our Hardin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Freeman Lake cul-de-sac protocols, downtown E-town historic street shuttle staging, and Radcliff spillover HOA move-day reservations.',
+        'Hardin County is the primary jurisdiction for Elizabethtown (ZIP 42701), Radcliff, Vine Grove, and surrounding I-65 western Kentucky communities. Our Hardin County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Freeman Lake cul-de-sac protocols, downtown E-town historic street shuttle staging, and Radcliff spillover HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Hardin County. Pair a reputable interstate linehaul carrier with a Hardin County local crew for final-mile shuttle service when your downtown E-town historic street, Freeman Lake cul-de-sac, or Radcliff subdivision requires it. Households still weighing Kentucky destinations should cross-link to our Bowling Green guide for WKU and Corvette plant comparison, our Owensboro guide for riverfront BBQ Capital affordability, our Louisville guide for metro cultural density, our Lexington guide for Bluegrass horse-country alternatives, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 42701.',
         'EV battery corridor hiring, Fort Knox–Radcliff military spillover, and I-65 logistics employment shape neighborhood preferences across Elizabethtown. Manufacturing and battery-plant professionals often target Radcliff spillover and new Hardin County subdivisions for employment proximity and family inventory. Ohio and Indiana spillover buyers frequently choose Freeman Lake colonials for recreation access at lower per-square-foot costs than Cincinnati suburbs. Military families gravitate toward Radcliff while preserving Freeman Lake trail connectivity. Wherever you land in Elizabethtown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const elizabethtownKyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const elizabethtownKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Elizabethtown?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Freeman Lake or Radcliff accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Freeman Lake or Radcliff accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Elizabethtown compare to Bowling Green for moving costs?',

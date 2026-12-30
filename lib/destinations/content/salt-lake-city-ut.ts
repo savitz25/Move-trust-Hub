@@ -7,7 +7,7 @@ export const saltLakeCityUtContent: CityHubContent = {
     title:
       'Moving to Salt Lake City, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Salt Lake City in Salt Lake County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban basecamp, Sugar House, The Avenues, Wasatch trails, downtown, 9th & 9th. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Salt Lake City in Salt Lake County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Urban basecamp, Sugar House, The Avenues, Wasatch trails, downtown, 9th & 9th. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to salt lake city ut',
       'salt lake city utah movers',
@@ -109,7 +109,7 @@ export const saltLakeCityUtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Salt Lake City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 and I-80 routes into Salt Lake City. Use our room-by-room calculator to document cubic feet and estimated weight — include ski equipment, mountain bikes, home-office setups, patio furniture, and outdoor recreation gear common among California spillover households and Wasatch trail relocations. Send the same inventory to every carrier you compare.',
         'Ask about Salt Lake County and Salt Lake City logistics. The Avenues steep driveways frequently require shuttle trucks and staging on narrow hillside blocks when 53-foot trailers cannot navigate grade constraints. Downtown loft deliveries often need elevator COI coordination and loading-dock reservation windows. Sugar House narrow streets may require street-parking permits during summer festival weekends. Salt Lake County school-year closing clusters (May and August) and renovation move-in windows (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. I-15 summer heat can affect scheduling for households moving patio furniture and temperature-sensitive items.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Utah-bound shipments from California, Arizona, Texas, Colorado, New York, and Florida.',
@@ -118,7 +118,7 @@ export const saltLakeCityUtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Salt Lake City corridor',
       paragraphs: [
-        'Salt Lake County is the primary jurisdiction for Salt Lake City (ZIP 84101), Draper, and surrounding Wasatch Front urban communities. Our Salt Lake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with The Avenues steep-driveway shuttle deliveries, downtown elevator COI protocols, and Sugar House narrow-street accessorial requirements.',
+        'Salt Lake County is the primary jurisdiction for Salt Lake City (ZIP 84101), Draper, and surrounding Wasatch Front urban communities. Our Salt Lake County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with The Avenues steep-driveway shuttle deliveries, downtown elevator COI protocols, and Sugar House narrow-street accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Salt Lake City corridor. Pair a reputable interstate linehaul carrier with a Salt Lake County local crew for final-mile shuttle service when your The Avenues hillside home, downtown loft, or Sugar House bungalow requires it. Households still weighing Utah destinations should cross-link to our Lehi guide for Silicon Slopes tech-corridor comparison, our Draper guide for upscale foothill SunCrest inventory, our Ogden guide for historic northern value, our Farmington guide for Davis County FrontRunner connectivity, our Provo & Orem guide for BYU-UVU academic culture, our Saratoga Springs & Eagle Mountain guide for Utah Lake master-planned growth, our Park City guide for alpine resort prestige, our St. George guide for southern desert value, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84101.',
         'Silicon Slopes employment spillover, University of Utah academic pipelines, and California affordable-housing arbitrage shape neighborhood preferences across Salt Lake City. Corporate professionals often target Sugar House and The Avenues for walkability prestige and deliberate downtown commute alignment. Families prioritizing trailhead proximity gravitate toward The Avenues and 9th & 9th corridors while preserving urban culture. California, Texas, Colorado, New York, and Florida remote workers frequently choose Sugar House bungalows and downtown lofts for genuine city inventory at lower carrying costs than coastal metros — though still at Salt Lake metro premiums versus Ogden or St. George alternatives. Wherever you land in Salt Lake City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const saltLakeCityUtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const saltLakeCityUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Salt Lake City?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, The Avenues or Sugar House accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, The Avenues or Sugar House accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Salt Lake City compare to Lehi for moving costs?',

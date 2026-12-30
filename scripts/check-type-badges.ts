@@ -2,6 +2,7 @@ import {
   resolveCompanyTypeBadges,
   LOCAL_MOVER_BADGE,
   CARRIER_BADGE,
+  LISTED_CARRIER_BADGE,
   BROKER_BADGE,
   CARRIER_BROKER_BADGE,
 } from '../lib/companies/type-badges';
@@ -49,8 +50,8 @@ assert(
   resolveCompanyTypeBadges({
     entityType: 'CARRIER/BROKER',
     usdotNumber: '1234567',
-  })[0]?.label === 'Carrier/Broker',
-  'CARRIER/BROKER → Carrier/Broker'
+  })[0]?.label === 'Carrier + Broker',
+  'CARRIER/BROKER → Carrier + Broker'
 );
 
 assert(
@@ -61,14 +62,14 @@ assert(
   'services Broker → Broker'
 );
 
-// Directory DTO often omits serviceScope — still show Carrier when USDOT exists
+// A USDOT number and service tags do not state a role
 assert(
   resolveCompanyTypeBadges({
     usdotNumber: '1234567',
     entityType: null,
     services: ['Full Service'],
-  })[0]?.label === 'Carrier',
-  'USDOT + Full Service only → default Carrier'
+  }).length === 0,
+  'USDOT + Full Service only → no badge'
 );
 
 // Directory DTO with entityType from backfill, no serviceScope
@@ -93,10 +94,11 @@ assert(
 );
 
 // Identity checks for exports used by UI
-assert(LOCAL_MOVER_BADGE.label === 'Local Mover', 'LOCAL label');
-assert(CARRIER_BADGE.label === 'Carrier', 'CARRIER label');
+assert(LOCAL_MOVER_BADGE.label === 'Local / Intrastate', 'LOCAL label');
+assert(CARRIER_BADGE.label === 'Interstate Carrier', 'confirmed CARRIER label');
+assert(LISTED_CARRIER_BADGE.label === 'Carrier', 'listed CARRIER label');
 assert(BROKER_BADGE.label === 'Broker', 'BROKER label');
-assert(CARRIER_BROKER_BADGE.label === 'Carrier/Broker', 'MIXED label');
+assert(CARRIER_BROKER_BADGE.label === 'Carrier + Broker', 'MIXED label');
 
 if (process.exitCode) process.exit(1);
 console.log('\nAll type badge consistency checks passed.');

@@ -3,7 +3,11 @@ import { Building2, MapPin } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import { companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
+import { displayUsdotNumber } from '@/lib/trust/license-verification';
+import { shopperBrandFor } from '@/lib/companies/shopper-brand';
 import type { Company } from '@/types';
 
 /**
@@ -18,19 +22,41 @@ export function CompanyProfileIdentity({
   presentation?: 'default' | 'florida-state-wave';
 }) {
   const stateOnly = presentation === 'florida-state-wave';
-  const company = stateOnly ? source : companyForRoleDisplay(source);
+  const evidence = resolveRegulatoryEvidenceFromCompany(source);
+  const company = stateOnly
+    ? source
+    : {
+        ...companyForRoleDisplay(source),
+        serviceScope: evidence.serviceScope ?? source.serviceScope,
+        entityType: evidence.entityType ?? source.entityType,
+        mcNumber: source.identifierIntegrity ? '' : evidence.mcDigits || source.mcNumber,
+        fmcsaLegalName: evidence.legalName ?? source.fmcsaLegalName,
+      };
+  const typeBadges = resolveCompanyTypeBadgesFromCompany(company);
   const hq = parseHeadquarters(company.headquarters);
   const legal =
     company.fmcsaLegalName?.trim() &&
     company.fmcsaLegalName.trim().toLowerCase() !== company.name.trim().toLowerCase()
       ? company.fmcsaLegalName.trim()
       : null;
+  const alsoKnownAs = shopperBrandFor(source)?.alsoKnownAs?.trim() || '';
 
   const rows: Array<{ label: string; value: string }> = [];
-  if (legal) rows.push({ label: stateOnly ? 'Legal name' : 'Legal name (FMCSA)', value: legal });
+  if (
+    alsoKnownAs &&
+    alsoKnownAs.toLowerCase() !== company.name.trim().toLowerCase()
+  ) {
+    rows.push({ label: 'Legal name', value: alsoKnownAs });
+  }
+  if (legal) {
+    rows.push({
+      label: stateOnly && !alsoKnownAs ? 'Legal name' : 'Legal name (FMCSA)',
+      value: legal,
+    });
+  }
   rows.push({ label: 'Display name', value: company.name });
-  if (company.usdotNumber?.trim()) {
-    rows.push({ label: 'USDOT', value: company.usdotNumber.trim() });
+  if (displayUsdotNumber(company.usdotNumber)) {
+    rows.push({ label: 'USDOT', value: displayUsdotNumber(company.usdotNumber) });
   }
   if (company.mcNumber?.trim()) {
     rows.push({ label: 'MC', value: company.mcNumber.trim() });
@@ -46,7 +72,12 @@ export function CompanyProfileIdentity({
   if (company.physicalAddress?.trim()) {
     rows.push({ label: 'Physical address', value: company.physicalAddress.trim() });
   }
-  if (company.serviceScope === 'intrastate') {
+  if (evidence.interstateHhgAuthority === 'inactive' || evidence.authorityActive === false) {
+    rows.push({
+      label: 'Service scope',
+      value: evidence.authorityStatusText || 'USDOT registration inactive',
+    });
+  } else if (company.serviceScope === 'intrastate') {
     rows.push({ label: 'Service scope', value: 'Local / in-state (intrastate)' });
   } else if (company.serviceScope === 'interstate') {
     rows.push({ label: 'Service scope', value: 'Interstate-capable listing' });
@@ -61,15 +92,19 @@ export function CompanyProfileIdentity({
         </CardTitle>
         <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
           {stateOnly
-            ? 'Public research identity from Florida FDACS registration records. Confirm the current registration with FDACS before you book.'
-            : 'Public research identity from directory records and FMCSA-oriented fields. Confirm every license number on official sources before you book.'}
+            ? 'Public identity from Florida FDACS records.'
+            : 'Public identity from directory and FMCSA records.'}
         </p>
       </CardHeader>
       <CardContent className="space-y-4 px-4 sm:px-6">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-xs font-medium text-muted-foreground">Entity type:</span>
-          <CompanyTypeBadges company={company} size="default" />
-        </div>
+        {typeBadges.length ? (
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-xs font-medium text-muted-foreground">Entity type:</span>
+            <CompanyTypeBadges company={company} size="default" />
+          </div>
+        ) : evidence.interstateHhgAuthority === 'inactive' ? (
+          <p className="text-xs text-muted-foreground">Inactive USDOT record</p>
+        ) : null}
         <dl className="grid gap-2 sm:grid-cols-2 text-sm">
           {rows.map((row) => (
             <div
@@ -97,14 +132,13 @@ export function CompanyProfileIdentity({
           </p>
         ) : null}
         <p className="text-xs sm:text-sm rounded-lg border border-primary/20 bg-primary/5 px-3 py-2.5 leading-relaxed">
-          Already have a quote from this company?{' '}
+          Already have a quote?{' '}
           <Link
             href="/tools/move-quote-check"
             className="font-semibold text-primary underline-offset-2 hover:underline"
           >
-            Run Move Quote Check
-          </Link>{' '}
-          before you sign or pay a deposit — research only, no lead form.
+            Move Quote Check
+          </Link>
         </p>
       </CardContent>
     </Card>

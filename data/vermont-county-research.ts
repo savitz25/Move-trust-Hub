@@ -22,7 +22,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-89 and downtown Burlington traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value urban and suburban homes, college housing, and multi-floor loading zones.',
       'Book early for UVM semester changeover (August and May), peak seasons (May–September), and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -39,7 +39,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-89 and state-capital corridor traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for hillside homes, historic properties, and multi-floor loading zones.',
       'Book early for legislative session turnover, peak seasons (May–September), and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   rutland: {
@@ -56,7 +56,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Route 4 and mountain corridor traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for hillside homes, seasonal properties, and long rural driveway access.',
       'Book early for ski-season turnover, peak seasons (May–September), and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   windsor: {
@@ -73,7 +73,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist and Route 4 corridor traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for historic homes, seasonal properties, and multi-floor loading zones.',
       'Book early for fall foliage season, peak tourist seasons (June–October), and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   franklin: {
@@ -90,7 +90,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-89 and Route 7 corridor traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for rural properties, farmstead relocations, and long driveway access.',
       'Book early for peak seasons (May–September), agricultural season turnover, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   windham: {
@@ -107,7 +107,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Route 91 and Connecticut River corridor traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for hillside homes, historic downtown properties, and multi-floor loading zones.',
       'Book early for peak seasons (May–September), arts-festival weekends, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   addison: {
@@ -124,7 +124,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Route 7 and rural western Vermont road conditions impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for college housing, farmstead properties, and long rural driveway access.',
       'Book early for Middlebury College semester changeover (August and May), peak seasons (May–September), and lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   bennington: {
@@ -141,7 +141,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Route 7 mountain corridor and ski-season traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for hillside homes, seasonal properties, and historic downtown loading zones.',
       'Book early for ski-season turnover, peak seasons (May–September), and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   caledonia: {
@@ -158,7 +158,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-91 and rural northeastern Vermont road conditions impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for hillside homes, long rural driveway access, and seasonal properties.',
       'Book early for peak seasons (May–September), fall foliage season, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   orange: {
@@ -175,7 +175,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural central Vermont road conditions and corridor traffic impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for farmstead properties, hillside homes, and long driveway access.',
       'Book early for peak seasons (May–September), fall foliage season, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   orleans: {
@@ -192,7 +192,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-91 and rural northeastern Vermont road conditions impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for lakeside properties, hillside homes, and long rural driveway access.',
       'Book early for peak seasons (May–September), summer lake-season turnover, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lamoille: {
@@ -209,7 +209,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Route 100 scenic corridor and mountain road conditions impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for hillside homes, seasonal properties, and long rural driveway access.',
       'Book early for ski-season turnover, peak seasons (May–September), and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'grand-isle': {
@@ -226,7 +226,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Confirm ferry schedules, bridge access, and island road restrictions — crews may need advance coordination for Champlain island moves.',
       'Confirm insurance for lakeside and seasonal properties with proper valuation coverage.',
       'Book early for summer lake-season turnover, peak seasons (May–September), and ferry-schedule windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   essex: {
@@ -243,7 +243,7 @@ export const vermontCountyResearch: Record<string, CuratedCountyResearch> = {
       'Remote rural access roads and long travel distances significantly impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for remote properties, long driveway access, and seasonal homes.',
       'Book early for peak seasons (May–September), fall foliage season, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

@@ -7,7 +7,7 @@ export const suffolkChesapeakeVaContent: CityHubContent = {
     title:
       'Moving to Suffolk & Chesapeake, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Suffolk or Chesapeake in Hampton Roads? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing western Tidewater, newer housing, port & naval jobs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Suffolk or Chesapeake in Hampton Roads? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing western Tidewater, newer housing, port & naval jobs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to suffolk va',
       'moving to chesapeake va',
@@ -29,7 +29,7 @@ export const suffolkChesapeakeVaContent: CityHubContent = {
     'Suffolk and Chesapeake anchor Hampton Roads\' fastest-growing residential corridor — western Tidewater subdivisions, port and naval employment adjacency, and newer master-planned communities drawing Northeast, Mid-Atlantic, and military households seeking coastal Virginia lifestyle without Virginia Beach oceanfront premiums. Suffolk\'s expansive rural-suburban footprint (ZIP 23434 and surrounding western Tidewater) and Chesapeake\'s established suburban corridors along the Elizabeth River and Great Dismal Swamp fringe combine port-logistics jobs, defense-contractor demand, and family-friendly housing inventory that posts among the region\'s strongest net migration figures for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Suffolk and Chesapeake. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Suffolk and Chesapeake rank among Hampton Roads\' highest-intent inbound destinations for 2026 — whether you are PCSing to Naval Station Norfolk with a housing allowance targeting western Tidewater subdivisions, relocating from New York or New Jersey into a new-build Chesapeake community, accepting a port-logistics or defense-contractor role, or retiring from Pennsylvania into Suffolk\'s quieter acreage neighborhoods minutes from coastal amenities, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Hampton Roads households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Hampton Roads households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Suffolk (ZIP 23434), North Suffolk, Chesapeake\'s Greenbrier and Great Bridge corridors, Western Branch, and surrounding Hampton Roads communities — with cross-links to Richmond, Northern Virginia, and other Virginia hubs for households still comparing corridors. Interstate deliveries into Suffolk and Chesapeake often involve bridge-tunnel routing through the Hampton Roads harbor, rural Suffolk long-driveway shuttle requirements, new-construction HOA move-in certificates, and summer military PCS season compressing carrier schedules — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -109,7 +109,7 @@ export const suffolkChesapeakeVaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Suffolk or Chesapeake delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-64, I-264, and I-664 corridors into Hampton Roads. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and military household goods common in PCS relocations. Send the same inventory to every carrier you compare.',
         'Ask about Hampton Roads logistics and western Tidewater accessorials. Bridge-tunnel routing through the Hampton Roads harbor affects carrier scheduling and fuel surcharges on some origin lanes. Rural Suffolk properties frequently require shuttle trucks from staging areas on US-58 or US-13 when driveways cannot accommodate 53-foot trailers. New-construction subdivisions in North Suffolk and Chesapeake may need HOA move-in certificates, gate codes, and unfinished-street shuttle staging. Military PCS moves should confirm whether your carrier understands government weight allowances and storage-in-transit options during compressed summer windows.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Virginia-bound shipments.',
@@ -118,7 +118,7 @@ export const suffolkChesapeakeVaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Suffolk and Chesapeake corridor',
       paragraphs: [
-        'Suffolk is an independent city and the primary jurisdiction for western Tidewater deliveries — from historic downtown Suffolk through North Suffolk, Harbour View, and rural acreage communities extending toward the North Carolina border. Chesapeake is an independent city covering Greenbrier, Great Bridge, Western Branch, Deep Creek, and South Norfolk spillover neighborhoods. Our Suffolk directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with rural long-driveway protocols, military PCS coordination, and new-build subdivision access.',
+        'Suffolk is an independent city and the primary jurisdiction for western Tidewater deliveries — from historic downtown Suffolk through North Suffolk, Harbour View, and rural acreage communities extending toward the North Carolina border. Chesapeake is an independent city covering Greenbrier, Great Bridge, Western Branch, Deep Creek, and South Norfolk spillover neighborhoods. Our Suffolk directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with rural long-driveway protocols, military PCS coordination, and new-build subdivision access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Pennsylvania, and Maryland into Hampton Roads on I-95 and I-64 corridors. Pair a reputable interstate linehaul carrier with a Suffolk or Chesapeake local crew for final-mile shuttle service when your rural property, gated community, or unfinished subdivision requires it. Households still weighing Virginia corridors should cross-link to our Richmond guide for capital-region alternatives, our Arlington & Alexandria guide for NoVA federal employment, and our Virginia statewide hub at /moving-to/virginia for side-by-side comparison before you commit to ZIP 23434.',
         'Naval Station Norfolk, Joint Expeditionary Base Little Creek-Fort Story, and the Port of Virginia employment belt shape neighborhood demand across the corridor. Military families often target Chesapeake\'s established school districts and Suffolk\'s newer BAH-friendly subdivisions. Port and logistics professionals cluster near industrial corridors with I-64 access. Retirees frequently choose Suffolk\'s quieter western neighborhoods or Chesapeake\'s Greenbrier amenities. Wherever you land in Hampton Roads, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const suffolkChesapeakeVaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -199,7 +199,7 @@ export const suffolkChesapeakeVaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our PCS move from New Jersey to North Suffolk required a shuttle truck for our new subdivision street. Comparing four FMCSA-verified carriers on identical inventory meant the accessorial was quoted upfront — no surprise fee when the 53-foot trailer staged on US-58.',
+        'Our PCS move from New Jersey to North Suffolk required a shuttle truck for our new subdivision street. Comparing four carriers’ FMCSA records on identical inventory meant the accessorial was quoted upfront — no surprise fee when the 53-foot trailer staged on US-58.',
       name: 'Daniel & Maria T.',
       detail: 'Military PCS from New Jersey to Suffolk (23434) · June 2026',
     },
@@ -235,7 +235,7 @@ export const suffolkChesapeakeVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Suffolk or Chesapeake?',
       answer:
-        'From New York, New Jersey, Pennsylvania, Maryland, and North Carolina origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural shuttle fees, military PCS timing, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Pennsylvania, Maryland, and North Carolina origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural shuttle fees, military PCS timing, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Suffolk compare to Virginia Beach for moving logistics?',

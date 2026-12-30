@@ -7,7 +7,7 @@ export const stillwaterOkContent: CityHubContent = {
     title:
       'Moving to Stillwater, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Stillwater or Payne County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Stillwater or Payne County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to stillwater ok',
       'stillwater oklahoma movers',
@@ -28,7 +28,7 @@ export const stillwaterOkContent: CityHubContent = {
     'Stillwater continues to attract Texas, California, Colorado, and Missouri households drawn to Oklahoma State University employment, some of the most affordable stable housing in northeast Oklahoma, the Red Dirt music scene, and a laid-back college-town character that balances campus energy with family-friendly neighborhoods. Our independent directory lets you compare FMCSA-licensed interstate movers serving Stillwater and Payne County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Stillwater and Payne County rank among the most stable university-town inbound markets in Oklahoma for 2026. Whether you are relocating from Texas, California, Colorado, or Missouri for OSU faculty roles, extension research, athletics administration, or a deliberately affordable community with strong schools and low crime, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Stillwater, campus-adjacent neighborhoods, and surrounding Payne County communities. Interstate shipments into Stillwater often involve OSU academic-calendar turnover peaks, summer heat loading windows, tornado-season contingency planning, and Cimarron Turnpike / US-177 routing from I-35 — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const stillwaterOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Stillwater delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 corridor routes into north-central Oklahoma. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Stillwater deliveries into campus-adjacent apartments with move-in protocols, historic bungalows near downtown, and rural Payne County properties with gravel driveways each require different accessorial planning.',
         'Ask about Payne County logistics and the OSU academic calendar. August move-ins tighten carrier availability even as summer heat limits loading productivity. Tornado season (April–June) warrants flexible delivery language in your bill of lading. Some carriers route Stillwater deliveries from Oklahoma City or Tulsa terminals — confirm whether your shipment runs direct or incurs additional linehaul staging. Rural acreage deliveries may need shuttle trucks from paved county roads to private drives.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -118,7 +118,7 @@ export const stillwaterOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Stillwater area',
       paragraphs: [
         'Payne County is the primary jurisdiction for Stillwater, Perkins, Glencoe, and unincorporated communities across the OSU corridor. Interstate carriers serving Oklahoma frequently route north from I-35 via US-177 or connect through the Cimarron Turnpike from Tulsa, making Stillwater accessible from both OKC and Tulsa origin metros as well as Texas inbound lanes.',
-        'Our Payne County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into north-central Oklahoma. Compare Stillwater against Norman for another major university corridor or Tulsa for metro cultural depth, each linked from /moving-to/oklahoma.',
+        'Our Payne County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into north-central Oklahoma. Compare Stillwater against Norman for another major university corridor or Tulsa for metro cultural depth, each linked from /moving-to/oklahoma.',
         'OSU-area housing may have strict move-in windows aligned with the academic calendar — especially for campus-adjacent apartments and rental homes that turn over between semesters. Include building name, property manager requirements, and approved delivery hours in your quote request. Rural Payne County addresses should be confirmed explicitly when requesting quotes; some carriers price to Stillwater city center by default while acreage deliveries involve additional final-mile time.',
       ],
     },
@@ -144,17 +144,17 @@ export const stillwaterOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Payne County local movers',
-      description: 'Stillwater and OSU corridor vetted movers with FMCSA data.',
+      description: 'Stillwater and OSU corridor checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/payne',
     },
     {
@@ -176,7 +176,7 @@ export const stillwaterOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We compared three FMCSA-verified carriers and saved $1,600 on our Texas-to-Stillwater move. The OSU-area move-in window requirement was flagged before we signed.',
+        'We compared three carriers’ FMCSA records and saved $1,600 on our Texas-to-Stillwater move. The OSU-area move-in window requirement was flagged before we signed.',
       name: 'Dr. Patricia & Tom N.',
       detail: 'Relocated from Austin to Stillwater · August 2026',
     },
@@ -212,7 +212,7 @@ export const stillwaterOkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Stillwater?',
       answer:
-        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,400 for full-service interstate transport in 2026. Stillwater often trends toward the lower half of Oklahoma metro ranges thanks to affordable housing and straightforward access. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,400 for full-service interstate transport in 2026. Stillwater often trends toward the lower half of Oklahoma metro ranges thanks to affordable housing and straightforward access. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Stillwater compare to Norman for movers?',

@@ -31,7 +31,7 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
     title:
       'Moving to West Virginia (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore West Virginia inbound moving guides for Martinsburg, Charles Town & Ranson, Shepherdstown, Morgantown, Bridgeport, Charleston, Hurricane & Teays Valley, Lewisburg, and Elkins. Affordable living, low taxes, DC commuters, WVU/tech, outdoor recreation, Ascend WV. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore West Virginia inbound moving guides for Martinsburg, Charles Town & Ranson, Shepherdstown, Morgantown, Bridgeport, Charleston, Hurricane & Teays Valley, Lewisburg, and Elkins. Affordable living, low taxes, DC commuters, WVU/tech, outdoor recreation, Ascend WV. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to west virginia',
       'west virginia movers',
@@ -47,7 +47,7 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
     canonicalPath: '/moving-to/west-virginia',
   },
   heroSubheadline:
-    'West Virginia ranks among the Mid-Atlantic\'s most compelling affordability-and-lifestyle inbound markets for 2026 — driven by Eastern Panhandle DC and Baltimore commuter spillover into Martinsburg, Charles Town, and Shepherdstown; Morgantown and Bridgeport\'s WVU and tech corridor growth; Charleston and Teays Valley\'s Kanawha Valley employment; and Lewisburg and Elkins\' mountain recreation appeal. Low property taxes, affordable housing relative to NoVA and Maryland, outdoor access across the Alleghenies, and the Ascend WV remote-worker incentive program draw households from the Northeast, California, Texas, and neighboring Virginia metros. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'West Virginia ranks among the Mid-Atlantic\'s most compelling affordability-and-lifestyle inbound markets for 2026 — driven by Eastern Panhandle DC and Baltimore commuter spillover into Martinsburg, Charles Town, and Shepherdstown; Morgantown and Bridgeport\'s WVU and tech corridor growth; Charleston and Teays Valley\'s Kanawha Valley employment; and Lewisburg and Elkins\' mountain recreation appeal. Low property taxes, affordable housing relative to NoVA and Maryland, outdoor access across the Alleghenies, and the Ascend WV remote-worker incentive program draw households from the Northeast, California, Texas, and neighboring Virginia metros. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are commuting from Martinsburg or Charles Town into the DC employment belt, enrolling near WVU in Morgantown, joining Charleston\'s Kanawha Valley healthcare and government workforce, or relocating to Lewisburg\'s walkable downtown and Greenbrier Valley scenery, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. West Virginia moves involve Appalachian logistics that generic Mid-Atlantic guides overlook: I-81 Eastern Panhandle commuter traffic windows, unfinished subdivision streets that prohibit full-size trailers, Kanawha River valley hillside access, WVU semester turnover in Morgantown, and mountain gravel-driveway shuttle requirements in Lewisburg and Elkins — factors our city guides surface so you can plan with confidence.',
@@ -129,7 +129,7 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
     {
       heading: 'How to choose an interstate mover for a West Virginia delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-81, I-79, and I-64 corridors into West Virginia. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about West Virginia-specific accessorials. Eastern Panhandle new-build streets may prohibit 53-foot trailers. Historic Shepherdstown and Charles Town properties can require shuttle staging on narrow colonial-era streets. Morgantown\'s campus-area housing and WVU game-day traffic affect scheduling. Kanawha Valley hillside homes and mountain gravel driveways in Elkins often cannot accommodate full-size linehaul equipment — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -148,12 +148,12 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -7,7 +7,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     title:
       'Moving to Jacksonville, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jacksonville? Compare FMCSA-verified movers serving Duval County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jacksonville? Compare movers’ FMCSA records for Duval County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jacksonville fl',
       'jacksonville movers',
@@ -25,7 +25,7 @@ export const jacksonvilleFlContent: CityHubContent = {
       '2026 interstate moving costs to Jacksonville FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Jacksonville — Florida\'s largest city by land area and a top-five inbound metro in 2026 — combines Atlantic beaches, a revitalized downtown along the St. Johns River, and neighborhoods like Riverside, San Marco, and Mandarin at price points well below South Florida. Naval Station Mayport, NAS Jacksonville, and a growing finance-and-logistics job base draw military families, remote workers, and Northeast transplants seeking space and value. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Duval County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Jacksonville — Florida\'s largest city by land area and a top-five inbound metro in 2026 — combines Atlantic beaches, a revitalized downtown along the St. Johns River, and neighborhoods like Riverside, San Marco, and Mandarin at price points well below South Florida. Naval Station Mayport, NAS Jacksonville, and a growing finance-and-logistics job base draw military families, remote workers, and Northeast transplants seeking space and value. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Duval County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are transferring with a military PCS order to NAS Jacksonville, relocating a corporate household from New York into a Riverside bungalow, or moving a young family from Ohio into a Mandarin subdivision with room for a boat on the St. Johns River, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Jacksonville moves involve northeast Florida logistics that generic Florida guides overlook: Dames Point and Buckman bridge traffic, beach-town parking on Atlantic Beach and Jax Beach, flood-zone awareness along the river, and military housing timelines that compress delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Jacksonville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on northeast Florida routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, boat accessories, porch furniture, and home-office setups common in Jacksonville\'s suburban inventory. Send the same inventory to every carrier you compare.',
         'Ask about military, river, and beach logistics. PCS moves require coordination with housing offices and strict delivery windows. Riverside and San Marco historic homes may need shuttle trucks on narrow oak-canopied streets. Jacksonville Beach, Atlantic Beach, and Neptune Beach deliveries often involve parking permits, tight coastal street access, and weekend traffic on Butler Boulevard and Beach Boulevard. These accessorials are standard in Duval County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For military relocations, confirm whether your carrier accepts government bill-of-lading terms and understands weight-allowance documentation.',
@@ -116,7 +116,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Jacksonville metro',
       paragraphs: [
-        'Duval County is the primary jurisdiction for Jacksonville, Jacksonville Beach, Atlantic Beach, Neptune Beach, and the consolidated city\'s full suburban footprint. St. Johns County to the south serves St. Augustine, Ponte Vedra, and Nocatee spillover for families comparing both sides of the northeast Florida coast. Clay County to the southwest covers Orange Park, Fleming Island, and Middleburg suburbs popular with military and healthcare workers commuting into Jacksonville. Our Duval County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military housing protocols and beach-community deliveries.',
+        'Duval County is the primary jurisdiction for Jacksonville, Jacksonville Beach, Atlantic Beach, Neptune Beach, and the consolidated city\'s full suburban footprint. St. Johns County to the south serves St. Augustine, Ponte Vedra, and Nocatee spillover for families comparing both sides of the northeast Florida coast. Clay County to the southwest covers Orange Park, Fleming Island, and Middleburg suburbs popular with military and healthcare workers commuting into Jacksonville. Our Duval County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with military housing protocols and beach-community deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Georgia, and Midwest into northeast Florida. Pair a reputable interstate linehaul carrier with a Duval County local crew for final-mile shuttle service when your Riverside historic street, gated community, or beach condo requires it.',
       ],
     },
@@ -137,7 +137,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     },
     {
       title: 'Browse Duval County local movers',
-      description: '10+ vetted companies with military, beach, and suburban move experience.',
+      description: '10+ checked companies with military, beach, and suburban move experience.',
       href: '/local-movers/florida/duval',
     },
     {
@@ -162,12 +162,12 @@ export const jacksonvilleFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

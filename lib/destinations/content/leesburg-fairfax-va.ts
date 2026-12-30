@@ -7,7 +7,7 @@ export const leesburgFairfaxVaContent: CityHubContent = {
     title:
       'Moving to Leesburg & Fairfax, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Leesburg or Fairfax County in Northern Virginia? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. NoVA suburbs, excellent schools, low crime, defense and tech contractors, Dulles corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Leesburg or Fairfax County in Northern Virginia? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. NoVA suburbs, excellent schools, low crime, defense and tech contractors, Dulles corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to leesburg va',
       'moving to fairfax va',
@@ -31,7 +31,7 @@ export const leesburgFairfaxVaContent: CityHubContent = {
     'Leesburg and Fairfax County anchor Northern Virginia\'s premier suburban relocation corridor — a Dulles tech belt where nationally ranked public schools, low crime rates, defense and technology contractor employment, and master-planned communities from Ashburn to Reston draw households from California, New York, Texas, and closer D.C. orbit at lot sizes and school quality that urban Arlington cannot match. Loudoun County\'s fastest-in-the-nation growth, Fairfax County\'s Tysons Corner corporate campus density, and Leesburg\'s historic downtown charm make ZIP 20175 one of the East Coast\'s highest-intent family inbound markets for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Loudoun and Fairfax counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Leesburg and Fairfax County continue to attract defense contractors, Dulles tech corridor professionals, young families, and corporate transferees relocating from California, New York, Texas, and the D.C. orbit into Northern Virginia\'s most school-focused suburban footprint. Whether you are accepting a defense contractor role near Dulles International Airport, joining a Tysons Corner corporate campus, moving into an Ashburn master-planned community with top-ranked Loudoun schools, or settling a Reston townhome within the Dulles corridor employment belt, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why NoVA suburban households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why NoVA suburban households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Leesburg (ZIP 20175), Ashburn, Sterling, South Riding, Brambleton, Fairfax, Reston, Tysons Corner, Vienna, McLean, and Fairfax County\'s full suburban footprint — with Arlington spillover context for households still comparing Metro-accessible urban living. Interstate deliveries into Loudoun and Fairfax County often involve new-construction streets that prohibit 53-foot trailers, HOA move-in scheduling, gated-community shuttle trucks, and federal fiscal-year relocation season (May–September) that compresses carrier schedules — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -111,7 +111,7 @@ export const leesburgFairfaxVaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Leesburg or Fairfax County delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-66 and Route 7 corridors into Loudoun and Fairfax County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among defense contractor relocations and remote-work households. Send the same inventory to every carrier you compare.',
         'Ask about NoVA suburban logistics. Loudoun County master-planned communities in Ashburn, South Riding, and Brambleton frequently prohibit 53-foot trailers on interior cul-de-sacs, requiring shuttle staging on Route 7 or Dulles Toll Road commercial lots. Fairfax County gated communities in Vienna, McLean, and Great Falls often require HOA move-in scheduling and security gate coordination. New-construction streets in western Loudoun may be unfinished at closing, delaying full-trailer access. Tysons Corner and Reston high-rises require COI filings and elevator reservations. These accessorials are standard in NoVA\'s premium suburban market — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For defense contractor and corporate relocations tied to Dulles corridor employers, confirm whether your carrier coordinates with builder closing dates, HOA management, and understands binding versus non-binding estimate rules under federal fiscal-year transfer timelines.',
@@ -120,7 +120,7 @@ export const leesburgFairfaxVaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Leesburg–Fairfax corridor',
       paragraphs: [
-        'Loudoun County is the primary jurisdiction for Leesburg (ZIP 20175), Ashburn, Sterling, South Riding, Brambleton, Purcellville, and western NoVA\'s fastest-growing master-planned footprint. Fairfax County covers Reston, Tysons Corner, Vienna, McLean, Fairfax City spillover, Oakton, and the Dulles corridor\'s eastern suburban employment belt. Our Loudoun County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Dulles corridor deliveries, gated-community protocols, and new-construction subdivision shuttle staging.',
+        'Loudoun County is the primary jurisdiction for Leesburg (ZIP 20175), Ashburn, Sterling, South Riding, Brambleton, Purcellville, and western NoVA\'s fastest-growing master-planned footprint. Fairfax County covers Reston, Tysons Corner, Vienna, McLean, Fairfax City spillover, Oakton, and the Dulles corridor\'s eastern suburban employment belt. Our Loudoun County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Dulles corridor deliveries, gated-community protocols, and new-construction subdivision shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, New York, Texas, and the Midwest into the I-66 and Route 7 Northern Virginia corridors. Pair a reputable interstate linehaul carrier with a Loudoun or Fairfax County local crew for final-mile shuttle service when your gated community, new-build subdivision, or Tysons high-rise requires it. Households still weighing Virginia corridors should cross-link to our Arlington & Alexandria guide for urban NoVA comparison, our Winchester guide for Shenandoah Valley affordability, our Fredericksburg & Culpeper guide for I-95 commuter alternatives, and our Virginia statewide hub at /moving-to/virginia for side-by-side corridor comparison before you commit to ZIP 20175 or a Fairfax County address.',
         'Dulles International Airport\'s contractor ecosystem, Tysons Corner corporate campuses, and the defense-industrial base along the Route 28 corridor shape neighborhood demand across both counties. Defense contractors often target Sterling, Ashburn, and eastern Loudoun for commute proximity to Dulles and Pentagon shuttle routes. Tech professionals cluster in Reston, Herndon, and Tysons Corner employment nodes. Families with school-age children frequently choose South Riding, Brambleton, Vienna, and McLean for nationally ranked school zones and low crime statistics. Wherever you land in the Loudoun–Fairfax suburban belt, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -184,12 +184,12 @@ export const leesburgFairfaxVaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -242,7 +242,7 @@ export const leesburgFairfaxVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Leesburg or Fairfax County?',
       answer:
-        'From California, New York, Texas, and D.C.-orbit origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,300 to $13,000 for full-service interstate transport in 2026 under NoVA premium pricing. Final price depends on exact volume, packing services, gated-community or new-build accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, New York, Texas, and D.C.-orbit origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,300 to $13,000 for full-service interstate transport in 2026 under NoVA premium pricing. Final price depends on exact volume, packing services, gated-community or new-build accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Leesburg compare to Arlington for moving costs?',

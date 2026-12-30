@@ -7,7 +7,7 @@ export const bozemanMtContent: CityHubContent = {
     title:
       'Moving to Bozeman, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bozeman in Gallatin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech & outdoor mecca, Bridger Bowl skiing, MSU campus energy, Downtown Bozeman walkability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bozeman in Gallatin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tech & outdoor mecca, Bridger Bowl skiing, MSU campus energy, Downtown Bozeman walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bozeman mt',
       'bozeman montana movers',
@@ -109,7 +109,7 @@ export const bozemanMtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bozeman delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 and Gallatin Valley corridor routes into Bozeman. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, ski and outdoor recreation gear, garage workshop equipment, and patio furniture common among tech relocations and western spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Gallatin County and Bozeman logistics. Bridger Canyon hillside driveways frequently require shuttle trucks and winch-assisted staging when 53-foot trailers cannot navigate graded approaches or low tree canopy. Downtown Bozeman walk-ups often need narrow-block shuttle coordination and Main Street parking restrictions during summer festival weekends. MSU semester closing clusters (August and December) and Gallatin Valley builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. I-90 Bozeman Pass winter weather can delay cross-state linehaul — confirm contingency language for November through March deliveries.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Montana-bound shipments from Washington, Idaho, California, Texas, Colorado, New York, and Florida.',
@@ -118,7 +118,7 @@ export const bozemanMtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bozeman corridor',
       paragraphs: [
-        'Gallatin County is the primary jurisdiction for Bozeman (ZIP 59715), Downtown Bozeman, Kirkwood, Bridger Canyon, Four Corners, and surrounding Bridger Bowl corridor communities. Our Gallatin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bridger Canyon hillside shuttle deliveries, Downtown Bozeman narrow-street protocols, and Four Corners builder-subdivision accessorial requirements.',
+        'Gallatin County is the primary jurisdiction for Bozeman (ZIP 59715), Downtown Bozeman, Kirkwood, Bridger Canyon, Four Corners, and surrounding Bridger Bowl corridor communities. Our Gallatin County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Bridger Canyon hillside shuttle deliveries, Downtown Bozeman narrow-street protocols, and Four Corners builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, California, Colorado, and Texas into the Bozeman Gallatin corridor. Pair a reputable interstate linehaul carrier with a Gallatin County local crew for final-mile shuttle service when your Bridger Canyon hillside home, Downtown Bozeman walk-up, or Four Corners cul-de-sac requires it. Households still weighing Montana destinations should cross-link to our Missoula guide for Clark Fork cultural capital comparison, our Billings guide for eastern Montana economic powerhouse inventory, our Belgrade guide for airport-corridor affordability relief, our Kalispell guide for Glacier gateway living, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59715.',
         'MSU employment density, remote-work spillover, and western affordable-housing demand shape neighborhood preferences across Bozeman. Tech and university professionals often target Downtown Bozeman and Kirkwood for walk-to-Main Street proximity and MSU campus culture. Outdoor enthusiasts prioritizing Bridger Bowl access gravitate toward Bridger Canyon while preserving Gallatin County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Four Corners corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Gallatin premiums versus Belgrade spillover. Wherever you land in Bozeman, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const bozemanMtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const bozemanMtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bozeman?',
       answer:
-        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Bridger Canyon or Downtown Bozeman accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Bridger Canyon or Downtown Bozeman accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bozeman compare to Missoula for moving costs?',

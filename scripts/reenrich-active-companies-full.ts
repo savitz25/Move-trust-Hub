@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Methodical full re-enrichment of ALL active companies.
  *
@@ -28,6 +29,11 @@ import {
   resolvePublicCompanyNameFromSources,
 } from '../lib/companies/public-display-name';
 import { extractContactFromFmcsaRaw } from '../lib/fmcsa/company-from-row';
+import {
+  planSnapshotRaw,
+  recordCarrierLookupFailure,
+  type FmcsaRawWritePlan,
+} from '../lib/fmcsa/complaint-evidence';
 import { fetchFmcsaCarrierForCompany } from '../lib/fmcsa/refresh/fetch-company';
 import { computeFmcsaDataHash } from '../lib/fmcsa/refresh/hash';
 import {
@@ -46,8 +52,9 @@ import {
   isUsableGoogleSnapshot,
   mergeGoogleSnapshots,
 } from '../lib/verification/google-places';
-import { fetchPublicScrapeData } from '../lib/verification/public-scrape';
+
 import { loadEnvLocal } from '../lib/verification/load-env-local';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -182,9 +189,9 @@ async function main() {
 
   // Load active companies with progressive column fallback
   const selectAttempts = [
-    'id, slug, name, headquarters, physical_address, phone, email, website, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, service_scope, out_of_service',
-    'id, slug, name, headquarters, physical_address, phone, website, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, overall_rating, review_count, bbb_rating, bbb_accredited, service_scope, out_of_service',
-    'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, overall_rating, review_count, bbb_rating, bbb_accredited, out_of_service',
+    'id, slug, name, headquarters, physical_address, phone, email, website, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, service_scope, out_of_service, updated_at',
+    'id, slug, name, headquarters, physical_address, phone, website, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, overall_rating, review_count, bbb_rating, bbb_accredited, service_scope, out_of_service, updated_at',
+    'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, overall_rating, review_count, bbb_rating, bbb_accredited, out_of_service, updated_at',
   ];
 
   async function loadAll(): Promise<CompanyRow[]> {
@@ -259,6 +266,10 @@ async function main() {
 
     try {
       const patch: Record<string, unknown> = {};
+      /** Plans fmcsa_raw from the stored row. Written only through guardedCompanyFmcsaUpdate. */
+      let planRaw: ((storedRaw: unknown) => FmcsaRawWritePlan) | undefined;
+      /** USDOT the fetched carrier describes. */
+      let fmcsaNextUsdot: string | undefined;
       const sourcesNow = parseVerificationSources(row.verification_sources);
       let googleExisting =
         mergeGoogleSnapshots(
@@ -292,18 +303,38 @@ async function main() {
           });
 
           if (fetchResult.lookupMethod === 'skipped_existing') {
-            console.log('  fmcsa: skipped (fresh)');
+            const checkedAt = new Date().toISOString();
+            planRaw = (storedRaw) => ({
+              ...recordCarrierLookupFailure(storedRaw, checkedAt, {
+                currentUsdot: usdot,
+                resultingUsdot: usdot,
+              }),
+              droppedStoredCarrier: false,
+              setComplaintColumns: false,
+              complaintCount: null,
+            });
+            patch.fmcsa_last_checked = checkedAt;
+            fmcsaRaw = planRaw(row.fmcsa_raw).raw;
+            console.log('  fmcsa: lookup failed, previous record kept');
           } else if (fetchResult.snapshot) {
             const snap = fetchResult.snapshot;
-            fmcsaRaw = snap.raw;
-            fmcsaContact = extractContactFromFmcsaRaw(snap.raw);
-            patch.fmcsa_raw = snap.raw;
+            const planSnapshot = (storedRaw: unknown) =>
+              planSnapshotRaw(storedRaw, snap, {
+                currentUsdot: usdot,
+                resultingUsdot: snap.dotNumber || usdot,
+              });
+            const rawPlan = planSnapshot(row.fmcsa_raw);
+            if (!rawPlan.writeRaw) {
+              console.log('  fmcsa: record USDOT does not match company');
+            } else {
+            planRaw = planSnapshot;
+            fmcsaNextUsdot = snap.dotNumber || usdot;
+            fmcsaRaw = rawPlan.raw;
+            fmcsaContact = extractContactFromFmcsaRaw(fmcsaRaw);
             patch.fmcsa_last_checked = new Date().toISOString();
             patch.fmcsa_legal_name = snap.legalName ?? row.fmcsa_legal_name;
             patch.fmcsa_safety_rating = snap.safetyRating;
-            patch.fmcsa_complaints = snap.complaintsLast12m;
             patch.fmcsa_shipments = snap.shipments;
-            patch.complaints_last_12m = snap.complaintsLast12m;
             patch.authority_active = snap.authorityActive;
             patch.out_of_service = snap.outOfService;
             patch.revocation_date = snap.revocationDate;
@@ -314,7 +345,20 @@ async function main() {
             console.log(
               `  fmcsa: ok legal=${snap.legalName ?? '—'} dba=${snap.dbaName ?? '—'} safety=${snap.safetyRating}`
             );
+            }
           } else {
+            const checkedAt = new Date().toISOString();
+            planRaw = (storedRaw) => ({
+              ...recordCarrierLookupFailure(storedRaw, checkedAt, {
+                currentUsdot: usdot,
+                resultingUsdot: usdot,
+              }),
+              droppedStoredCarrier: false,
+              setComplaintColumns: false,
+              complaintCount: null,
+            });
+            patch.fmcsa_last_checked = checkedAt;
+            fmcsaRaw = planRaw(row.fmcsa_raw).raw;
             console.log(
               `  fmcsa: ${fetchResult.error ?? 'no snapshot'} (kept existing; not removing company)`
             );
@@ -389,56 +433,7 @@ async function main() {
         }
       }
 
-      // ── 3. BBB / public scrape ──
-      sources.push('bbb');
-      await sleep(callGapMs);
-      try {
-        const scrape = await fetchPublicScrapeData({
-          legalName: row.name,
-          headquarters: row.headquarters || fmcsaContact.physicalAddress,
-          phone: row.phone || fmcsaContact.phone || googleExisting?.phone,
-        });
-        const bbbOk =
-          scrape.sources.bbb?.status === 'ok' && Boolean(scrape.bbb_rating || scrape.bbb_profile_url);
-        if (bbbOk) {
-          progress.totals.bbbOk++;
-          console.log(
-            `  bbb: ok grade=${scrape.bbb_rating ?? '—'} accredited=${scrape.bbb_accredited ?? '—'} reviews=${scrape.bbb_review_count ?? '—'}`
-          );
-        } else {
-          console.log(
-            `  bbb: ${scrape.sources.bbb?.status ?? 'empty'}${
-              scrape.sources.bbb?.error ? ` (${scrape.sources.bbb.error.slice(0, 60)})` : ''
-            }`
-          );
-        }
-
-        // Only apply if we got real BBB data or no existing scrape
-        const shouldApplyScrape =
-          bbbOk ||
-          (!publicScrapeExisting?.bbb_rating && scrape.sources.bbb?.status === 'not_found');
-
-        if (shouldApplyScrape && (bbbOk || !publicScrapeExisting)) {
-          const nextSources: VerificationSources = {
-            ...(patch.verification_sources as VerificationSources | undefined) ??
-              sourcesNow,
-            google: googleExisting ?? undefined,
-            public_scrape: bbbOk ? scrape : publicScrapeExisting ?? scrape,
-          };
-          if (bbbOk) {
-            nextSources.public_scrape = scrape;
-            patch.public_scrape_data = scrape;
-            // Soft BBB columns when better grade present
-            if (scrape.bbb_rating) patch.bbb_rating = scrape.bbb_rating;
-            if (scrape.bbb_accredited != null) patch.bbb_accredited = scrape.bbb_accredited;
-            fieldsUpdated.push('bbb');
-          }
-          patch.verification_sources = nextSources;
-          publicScrapeExisting = nextSources.public_scrape as typeof publicScrapeExisting;
-        }
-      } catch (err) {
-        console.log(`  bbb: error ${err instanceof Error ? err.message : String(err)}`);
-      }
+      console.log('  bbb: skipped (ingestion disabled; historical records unchanged)');
 
       // ── 4. Contact cascade + website scrape ──
       sources.push('contact');
@@ -544,13 +539,35 @@ async function main() {
 
       if (!dryRun) {
         // Progressive write (email/google_data may be missing)
-        let { error } = await admin.from('companies').update(patch).eq('id', row.id);
+        const writePatch = async (body: Record<string, unknown>) => {
+          if (!planRaw) {
+            return (await admin.from('companies').update(body).eq('id', row.id)).error;
+          }
+          const write = await guardedCompanyFmcsaUpdate({
+            client: admin,
+            companyId: row.id,
+            initialRow: { ...row, fmcsa_raw: row.fmcsa_raw ?? null },
+            buildPatch: (stored) => {
+              const plan = planRaw?.(stored.fmcsa_raw);
+              if (!plan?.writeRaw) return { patch: body };
+              return {
+                patch: plan.setComplaintColumns
+                  ? { ...body, fmcsa_complaints: plan.complaintCount, complaints_last_12m: plan.complaintCount }
+                  : body,
+                nextRaw: plan.raw,
+                storedCarrierDropped: plan.droppedStoredCarrier,
+                nextUsdot: fmcsaNextUsdot,
+              };
+            },
+          });
+          return write.ok ? null : { message: write.error ?? write.status, code: undefined as string | undefined };
+        };
+        let error = await writePatch(patch);
         if (error && (error.code === 'PGRST204' || error.message?.includes('does not exist'))) {
           const drop = ['email', 'google_data', 'public_scrape_data', 'physical_address'];
           const slim = { ...patch };
           for (const k of drop) delete slim[k];
-          const retry = await admin.from('companies').update(slim).eq('id', row.id);
-          error = retry.error;
+          error = await writePatch(slim);
         }
         if (error) {
           throw new Error(error.message);

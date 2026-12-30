@@ -128,15 +128,23 @@ test('NJ current carrier count preserves operation, role, source boolean and rec
   const licensed = planMoveRequest({q:'licensed New Jersey PM movers'}); assert.equal(licensed.query.mode, 'fail_closed'); assert.equal(licensed.query.coverageState, 'REQUEST_ONLY');
   assert.equal(planMoveRequest({q:'NJ intrastate movers'}).query.mode, 'fail_closed');
   assert.equal(planMoveRequest({q:'movers in New Jersey and Florida'}).query.mode, 'fail_closed');
-  for (const q of ['movers in Miami', 'movers in Broward County, Florida']) {
+  for (const q of ['movers in Broward County, Florida']) {
     const p = planMoveRequest({q}); assert.equal(p.query.mode, 'fail_closed', q); assert.ok(p.query.constraints?.some((c) => c.outcome === 'UNSUPPORTED'), q);
   }
+  // Miami is a recorded-headquarters city (KNOWN_CITY_STATE, expanded in #284). Broward County
+  // above is still not a city cohort.
+  const miami = planMoveRequest({q: 'movers in Miami'});
+  assert.equal(miami.query.mode, 'entity');
+  assert.equal(miami.query.directoryRequest?.geography?.city, 'Miami');
+  assert.equal(miami.query.directoryRequest?.geography?.stateCode, 'FL');
+  const miamiText = JSON.stringify(miami.interpretation) + JSON.stringify(miami.query.constraints);
+  assert.doesNotMatch(miamiText, /NJ licensing/);
   // TH-DISCOVERY-RESET-001 (production certification fix): "Dallas" is a recognized
   // KNOWN_CITY_STATE city (parse-directory-research-query.ts), and executeMoveSpecialist's
   // recordedHqCity filter (PR #142) genuinely supports any recognized city -- this is not
   // Florida-specific. The two premature "city filtering is not supported" gates that used to
   // block every recognized city unconditionally (including this pre-existing Dallas fixture) are
-  // gone; Miami and Broward above are unaffected because they are not in KNOWN_CITY_STATE.
+  // gone. Miami is recognized and applies Florida. Broward County is still unsupported.
   const dallas = planMoveRequest({q: 'movers in Dallas, Texas'});
   assert.equal(dallas.query.mode, 'entity');
   assert.equal(dallas.query.directoryRequest?.geography?.stateCode, 'TX');
@@ -157,7 +165,9 @@ test('supported state cohorts larger than one database response remain complete'
   assert.ok(calls.some((url) => url.searchParams.get('offset') === '1000'));
   const page = await executeMoveRequest({q:'current carriers headquartered in Florida',page:'51'});
   assert.equal(page.results.length, 1); assert.equal(page.pagination.total, 1001);
-}, Array.from({length:1001}, (_,i)=>({...publishedIdentity,id:`fixture-large-${i}`,entity_type:'CARRIER',headquarters:'ORLANDO, FL'}))));
+}, Array.from({length:1001}, (_,i)=>({...publishedIdentity,id:`fixture-large-${i}`,entity_type:'CARRIER',headquarters:'ORLANDO, FL',
+  // 001E: current means an active code on the matched FMCSA record.
+  fmcsa_raw:{dotNumber:3244649,statusCode:'A',allowedToOperate:'Y',commonAuthorityStatus:'A'}}))));
 
 test('duplicate observations of one identity do not inflate the identity count', async () => source(async () => {
   const result = await executeMoveRequest({q:'USDOT 3244649'}); assert.equal(result.results.length, 1); assert.equal(result.pagination.total, 1);

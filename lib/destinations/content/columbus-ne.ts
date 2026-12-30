@@ -7,7 +7,7 @@ export const columbusNeContent: CityHubContent = {
     title:
       'Moving to Columbus, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbus in Platte County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Industrial workhorse, agribusiness corridor, Behlen Manufacturing, Pawnee Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbus in Platte County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Industrial workhorse, agribusiness corridor, Behlen Manufacturing, Pawnee Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbus ne',
       'columbus nebraska movers',
@@ -109,7 +109,7 @@ export const columbusNeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Columbus delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 and US-30 corridor routes into Columbus. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, agribusiness tools, patio furniture, and outdoor recreation gear common among manufacturing relocations and Iowa spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Platte County and Columbus logistics. Behlen Manufacturing corridor deliveries frequently involve industrial-adjacent accessorials and equipment-heavy inventory that affects weight-based pricing. Pawnee Park cul-de-sacs often require shuttle trucks when 53-foot trailers cannot navigate tight turning radii. Downtown Columbus bungalows may need narrow-block shuttle coordination and street-parking restrictions during summer festival weekends. I-80 summer closing clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Winter Platte River valley weather can delay cross-state linehaul — confirm contingency language for November through March deliveries.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nebraska-bound shipments from Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const columbusNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Columbus corridor',
       paragraphs: [
-        'Platte County is the primary jurisdiction for Columbus (ZIP 68601), the Behlen Manufacturing corridor, Pawnee Park, downtown Columbus, and surrounding I-80 hub communities. Our Platte County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Behlen corridor industrial deliveries, Pawnee Park shuttle staging, and downtown Columbus narrow-street protocols.',
+        'Platte County is the primary jurisdiction for Columbus (ZIP 68601), the Behlen Manufacturing corridor, Pawnee Park, downtown Columbus, and surrounding I-80 hub communities. Our Platte County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Behlen corridor industrial deliveries, Pawnee Park shuttle staging, and downtown Columbus narrow-street protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, South Dakota, Colorado, and Texas into the Columbus Platte corridor. Pair a reputable interstate linehaul carrier with a Platte County local crew for final-mile shuttle service when your Pawnee Park cul-de-sac, Behlen corridor home, or downtown Columbus bungalow requires it. Households still weighing Nebraska destinations should cross-link to our Kearney guide for UNK hub-king comparison, our Hastings guide for college-town Kool-Aid heritage inventory, our Fremont guide for Fremont Lakes recreation escape, our Omaha guide for economic powerhouse metro scale, our Lincoln guide for brainy capital living, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68601.',
         'Behlen Manufacturing employment, agribusiness hiring, and Iowa commuter demand shape neighborhood preferences across Columbus. Manufacturing professionals often target the Behlen corridor and east-side subdivisions for employer proximity and newer-build inventory. Iowa and Kansas spillover buyers frequently choose Pawnee Park colonials for recreation access and established school catchments. Families prioritizing downtown walkability gravitate toward historic Columbus bungalows near main-street retail. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Platte County ranch and acreage inventory when employer flexibility allows Great Plains lifestyle without sacrificing I-80 corridor connectivity. Wherever you land in Columbus, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const columbusNeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const columbusNeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Columbus?',
       answer:
-        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Behlen corridor or Pawnee Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Behlen corridor or Pawnee Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Columbus compare to Kearney for moving costs?',

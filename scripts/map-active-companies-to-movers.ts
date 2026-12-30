@@ -80,9 +80,6 @@ for (const c of companies) {
     usdot_number: c.usdot_number,
     mc_number: c.mc_number,
     fmcsa_safety_rating: null,
-    bbb_rating: null,
-    overall_rating: c.overall_rating,
-    review_count: c.review_count,
     services: c.services,
     specialties: c.specialties,
   });

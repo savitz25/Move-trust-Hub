@@ -31,7 +31,7 @@ export const newYorkClusterContent: NewYorkClusterContent = {
     title:
       'Moving to New York (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore New York inbound moving guides for Massapequa Park, Greece, Hicksville, Cheektowaga, White Plains, Tonawanda, Glens Falls, New Rochelle, Elmira, and Lindenhurst. Long Island LIRR suburbs, Westchester corporate corridors, affordable Buffalo–Rochester Upstate, Adirondacks gateway. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore New York inbound moving guides for Massapequa Park, Greece, Hicksville, Cheektowaga, White Plains, Tonawanda, Glens Falls, New Rochelle, Elmira, and Lindenhurst. Long Island LIRR suburbs, Westchester corporate corridors, affordable Buffalo–Rochester Upstate, Adirondacks gateway. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to new york state',
       'new york movers',
@@ -47,7 +47,7 @@ export const newYorkClusterContent: NewYorkClusterContent = {
     canonicalPath: '/moving-to/new-york',
   },
   heroSubheadline:
-    'New York State ranks among the nation\'s most geographically diverse inbound relocation markets for 2026 — a two-state story within one border where Downstate Long Island and Westchester suburbs command premium housing and LIRR or Metro-North commuter access, while Upstate corridors from Buffalo and Rochester through the Southern Tier and Adirondacks gateway deliver spacious homes, strong schools, and meaningfully lower cost of living. Massapequa Park, Hicksville, and Lindenhurst anchor Long Island\'s maritime villages and transit hubs. White Plains and New Rochelle serve Westchester\'s corporate-and-coastal spillover from Manhattan. Greece, Cheektowaga, and Tonawanda capture Buffalo–Rochester affordability near Lake Ontario and Niagara waterfront. Glens Falls and Elmira round out Upstate lifestyle-and-value inbound appeal. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'New York State ranks among the nation\'s most geographically diverse inbound relocation markets for 2026 — a two-state story within one border where Downstate Long Island and Westchester suburbs command premium housing and LIRR or Metro-North commuter access, while Upstate corridors from Buffalo and Rochester through the Southern Tier and Adirondacks gateway deliver spacious homes, strong schools, and meaningfully lower cost of living. Massapequa Park, Hicksville, and Lindenhurst anchor Long Island\'s maritime villages and transit hubs. White Plains and New Rochelle serve Westchester\'s corporate-and-coastal spillover from Manhattan. Greece, Cheektowaga, and Tonawanda capture Buffalo–Rochester affordability near Lake Ontario and Niagara waterfront. Glens Falls and Elmira round out Upstate lifestyle-and-value inbound appeal. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are relocating to Massapequa Park\'s quiet high-earning Nassau County village with LIRR Manhattan access, settling Greece\'s spacious Rochester suburbs near Lake Ontario, joining Hicksville\'s bustling Long Island transit-and-shopping hub, accepting a corporate role in White Plains\' upscale Westchester mini-metropolis, downsizing to Cheektowaga or Tonawanda\'s budget-friendly Buffalo suburbs, enrolling near Glens Falls\' Adirondacks gateway arts scene, moving into New Rochelle\'s revitalized coastal city, seeking Elmira\'s highly affordable Southern Tier housing, or targeting Lindenhurst\'s classic maritime village with beaches and brewery revival, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. New York moves involve corridor logistics that generic Northeast guides overlook: Long Island parkway bridge clearance and LIRR-adjacent parking limits, Westchester high-rise COI filings and Metro-North commuter peak windows, Buffalo and Rochester winter-weather delivery scheduling, Adirondacks gateway narrow mountain roads in Glens Falls, and Southern Tier rural driveway shuttle protocols in Elmira — factors our city guides surface so you can plan with confidence.',
@@ -135,7 +135,7 @@ export const newYorkClusterContent: NewYorkClusterContent = {
     {
       heading: 'How to choose an interstate mover for a New York State delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-95, I-87, and I-90 corridors into New York. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about New York-specific accessorials. Long Island parkway low-bridge routing and LIRR-adjacent parking permits affect Nassau and Suffolk deliveries. Westchester condos and high-rises need COI filings and freight elevator reservations. Buffalo and Rochester suburban cul-de-sacs may prohibit 53-foot trailers. Glens Falls mountain gateway roads and Elmira rural driveways frequently require shuttle staging — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -154,12 +154,12 @@ export const newYorkClusterContent: NewYorkClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

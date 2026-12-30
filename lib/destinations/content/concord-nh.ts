@@ -7,7 +7,7 @@ export const concordNhContent: CityHubContent = {
     title:
       'Moving to Concord, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Concord in Merrimack County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, walkable downtown, government and healthcare jobs, no state income tax. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Concord in Merrimack County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. State capital, walkable downtown, government and healthcare jobs, no state income tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to concord nh',
       'concord nh movers',
@@ -109,7 +109,7 @@ export const concordNhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Concord delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Merrimack County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage contents, home-office setups, and patio furniture common among government and healthcare relocations. Send the same inventory to every carrier you compare.',
         'Ask about Concord capital-region logistics. Downtown walk-ups frequently require shuttle trucks and stairwell long carries. West End Victorians may need narrow-street staging coordination. Legislative-session and school-year closing clusters (May–September) compress carrier availability on I-93 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Hampshire-bound shipments from Massachusetts, New York, Connecticut, and beyond.',
@@ -118,7 +118,7 @@ export const concordNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Concord corridor',
       paragraphs: [
-        'Merrimack County is the primary jurisdiction for Concord city (ZIP 03301) and surrounding capital-region communities. Our Merrimack County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Concord downtown walk-up deliveries, West End Victorian shuttle accessorial protocols, and capital-region closing coordination.',
+        'Merrimack County is the primary jurisdiction for Concord city (ZIP 03301) and surrounding capital-region communities. Our Merrimack County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Concord downtown walk-up deliveries, West End Victorian shuttle accessorial protocols, and capital-region closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Concord capital corridor. Pair a reputable interstate linehaul carrier with a Merrimack County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow downtown street requires it. Households still weighing New Hampshire corridors should cross-link to our Manchester guide for urban Millyard comparison, our Nashua guide for border-commuter value, our Portsmouth guide for Seacoast prestige, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03301.',
         'State-government hiring, Concord Hospital healthcare demand, and Massachusetts capital-region spillover shape neighborhood preferences across Concord. Government employees often target downtown and West End inventory for State House proximity. Healthcare workers frequently choose Heights and East Concord neighborhoods near Concord Hospital. Families gravitate toward established suburban blocks with Merrimack County school access. Wherever you land in Concord, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const concordNhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const concordNhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Concord?',
       answer:
-        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or Victorian accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or Victorian accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Concord compare to Manchester for moving costs?',

@@ -7,7 +7,7 @@ export const florenceKyContent: CityHubContent = {
     title:
       'Moving to Florence, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Florence in Boone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Northern Kentucky logistics hub, I-75 corridor, CVG airport access, Mall Road retail spine. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Florence in Boone County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Northern Kentucky logistics hub, I-75 corridor, CVG airport access, Mall Road retail spine. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to florence ky',
       'florence ky movers',
@@ -109,7 +109,7 @@ export const florenceKyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Florence delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-75, I-71, and Brent Spence corridor routes into Boone County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop contents, and patio furniture common among logistics relocations and Ohio spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Boone County and Florence corridor logistics. Mall Road corridor apartments frequently require COI filings, freight elevator reservations, and commercial-traffic move-day coordination that can add half a day to delivery scheduling. Union spillover and Turfway cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns or HOA gate restrictions. Summer builder closing season (May–September) and CVG hiring surges compress carrier availability along I-75 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kentucky-bound shipments from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const florenceKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Florence corridor',
       paragraphs: [
-        'Boone County is the primary jurisdiction for Florence (ZIP 41042), Union, Burlington, and surrounding Northern Kentucky I-75 communities. Our Boone County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Mall Road corridor apartment protocols, Union spillover HOA move-day reservations, and Turfway cul-de-sac shuttle staging.',
+        'Boone County is the primary jurisdiction for Florence (ZIP 41042), Union, Burlington, and surrounding Northern Kentucky I-75 communities. Our Boone County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Mall Road corridor apartment protocols, Union spillover HOA move-day reservations, and Turfway cul-de-sac shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Boone County. Pair a reputable interstate linehaul carrier with a Boone County local crew for final-mile shuttle service when your Mall Road corridor apartment, Union spillover cul-de-sac, or Turfway subdivision requires it. Households still weighing Kentucky destinations should cross-link to our Covington guide for Ohio Riverfront historic charm comparison, our Louisville guide for metro cultural density, our Lexington guide for Bluegrass horse-country alternatives, our Cincinnati guide for Ohio-side suburb benchmarking, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 41042.',
         'CVG airport corridor hiring, I-75 logistics employment, and Cincinnati metro spillover shape neighborhood preferences across Florence. Distribution and airport-adjacent professionals often target Mall Road corridor and Union spillover inventory for employment proximity and new-build catchments. Ohio spillover buyers frequently choose Turfway and Union colonials for space at lower per-square-foot costs than Cincinnati suburbs. Families prioritizing HOA-gated new construction gravitate toward Union spillover while preserving Mall Road employment access. Wherever you land in Florence, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const florenceKyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const florenceKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Florence?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Mall Road or Union spillover accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Mall Road or Union spillover accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Florence compare to Covington for moving costs?',

@@ -7,7 +7,7 @@ export const decaturGaContent: CityHubContent = {
     title:
       'Moving to Decatur, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Decatur in DeKalb County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Progressive college-town feel, MARTA access, tight-knit community, walkable downtown. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Decatur in DeKalb County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Progressive college-town feel, MARTA access, tight-knit community, walkable downtown. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to decatur ga',
       'decatur ga movers',
@@ -109,7 +109,7 @@ export const decaturGaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Decatur delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast corridors into DeKalb County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among New York and Florida spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Decatur and DeKalb County logistics. Downtown Decatur properties frequently require shuttle trucks and careful staging on narrow village streets. MARTA-adjacent walk-ups may need long carries from street parking. Oakhurst bungalows often have limited driveway access for large trucks. New York and Florida corporate transfer clusters (May–September) compress carrier availability on I-20 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Georgia-bound shipments from New York, Florida, California, and beyond.',
@@ -118,7 +118,7 @@ export const decaturGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Decatur corridor',
       paragraphs: [
-        'DeKalb County is the primary jurisdiction for Decatur city (ZIP 30030) and surrounding progressive Metro Atlanta neighborhoods. Our DeKalb County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Decatur shuttle deliveries, MARTA-adjacent walk-up protocols, and cross-state corporate closing coordination from New York and Florida origins.',
+        'DeKalb County is the primary jurisdiction for Decatur city (ZIP 30030) and surrounding progressive Metro Atlanta neighborhoods. Our DeKalb County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown Decatur shuttle deliveries, MARTA-adjacent walk-up protocols, and cross-state corporate closing coordination from New York and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Florida, California, and the Carolinas into the Decatur DeKalb County corridor. Pair a reputable interstate linehaul carrier with a DeKalb County local crew for final-mile shuttle service when your downtown property, Oakhurst bungalow, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for BeltLine capital-city comparison, our Johns Creek guide for #1-in-Georgia elite suburbs, our Alpharetta guide for Technology City living, our Roswell guide for Canton Street river-community character, our South Carolina hub for Carolinas comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30030.',
         'Progressive walkable character, MARTA connectivity, and tight-knit community reputation shape neighborhood preferences across Decatur. Families often target Winnona Park and College Heights for City Schools of Decatur access and established neighborhood character. Young professionals gravitate toward downtown Decatur and MARTA-adjacent corridors for restaurant walkability and car-optional commuting. Oakhurst buyers frequently choose bungalow inventory with community garden culture and downtown proximity. Wherever you land in Decatur, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const decaturGaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const decaturGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Decatur?',
       answer:
-        'From New York, Florida, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Oakhurst accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Florida, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Oakhurst accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Decatur compare to Atlanta for moving costs?',

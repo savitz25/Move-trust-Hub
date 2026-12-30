@@ -7,7 +7,7 @@ export const boiseIdContent: CityHubContent = {
     title:
       'Moving to Boise, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boise or the greater Treasure Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Boise or the greater Treasure Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to boise id',
       'boise movers',
@@ -27,7 +27,7 @@ export const boiseIdContent: CityHubContent = {
     'Boise continues to attract California, Washington, Oregon, and Texas households drawn to Idaho\'s state capital, growing tech and healthcare sectors, Boise River Greenbelt lifestyle, and foothills trail access minutes from downtown. Our independent directory lets you compare FMCSA-licensed interstate movers serving Ada, Canyon, and Gem counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Boise and the greater Treasure Valley remain one of the highest-intent inbound moving markets in the western United States for 2026. Whether you are relocating from the Bay Area, Seattle, Portland, or Austin, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Boise, Garden City, Eagle, Meridian, and surrounding Ada County communities, with corridor context for Canyon and Gem counties. Interstate shipments into the Treasure Valley often involve new-build subdivision access, foothills driveways with limited trailer turnaround, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/idaho.',
   ],
   routeLinks: [
@@ -106,7 +106,7 @@ export const boiseIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Boise delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Boise deliveries into downtown high-rises, historic North End bungalows with narrow staircases, and foothills homes with steep gravel driveways each create different accessorial profiles — disclose them early.',
         'Ask about Treasure Valley logistics. New construction streets in expanding subdivisions may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. Gated communities and custom builds in the foothills may need smaller equipment or long carries from the street to the front door. Downtown Boise condos can require elevator reservations and certificate-of-insurance paperwork. These are legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Idaho-bound shipments.',
@@ -116,7 +116,7 @@ export const boiseIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Boise metro',
       paragraphs: [
         'Ada County is the primary jurisdiction for Boise, Garden City, Meridian, Eagle, and Star. Canyon County covers Nampa, Caldwell, and Middleton — many commuters live west of Boise while working Ada County employers. Gem County, east of Boise along the Boise River corridor, includes smaller communities like Emmett that attract buyers seeking rural acreage within an hour of the capital.',
-        'Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Pacific Northwest, and Texas into Idaho. Compare Boise against Meridian for family suburban demand, Eagle for premium properties, and Nampa–Caldwell for value-focused entry points linked from /moving-to/idaho.',
+        'Our county directories list checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Pacific Northwest, and Texas into Idaho. Compare Boise against Meridian for family suburban demand, Eagle for premium properties, and Nampa–Caldwell for value-focused entry points linked from /moving-to/idaho.',
       ],
     },
   ],
@@ -141,17 +141,17 @@ export const boiseIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Ada County local movers',
-      description: '10 vetted companies with ratings, services, and county cost data.',
+      description: '10 checked companies with ratings, services, and county cost data.',
       href: '/local-movers/idaho/ada',
     },
     {
@@ -173,7 +173,7 @@ export const boiseIdContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $3,100 comparing four FMCSA-verified carriers on the same inventory. The foothills shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $3,100 comparing four carriers’ FMCSA records on the same inventory. The foothills shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Amanda & Chris R.',
       detail: 'Relocated from Seattle to Boise · June 2026',
     },
@@ -209,7 +209,7 @@ export const boiseIdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Boise?',
       answer:
-        'From California, Pacific Northwest, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $13,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Pacific Northwest, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $13,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Idaho?',

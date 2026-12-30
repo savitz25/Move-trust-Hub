@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Auto-transport (+ optional container) Google Places + BBB enrichment.
  *
@@ -42,8 +43,7 @@ import {
   isUsableGoogleSnapshot,
   mergeGoogleSnapshots,
 } from '../lib/verification/google-places';
-import { fetchBbbPublicScrape } from '../lib/verification/bbb-public-scrape';
-import type { GooglePlacesData, PublicScrapeData } from '../lib/verification/types';
+import type { GooglePlacesData } from '../lib/verification/types';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
 import {
   resolveGoogleDataFromRow,
@@ -918,57 +918,7 @@ async function main() {
         process.exit(1);
       }
 
-      // BBB
-      await sleep(Math.min(delayMs, 500));
-      let scrape: PublicScrapeData | null = publicScrapeExisting;
-      try {
-        const parts = headquarters.split(',').map((s) => s.trim());
-        const bbbHit = await fetchBbbPublicScrape({
-          companyName: name,
-          city: parts[0] || undefined,
-          state:
-            parts.length > 1
-              ? parts[parts.length - 1]?.replace(/\d+/g, '').trim()
-              : undefined,
-          headquarters,
-          usdotNumber: seed.usdotNumber?.replace(/\D/g, '') || undefined,
-        });
-        if (bbbHit.listed && bbbHit.meta.status === 'ok') {
-          scrape = {
-            bbb_rating: bbbHit.bbb_rating,
-            bbb_review_count: bbbHit.bbb_review_count,
-            bbb_accredited: bbbHit.bbb_accredited,
-            bbb_details: bbbHit.bbb_details,
-            bbb_accreditation_status: bbbHit.bbb_accreditation_status,
-            bbb_file_opened: bbbHit.bbb_file_opened,
-            bbb_accredited_since: bbbHit.bbb_accredited_since,
-            bbb_profile_url: bbbHit.bbb_profile_url,
-            bbb_recent_reviews: bbbHit.bbb_recent_reviews,
-            trustpilot_rating: null,
-            trustpilot_review_count: null,
-            yelp_rating: null,
-            yelp_review_count: null,
-            last_scraped_at: new Date().toISOString(),
-            sources: { bbb: bbbHit.meta },
-          };
-          console.log(
-            `  bbb: ok grade=${scrape.bbb_rating ?? '—'} accredited=${scrape.bbb_accredited ?? '—'}`
-          );
-          const nextSources: VerificationSources = {
-            ...((patch.verification_sources as VerificationSources | undefined) ?? sourcesNow),
-            google: googleExisting ?? undefined,
-            public_scrape: scrape,
-          };
-          patch.verification_sources = nextSources;
-          patch.public_scrape_data = scrape;
-          if (scrape.bbb_rating) patch.bbb_rating = scrape.bbb_rating;
-          if (scrape.bbb_accredited != null) patch.bbb_accredited = scrape.bbb_accredited;
-        } else {
-          console.log(`  bbb: ${bbbHit.meta.status}`);
-        }
-      } catch (err) {
-        console.log(`  bbb: error ${err instanceof Error ? err.message : String(err)}`);
-      }
+      console.log('  bbb: skipped (ingestion disabled; historical records unchanged)');
 
       if (Object.keys(patch).length) {
         patch.verification_last_synced_at = new Date().toISOString();
@@ -977,7 +927,7 @@ async function main() {
         if (!(Number(db?.overall_rating) > 0) && seed.overallRating > 0) {
           patch.overall_rating = seed.overallRating;
         }
-        if (!(Number(db?.review_count) > 0) && seed.reviewCount > 0) {
+        if (!(Number(db?.review_count) > 0) && (seed.reviewCount ?? 0) > 0) {
           patch.review_count = seed.reviewCount;
         }
 

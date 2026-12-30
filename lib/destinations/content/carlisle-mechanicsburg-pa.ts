@@ -7,7 +7,7 @@ export const carlisleMechanicsburgPaContent: CityHubContent = {
     title:
       'Moving to Carlisle & Mechanicsburg, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Carlisle or Mechanicsburg in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cumberland County growth, top schools, government and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Carlisle or Mechanicsburg in Cumberland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Cumberland County growth, top schools, government and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to carlisle pa',
       'moving to mechanicsburg pa',
@@ -110,7 +110,7 @@ export const carlisleMechanicsburgPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Carlisle or Mechanicsburg delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-81 corridors into Cumberland County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among government contractor relocations and Northern Virginia spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cumberland County and Harrisburg West Shore logistics. New-construction streets in Silver Spring Township and Hampden Township may prohibit 53-foot trailers, requiring shuttle staging on Carlisle Pike frontage roads. Carlisle historic downtown properties on Hanover Street may need shuttle trucks on narrower blocks. Rural northern Cumberland acreage frequently involves long carries from the nearest paved road. Summer peak season and military PCS clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from Virginia, Maryland, and beyond.',
@@ -119,7 +119,7 @@ export const carlisleMechanicsburgPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Carlisle–Mechanicsburg corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Carlisle (ZIP 17013), Mechanicsburg, Upper Allen, Silver Spring Township, Hampden Township, and the greater Harrisburg West Shore I-81 corridor. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-81 corridor deliveries, new-subdivision protocols, Army War College area relocations, and Carlisle historic-district shuttle staging.',
+        'Cumberland County is the primary jurisdiction for Carlisle (ZIP 17013), Mechanicsburg, Upper Allen, Silver Spring Township, Hampden Township, and the greater Harrisburg West Shore I-81 corridor. Our Cumberland County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with I-81 corridor deliveries, new-subdivision protocols, Army War College area relocations, and Carlisle historic-district shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Maryland, New Jersey, New York, and Pennsylvania into the I-81 Harrisburg West Shore corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your subdivision, historic downtown property, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Harrisburg Capital Region guide, our Lancaster guide, our Reading & York guide, our Phoenixville guide, our Hatfield & Spring City guide, our Montgomery Main Line guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 17013.',
         'Army War College assignments, state government contractor demand, and Cumberland Valley healthcare hiring shape neighborhood demand across the county. Military households often target Mechanicsburg and Upper Allen for school quality and Carlisle Pike corridor access. Healthcare professionals frequently choose Camp Hill spillover and Mechanicsburg neighborhoods near hospital campuses. Government contractors cluster in Silver Spring Township new-build communities with I-83 Harrisburg connectivity. Carlisle\'s Dickinson College adjacency attracts faculty and staff to historic borough inventory. Wherever you land in Cumberland County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -198,12 +198,12 @@ export const carlisleMechanicsburgPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -256,7 +256,7 @@ export const carlisleMechanicsburgPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Mechanicsburg?',
       answer:
-        'From Virginia, Maryland, New Jersey, New York, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Maryland, New Jersey, New York, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Mechanicsburg compare to Harrisburg for moving costs?',

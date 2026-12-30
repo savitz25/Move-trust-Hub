@@ -14,7 +14,7 @@ export function VerificationTransparency({ className = '' }: Props) {
       aria-labelledby="verification-transparency-heading"
     >
       <h2 id="verification-transparency-heading" className="text-lg font-semibold mb-3">
-        How we vet our movers
+        How we check movers
       </h2>
       <p className="text-sm text-muted-foreground leading-relaxed mb-2">{HOW_WE_VET_INTRO}</p>
       <p className="text-sm text-muted-foreground leading-relaxed mb-4">

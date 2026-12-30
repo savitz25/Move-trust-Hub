@@ -7,7 +7,7 @@ export const rochesterMnContent: CityHubContent = {
     title:
       'Moving to Rochester, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Rochester in Olmsted County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mayo Clinic, Destination Medical Center, downtown Rochester, Apache Mall corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Rochester in Olmsted County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Mayo Clinic, Destination Medical Center, downtown Rochester, Apache Mall corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to rochester mn',
       'rochester minnesota movers',
@@ -109,7 +109,7 @@ export const rochesterMnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Rochester delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Upper Midwest corridors into Olmsted County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, medical reference libraries, garage workshop equipment, and patio furniture common among Mayo relocations and Wisconsin spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Olmsted County and Rochester logistics. Downtown walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks near Mayo campus. DMC construction corridors can affect truck routing and delivery timing on 2nd Street and Broadway approaches. Apache Mall corridor colonials often need driveway long carries during peak retail traffic windows. Mayo Clinic relocation season (May–September, especially August) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Minnesota-bound shipments from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const rochesterMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rochester corridor',
       paragraphs: [
-        'Olmsted County is the primary jurisdiction for Rochester city (ZIP 55901) and surrounding southern Minnesota communities. Our Olmsted County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, DMC corridor routing, Apache Mall suburban accessorial protocols, and US-52 staging.',
+        'Olmsted County is the primary jurisdiction for Rochester city (ZIP 55901) and surrounding southern Minnesota communities. Our Olmsted County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown walk-up deliveries, DMC corridor routing, Apache Mall suburban accessorial protocols, and US-52 staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into the Rochester med-tech corridor. Pair a reputable interstate linehaul carrier with an Olmsted County local crew for final-mile shuttle service when your downtown walk-up or DMC townhome requires it. Households still weighing Minnesota corridors should cross-link to our Plymouth, Eden Prairie, Woodbury, Maple Grove, Edina, Eagan, Stillwater, Wayzata, and Duluth guides, plus our Minnesota statewide hub at /moving-to/minnesota, before you commit to ZIP 55901.',
         'Mayo Clinic hiring cycles, Destination Medical Center development, and Wisconsin-Illinois affordable-housing spillover shape neighborhood preferences across Rochester. Healthcare professionals often target downtown and DMC-adjacent inventory for campus walkability. Families frequently choose Apache Mall corridor colonials for school-district value and retail convenience. Established households gravitate toward northwest ranch stock with mature neighborhood character. Wherever you land in Rochester, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const rochesterMnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const rochesterMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Rochester?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Apache Mall corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Apache Mall corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Rochester compare to Twin Cities suburbs for moving costs?',

@@ -3,7 +3,6 @@
  * Used by cards, directory listings, and profile pages.
  */
 import type { Company } from '@/types';
-import { hasBbbPublicScrapeData, normalizeBbbPublicDisplay } from '@/lib/verification/bbb-public-display';
 import type { PublicScrapeData } from '@/lib/verification/types';
 import {
   assessLicense,
@@ -15,7 +14,7 @@ export type FmcsaVerificationStatus = 'verified' | 'warning' | 'critical' | 'unk
 export type BbbVerificationStatus = 'verified' | 'unverified';
 
 export type CompanyVerificationSnapshot = {
-  /** Verifiable USDOT/MC with active operating authority from DOT/FMCSA data */
+  /** Displayable USDOT/MC with active operating authority from DOT/FMCSA data */
   directoryVerified: boolean;
   /** FMCSA badge to render — null when carrier should not show FMCSA badge */
   fmcsa: FmcsaVerificationStatus | null;
@@ -50,7 +49,10 @@ export type DotLicenseFields = Pick<
   'usdotNumber' | 'mcNumber' | 'authorityActive' | 'outOfService' | 'usdotStatus'
 >;
 
-/** Active interstate authority from DOT/FMCSA sync — basis for Directory Verified. */
+/**
+ * Active operating authority on file from an FMCSA check — basis for the factual directory
+ * badge. A USDOT or MC number, or an ACTIVE USDOT registration, is not operating authority.
+ */
 export function hasActiveDotLicense(company: DotLicenseFields): boolean {
   if (!hasDisplayableDotRecord(company)) return false;
   if (company.outOfService) return false;
@@ -58,19 +60,14 @@ export function hasActiveDotLicense(company: DotLicenseFields): boolean {
   if (company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE') {
     return false;
   }
-  if (company.authorityActive === true || company.usdotStatus === 'ACTIVE') return true;
-  // Displayable DOT on file without inactive/OOS flags
-  return true;
+  return company.authorityActive === true;
 }
 
 /**
  * FMCSA badge status for public directory UI.
- * - Active DOT carriers → verified (never "unverified" when listed)
+ * - Active operating authority on file → verified
  * - Safety issues → warning; authority issues → critical
- * - Incomplete refresh data → null (badge hidden; Directory Verified still covers DOT/MC)
- *
- * Public listings must never show "FMCSA Unverified" — that contradicts site-wide
- * "DOT/MC verification on every interstate carrier" claims.
+ * - Authority unknown → null (no badge; a USDOT or MC number alone earns none)
  */
 export function deriveFmcsaVerificationStatus(
   company: CompanyVerificationFields
@@ -93,7 +90,7 @@ export function deriveFmcsaVerificationStatus(
     return 'warning';
   }
 
-  // Displayable DOT with active/unknown-but-not-revoked authority → verified
+  // Active operating authority on file → verified
   if (hasActiveDotLicense(company)) {
     return 'verified';
   }
@@ -102,37 +99,23 @@ export function deriveFmcsaVerificationStatus(
   return null;
 }
 
-/**
- * BBB badge for public UI: only "verified" when scrape/API confirmed a listing.
- * Missing BBB data is not shown as "Unverified" (that reads like the mover is shady).
- */
+/** BBB integration removed — stored grades never become a verified badge. */
 export function deriveBbbVerificationStatus(
-  publicScrapeData?: PublicScrapeData | null
+  _publicScrapeData?: PublicScrapeData | null
 ): BbbVerificationStatus {
-  return hasBbbPublicScrapeData(publicScrapeData) ? 'verified' : 'unverified';
+  return 'unverified';
 }
 
-/** True when a BBB Verified badge should render (never show BBB Unverified publicly). */
 export function shouldShowBbbVerifiedBadge(
-  publicScrapeData?: PublicScrapeData | null
+  _publicScrapeData?: PublicScrapeData | null
 ): boolean {
-  return deriveBbbVerificationStatus(publicScrapeData) === 'verified';
+  return false;
 }
 
 export function getBbbDisplayFromScrape(
-  publicScrapeData?: PublicScrapeData | null
+  _publicScrapeData?: PublicScrapeData | null
 ): { rating: string | null; accredited: boolean } {
-  if (!hasBbbPublicScrapeData(publicScrapeData) || !publicScrapeData) {
-    return { rating: null, accredited: false };
-  }
-  const normalized = normalizeBbbPublicDisplay(publicScrapeData);
-  return {
-    rating: normalized.rating,
-    accredited: Boolean(
-      publicScrapeData.bbb_accredited ||
-        normalized.accreditationStatus?.toLowerCase().includes('accredited business')
-    ),
-  };
+  return { rating: null, accredited: false };
 }
 
 /** Full verification snapshot for a company — use in all badge UIs. */
@@ -142,7 +125,7 @@ export function getCompanyVerificationStatus(
   const directoryVerified = hasActiveDotLicense(company);
   let fmcsa = deriveFmcsaVerificationStatus(company);
 
-  // Never pair Directory Verified with a missing/unknown FMCSA state — show verified.
+  // Never pair the directory badge with a missing/unknown FMCSA state.
   if (directoryVerified && (fmcsa === null || fmcsa === 'unknown')) {
     fmcsa = 'verified';
   }

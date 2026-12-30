@@ -31,7 +31,7 @@ export const pennsylvaniaClusterContent: PennsylvaniaClusterContent = {
     title:
       'Moving to Pennsylvania (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Pennsylvania inbound moving guides for Pittsburgh, Williamsport, Altoona, Erie, Bethlehem, Chambersburg, Lancaster, Johnstown, State College, and Scranton. Remarkable affordability vs neighboring states, tech/healthcare/manufacturing jobs, Eastern vs Western PA split. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Pennsylvania inbound moving guides for Pittsburgh, Williamsport, Altoona, Erie, Bethlehem, Chambersburg, Lancaster, Johnstown, State College, and Scranton. Remarkable affordability vs neighboring states, tech/healthcare/manufacturing jobs, Eastern vs Western PA split. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to pennsylvania',
       'pennsylvania movers',
@@ -49,7 +49,7 @@ export const pennsylvaniaClusterContent: PennsylvaniaClusterContent = {
     canonicalPath: '/moving-to/pennsylvania',
   },
   heroSubheadline:
-    'Pennsylvania ranks among the Northeast\'s most strategically affordable inbound relocation markets for 2026 — a state where remarkable housing value compared to New York, New Jersey, and Maryland coexists with strong job markets in tech, healthcare, manufacturing, logistics, and higher education. Western PA delivers Pittsburgh\'s robotics-and-healthcare revival, Erie\'s Great Lakes waterfront affordability, and Johnstown\'s resilient riverfront value. The Allegheny Mountains corridor captures Altoona\'s budget-friendly mountain setting. Eastern PA spans Bethlehem\'s Lehigh Valley innovation, Lancaster\'s arts-and-farmland charm, Chambersburg\'s Cumberland Valley schools, State College\'s Penn State economy, Williamsport\'s north-central affordability, and Scranton\'s historic Electric City revitalization commutable to the East Coast. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Pennsylvania ranks among the Northeast\'s most strategically affordable inbound relocation markets for 2026 — a state where remarkable housing value compared to New York, New Jersey, and Maryland coexists with strong job markets in tech, healthcare, manufacturing, logistics, and higher education. Western PA delivers Pittsburgh\'s robotics-and-healthcare revival, Erie\'s Great Lakes waterfront affordability, and Johnstown\'s resilient riverfront value. The Allegheny Mountains corridor captures Altoona\'s budget-friendly mountain setting. Eastern PA spans Bethlehem\'s Lehigh Valley innovation, Lancaster\'s arts-and-farmland charm, Chambersburg\'s Cumberland Valley schools, State College\'s Penn State economy, Williamsport\'s north-central affordability, and Scranton\'s historic Electric City revitalization commutable to the East Coast. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a robotics or healthcare role in Pittsburgh\'s Oakland cluster, settling Erie\'s lakeside maritime community, joining Bethlehem\'s Lehigh Valley innovation corridor, relocating to Lancaster\'s arts-centric downtown with Amish farmland minutes away, enrolling near Penn State in State College, commuting from Scranton toward New York employment, or downsizing to Johnstown or Altoona for among the Northeast\'s lowest effective housing costs, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Pennsylvania moves involve Eastern-and-Western corridor logistics that generic Mid-Atlantic guides overlook: Pittsburgh hillside and bridge routing, Great Lakes waterfront access in Erie, I-78 and I-81 Lehigh Valley commuter peaks, Cumberland Valley agricultural-lane shuttle protocols in Chambersburg, Penn State move-in windows in State College, Allegheny Mountain long-driveway staging in Altoona and Johnstown, and Amish Country rural turnaround limits near Lancaster — factors our city guides surface so you can plan with confidence.',
@@ -136,7 +136,7 @@ export const pennsylvaniaClusterContent: PennsylvaniaClusterContent = {
     {
       heading: 'How to choose an interstate mover for a Pennsylvania delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-76, I-78, I-81, and I-79 corridors into Pennsylvania. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Pennsylvania-specific accessorials. Pittsburgh hillsides and bridge tunnels affect trailer routing. Erie waterfront condos may need COI filings. Bethlehem and Scranton historic districts require shuttle staging. State College dormitory and apartment tower move-in windows need scheduling coordination. Lancaster Amish Country lanes and Chambersburg rural driveways often cannot accommodate 53-foot trailers — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -155,12 +155,12 @@ export const pennsylvaniaClusterContent: PennsylvaniaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

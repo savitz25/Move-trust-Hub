@@ -7,7 +7,7 @@ export const scottsdaleAzContent: CityHubContent = {
     title:
       'Moving to Scottsdale, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Scottsdale or North Scottsdale? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Scottsdale or North Scottsdale? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to scottsdale az',
       'scottsdale movers',
@@ -106,7 +106,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Scottsdale delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors — especially in Scottsdale, where high-value furnishings, art collections, and outdoor living sets inflate volume beyond what a phone estimate captures. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Disclose golf-community gate codes, custom-home driveway grades, and any items requiring special handling.',
         'Ask about Scottsdale-specific accessorials. Gated communities from McCormick Ranch to DC Ranch and Troon frequently prohibit 53-foot trailers on interior streets, requiring shuttle trucks from a staging area — a $300–$800 line item when quoted honestly. HOA move-in certificates, COI paperwork naming the community, and designated weekday move windows are standard across Scottsdale\'s master-planned corridors. Summer heat from June through August limits loading and unloading to early-morning slots. Long carries from street to front door on desert lots with extended driveways are common in North Scottsdale. These are legitimate cost drivers, not surprises — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For high-value Scottsdale shipments, consider binding not-to-exceed estimates supported by in-home or virtual surveys, and confirm valuation coverage for art, antiques, and premium furnishings.',
@@ -115,7 +115,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Scottsdale corridor',
       paragraphs: [
-        'Scottsdale sits entirely within Maricopa County, sharing mover directories and interstate lane access with Phoenix, Tempe, Mesa, and the broader Valley of the Sun. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many specialize in gated-community and white-glove deliveries that generic carriers mishandle.',
+        'Scottsdale sits entirely within Maricopa County, sharing mover directories and interstate lane access with Phoenix, Tempe, Mesa, and the broader Valley of the Sun. Our Maricopa County directory lists local and regional movers with public registration records where available and cost guides — many specialize in gated-community and white-glove deliveries that generic carriers mishandle.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Scottsdale against Phoenix for urban downtown logistics, Tempe for ASU campus-area moves, and Gilbert or Chandler for East Valley family suburban demand — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew experienced in Scottsdale HOA protocols when your gated community, custom estate, or Old Town high-rise requires final-mile coordination.',
       ],
     },
@@ -153,17 +153,17 @@ export const scottsdaleAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Scottsdale and Phoenix metro vetted companies with ratings and services.',
+      description: 'Scottsdale and Phoenix metro checked companies with ratings and services.',
       href: '/local-movers/arizona/maricopa',
     },
     {
@@ -180,7 +180,7 @@ export const scottsdaleAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our DC Ranch HOA required a shuttle truck and weekday-only move window — three carriers quoted it as a surprise fee, but the FMCSA-verified company we chose listed every accessorial upfront. Saved us a stressful delivery day.',
+        'Our DC Ranch HOA required a shuttle truck and weekday-only move window — three carriers quoted it as a surprise fee, but the company we chose listed every accessorial upfront. Saved us a stressful delivery day.',
       name: 'Robert & Elaine M.',
       detail: 'Relocated from Newport Beach to DC Ranch Scottsdale · March 2026',
     },
@@ -216,7 +216,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Scottsdale?',
       answer:
-        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $12,400 for full-service interstate transport in 2026. Scottsdale\'s premium inventory and gated-community accessorials often push costs toward the upper end. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $12,400 for full-service interstate transport in 2026. Scottsdale\'s premium inventory and gated-community accessorials often push costs toward the upper end. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Scottsdale?',

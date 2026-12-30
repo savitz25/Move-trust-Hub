@@ -7,7 +7,7 @@ export const charlesTownRansonWvContent: CityHubContent = {
     title:
       'Moving to Charles Town & Ranson, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Charles Town or Ranson in Jefferson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapid VA/MD border growth, new construction. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Charles Town or Ranson in Jefferson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Rapid VA/MD border growth, new construction. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to charles town wv',
       'charles town wv movers',
@@ -109,7 +109,7 @@ export const charlesTownRansonWvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Charles Town & Ranson delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on US-340 and I-81 connector routes into Jefferson County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among Loudoun spillover and remote-work relocations. Send the same inventory to every carrier you compare.',
         'Ask about Jefferson County and VA/MD border logistics. Active construction streets in Ranson subdivisions may prohibit 53-foot trailers, requiring shuttle staging on US-340 frontage roads. Historic Charles Town properties on Washington Street may need shuttle trucks on narrower colonial-era streets. Vineyard estates and rural Shenandoah Valley acreage frequently involve long carries from the nearest paved road. Summer peak season and Loudoun spillover closing-date clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for West Virginia-bound shipments.',
@@ -118,7 +118,7 @@ export const charlesTownRansonWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Charles Town & Ranson corridor',
       paragraphs: [
-        'Jefferson County is the primary jurisdiction for Charles Town (ZIP 25414), Ranson, Harpers Ferry, Bolivar, and the greater Eastern Panhandle US-340 corridor. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction deliveries, historic downtown protocols, and Shenandoah Valley shuttle staging.',
+        'Jefferson County is the primary jurisdiction for Charles Town (ZIP 25414), Ranson, Harpers Ferry, Bolivar, and the greater Eastern Panhandle US-340 corridor. Our Jefferson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with new-construction deliveries, historic downtown protocols, and Shenandoah Valley shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Maryland, Pennsylvania, and New York into the Eastern Panhandle corridor. Pair a reputable interstate linehaul carrier with a Jefferson County local crew for final-mile shuttle service when your subdivision, historic downtown property, or rural acreage requires it. Households still weighing Panhandle corridors should cross-link to our Martinsburg guide for Berkeley County comparison, our Shepherdstown guide for historic-town alternatives, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25414.',
         'Jefferson County\'s position along the VA/MD border, expanding Ranson commercial corridor, and Harpers Ferry tourism economy shape neighborhood demand across the county. Loudoun commuters frequently target Ranson and US-340 frontage subdivisions. Families seeking newer inventory cluster in active builder communities. Lifestyle buyers gravitate toward Harpers Ferry riverfront and vineyard-estate properties. Wherever you land in Jefferson County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,12 +157,12 @@ export const charlesTownRansonWvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const charlesTownRansonWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Charles Town?',
       answer:
-        'From Virginia, Maryland, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,900 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, new-construction or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Maryland, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,900 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, new-construction or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Charles Town compare to Leesburg for moving costs?',

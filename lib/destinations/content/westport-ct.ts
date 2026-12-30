@@ -7,7 +7,7 @@ export const westportCtContent: CityHubContent = {
     title:
       'Moving to Westport, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Westport in Fairfield County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Compo Beach coastal chic, Staples High School prestige, Saugatuck arts district, Metro-North access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Westport in Fairfield County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Compo Beach coastal chic, Staples High School prestige, Saugatuck arts district, Metro-North access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to westport ct',
       'westport ct movers',
@@ -109,7 +109,7 @@ export const westportCtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Westport delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Metro-North corridor routes into Westport. Use our room-by-room calculator to document cubic feet and estimated weight — include patio furniture, kayaks, and home-studio equipment common among coastal-creative relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Westport-specific coastal logistics. Saugatuck Victorians frequently require stairwell equipment constraints and shuttle trucks on narrow gallery-row streets. Compo Beach road deliveries face summer weekend parking restrictions that can delay staging. Greens Farms colonials often involve long driveway carries past stone walls and mature landscaping. Staples school-year closing clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Connecticut-bound shipments from New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const westportCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Westport corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Westport (ZIP 06880), Greenwich, Stamford, Fairfield, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Saugatuck Victorian deliveries, Compo Beach road shuttle staging, and Greens Farms driveway logistics.',
+        'Fairfield County is the primary jurisdiction for Westport (ZIP 06880), Greenwich, Stamford, Fairfield, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Saugatuck Victorian deliveries, Compo Beach road shuttle staging, and Greens Farms driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Metro-North corridor lanes from New York, New Jersey, Florida, and California into Fairfield County. Pair a reputable interstate linehaul carrier with a Fairfield County local crew for final-mile shuttle service when your Saugatuck Victorian, Compo Beach road, or Greens Farms cul-de-sac requires it. Households still weighing Gold Coast destinations should cross-link to our Greenwich guide for ultra-exclusive estate comparison, our Stamford guide for corporate tower living, our Fairfield guide for university-town beaches, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06880.',
         'Staples school-district demand, Compo Beach lifestyle buying, and New York creative-class spillover shape neighborhood preferences across Westport. Families prioritizing academics often target Greens Farms and Coleytown inventory. New York spillover buyers frequently choose Saugatuck and downtown for walkable arts culture. Coastal lifestyle seekers gravitate toward Compo Beach and Longshore Club proximity. Wherever you land in Westport, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -170,12 +170,12 @@ export const westportCtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,7 +228,7 @@ export const westportCtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Westport?',
       answer:
-        'From New York, New Jersey, Massachusetts, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Saugatuck or Compo Beach accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Saugatuck or Compo Beach accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Westport compare to Greenwich for moving costs?',

@@ -4,6 +4,7 @@ import { ReviewPageClient } from '@/components/reviews/review-page-client';
 import { FaqSection } from '@/components/seo/faq-section';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
+import { hasAnySearchParam } from '@/lib/seo/search-params';
 import {
   REVIEW_PAGE_CANONICAL,
   REVIEW_PAGE_DESCRIPTION,
@@ -17,14 +18,13 @@ type Props = {
 };
 
 /**
- * Always canonicalize to /review. Prefill query params (?carrier=, ?slug=) are
- * noindex so GSC does not treat each carrier deep-link as a duplicate page.
+ * Canonical is always /review. Any query parameter is noindex,follow so
+ * prefilled deep links are not indexed as separate pages.
  */
 export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
   const params = await searchParams;
-  const hasPrefill = Boolean(params.carrier?.trim() || params.slug?.trim());
   const base = buildResourceMetadata('/review', REVIEW_PAGE_TITLE, REVIEW_PAGE_DESCRIPTION);
-  if (!hasPrefill) return base;
+  if (!hasAnySearchParam(params)) return base;
   return {
     ...base,
     robots: { index: false, follow: true },
@@ -125,7 +125,7 @@ export default async function ReviewPage({ searchParams }: Props) {
           </p>
           <p>
             <strong>Transparency:</strong> Approved Move Trust Hub reviews are labeled
-            &ldquo;Verified by Move Trust Hub.&rdquo; Google-sourced reviews on company
+            &ldquo;Moderated by Move Trust Hub.&rdquo; Google-sourced reviews on company
             profiles remain clearly attributed to Google and are separate from our moderated
             community reviews.
           </p>

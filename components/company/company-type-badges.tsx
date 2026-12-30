@@ -26,6 +26,10 @@ type CompanyLike = Pick<
   'serviceScope' | 'entityType' | 'services' | 'usdotNumber' | 'mcNumber'
 > & {
   fmcsaRaw?: Record<string, unknown> | null;
+  authorityActive?: boolean | null;
+  outOfService?: boolean | null;
+  usdotStatus?: string | null;
+  saferHhgAuditCategory?: string | null;
 };
 
 type Props = {

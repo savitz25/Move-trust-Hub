@@ -7,7 +7,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     title:
       'Moving to Wendell & Zebulon, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wendell or Zebulon? Compare FMCSA-verified movers serving Wake and Johnston counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wendell or Zebulon? Compare movers’ FMCSA records for Wake and Johnston counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wendell nc',
       'moving to zebulon nc',
@@ -25,7 +25,7 @@ export const wendellZebulonNcContent: CityHubContent = {
       '2026 interstate moving costs to Wendell and Zebulon NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Wendell and Zebulon — among Wake County\'s fastest-growing municipalities in 2026 — capture Research Triangle spillover with mega-developments like Wendell Falls, new-build inventory at prices below closer-in Raleigh, and eastern Wake County access to RTP employment and RDU airport. New York, New Jersey, Florida, and California consistently rank among the largest origin states for young families, remote workers, and corporate transferees priced out of inner-Triangle neighborhoods. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Wake and Johnston County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Wendell and Zebulon — among Wake County\'s fastest-growing municipalities in 2026 — capture Research Triangle spillover with mega-developments like Wendell Falls, new-build inventory at prices below closer-in Raleigh, and eastern Wake County access to RTP employment and RDU airport. New York, New Jersey, Florida, and California consistently rank among the largest origin states for young families, remote workers, and corporate transferees priced out of inner-Triangle neighborhoods. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wake and Johnston County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from New Jersey into a Wendell Falls townhome, moving a young family from Florida into a Zebulon new-build subdivision, or accepting a Research Triangle corporate transfer while targeting eastern Wake County affordability, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Wendell and Zebulon moves involve eastern Wake County logistics that generic Raleigh guides overlook: Wendell Falls and master-planned community narrow-street shuttle trucks, new-construction HOA move-day scheduling, US-64 and I-540 corridor congestion, and late-spring tech hiring peaks that compress May–August delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Wendell or Zebulon delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on eastern Wake County routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage storage, patio furniture, home-office setups, and nursery equipment common in Wendell Falls family households. Send the same inventory to every carrier you compare.',
         'Ask about new-build and mega-development logistics. Wendell Falls and similar master-planned communities often restrict 53-foot trailers on interior streets, require HOA or community-management move-day scheduling, and mandate shuttle staging on collector roads. Zebulon historic downtown properties may need extra handling on older stairwells. These accessorials are standard in eastern Wake County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For new-construction closings, confirm whether your carrier coordinates with your builder\'s move-in window and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Wendell / Zebulon corridor',
       paragraphs: [
-        'Wake County is the primary jurisdiction for Wendell, Zebulon, Wendell Falls, and eastern Wake County\'s full new-construction footprint. Johnston County to the south serves Clayton, Smithfield, and rural properties for households comparing eastern Wake spillover against more affordable Johnston inventory. Our Wake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wendell Falls community protocols and new-build subdivision deliveries.',
+        'Wake County is the primary jurisdiction for Wendell, Zebulon, Wendell Falls, and eastern Wake County\'s full new-construction footprint. Johnston County to the south serves Clayton, Smithfield, and rural properties for households comparing eastern Wake spillover against more affordable Johnston inventory. Our Wake County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Wendell Falls community protocols and new-build subdivision deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and California into the Research Triangle. Pair a reputable interstate linehaul carrier with a Wake County local crew for final-mile shuttle service when your Wendell Falls street, narrow subdivision entrance, or Johnston County rural driveway requires it. Cross-link to our Raleigh & Durham and Apex guides if you are still deciding between eastern Wake and other Triangle alternatives.',
       ],
     },
@@ -137,7 +137,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     },
     {
       title: 'Browse Wake County local movers',
-      description: '10+ vetted companies with Wendell Falls and eastern Wake new-build experience.',
+      description: '10+ checked companies with Wendell Falls and eastern Wake new-build experience.',
       href: '/local-movers/north-carolina/wake',
     },
     {
@@ -162,12 +162,12 @@ export const wendellZebulonNcContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

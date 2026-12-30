@@ -7,7 +7,7 @@ export const sandpointIdContent: CityHubContent = {
     title:
       'Moving to Sandpoint, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sandpoint or the greater Bonner County Panhandle? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sandpoint or the greater Bonner County Panhandle? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sandpoint id',
       'sandpoint movers',
@@ -28,7 +28,7 @@ export const sandpointIdContent: CityHubContent = {
     'Sandpoint continues to attract outdoor enthusiasts, remote workers, and retirees seeking small-town Panhandle charm on Lake Pend Oreille with Schweitzer Mountain ski access, boating, and hiking at their doorstep. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bonner and Boundary counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Sandpoint and the surrounding Bonner County corridor rank among the most distinctive inbound lifestyle markets in northern Idaho for 2026. Whether you are relocating from California, Washington, Oregon, or Montana, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Sandpoint, Ponderay, Dover, Priest River, and lakefront communities across Bonner and Boundary counties. Interstate shipments into the northern Panhandle often involve mountain terrain shuttle trucks, seasonal ski-resort traffic, and winter pass delays on US-95 and I-90 — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const sandpointIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Sandpoint delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on northern Idaho mountain routes. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about mountain and lakefront logistics. Homes on Schweitzer Mountain Road, lakefront properties on Sand Creek and Bottle Bay, and rural Boundary County addresses often require shuttle trucks because 53-foot trailers cannot navigate switchbacks or soft shoulders. Ski-season traffic on US-95 and winter weather on mountain passes are legitimate scheduling variables — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates protect you when your inventory is accurate and complete.',
@@ -118,7 +118,7 @@ export const sandpointIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Sandpoint corridor',
       paragraphs: [
         'Bonner County is the primary jurisdiction for Sandpoint, Ponderay, Dover, Priest River, and Clark Fork. Boundary County covers Bonners Ferry, Naples, and rural communities along the northern Panhandle. Both counties share seasonal tourism traffic and mountain terrain that distinguish them from Treasure Valley mover markets.',
-        'Our county directories list 5–10 vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90 and US-95.',
+        'Our county directories list 5–10 checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90 and US-95.',
         'If your destination is a Schweitzer-area vacation home or lakefront seasonal property, confirm whether your carrier can accommodate off-season delivery windows and whether local storage is available near Sandpoint if your closing date shifts. Panhandle specialists with mountain-road experience handle these scenarios routinely — generic national brokers sometimes underestimate shuttle and long-carry accessorials.',
       ],
     },
@@ -127,22 +127,22 @@ export const sandpointIdContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Sandpoint',
       description:
-        'Neighborhoods, Schweitzer timing, winter pass prep, and a printable mover-vetting checklist.',
-      href: '/insurance/resources/guides/moving-to-sandpoint-2026',
+        'Neighborhoods, Schweitzer timing, winter pass prep, and a printable checklist for checking movers.',
+      href: 'https://www.insurancetrusthub.com/resources/guides/moving-to-sandpoint-2026',
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Bonner County local movers',
-      description: '10 vetted companies with ratings, services, and Sandpoint cost data.',
+      description: '10 checked companies with ratings, services, and Sandpoint cost data.',
       href: '/local-movers/idaho/bonner',
     },
     {
@@ -169,7 +169,7 @@ export const sandpointIdContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,600 comparing four FMCSA-verified carriers on identical inventory. The shuttle-truck disclosure upfront prevented a nasty surprise at our lakefront driveway.',
+        'We saved $2,600 comparing four carriers’ FMCSA records on identical inventory. The shuttle-truck disclosure upfront prevented a nasty surprise at our lakefront driveway.',
       name: 'Greg & Susan L.',
       detail: 'Relocated from California to Sandpoint · June 2026',
     },
@@ -205,7 +205,7 @@ export const sandpointIdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sandpoint?',
       answer:
-        'From California, Washington, Oregon, and Montana origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,100 to $13,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, mountain shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Oregon, and Montana origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,100 to $13,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, mountain shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Idaho?',

@@ -7,7 +7,7 @@ export const providenceRiContent: CityHubContent = {
     title:
       'Moving to Providence, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Providence in Providence County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural capital of Rhode Island, Brown/RISD, world-class arts and food scene. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Providence in Providence County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Cultural capital of Rhode Island, Brown/RISD, world-class arts and food scene. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to providence ri',
       'providence ri movers',
@@ -109,7 +109,7 @@ export const providenceRiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Providence delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Providence County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, studio equipment, and patio furniture common among creative-economy relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Providence County and capital-city urban logistics. College Hill walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow Benefit Street blocks. Downtown high-rises often need COI filings and freight elevator reservations. University semester closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Rhode Island-bound shipments from New York, New Jersey, Massachusetts, and beyond.',
@@ -118,7 +118,7 @@ export const providenceRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Providence corridor',
       paragraphs: [
-        'Providence County is the primary jurisdiction for Providence city (ZIP 02903), Cranston, Cumberland, and Lincoln. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with College Hill walk-up deliveries, Federal Hill shuttle accessorial protocols, and downtown COI staging.',
+        'Providence County is the primary jurisdiction for Providence city (ZIP 02903), Cranston, Cumberland, and Lincoln. Our Providence County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with College Hill walk-up deliveries, Federal Hill shuttle accessorial protocols, and downtown COI staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Providence capital corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your walk-up, loft conversion, or narrow historic street requires it. Households still weighing Rhode Island corridors should cross-link to our Cranston guide for Providence-border comparison, our Warwick guide for airport-corridor practicality, our East Greenwich guide for upscale Main Street living, our Newport guide for Gilded Age resort prestige, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02903.',
         'Brown and RISD hiring, healthcare leadership demand, and New York-New Jersey creative-economy spillover shape neighborhood preferences across Providence. University faculty often target College Hill and the East Side for campus proximity. Creative professionals frequently choose the Jewelry District and downtown loft corridors. Food-and-culture buyers gravitate toward Federal Hill walkable inventory. Wherever you land in Providence, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const providenceRiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const providenceRiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Providence?',
       answer:
-        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or loft accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or loft accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Providence compare to Cambridge for moving costs?',

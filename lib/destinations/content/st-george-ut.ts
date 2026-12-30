@@ -7,7 +7,7 @@ export const stGeorgeUtContent: CityHubContent = {
     title:
       'Moving to St. George, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. George in Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Sun-drenched desert oasis, Snow Canyon, Zion gateway, retirement corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. George in Washington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Sun-drenched desert oasis, Snow Canyon, Zion gateway, retirement corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st george ut',
       'st george utah movers',
@@ -109,7 +109,7 @@ export const stGeorgeUtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a St. George delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 southern routes into St. George. Use our room-by-room calculator to document cubic feet and estimated weight — include golf equipment, patio furniture, outdoor recreation gear, and home-office setups common among California spillover households and retirement-corridor relocations. Send the same inventory to every carrier you compare.',
         'Ask about Washington County and St. George logistics. Snow Canyon hillside homes frequently require shuttle trucks and staging on narrow desert blocks when 53-foot trailers cannot navigate grade constraints. Washington Fields golf-community deliveries often need HOA move-day reservations and gate coordination during peak retirement-season weekends. Washington County retirement-corridor peaks (October–April) compress carrier availability — book early and confirm delivery spread windows in writing. Desert summer heat (June–August) affects scheduling for households moving temperature-sensitive items, artwork, and electronics.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Utah-bound shipments from California, Arizona, Texas, Colorado, New York, and Florida.',
@@ -118,7 +118,7 @@ export const stGeorgeUtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the St. George corridor',
       paragraphs: [
-        'Washington County is the primary jurisdiction for St. George (ZIP 84770) and surrounding southern Utah desert communities. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Snow Canyon hillside shuttle deliveries, Washington Fields golf-community HOA protocols, and desert master-planned subdivision accessorial requirements.',
+        'Washington County is the primary jurisdiction for St. George (ZIP 84770) and surrounding southern Utah desert communities. Our Washington County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Snow Canyon hillside shuttle deliveries, Washington Fields golf-community HOA protocols, and desert master-planned subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-15 southern lanes from California, Arizona, Nevada, and Texas into the St. George Washington County corridor. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your Snow Canyon hillside home, Washington Fields golf-community property, or master-planned desert subdivision requires it. Households still weighing Utah destinations should cross-link to our Salt Lake City guide for urban basecamp comparison, our Lehi guide for Silicon Slopes tech-corridor inventory, our Saratoga Springs & Eagle Mountain guide for Utah Lake master-planned growth, our Park City guide for alpine resort prestige, our Ogden guide for historic northern value, our Draper guide for upscale foothill SunCrest living, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84770.',
         'Retirement-corridor demand, Zion gateway tourism employment, and California-Arizona affordable-housing arbitrage shape neighborhood preferences across St. George. Snowbird and retirement households often target Washington Fields for golf-community amenities and deliberate warm-winter culture. Recreation-focused buyers gravitate toward Snow Canyon for red-rock trailhead proximity while preserving Washington County catchments. California, Arizona, Texas, Colorado, New York, and Florida remote workers frequently choose St. George master-planned ranches for desert lifestyle inventory at lower carrying costs than Wasatch Front metros — though retirement-season peaks can compress carrier availability October through April. Wherever you land in St. George, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const stGeorgeUtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const stGeorgeUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to St. George?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Snow Canyon or golf-community accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Snow Canyon or golf-community accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does St. George compare to Salt Lake City for moving costs?',

@@ -70,6 +70,7 @@ export type MoveResearchQuery = {
   executor?: 'records' | 'directory';
   directoryRequest?: import('../specialist-execution/contract').MoveSpecialistExecutionRequest;
   jurisdiction?: { state: string; meaning: MoveGeographyMeaning };
+  recordedCity?: string;
   compareJurisdiction?: { state: string; meaning: MoveGeographyMeaning };
   authorityCurrent?: boolean | 'not_current' | 'any';
   floridaIm?: boolean;

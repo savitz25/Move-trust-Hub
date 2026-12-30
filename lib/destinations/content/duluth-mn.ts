@@ -7,7 +7,7 @@ export const duluthMnContent: CityHubContent = {
     title:
       'Moving to Duluth, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Duluth in St. Louis County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Superior rugged outdoor sanctuary, Aerial Lift Bridge, Canal Park, Lincoln Park craft district. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Duluth in St. Louis County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Lake Superior rugged outdoor sanctuary, Aerial Lift Bridge, Canal Park, Lincoln Park craft district. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to duluth mn',
       'duluth minnesota movers',
@@ -109,7 +109,7 @@ export const duluthMnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Duluth delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on north-country corridors into St. Louis County. Use our room-by-room calculator to document cubic feet and estimated weight — include outdoor recreation gear and patio furniture common among lake-country relocations. Send the same inventory to every carrier you compare.',
         'Ask about St. Louis County and Duluth hillside logistics. Steep Duluth streets frequently cannot accommodate 53-foot trailers — shuttle trucks staging on lower-elevation arterials are standard on Congdon Park and West Duluth deliveries. Canal Park narrow blocks require harbor-corridor parking coordination. North Shore peak season (May–September) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Minnesota-bound shipments from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const duluthMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Duluth corridor',
       paragraphs: [
-        'St. Louis County is the primary jurisdiction for Duluth city (ZIP 55802) and surrounding north-country communities along the North Shore. Our St. Louis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, Canal Park waterfront accessorial protocols, Congdon Park estate driveway coordination, and I-35 northbound staging.',
+        'St. Louis County is the primary jurisdiction for Duluth city (ZIP 55802) and surrounding north-country communities along the North Shore. Our St. Louis County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with hillside shuttle deliveries, Canal Park waterfront accessorial protocols, Congdon Park estate driveway coordination, and I-35 northbound staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into the Duluth Lake Superior corridor. Pair a reputable interstate linehaul carrier with a St. Louis County local crew for final-mile shuttle service when your hillside Victorian or Canal Park walk-up requires it. Households still weighing Minnesota corridors should cross-link to our Plymouth, Eden Prairie, Woodbury, Maple Grove, Edina, Eagan, Stillwater, Wayzata, and Rochester guides, plus our Minnesota statewide hub at /moving-to/minnesota, before you commit to ZIP 55802.',
         'Lake Superior outdoor lifestyle, craft-district neighborhood energy, and Wisconsin-Illinois lake-country spillover shape preferences across Duluth. Outdoor enthusiasts often target Canal Park and Lakewalk-adjacent inventory for harbor walkability. Creative professionals frequently choose Lincoln Park for brewery corridor character and affordable bungalow stock. Families prioritizing hillside prestige gravitate toward Congdon Park estates with Superior views. West Duluth and Lakeside buyers value working-waterfront history with genuine neighborhood loyalty. Wherever you land in Duluth, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes on steep north-country streets.',
       ],
@@ -182,12 +182,12 @@ export const duluthMnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const duluthMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Duluth?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or Canal Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or Canal Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Duluth compare to Twin Cities suburbs for moving costs?',

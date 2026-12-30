@@ -7,7 +7,7 @@ export const santaFeNmContent: CityHubContent = {
     title:
       'Moving to Santa Fe, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Santa Fe in Santa Fe County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. World-renowned arts and culture capital, historic charm. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Santa Fe in Santa Fe County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. World-renowned arts and culture capital, historic charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to santa fe nm',
       'santa fe nm movers',
@@ -109,7 +109,7 @@ export const santaFeNmContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Santa Fe delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-25 corridors into Santa Fe County. Use our room-by-room calculator to document cubic feet and estimated weight — include art collections, gallery inventory, and home-office setups common among California and Colorado spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Santa Fe and Santa Fe County logistics. Historic-district adobe streets frequently require shuttle trucks because full-size trailers cannot navigate narrow Canyon Road and Eastside corridors. Foothill properties in Eldorado and Tesuque may need long carries from street parking and careful staging on graded driveways. Summer tourist-season scheduling (June–August) and arts-festival weekends may affect final-mile traffic and delivery windows. Texas and California corporate transfer clusters (May–September) compress carrier availability on I-25 routes — book early and confirm shuttle-truck and delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Mexico-bound shipments from Texas, Arizona, Colorado, and California.',
@@ -118,7 +118,7 @@ export const santaFeNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Santa Fe corridor',
       paragraphs: [
-        'Santa Fe County is the primary jurisdiction for Santa Fe city (ZIP 87501), Eldorado, Tesuque, and surrounding cultural and foothill communities. Our Santa Fe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle deliveries, adobe long carries, foothill driveway staging, and cross-state corporate closing coordination from California and Texas origins.',
+        'Santa Fe County is the primary jurisdiction for Santa Fe city (ZIP 87501), Eldorado, Tesuque, and surrounding cultural and foothill communities. Our Santa Fe County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic-district shuttle deliveries, adobe long carries, foothill driveway staging, and cross-state corporate closing coordination from California and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Santa Fe cultural corridor. Pair a reputable interstate linehaul carrier with a Santa Fe County local crew for final-mile shuttle service when your historic-district property, narrow adobe street, or foothill driveway requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for #1-ranked master-planned affordability, our Las Cruces guide for southern college-town affordability, our Los Alamos guide for national-laboratory mesa-community quality, our Farmington guide for Four Corners outdoor recreation, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87501.',
         'Arts-capital prestige, historic adobe character, and national-laboratory spillover shape neighborhood preferences across Santa Fe. Creative professionals and retirees often target Canyon Road and Eastside historic districts for gallery walkability and architectural heritage. Los Alamos corridor households gravitate toward Eldorado and Tesuque for foothill views and mesa-community commute flexibility. State government and healthcare professionals frequently choose South Capitol inventory with established school access and Plaza proximity. Wherever you land in Santa Fe, equal cubic-footage quotes and written shuttle-truck and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const santaFeNmContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const santaFeNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Santa Fe?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $13,200 for full-service interstate transport in 2026 — modestly above other New Mexico corridors due to historic-district shuttle and foothill accessorials. Final price depends on exact volume, packing services, adobe or foothill accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $13,200 for full-service interstate transport in 2026 — modestly above other New Mexico corridors due to historic-district shuttle and foothill accessorials. Final price depends on exact volume, packing services, adobe or foothill accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Santa Fe compare to Albuquerque for moving costs?',

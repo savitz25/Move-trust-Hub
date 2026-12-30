@@ -7,7 +7,7 @@ export const spokaneValleyWaContent: CityHubContent = {
     title:
       'Moving to Spokane Valley, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Spokane Valley in Spokane County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Inland Northwest bargain living, Spokane River recreation, Valley Mall corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Spokane Valley in Spokane County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Inland Northwest bargain living, Spokane River recreation, Valley Mall corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to spokane valley wa',
       'spokane valley washington movers',
@@ -109,7 +109,7 @@ export const spokaneValleyWaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Spokane Valley delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 and Spokane County corridor routes into Spokane Valley. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among Spokane corporate relocations and Idaho spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Spokane County and Spokane Valley logistics. Veradale cul-de-sacs frequently require shuttle trucks and staging on narrow blocks when 53-foot trailers cannot navigate tree-canopy approaches. Valley Mall corridor deliveries often need commercial-zone shuttle coordination and Pines Road parking restrictions during peak retail weekends. Spokane County school-year closing clusters (May and August) and Veradale builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Master-planned HOA move-day reservations and gate coordination are standard in Greenacres and Opportunity subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Washington-bound shipments from California, Oregon, Idaho, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const spokaneValleyWaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Spokane Valley corridor',
       paragraphs: [
-        'Spokane County is the primary jurisdiction for Spokane Valley (ZIP 99206), Spokane city, Liberty Lake, and surrounding Inland Northwest suburban communities. Our Spokane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Veradale cul-de-sac shuttle deliveries, Valley Mall corridor commercial-zone protocols, and Greenacres builder-subdivision accessorial requirements.',
+        'Spokane County is the primary jurisdiction for Spokane Valley (ZIP 99206), Spokane city, Liberty Lake, and surrounding Inland Northwest suburban communities. Our Spokane County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Veradale cul-de-sac shuttle deliveries, Valley Mall corridor commercial-zone protocols, and Greenacres builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Inland Northwest lanes from California, Oregon, Idaho, and Texas into the Spokane Valley corridor. Pair a reputable interstate linehaul carrier with a Spokane County local crew for final-mile shuttle service when your Veradale cul-de-sac, Valley Mall corridor townhome, or Greenacres HOA-gated home requires it. Households still weighing Washington destinations should cross-link to our Spokane guide for urban Inland Northwest comparison, our Pasco (Tri-Cities) guide for sun-drenched Columbia Basin growth, our Seattle guide for Puget Sound premium tier context, our Coeur d\'Alene guide for Idaho lake-country alternatives, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 99206.',
         'Spokane employment density, Spokane County school-boundary demand, and Idaho-California affordable-housing spillover shape neighborhood preferences across Spokane Valley. Healthcare and manufacturing professionals often target Veradale and Opportunity for school-outcome value and deliberate Spokane commute alignment. Families prioritizing Spokane River recreation gravitate toward trail-adjacent corridors while preserving suburban school catchments. California, Texas, Oregon, New York, and Florida remote workers frequently choose Greenacres and Veradale corridor ranches for newer-build inventory at lower carrying costs than coastal metros — with genuine Inland Northwest bargain positioning versus Puget Sound alternatives. Wherever you land in Spokane Valley, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const spokaneValleyWaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -220,7 +220,7 @@ export const spokaneValleyWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Spokane Valley?',
       answer:
-        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Veradale or Greenacres accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Veradale or Greenacres accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Spokane Valley compare to Seattle for moving costs?',

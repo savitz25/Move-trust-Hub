@@ -52,13 +52,18 @@ test('Interstate Massachusetts questions stay federal', () => {
 });
 
 test('Boston is geography only, never a company name or an intelligence page', () => {
-  for (const q of ['Boston mover', 'Boston movers', 'best movers Boston']) {
+  for (const q of ['Boston mover', 'Boston movers', 'movers in Boston MA']) {
     const query = plan(q);
-    assert.equal(query.mode, 'fail_closed', q);
-    assert.match(query.failReason ?? '', /no Boston intelligence page/, q);
+    assert.equal(query.mode, 'entity', q);
+    assert.equal(query.directoryRequest?.geography?.city, 'Boston', q);
+    assert.equal(query.directoryRequest?.geography?.stateCode, 'MA', q);
     assert.equal(query.nameQuery, undefined, q);
+    assert.equal(query.journey, undefined, q);
   }
-  assert.equal(plan('movers in Boston MA').journey?.task, 'UNSUPPORTED_LOCALITY');
+  const ranked = plan('best movers Boston');
+  assert.equal(ranked.mode, 'fail_closed');
+  assert.match(ranked.failReason ?? '', /no Boston intelligence page/);
+  assert.equal(ranked.nameQuery, undefined);
 });
 
 test('Company names stay federal; DPU name matches are never joined', () => {

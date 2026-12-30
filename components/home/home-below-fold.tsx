@@ -167,7 +167,7 @@ export function HomeBelowFold() {
         className="py-14 border-t"
         compact
         title="Featured review highlights"
-        subtitle="Named Google review excerpts with reviewer attribution — not inflated industry totals."
+        subtitle="Sample reviews are not shown. Moderated community reviews appear on a company profile after our team reads them."
       />
 
       <div className="container mx-auto px-4 pb-14">

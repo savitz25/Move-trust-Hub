@@ -7,7 +7,7 @@ export const homerAkContent: CityHubContent = {
     title:
       'Moving to Homer, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Homer at the End of the Road on the Kenai Peninsula? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Artsy Spit community, halibut fishing capital, Road System terminus. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Homer at the End of the Road on the Kenai Peninsula? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Artsy Spit community, halibut fishing capital, Road System terminus. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to homer ak',
       'homer ak movers',
@@ -109,7 +109,7 @@ export const homerAkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Homer delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Alaska Highway corridors into Homer at the Sterling Highway terminus. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, fishing gear, kayaks, art studio contents, and home-office setups common among Washington and California spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Homer and End-of-the-Road logistics. Bluff and hillside properties frequently require long carries from street parking and careful staging on steep driveways. Spit-adjacent deliveries may involve timing around harbor and tourism traffic. Summer halibut fishing-season scheduling (May–September) may affect carrier availability and delivery spread windows on the final Sterling Highway segment. Washington and California corporate transfer clusters compress carrier availability on Alaska Highway lanes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alaska-bound shipments from Washington, California, Texas, and Colorado.',
@@ -118,7 +118,7 @@ export const homerAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Homer corridor',
       paragraphs: [
-        'Kenai Peninsula Borough is the primary jurisdiction for Homer city (ZIP 99603), Soldotna, and Kenai. Our Kenai Peninsula Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Sterling Highway End-of-the-Road deliveries, bluff and hillside long carries, and cross-state corporate closing coordination from Washington and California origins.',
+        'Kenai Peninsula Borough is the primary jurisdiction for Homer city (ZIP 99603), Soldotna, and Kenai. Our Kenai Peninsula Borough directory lists local and regional movers with public registration records where available and borough cost guides — including teams experienced with Sterling Highway End-of-the-Road deliveries, bluff and hillside long carries, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into Homer via the Alaska Highway and Sterling Highway terminus. Pair a reputable interstate linehaul carrier with a Kenai Peninsula Borough local crew for final-mile shuttle service when your property, steep bluff driveway, or Spit-area traffic window requires it. Households still weighing Alaska corridors should cross-link to our Soldotna guide for central-peninsula healthcare and Kenai River recreation, our Kenai guide for coastal petrochemical and fishing economy, our Anchorage guide for urban hub employment, our Sitka guide for Southeast island safety, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99603.',
         'Artsy End-of-the-Road living, halibut fishing capital culture, and Kachemak Bay scenic appeal shape neighborhood preferences across Homer. Creative professionals and retirees often target East End bluff and West Hill neighborhoods for bay views and trail access. Tourism and fishing workers gravitate toward Spit-adjacent and downtown inventory for harbor commute flexibility. Remote workers frequently choose hillside properties with gallery and festival culture a short drive away. Wherever you land in Homer, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const homerAkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const homerAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Homer?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, bluff and hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, bluff and hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Homer compare to Soldotna for moving costs?',

@@ -7,7 +7,7 @@ export const rogersArContent: CityHubContent = {
     title:
       'Moving to Rogers, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Rogers, Arkansas\'s #1 inbound city? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Beaver Lake, Walmart AMP, downtown shopping, high incomes. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Rogers, Arkansas\'s #1 inbound city? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Beaver Lake, Walmart AMP, downtown shopping, high incomes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to rogers ar',
       'rogers arkansas movers',
@@ -28,7 +28,7 @@ export const rogersArContent: CityHubContent = {
     'Rogers ranks #1 among Arkansas inbound destinations — combining Beaver Lake recreation, Walmart AMP concerts, a revitalized downtown shopping district, and among the highest household incomes in the state with balanced Northwest Arkansas family living. Excellent schools, high-paying corporate and healthcare jobs, Pinnacle Hills shopping, and Lake Atalanta trails give Rogers a distinct identity without Bentonville\'s premium price curve. Texas, California, Tennessee, and Missouri households relocate here for master-planned neighborhoods, low crime, and I-49 access to the full NWA employment corridor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Rogers and the greater Benton County corridor remain one of the highest-intent inbound moving markets in Northwest Arkansas for 2026. Whether you are relocating from Dallas, Houston, Nashville, Kansas City, or Southern California for family quality of life, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Rogers, Beaver Lake neighborhoods, Pinnacle Hills, downtown Rogers shopping districts, Lake Atalanta, and surrounding Benton County communities with spillover into Lowell and Cave Springs. Interstate shipments into Rogers often involve new-build subdivision access, Beaver Lake-area long driveways, Pinnacle Hills retail-corridor traffic windows, and summer peak-season demand on shared NWA carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const rogersArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Rogers delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-49 corridors into Benton County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Rogers deliveries into Pinnacle Hills townhomes, Lake Atalanta bungalows, and new-build streets in Lowell and Cave Springs each create different accessorial profiles — disclose them early.',
         'Ask about NWA suburban logistics. Pinnacle Hills HOA communities often require advance move-in scheduling, gate codes, and certificate-of-insurance paperwork naming the property manager. New construction subdivisions west and north of Rogers may prohibit 53-foot trailers, requiring shuttle trucks from I-49 frontage staging areas. Summer Saturday traffic near Pinnacle Hills retail can affect crew arrival windows — confirm scheduling policies in your estimate. Fewer carriers operate dedicated Arkansas lanes than Texas routes; verify direct Benton County delivery versus regional hub consolidation.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -117,7 +117,7 @@ export const rogersArContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rogers metro',
       paragraphs: [
-        'Benton County is the primary jurisdiction for Rogers, Lowell, Cave Springs, and the Pinnacle Hills corridor, with Bentonville immediately south on I-49 sharing carrier lanes and local mover directories. Washington County, south and east, covers Fayetteville and Springdale — many Rogers commuters work across county lines and should confirm whether their carrier prices final delivery in Benton or Washington County. Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Benton County is the primary jurisdiction for Rogers, Lowell, Cave Springs, and the Pinnacle Hills corridor, with Bentonville immediately south on I-49 sharing carrier lanes and local mover directories. Washington County, south and east, covers Fayetteville and Springdale — many Rogers commuters work across county lines and should confirm whether their carrier prices final delivery in Benton or Washington County. Our Benton County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Pinnacle Hills gated community or new-build subdivision requires it. Compare Rogers against Bentonville for corporate corridor proximity, Fayetteville for university culture, and Springdale for affordable NWA entry — all linked from /moving-to/arkansas.',
       ],
     },
@@ -149,12 +149,12 @@ export const rogersArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const rogersArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,600 comparing four FMCSA-verified carriers on the same inventory for our Pinnacle Hills closing. The HOA move-in certificate requirement was handled smoothly — our carrier had done gated-community deliveries in Rogers before.',
+        'We saved $1,600 comparing four carriers’ FMCSA records on the same inventory for our Pinnacle Hills closing. The HOA move-in certificate requirement was handled smoothly — our carrier had done gated-community deliveries in Rogers before.',
       name: 'Amanda & Chris P.',
       detail: 'Relocated from Texas to Rogers · June 2026',
     },
@@ -212,7 +212,7 @@ export const rogersArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Rogers?',
       answer:
-        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

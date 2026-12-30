@@ -7,7 +7,7 @@ export const lenexaKsContent: CityHubContent = {
     title:
       'Moving to Lenexa, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lenexa in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Modern suburban pioneer, Lenexa City Center, Sar-Ko-Par trails, Legler and Renner Heights. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lenexa in Johnson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Modern suburban pioneer, Lenexa City Center, Sar-Ko-Par trails, Legler and Renner Heights. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lenexa ks',
       'lenexa ks movers',
@@ -109,7 +109,7 @@ export const lenexaKsContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lenexa delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-435 and K-10 corridor routes into Johnson County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, bike collections, and patio furniture common among California remote-work households and City Center buyers. Send the same inventory to every carrier you compare.',
         'Ask about Johnson County and Lenexa suburban logistics. Lenexa City Center towers require COI filings, freight elevator reservations, and loading-dock scheduling that can add half a day to delivery coordination. Sar-Ko-Par trail-area and Renner Heights subdivisions frequently need HOA move-day reservations and shuttle trucks when 53-foot trailers cannot navigate tight turns. Summer builder closing season (May–September) compresses carrier availability along I-435 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kansas-bound shipments from Missouri, Illinois, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const lenexaKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lenexa corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Lenexa (ZIP 66219), Overland Park, Olathe, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with City Center tower protocols, Sar-Ko-Par trail-area HOA reservations, and Renner Heights shuttle staging.',
+        'Johnson County is the primary jurisdiction for Lenexa (ZIP 66219), Overland Park, Olathe, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with City Center tower protocols, Sar-Ko-Par trail-area HOA reservations, and Renner Heights shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your City Center high-rise, Sar-Ko-Par cul-de-sac, or Legler established street requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Blue Valley and Corporate Woods comparison, our Olathe guide for Olathe USD 233 and Lake Olathe family inventory, our Leawood guide for premium estate living, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66219.',
         'City Center walkability demand, Sar-Ko-Par trail lifestyle, and Missouri state-line spillover shape neighborhood preferences across Lenexa. Young professionals and remote workers often target City Center for mixed-use tower living with trail access. Active families frequently choose Sar-Ko-Par trail-adjacent inventory for outdoor connectivity. Established households gravitate toward Legler and Renner Heights for mature neighborhood character with Johnson County school access. Wherever you land in Lenexa, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const lenexaKsContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const lenexaKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lenexa?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, City Center or Sar-Ko-Par accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, City Center or Sar-Ko-Par accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lenexa compare to Overland Park for moving costs?',

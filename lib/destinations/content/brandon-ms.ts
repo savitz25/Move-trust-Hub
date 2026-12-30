@@ -7,7 +7,7 @@ export const brandonMsContent: CityHubContent = {
     title:
       'Moving to Brandon, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Brandon in Rankin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful lakeside family community with strong infrastructure. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Brandon in Rankin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful lakeside family community with strong infrastructure. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to brandon ms',
       'brandon ms movers',
@@ -110,7 +110,7 @@ export const brandonMsContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Brandon delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast corridors into Rankin County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, boating and outdoor recreation gear common among Louisiana and Alabama spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Brandon and Jackson Metro logistics. Lakeside properties frequently require shuttle trucks and careful staging on narrow Reservoir roads. Family subdivisions may need long carries from street parking and HOA move-in scheduling. Louisiana and Alabama corporate transfer clusters (May–September) compress carrier availability on I-55 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Mississippi-bound shipments from Louisiana, Alabama, Tennessee, and beyond.',
@@ -119,7 +119,7 @@ export const brandonMsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brandon corridor',
       paragraphs: [
-        'Rankin County is the primary jurisdiction for Brandon city (ZIP 39042), Flowood, Pearl, and surrounding Jackson Metro east-side communities. Our Rankin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakeside shuttle deliveries, family-subdivision accessorial protocols, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
+        'Rankin County is the primary jurisdiction for Brandon city (ZIP 39042), Flowood, Pearl, and surrounding Jackson Metro east-side communities. Our Rankin County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with lakeside shuttle deliveries, family-subdivision accessorial protocols, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Alabama, Tennessee, Texas, and Florida into the Brandon Jackson Metro corridor. Pair a reputable interstate linehaul carrier with a Rankin County local crew for final-mile shuttle service when your lakeside property, gated community, or narrow cul-de-sac requires it. Households still weighing Mississippi corridors should cross-link to our Flowood guide for healthcare-commercial suburb comparison, our Madison guide for A+ school suburb prestige, our Ridgeland guide for upscale reservoir living, our Jackson guide for state-capital employment density, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 39042.',
         'Peaceful lakeside living, Rankin County school reputation, and strong infrastructure shape neighborhood preferences across Brandon. Families often target Castlewoods and Crossgates for school access and municipal recreation facilities. Outdoor enthusiasts gravitate toward Harbor Drive and Reservoir corridors for boating and weekend recreation. Corporate professionals frequently choose established subdivisions with Lakeland Drive and I-55 commute flexibility to Jackson employment. Wherever you land in Brandon, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -173,12 +173,12 @@ export const brandonMsContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const brandonMsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Brandon?',
       answer:
-        'From Louisiana, Alabama, Tennessee, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakeside or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Louisiana, Alabama, Tennessee, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakeside or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Brandon compare to Madison for moving costs?',

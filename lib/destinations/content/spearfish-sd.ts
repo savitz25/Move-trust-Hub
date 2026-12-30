@@ -7,7 +7,7 @@ export const spearfishSdContent: CityHubContent = {
     title:
       'Moving to Spearfish, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Spearfish in Lawrence County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Alpine sanctuary, northern Black Hills, Spearfish Canyon, Black Hills State University. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Spearfish in Lawrence County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Alpine sanctuary, northern Black Hills, Spearfish Canyon, Black Hills State University. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to spearfish sd',
       'spearfish south dakota movers',
@@ -109,7 +109,7 @@ export const spearfishSdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Spearfish delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 and Lawrence County corridor routes into Spearfish. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, skis, mountain bikes, and outdoor recreation gear common among Black Hills relocations and Wyoming spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Lawrence County and Spearfish logistics. Spearfish Canyon addresses frequently require shuttle trucks and staging on narrow mountain lanes when 53-foot trailers cannot navigate canyon approaches. Hillside driveways often need long carries and winch-assisted equipment on steep grades. Downtown Main Street walk-ups may need narrow-street shuttle coordination and summer festival parking restrictions. Lawrence County school-year closing clusters (May and August) and BHSU semester peaks compress carrier availability — book early and confirm delivery spread windows in writing, especially for November-through-March winter deliveries when I-90 mountain passes face weather delays.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for South Dakota-bound shipments from Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const spearfishSdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Spearfish corridor',
       paragraphs: [
-        'Lawrence County is the primary jurisdiction for Spearfish (ZIP 57783), Lead, and surrounding northern Black Hills communities. Our Lawrence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Spearfish Canyon shuttle deliveries, hillside driveway protocols, and downtown Main Street narrow-street accessorial requirements.',
+        'Lawrence County is the primary jurisdiction for Spearfish (ZIP 57783), Lead, and surrounding northern Black Hills communities. Our Lawrence County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Spearfish Canyon shuttle deliveries, hillside driveway protocols, and downtown Main Street narrow-street accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-90 lanes from Wyoming, Colorado, Nebraska, and Minnesota into the Spearfish Lawrence corridor. Pair a reputable interstate linehaul carrier with a Lawrence County local crew for final-mile shuttle service when your Spearfish Canyon address, hillside colonial, or downtown Main Street walk-up requires it. Households still weighing South Dakota destinations should cross-link to our Rapid City guide for Pennington County gateway and Mount Rushmore corridor comparison, our Box Elder guide for Ellsworth AFB military-corridor inventory, our statewide hub at /moving-to/south-dakota for side-by-side corridor comparison, and our Nebraska guide for Omaha-Lincoln spillover context before you commit to ZIP 57783.',
         'BHSU academic density, Spearfish Canyon outdoor culture, and Wyoming-Colorado affordable-housing spillover shape neighborhood preferences across Spearfish. Faculty and staff households often target campus-adjacent corridors and downtown Main Street for walkability and deliberate BHSU proximity. Outdoor-forward families gravitate toward Spearfish Canyon and northern Black Hills hillside inventory for trailhead access and canyon views. California, Texas, Colorado, New York, and Florida remote workers frequently choose downtown condos and established ranches for lower carrying costs than coastal and Front Range metros — though still at Lawrence County northern Black Hills premiums versus eastern South Dakota alternatives. Wherever you land in Spearfish, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const spearfishSdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const spearfishSdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Spearfish?',
       answer:
-        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Spearfish Canyon or hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Spearfish Canyon or hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Spearfish compare to Rapid City for moving costs?',

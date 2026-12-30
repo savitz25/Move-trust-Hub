@@ -1,3 +1,4 @@
+import { isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 import { generatedCountyAssignments } from '@/data/generated/index';
 import { californiaCountyMoverAssignments } from '@/data/california-county-assignments';
 import { floridaCountyMoverAssignments } from '@/data/florida-county-assignments';
@@ -221,14 +222,19 @@ export function getMoversForCounty(
     ? Math.min(moverIds.length, LARGE_MARKET_MAX_MOVERS)
     : MAX_MOVERS_PER_COUNTY;
 
-  const sliced = (hasExplicitAssignment
-    ? resolved
-    : resolved.sort((a, b) => b.rating - a.rating || b.reviewCount - a.reviewCount)
-  ).slice(0, displayLimit);
+  const byName = (a: LocalMover, b: LocalMover) =>
+    a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }) ||
+    a.id.localeCompare(b.id);
+  const sliced = (hasExplicitAssignment ? resolved : [...resolved].sort(byName)).slice(
+    0,
+    displayLimit
+  );
 
   // True HQ state enrichment, then local/in-state groups. Each group is name order.
   const enriched = enrichMoversLocations(sliced);
-  const movers = segmentCountyMovers(enriched, county).ordered;
+  const movers = segmentCountyMovers(enriched, county).ordered.filter(
+    (mover) => !isIdentityHeldUsdot(mover.usdotNumber)
+  );
 
   return {
     county,

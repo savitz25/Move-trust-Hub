@@ -7,7 +7,7 @@ export const draperUtContent: CityHubContent = {
     title:
       'Moving to Draper, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Draper in Salt Lake County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale foothill haven, Flight Park, SunCrest, Corner Canyon. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Draper in Salt Lake County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Upscale foothill haven, Flight Park, SunCrest, Corner Canyon. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to draper ut',
       'draper utah movers',
@@ -109,7 +109,7 @@ export const draperUtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Draper delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 routes into Draper. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, ski and mountain-bike gear, patio furniture, and outdoor recreation equipment common among California spillover and Silicon Slopes corporate relocations. Send the same inventory to every carrier you compare.',
         'Ask about Salt Lake County and Draper logistics. SunCrest steep-driveway properties frequently require shuttle trucks and long carries when 53-foot trailers cannot navigate graded approaches. Corner Canyon cul-de-sacs often need narrow-block shuttle coordination and HOA move-day reservations during summer trail-event weekends. Salt Lake County school-year closing clusters (May and August) and SunCrest builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Master-planned HOA move-day reservations and gate coordination are standard in SunCrest and Corner Canyon subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Utah-bound shipments from California, Arizona, Texas, Colorado, New York, and Florida.',
@@ -118,7 +118,7 @@ export const draperUtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Draper corridor',
       paragraphs: [
-        'Salt Lake County is the primary jurisdiction for Draper (ZIP 84020), Sandy, South Jordan, and surrounding southeastern metro communities. Our Salt Lake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with SunCrest steep-driveway shuttle deliveries, Corner Canyon HOA protocols, and Flight Park narrow-street accessorial requirements.',
+        'Salt Lake County is the primary jurisdiction for Draper (ZIP 84020), Sandy, South Jordan, and surrounding southeastern metro communities. Our Salt Lake County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with SunCrest steep-driveway shuttle deliveries, Corner Canyon HOA protocols, and Flight Park narrow-street accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Draper Salt Lake corridor. Pair a reputable interstate linehaul carrier with a Salt Lake County local crew for final-mile shuttle service when your SunCrest estate, Corner Canyon cul-de-sac, or Flight Park corridor home requires it. Households still weighing Utah destinations should cross-link to our Salt Lake City guide for urban basecamp and Sugar House comparison, our Lehi guide for Silicon Slopes epicenter inventory, our Farmington guide for Davis County FrontRunner connectivity, our American Fork guide for Utah County walkable hybrid living, our Ogden guide for northern Weber County value, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84020.',
         'Silicon Slopes employment density, Salt Lake County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Draper. Corporate professionals often target SunCrest and Corner Canyon for school-outcome prestige and deliberate Lehi commute alignment. Families prioritizing Flight Park recreation culture gravitate toward canyon-adjacent corridors while preserving Salt Lake County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Point of the Mountain corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Salt Lake Metro premiums versus northern Utah alternatives. Wherever you land in Draper, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const draperUtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const draperUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Draper?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, SunCrest or Corner Canyon accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, SunCrest or Corner Canyon accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Draper compare to Lehi for moving costs?',

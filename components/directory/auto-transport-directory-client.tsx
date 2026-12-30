@@ -6,7 +6,6 @@ import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
-import { StarRating } from '@/components/ui/star-rating';
 import Link from 'next/link';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { ArrowUpDown, Filter, Plus, X, Truck } from 'lucide-react';
@@ -14,23 +13,34 @@ import { ArrowUpDown, Filter, Plus, X, Truck } from 'lucide-react';
 import { canShowVerifiedBadge } from '@/lib/trust/company-display-policy';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import { CompanyVerificationBadges } from '@/components/trust/company-verification-badges';
-import { EditorialReviewVolume } from '@/components/trust/editorial-review-volume';
 import { resolveYearsInBusiness } from '@/lib/directory/normalize-company';
-import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
 import {
   EmptyCoveragePanel,
   FMCSA_SAFER_SEARCH_URL,
 } from '@/components/research/empty-coverage-panel';
+import {
+  autoTransportProfileHref,
+  isUnresolvedAutoTransportSlug,
+} from '@/lib/seo/auto-transport-profile-redirects';
 
 const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'name', label: 'Name (A → Z)' },
-  { value: 'rating', label: 'Attributed rating' },
-  { value: 'reviews', label: 'Number of Reviews' },
   { value: 'price-low', label: 'Price: Low to High (per vehicle)' },
   { value: 'price-high', label: 'Price: High to Low (per vehicle)' },
   { value: 'years', label: 'Years in Business' },
-  { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
+
+function autoSortFromQuery(value: string | null): SortOption {
+  if (
+    value === 'name' ||
+    value === 'price-low' ||
+    value === 'price-high' ||
+    value === 'years'
+  ) {
+    return value;
+  }
+  return 'name';
+}
 
 const COVERAGE_OPTIONS = ['Any', 'All 50 States', 'Continental US'] as const;
 
@@ -47,9 +57,8 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
     sort: ((): SortOption => {
       const requested = searchParams.get('sort') as SortOption | null;
       if (!requested || requested === 'reputation') return 'name';
-      return requested;
+      return autoSortFromQuery(requested);
     })(),
-    minRating: Number(searchParams.get('minRating')) || 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 3000,
     coverage: (searchParams.get('coverage') as any) || 'Any',
     onlyVerified: searchParams.get('verified') === 'true',
@@ -74,10 +83,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
       );
     }
 
-    if (filters.minRating > 0) {
-      result = result.filter(c => c.overallRating >= filters.minRating);
-    }
-
     if (filters.maxPrice < 3000) {
       result = result.filter(c => c.avgPricePerMove <= filters.maxPrice);
     }
@@ -96,21 +101,12 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
         case 'name':
         case 'relevance':
           return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
-        case 'rating':
-          return b.overallRating - a.overallRating;
-        case 'reviews':
-          return b.reviewCount - a.reviewCount;
         case 'price-low':
           return a.avgPricePerMove - b.avgPricePerMove;
         case 'price-high':
           return b.avgPricePerMove - a.avgPricePerMove;
         case 'years':
           return b.yearsInBusiness - a.yearsInBusiness;
-        case 'complaints': {
-          const ratioA = a.fmcsaComplaints / Math.max(a.fmcsaShipments, 1);
-          const ratioB = b.fmcsaComplaints / Math.max(b.fmcsaShipments, 1);
-          return ratioA - ratioB;
-        }
         default:
           return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
       }
@@ -124,7 +120,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
     const params = new URLSearchParams();
     if (filters.search) params.set('search', filters.search);
     if (filters.sort !== 'name' && filters.sort !== 'reputation') params.set('sort', filters.sort);
-    if (filters.minRating) params.set('minRating', String(filters.minRating));
     if (filters.maxPrice < 3000) params.set('maxPrice', String(filters.maxPrice));
     if (filters.coverage !== 'Any') params.set('coverage', filters.coverage);
     if (filters.onlyVerified) params.set('verified', 'true');
@@ -137,13 +132,12 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
   };
 
   const clearAllFilters = () => {
-    setFilters({ sort: 'name', minRating: 0, maxPrice: 3000, coverage: 'Any', onlyVerified: false, search: '' });
+    setFilters({ sort: 'name', maxPrice: 3000, coverage: 'Any', onlyVerified: false, search: '' });
   };
 
-  const getComplaintRatio = (company: Company) => {
-    if (!company.fmcsaShipments) return 0;
-    return Number(((company.fmcsaComplaints / company.fmcsaShipments) * 1000).toFixed(2));
-  };
+  // A recorded count only. No source reports shipments, so there is no rate.
+  const complaintsLabel = (company: Company) =>
+    company.fmcsaComplaintsRecorded === true ? String(company.fmcsaComplaints) : 'Not available';
 
   return (
     <div>
@@ -211,19 +205,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
           </div>
 
           <div>
-            <div className="text-xs font-medium mb-1.5 text-muted-foreground">MIN RATING</div>
-            <Input
-              type="number"
-              min={0}
-              max={5}
-              step={0.1}
-              value={filters.minRating}
-              onChange={(e) => updateFilter('minRating', Number(e.target.value))}
-              className="w-full"
-            />
-          </div>
-
-          <div>
             <div className="text-xs font-medium mb-1.5 text-muted-foreground">MAX PRICE (per vehicle cross-country)</div>
             <Input
               type="number"
@@ -271,30 +252,19 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
               <Card key={company.id} className="p-5 hover:shadow-md transition-shadow">
                 <div className="flex justify-between items-start gap-2">
                   <div className="min-w-0">
-                    <Link href={`/auto-transport/${company.slug}`} className="font-semibold text-xl hover:text-primary">
-                      {company.name}
-                    </Link>
+                    {/* Deferred pages answer 404: show the name without a profile link. */}
+                    {isUnresolvedAutoTransportSlug(company.slug) ? (
+                      <span className="font-semibold text-xl">{company.name}</span>
+                    ) : (
+                      <Link href={autoTransportProfileHref(company.slug)} className="font-semibold text-xl hover:text-primary">
+                        {company.name}
+                      </Link>
+                    )}
                     <div className="text-sm text-muted-foreground mt-0.5">{company.headquarters}</div>
                     <div className="mt-1.5 flex flex-wrap items-center gap-1">
                       <CompanyTypeBadges company={company} size="compact" />
                       <CompanyVerificationBadges company={company} size="compact" className="justify-start" />
                     </div>
-                  </div>
-                  <div className="text-right">
-                    {company.ratingProvenance?.withheldReason ? (
-                      <span className="text-xs text-muted-foreground">
-                        {withheldRatingLabel(company.ratingProvenance)}
-                      </span>
-                    ) : displayedRatingValue(company) != null ? (
-                      <>
-                        <StarRating rating={displayedRatingValue(company)!} />
-                        <div className="text-xs text-muted-foreground mt-0.5">
-                          (<EditorialReviewVolume count={company.reviewCount} />)
-                        </div>
-                      </>
-                    ) : (
-                      <span className="text-xs text-muted-foreground">Rating not available yet</span>
-                    )}
                   </div>
                 </div>
 
@@ -312,8 +282,8 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                     <div className="font-semibold">${company.avgPricePerMove.toLocaleString()}</div>
                   </div>
                   <div>
-                    <div className="text-xs text-muted-foreground">COMPLAINT RATIO</div>
-                    <div className="font-semibold">{(company.fmcsaComplaints / Math.max(company.fmcsaShipments, 1) * 1000).toFixed(1)}</div>
+                    <div className="text-xs text-muted-foreground">FMCSA COMPLAINTS (2YR)</div>
+                    <div className="font-semibold">{complaintsLabel(company)}</div>
                   </div>
                 </div>
 
@@ -330,7 +300,9 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                     })()}
                   </div>
                   <div className="flex gap-2">
-                    <Link href={`/auto-transport/${company.slug}`} className="text-primary hover:underline">View Profile</Link>
+                    {isUnresolvedAutoTransportSlug(company.slug) ? null : (
+                      <Link href={autoTransportProfileHref(company.slug)} className="text-primary hover:underline">View Profile</Link>
+                    )}
                     <Link href={`/compare?add=${company.slug}`} className="text-primary hover:underline flex items-center gap-1">
                       <Plus className="h-3 w-3" /> Compare
                     </Link>
@@ -366,10 +338,8 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
             <thead>
               <tr className="border-b bg-muted/30">
                 <th className="text-left p-3">Company</th>
-                <th className="text-left p-3">Rating</th>
-
                 <th className="text-left p-3">Avg Price</th>
-                <th className="text-left p-3">Complaints/1k</th>
+                <th className="text-left p-3">FMCSA complaints (2yr)</th>
                 <th className="text-left p-3">Years</th>
                 <th className="p-3"></th>
               </tr>
@@ -378,7 +348,11 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
               {companies.map((c) => (
                 <tr key={c.id} className="border-b hover:bg-muted/20">
                   <td className="p-3 font-medium">
-                    <Link href={`/auto-transport/${c.slug}`}>{c.name}</Link>
+                    {isUnresolvedAutoTransportSlug(c.slug) ? (
+                      <span>{c.name}</span>
+                    ) : (
+                      <Link href={autoTransportProfileHref(c.slug)}>{c.name}</Link>
+                    )}
                     <div className="text-xs text-muted-foreground">{c.headquarters}</div>
                     <div className="mt-1.5 flex flex-wrap items-center gap-1">
                       <CompanyTypeBadges company={c} size="compact" />
@@ -389,27 +363,15 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                       />
                     </div>
                   </td>
-                  <td className="p-3">
-                    {c.ratingProvenance?.withheldReason ? (
-                      <span className="text-xs text-muted-foreground">
-                        {withheldRatingLabel(c.ratingProvenance)}
-                      </span>
-                    ) : displayedRatingValue(c) != null ? (
-                      <>
-                        <StarRating rating={displayedRatingValue(c)!} size="sm" />{' '}
-                        <span className="text-xs">(<EditorialReviewVolume count={c.reviewCount} />)</span>
-                      </>
-                    ) : (
-                      <span className="text-muted-foreground">—</span>
-                    )}
-                  </td>
                   <td className="p-3">${c.avgPricePerMove.toLocaleString()}</td>
-                  <td className="p-3">{(c.fmcsaComplaints / Math.max(c.fmcsaShipments, 1) * 1000).toFixed(1)}</td>
+                  <td className="p-3">{complaintsLabel(c)}</td>
                   <td className="p-3">
                     {resolveYearsInBusiness(c.yearsInBusiness, c.foundedYear) ?? '—'}
                   </td>
                   <td className="p-3 text-right space-x-2">
-                    <Link href={`/auto-transport/${c.slug}`} className="text-primary hover:underline">Profile</Link>
+                    {isUnresolvedAutoTransportSlug(c.slug) ? null : (
+                      <Link href={autoTransportProfileHref(c.slug)} className="text-primary hover:underline">Profile</Link>
+                    )}
                     <Link href={`/compare?add=${c.slug}`} className="text-primary hover:underline">Compare</Link>
                   </td>
                 </tr>

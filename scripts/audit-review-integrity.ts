@@ -16,8 +16,8 @@ import {
 } from '../lib/trust/site-stats';
 
 const attributable = countAttributableReviews();
-const editorialDirectoryVolume = seedCompanies.reduce((s, c) => s + c.reviewCount, 0);
-const editorialAutoVolume = seedAutoTransportCompanies.reduce((s, c) => s + c.reviewCount, 0);
+const editorialDirectoryVolume = seedCompanies.reduce((s, c) => s + (c.reviewCount ?? 0), 0);
+const editorialAutoVolume = seedAutoTransportCompanies.reduce((s, c) => s + (c.reviewCount ?? 0), 0);
 
 const inflatedClaimsInSource = [
   '52k+ Real Reviews',
@@ -41,7 +41,7 @@ const report = {
   trustBadgeCount: getSiteAttributableReviewCount(),
   policy: {
     aggregateRatingSchema: 'moderated_native_or_attributable_google_only',
-    nativeReviewLabel: 'Verified by Move Trust Hub',
+    nativeReviewLabel: 'Moderated by Move Trust Hub',
     inflatedClaimRemoved: '52k+ Real Reviews (legacy trust-data)',
   },
   inflatedClaimsInSource,

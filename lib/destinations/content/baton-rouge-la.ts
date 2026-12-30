@@ -7,7 +7,7 @@ export const batonRougeLaContent: CityHubContent = {
     title:
       'Moving to Baton Rouge, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Baton Rouge in East Baton Rouge Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, LSU employment, Mississippi River port and industrial jobs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Baton Rouge in East Baton Rouge Parish? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. State capital, LSU employment, Mississippi River port and industrial jobs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to baton rouge la',
       'baton rouge la movers',
@@ -109,7 +109,7 @@ export const batonRougeLaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Baton Rouge delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-10 corridors into East Baton Rouge Parish. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Texas and Florida spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Baton Rouge and capital-region logistics. Garden District and Mid City historic blocks frequently require shuttle trucks and careful staging on narrow river-bluff streets. LSU semester transitions and state-legislative session adjacency compress carrier availability in late summer — book early and confirm delivery spread windows in writing. Port-industrial corridor addresses may need exact gate scheduling and security coordination.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Louisiana-bound shipments from Texas, Florida, California, and beyond.',
@@ -118,7 +118,7 @@ export const batonRougeLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Baton Rouge corridor',
       paragraphs: [
-        'East Baton Rouge Parish is the primary jurisdiction for Baton Rouge (ZIP 70801), Zachary, Central, and the Garden District, with Ascension Parish immediately southeast covering Prairieville suburban spillover and Livingston Parish east covering Denham Springs and Walker corridors. Our East Baton Rouge Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with historic-district shuttle deliveries, riverfront accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'East Baton Rouge Parish is the primary jurisdiction for Baton Rouge (ZIP 70801), Zachary, Central, and the Garden District, with Ascension Parish immediately southeast covering Prairieville suburban spillover and Livingston Parish east covering Denham Springs and Walker corridors. Our East Baton Rouge Parish directory lists local and regional movers with public registration records where available and parish cost guides — including teams experienced with historic-district shuttle deliveries, riverfront accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Baton Rouge I-10 and I-12 corridor. Pair a reputable interstate linehaul carrier with an East Baton Rouge Parish local crew for final-mile shuttle service when your Garden District historic block, South Baton Rouge subdivision, or port-corridor address requires it. Households still weighing Louisiana corridors should cross-link to our Prairieville guide for Ascension Parish school comparison, our Houma guide for bayou affordability, our Lake Charles guide for energy-boom employment, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70801.',
         'State-capital employment, LSU hiring, and Mississippi River port-industrial jobs shape neighborhood preferences across Baton Rouge. Government and legal professionals often target Garden District and downtown riverfront blocks for walkable capital-city access. LSU faculty and staff gravitate toward Mid City and university-adjacent neighborhoods. Families frequently choose South Baton Rouge, Zachary, and Central for suburban school access with capital-region employment proximity. Wherever you land in Baton Rouge, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const batonRougeLaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const batonRougeLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Baton Rouge?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Mississippi and Texas origins often fall toward the lower end due to shorter Gulf Coast distances. Final price depends on exact volume, packing services, historic-district or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Mississippi and Texas origins often fall toward the lower end due to shorter Gulf Coast distances. Final price depends on exact volume, packing services, historic-district or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Baton Rouge compare to New Orleans for moving costs?',

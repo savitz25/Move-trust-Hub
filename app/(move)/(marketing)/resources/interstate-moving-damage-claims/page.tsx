@@ -988,7 +988,7 @@ export default function InterstateMovingDamageClaimsPage() {
               </h2>
             </div>
             <p className="mb-5 leading-relaxed text-muted-foreground">
-              The best time to think about a claim is before the movers arrive—not to expect a
+              The time to think about a claim is before the movers arrive—not to expect a
               problem, but to be prepared if one occurs.
             </p>
             <div className="grid gap-3 sm:grid-cols-2">

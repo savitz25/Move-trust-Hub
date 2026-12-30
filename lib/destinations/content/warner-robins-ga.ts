@@ -7,7 +7,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     title:
       'Moving to Warner Robins, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Warner Robins in Houston County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Robins Air Force Base, defense/aerospace hub, affordability, PCS relocations. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Warner Robins in Houston County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Robins Air Force Base, defense/aerospace hub, affordability, PCS relocations. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to warner robins ga',
       'warner robins ga movers',
@@ -110,7 +110,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Warner Robins delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast heartland corridors into Houston County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and military household goods common among PCS and contractor relocations. Send the same inventory to every carrier you compare.',
         'Ask about Warner Robins and Houston County logistics. Base-corridor properties frequently involve gate-traffic scheduling and tight PCS delivery windows. New-construction cul-de-sacs in Bonaire may need long carries from street parking. Florida and Texas corporate transfer clusters (May–September) tighten carrier availability on I-75 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For PCS relocations, confirm whether your carrier understands government weight allowances and binding versus non-binding estimate rules before loading day.',
@@ -119,7 +119,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Warner Robins corridor',
       paragraphs: [
-        'Houston County is the primary jurisdiction for Warner Robins city (ZIP 31088), Robins AFB corridor communities, Bonaire, Kathleen, and Perry spillover. Our Houston County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with PCS-aligned deliveries, base-corridor accessorial protocols, and cross-state closing coordination from Florida and Texas origins.',
+        'Houston County is the primary jurisdiction for Warner Robins city (ZIP 31088), Robins AFB corridor communities, Bonaire, Kathleen, and Perry spillover. Our Houston County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with PCS-aligned deliveries, base-corridor accessorial protocols, and cross-state closing coordination from Florida and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, Texas, California, and the Carolinas into the Warner Robins heartland corridor. Pair a reputable interstate linehaul carrier with a Houston County local crew for final-mile shuttle service when your base-adjacent property, cul-de-sac, or new-construction community requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for capital-city employment comparison, our Savannah guide for coastal port economy comparison, our Pooler guide for I-95 boomtown growth, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31088.',
         'Robins AFB stability, defense-aerospace employment, and heartland affordability shape neighborhood preferences across Warner Robins. Military families often target base-adjacent blocks along Russell Parkway for gate proximity and PCS-friendly inventory. Contractor professionals gravitate toward Watson Boulevard corridors for restaurant density and commute flexibility. Value-focused buyers frequently choose Bonaire and Kathleen new construction for modern inventory at lower per-square-foot costs than Metro Atlanta peers. Wherever you land in Warner Robins, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -168,12 +168,12 @@ export const warnerRobinsGaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Warner Robins?',
       answer:
-        'From Florida, Texas, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, base-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Florida, Texas, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, base-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Warner Robins compare to Atlanta for moving costs?',

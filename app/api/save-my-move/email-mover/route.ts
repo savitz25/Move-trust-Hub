@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import { createClient } from '@/lib/supabase/server';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
 import { normalizeCompanyForDisplay } from '@/lib/directory/normalize-company';
 import {
   buildMoverDetailsEmailHtml,
@@ -70,7 +71,7 @@ export async function POST(request: Request) {
     }
 
     const rawCompany = await getCompanyBySlugAsync(companySlug);
-    if (!rawCompany) {
+    if (!rawCompany || !isContainedPublicCompany(rawCompany)) {
       return NextResponse.json({ error: 'Mover not found' }, { status: 404 });
     }
 

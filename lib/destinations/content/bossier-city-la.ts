@@ -7,7 +7,7 @@ export const bossierCityLaContent: CityHubContent = {
     title:
       'Moving to Bossier City, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bossier City in Bossier Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech-forward Shreveport suburb, Barksdale military influence, casino and healthcare corridors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bossier City in Bossier Parish? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tech-forward Shreveport suburb, Barksdale military influence, casino and healthcare corridors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bossier city la',
       'bossier city la movers',
@@ -109,7 +109,7 @@ export const bossierCityLaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bossier City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-20 corridors into Bossier Parish. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Texas and Florida spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Bossier City and north Louisiana logistics. Barksdale-adjacent neighborhoods may involve military housing transition scheduling and gate-access coordination. Plantation Trace and Stockwell Place gated communities frequently require shuttle trucks and HOA move-in certificates. Texas and Florida corporate transfer clusters (May–September) compress carrier availability on I-20 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Louisiana-bound shipments from Texas, Florida, California, and beyond.',
@@ -118,7 +118,7 @@ export const bossierCityLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bossier City corridor',
       paragraphs: [
-        'Bossier Parish is the primary jurisdiction for Bossier City (ZIP 71111), Benton, Haughton, and East Bossier, with Caddo Parish immediately west covering Shreveport across the Red River. Our Bossier Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with military-adjacent shuttle deliveries, master-planned subdivision accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'Bossier Parish is the primary jurisdiction for Bossier City (ZIP 71111), Benton, Haughton, and East Bossier, with Caddo Parish immediately west covering Shreveport across the Red River. Our Bossier Parish directory lists local and regional movers with public registration records where available and parish cost guides — including teams experienced with military-adjacent shuttle deliveries, master-planned subdivision accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Bossier City I-20 corridor. Pair a reputable interstate linehaul carrier with a Bossier Parish local crew for final-mile shuttle service when your Plantation Trace gated community, Barksdale-adjacent street, or Airline Drive corridor block requires it. Households still weighing Louisiana corridors should cross-link to our Baton Rouge guide for state-capital comparison, our Prairieville guide for Ascension Parish schools, our Lake Charles guide for energy-boom employment, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 71111.',
         'Military influence, healthcare corridor employment, and tech-forward suburban growth shape neighborhood preferences across Bossier City. Military families often target Barksdale-adjacent neighborhoods and East Bossier for gate proximity and Bossier Parish school access. Healthcare professionals gravitate toward Airline Drive corridor subdivisions for Willis-Knighton and Ochsner LSU Health Shreveport proximity. Texas spillover households frequently choose Plantation Trace and Stockwell Place for master-planned amenities with I-20 Dallas commute flexibility. Wherever you land in Bossier City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const bossierCityLaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const bossierCityLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bossier City?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Texas and Mississippi origins often fall toward the lower end due to shorter I-20 distances. Final price depends on exact volume, packing services, military or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Texas and Mississippi origins often fall toward the lower end due to shorter I-20 distances. Final price depends on exact volume, packing services, military or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bossier City compare to Shreveport for moving costs?',

@@ -36,6 +36,12 @@ export type DirectoryCoverageFilter = {
 };
 
 export interface Company {
+  /**
+   * A bundled catalog listing (data/active-directory-movers.ts or a county catalog) that no
+   * live company record matched. It carries no regulatory evidence: no USDOT or MC, role,
+   * coverage or authority. See withholdUnmatchedListing in lib/directory/active-directory-snapshot.ts.
+   */
+  catalogListingOnly?: boolean;
   identifierIntegrity?: import("@/lib/fmcsa/association-integrity").AssociationIntegrity;
   id: string;
   slug: string;
@@ -68,13 +74,50 @@ export interface Company {
    * Shown in Licensing & Compliance; directory cards use `name` (DBA-preferred).
    */
   fmcsaLegalName?: string | null;
+  /** FMCSA DBA from matched census / reviewed snapshot when distinct. */
+  dbaName?: string | null;
+  /**
+   * Matched FMCSA census payload. Used by the regulatory-evidence resolver.
+   * Directory client DTOs omit this blob.
+   */
+  fmcsaRaw?: Record<string, unknown> | null;
+  /**
+   * Server-resolved interstate HHG authority for public DTOs after `fmcsaRaw` is stripped.
+   * Not a database column.
+   */
+  interstateHhgAuthority?:
+    | 'current'
+    | 'not_current'
+    | 'unknown'
+    | 'broker_record'
+    | 'intrastate'
+    | 'inactive';
+  /**
+   * Server-resolved role badges for public DTOs after `fmcsaRaw` is stripped.
+   * Not a database column.
+   */
+  publicTypeBadges?: Array<{
+    id: string;
+    label: string;
+    description: string;
+    variant: 'local' | 'carrier' | 'broker' | 'mixed';
+  }>;
+  /**
+   * Complaints-API fact for directory and shortlist payloads.
+   * Count, source, retrieval time, and failed-check status. Not fmcsa_raw.
+   */
+  complaintEvidence?: import('@/lib/fmcsa/complaint-evidence').DirectoryComplaintEvidence | null;
   fmcsaSafetyRating: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';
-  fmcsaComplaints: number; // last 2 years reported
-  fmcsaShipments: number; // approx reported
+  fmcsaComplaints: number; // last 2 years reported. 0 is a stored zero, not a missing count.
+  /** False when the complaints column is null. Missing is not zero. */
+  fmcsaComplaintsRecorded?: boolean;
+  /** Null when unknown. No FMCSA source reports it, so it is never a rate denominator. */
+  fmcsaShipments: number | null;
   /** FMCSA automated refresh fields */
   fmcsaLastChecked?: string | null;
   authorityActive?: boolean | null;
-  outOfService?: boolean;
+  /** True: an order is on file. False: an FMCSA check found none. Null: never checked. */
+  outOfService?: boolean | null;
   complaintsLast12m?: number;
   revocationDate?: string | null;
   fmcsaDataHash?: string | null;
@@ -84,6 +127,25 @@ export interface Company {
   usdotStatus?: 'ACTIVE' | 'OUT OF SERVICE' | 'INACTIVE' | null;
   /** Fleet size from FMCSA census */
   powerUnits?: number | null;
+  /**
+   * FMCSA cargo-carried list names Household Goods. true = listed, false = a
+   * cargo list was captured without it, null/undefined = no cargo list captured.
+   */
+  householdGoodsCargoListed?: boolean | null;
+  /**
+   * fmcsa_raw._safer_hhg_audit.category (Dec 23 2026 SAFER HHG audit).
+   * 'unverified' = the audit on file names a different USDOT than this company.
+   * null/undefined = no audit on file.
+   */
+  saferHhgAuditCategory?: string | null;
+  /** fmcsa_raw._safer_hhg_audit.usdot_status is OUT-OF-SERVICE. */
+  saferHhgAuditOutOfService?: boolean;
+  /** When the SAFER HHG audit looked this USDOT up (its own retrieval time). */
+  saferHhgAuditLookedUpAt?: string | null;
+  /** SAFER USDOT status the audit recorded. Server-side; not in the public payload. */
+  saferHhgAuditUsdotStatus?: string | null;
+  /** false when the stored record had no coverage value and `coverage` is a display default. */
+  coverageListed?: boolean;
   bbbRating: 'A+' | 'A' | 'A-' | 'B+' | 'B' | 'B-' | 'C+' | 'C' | 'C-' | 'D+' | 'D' | 'D-' | 'F' | 'NR';
   bbbAccredited: boolean;
   /** BBB automated refresh fields */
@@ -96,7 +158,8 @@ export interface Company {
 
   // Reputation
   overallRating: number; // 0-5
-  reviewCount: number;
+  /** Null when the database has no review count. An explicit zero stays zero. */
+  reviewCount: number | null;
   /**
    * Stored editorial composite. Consumer surfaces must not display or sort by it.
    * Public payloads set this to 0.

@@ -7,7 +7,7 @@ export const libertyMoContent: CityHubContent = {
     title:
       'Moving to Liberty, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Liberty in Clay County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. KC Northland hidden gem, historic square, William Jewell College, Shoal Creek Living History Museum. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Liberty in Clay County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. KC Northland hidden gem, historic square, William Jewell College, Shoal Creek Living History Museum. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to liberty mo',
       'liberty mo movers',
@@ -109,7 +109,7 @@ export const libertyMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Liberty delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-35 and I-70 corridor routes into Clay County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, and garage contents common among Kansas spillover and Texas transferee households. Send the same inventory to every carrier you compare.',
         'Ask about Clay County and Northland logistics. Historic square buildings frequently require stairwell equipment, limited street parking, and festival-season access restrictions that can add half a day to delivery scheduling. Shoal Creek and Northland cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns or low tree canopy. William Jewell College corridor deliveries may align with semester move-in peaks. Summer Kansas City metro closing season (May–September) compresses carrier availability along I-435 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Kansas, Illinois, Texas, California, and Florida.',
@@ -118,7 +118,7 @@ export const libertyMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Liberty corridor',
       paragraphs: [
-        'Clay County is the primary jurisdiction for Liberty (ZIP 64068), Kansas City Northland communities, and surrounding KC metro growth corridors. Our Clay County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic square walk-up protocols, Shoal Creek corridor shuttle staging, and Northland builder HOA-gated deliveries.',
+        'Clay County is the primary jurisdiction for Liberty (ZIP 64068), Kansas City Northland communities, and surrounding KC metro growth corridors. Our Clay County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic square walk-up protocols, Shoal Creek corridor shuttle staging, and Northland builder HOA-gated deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Kansas, Illinois, Texas, California, and Florida into Clay County. Pair a reputable interstate linehaul carrier with a Clay County local crew for final-mile shuttle service when your historic square walk-up, Shoal Creek cul-de-sac, or Northland builder home requires it. Households still weighing Missouri destinations should cross-link to our Kansas City guide for riverfront-and-Northland cultural comparison, our Lee\'s Summit guide for Longview Lake prestige inventory, our St. Charles guide for Katy Trail river-city character, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 64068.',
         'Kansas cross-state-line volume, historic square lifestyle appeal, and Kansas City corporate spillover shape neighborhood preferences across Liberty. Young professionals and empty nesters often target the historic square for walk-to-dining proximity and festival-season community energy. Families prioritizing school catchments gravitate toward Shoal Creek corridor neighborhoods while preserving Clay County boundaries. Kansas spillover buyers frequently choose Northland builder inventory for new-construction amenities at lower carrying costs than Johnson County alternatives. Texas and California transferees gravitate toward William Jewell College corridor homes for I-35 commute convenience. Wherever you land in Liberty, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const libertyMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const libertyMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Liberty?',
       answer:
-        'From Kansas, Illinois, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic square or Northland accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Kansas, Illinois, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic square or Northland accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Liberty compare to Lee\'s Summit for moving costs?',

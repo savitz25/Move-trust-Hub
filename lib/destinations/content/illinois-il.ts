@@ -32,7 +32,7 @@ export const illinoisClusterContent: IllinoisClusterContent = {
     title:
       'Moving to Illinois (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Illinois inbound moving guides for Chicago, Buffalo Grove, Naperville, Arlington Heights, Palatine, Schaumburg, Des Plaines, Skokie, Bolingbrook, Elgin, and Bloomington. Urban lakefront hub plus Chicagoland suburbs with excellent schools and transit. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Illinois inbound moving guides for Chicago, Buffalo Grove, Naperville, Arlington Heights, Palatine, Schaumburg, Des Plaines, Skokie, Bolingbrook, Elgin, and Bloomington. Urban lakefront hub plus Chicagoland suburbs with excellent schools and transit. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to illinois',
       'illinois movers',
@@ -50,7 +50,7 @@ export const illinoisClusterContent: IllinoisClusterContent = {
     canonicalPath: '/moving-to/illinois',
   },
   heroSubheadline:
-    'Illinois ranks among the Midwest\'s most strategically layered inbound relocation markets for 2026 — a state where Chicagoland suburbs deliver excellent schools, Metra and CTA transit access, and affluent family quality of life minutes from downtown Chicago, while Downstate corridors offer genuine affordability without surrendering employment stability. The Premier Northwest corridor anchors Buffalo Grove\'s #1-ranked Illinois livability, Naperville\'s nationally ranked riverwalk downtown, Arlington Heights\' walkable Metra hub, and Palatine\'s balanced green-space suburban character. Corporate Transit captures Schaumburg\'s Fortune 500 office density, Des Plaines\' O\'Hare-adjacent connectivity, and Skokie\'s diverse near-north suburban inventory. Fox Valley Southwest serves Bolingbrook\'s logistics-and-retail master-planned communities and Elgin\'s Fox River corridor value. Downstate Central adds Bloomington\'s State Farm and Illinois State University stability in McLean County. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Illinois ranks among the Midwest\'s most strategically layered inbound relocation markets for 2026 — a state where Chicagoland suburbs deliver excellent schools, Metra and CTA transit access, and affluent family quality of life minutes from downtown Chicago, while Downstate corridors offer genuine affordability without surrendering employment stability. The Premier Northwest corridor anchors Buffalo Grove\'s #1-ranked Illinois livability, Naperville\'s nationally ranked riverwalk downtown, Arlington Heights\' walkable Metra hub, and Palatine\'s balanced green-space suburban character. Corporate Transit captures Schaumburg\'s Fortune 500 office density, Des Plaines\' O\'Hare-adjacent connectivity, and Skokie\'s diverse near-north suburban inventory. Fox Valley Southwest serves Bolingbrook\'s logistics-and-retail master-planned communities and Elgin\'s Fox River corridor value. Downstate Central adds Bloomington\'s State Farm and Illinois State University stability in McLean County. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a corporate role in Schaumburg while targeting Buffalo Grove\'s A+ school districts, settling Naperville\'s riverwalk downtown with nationally ranked suburban prestige, joining Arlington Heights\' vibrant walkable Metra corridor, comparing Palatine\'s green-space suburban balance, relocating to Bolingbrook\'s master-planned Will County communities, or evaluating Bloomington\'s Downstate affordability alongside Chicagoland options, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Illinois moves involve corridor logistics that generic Midwest guides overlook: O\'Hare and Midway flight-path staging constraints, I-90 and I-294 tollway peak congestion, Metra commuter closing-date clusters in Lake, DuPage, Cook, and Will counties, Chicago winter lake-effect routing on I-55 and I-80, Fox Valley bridge scheduling on I-355, and summer family relocation windows that compress carrier availability across the collar counties — factors our city guides surface so you can plan with confidence.',
@@ -146,7 +146,7 @@ export const illinoisClusterContent: IllinoisClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Illinois delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-90, I-294, I-55, and I-355 corridors into Chicagoland. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Illinois-specific accessorials. O\'Hare and Midway proximity affects Des Plaines and near-west deliveries. Metra corridor walk-ups in Arlington Heights and Skokie frequently require shuttle trucks. Tollway peak congestion on I-90 and I-294 compresses May–September scheduling windows. Downstate Bloomington deliveries involve longer final-mile routing from Chicago hub terminals — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -165,12 +165,12 @@ export const illinoisClusterContent: IllinoisClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

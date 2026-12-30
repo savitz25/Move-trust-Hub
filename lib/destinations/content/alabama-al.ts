@@ -30,7 +30,7 @@ export const alabamaClusterContent: AlabamaClusterContent = {
     title:
       'Moving to Alabama (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Alabama inbound moving guides for Huntsville, Madison, Athens, Foley, Daphne, Fairhope & Gulf Shores, Hoover, and Auburn & Opelika. Aerospace growth, coastal lifestyle, FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Alabama inbound moving guides for Huntsville, Madison, Athens, Foley, Daphne, Fairhope & Gulf Shores, Hoover, and Auburn & Opelika. Aerospace growth, coastal lifestyle, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to alabama',
       'alabama movers',
@@ -45,7 +45,7 @@ export const alabamaClusterContent: AlabamaClusterContent = {
     canonicalPath: '/moving-to/alabama',
   },
   heroSubheadline:
-    'Alabama has emerged as one of the Southeast\'s most compelling inbound growth stories for 2026 — split between North Alabama\'s defense, aerospace, and biotech boom centered on Huntsville\'s "Rocket City" corridor, and South Alabama\'s Baldwin County coastal lifestyle from Foley through Daphne, Fairhope, and Gulf Shores. Hoover anchors upscale Birmingham-metro living; Auburn and Opelika deliver university-town energy with manufacturing growth. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Alabama has emerged as one of the Southeast\'s most compelling inbound growth stories for 2026 — split between North Alabama\'s defense, aerospace, and biotech boom centered on Huntsville\'s "Rocket City" corridor, and South Alabama\'s Baldwin County coastal lifestyle from Foley through Daphne, Fairhope, and Gulf Shores. Hoover anchors upscale Birmingham-metro living; Auburn and Opelika deliver university-town energy with manufacturing growth. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are relocating on a Redstone Arsenal or NASA contractor transfer into Huntsville, targeting Madison\'s top-rated schools and family safety, settling Athens\' affordable Huntsville spillover subdivisions, chasing Foley\'s fastest-growing coastal-adjacent retail corridor, enjoying Daphne\'s peaceful eastern Mobile Bay shores, blending Fairhope\'s artistic luxury with Gulf Shores beach resort living, moving into Hoover\'s master-planned Birmingham suburbs, or joining Auburn University\'s vibrant college-town economy, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Alabama moves involve Southeast logistics that generic guides overlook: Redstone Arsenal security coordination for defense-area deliveries, summer humidity and hurricane-season contingency planning on the Gulf Coast, new-build subdivision shuttle requirements in Madison and Baldwin counties, and hilly Birmingham-metro driveway access — factors our city guides surface so you can plan with confidence.',
@@ -118,7 +118,7 @@ export const alabamaClusterContent: AlabamaClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Alabama delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-65 and I-59 corridors into Huntsville and Baldwin County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Alabama-specific accessorials. Redstone Arsenal-adjacent deliveries may need security clearance lead time. Gulf Coast moves during hurricane season (June–November) should include contingency language in your bill of lading. Madison and Foley master-planned communities may require HOA move-in certificates and shuttle staging. Hoover hillside lots and Fairhope bluff properties can involve long carries from the street.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -136,12 +136,12 @@ export const alabamaClusterContent: AlabamaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

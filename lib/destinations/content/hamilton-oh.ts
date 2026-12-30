@@ -7,7 +7,7 @@ export const hamiltonOhContent: CityHubContent = {
     title:
       'Moving to Hamilton, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hamilton in Butler County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Creative Great Miami River city, Spooky Nook Sports, artistic downtown revival, Cincinnati-corridor affordability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hamilton in Butler County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Creative Great Miami River city, Spooky Nook Sports, artistic downtown revival, Cincinnati-corridor affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hamilton oh',
       'hamilton oh movers',
@@ -110,7 +110,7 @@ export const hamiltonOhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hamilton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Midwest corridors into Butler County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Illinois and Michigan spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Hamilton and Cincinnati-corridor logistics. Historic downtown walk-ups frequently require shuttle trucks on narrow High Street blocks. Lindenwald bungalows with tight driveways may need long carries from staging areas. Spooky Nook Sports tournament weekends (year-round) compress carrier availability on local routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ohio-bound shipments from Illinois, Michigan, Pennsylvania, Florida, and California.',
@@ -119,7 +119,7 @@ export const hamiltonOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hamilton corridor',
       paragraphs: [
-        'Butler County is the primary jurisdiction for Hamilton city (ZIP 45011), Fairfield, Middletown spillover, and the greater Cincinnati-corridor market. Our Butler County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hamilton historic-downtown shuttle deliveries, Lindenwald bungalow accessorial protocols, and Cincinnati-corridor closing coordination.',
+        'Butler County is the primary jurisdiction for Hamilton city (ZIP 45011), Fairfield, Middletown spillover, and the greater Cincinnati-corridor market. Our Butler County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Hamilton historic-downtown shuttle deliveries, Lindenwald bungalow accessorial protocols, and Cincinnati-corridor closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Hamilton I-75 corridor. Pair a reputable interstate linehaul carrier with a Butler County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Springfield guide for Clark County logistics affordability, our Lima guide for Allen County budget comparison, our Lorain guide for Lake Erie waterfront living, our Sandusky guide for maritime tourism corridors, our Pennsylvania statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45011.',
         'Cincinnati-corridor commuting, Spooky Nook Sports regional draw, and Ohio Silicon Heartland manufacturing spillover shape neighborhood preferences across Hamilton. Cincinnati-commuter households often target Lindenwald and Fairfield inventory for I-75 access. Downtown buyers gravitate toward riverfront walkable condos and mixed-use corridors near the Fitton Center. Families frequently choose established West Side blocks near top-rated school zones. Wherever you land in Hamilton, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -178,12 +178,12 @@ export const hamiltonOhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const hamiltonOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hamilton?',
       answer:
-        'From Illinois, Michigan, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Michigan, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hamilton compare to Cincinnati for moving costs?',

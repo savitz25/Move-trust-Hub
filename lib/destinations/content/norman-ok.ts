@@ -7,7 +7,7 @@ export const normanOkContent: CityHubContent = {
     title:
       'Moving to Norman, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Norman or Cleveland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Norman or Cleveland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to norman ok',
       'norman oklahoma movers',
@@ -29,7 +29,7 @@ export const normanOkContent: CityHubContent = {
     'Norman — home to the University of Oklahoma, the lively Campus Corner district, and Lake Thunderbird recreation minutes from I-35 — combines a youthful academic vibe, strong public schools, and Cleveland County affordability that draws Texas, California, Colorado, and Missouri households in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Norman, south OKC metro, and Cleveland County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Norman and Cleveland County rank among the most stable university-town inbound markets in the South Central United States for 2026. Whether you are relocating from Texas, California, Colorado, or Missouri for OU faculty roles, healthcare employment, aerospace supply-chain work, or a bikeable college-town lifestyle with strong schools, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Norman, Campus Corner, west Norman subdivisions, and Lake Thunderbird shoreline communities across Cleveland County. Interstate shipments into Norman often involve OU academic-calendar turnover peaks, apartment elevator protocols near campus, summer heat loading windows, and I-35 corridor scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -109,7 +109,7 @@ export const normanOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Norman delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 corridors into Oklahoma. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Norman deliveries into Campus Corner apartments with elevator reservations, historic near-campus bungalows with narrow staircases, and Lake Thunderbird homes with long driveways each require different accessorial planning.',
         'Ask about Cleveland County logistics. Summer heat in Oklahoma can limit loading hours — confirm whether your carrier schedules early-morning crews. OU-area housing may have strict move-in windows aligned with the academic calendar. Downtown Norman and Campus Corner streets can be congested on game weekends and move-in weekends, occasionally requiring shuttle trucks from a staging lot. Tornado season (April–June) warrants flexible delivery language in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -119,7 +119,7 @@ export const normanOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Norman area',
       paragraphs: [
         'Norman sits in Cleveland County — distinct from Oklahoma County, which covers Edmond and Oklahoma City proper — so our Cleveland County local mover directory is your primary resource for last-mile and intrastate jobs. Many Norman residents commute north on I-35 to OKC aerospace and healthcare employers, making dual-location planning common for households coordinating closings across county lines.',
-        'Our Cleveland County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the OKC metro on I-35. Compare Norman against Edmond for top-ranked suburban schools, Oklahoma City for urban MAPS-district living, and Stillwater for Oklahoma State University stability — each linked from /moving-to/oklahoma.',
+        'Our Cleveland County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the OKC metro on I-35. Compare Norman against Edmond for top-ranked suburban schools, Oklahoma City for urban MAPS-district living, and Stillwater for Oklahoma State University stability — each linked from /moving-to/oklahoma.',
         'Moore, Noble, and Lexington spillover addresses in Cleveland County should be confirmed explicitly when requesting quotes — some carriers price to Norman city center by default while south-county or lake-area deliveries involve additional final-mile time. If your destination is near OU or in a managed apartment community, include building name, move-in office contact, and elevator reservation requirements in your quote request to avoid rescheduling fees.',
       ],
     },
@@ -151,17 +151,17 @@ export const normanOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Cleveland County local movers',
-      description: 'Norman and south OKC metro vetted movers with FMCSA data.',
+      description: 'Norman and south OKC metro checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/cleveland',
     },
     {
@@ -178,7 +178,7 @@ export const normanOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We compared three FMCSA-verified carriers and saved $1,600 on our Houston-to-Norman faculty move. The OU-area apartment elevator reservation was flagged before we signed the estimate.',
+        'We compared three carriers’ FMCSA records and saved $1,600 on our Houston-to-Norman faculty move. The OU-area apartment elevator reservation was flagged before we signed the estimate.',
       name: 'Dr. Patricia & James H.',
       detail: 'Relocated from Houston to Norman · August 2026',
     },
@@ -214,7 +214,7 @@ export const normanOkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Norman?',
       answer:
-        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,900 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,900 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Norman compare to Edmond for movers?',

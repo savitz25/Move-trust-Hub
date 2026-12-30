@@ -7,7 +7,7 @@ export const springfieldOhContent: CityHubContent = {
     title:
       'Moving to Springfield, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Springfield in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable logistics/manufacturing hub, historic South Fountain neighborhoods, I-70 corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Springfield in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable logistics/manufacturing hub, historic South Fountain neighborhoods, I-70 corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to springfield oh',
       'springfield oh movers',
@@ -110,7 +110,7 @@ export const springfieldOhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Springfield delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Midwest corridors into Clark County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Illinois and Michigan spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Springfield and I-70 corridor logistics. Historic South Fountain walk-ups frequently require shuttle trucks on narrow Victorian-era streets. Northridge cul-de-sacs may need long carries from staging areas. Wittenberg University semester turnover (August and May) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ohio-bound shipments from Illinois, Michigan, Pennsylvania, Florida, and California.',
@@ -119,7 +119,7 @@ export const springfieldOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Springfield corridor',
       paragraphs: [
-        'Clark County is the primary jurisdiction for Springfield city (ZIP 45503), Enon, South Vienna spillover, and the greater I-70 Central Ohio market. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Springfield historic-district shuttle deliveries, Northridge suburban accessorial protocols, and I-70 corridor closing coordination.',
+        'Clark County is the primary jurisdiction for Springfield city (ZIP 45503), Enon, South Vienna spillover, and the greater I-70 Central Ohio market. Our Clark County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Springfield historic-district shuttle deliveries, Northridge suburban accessorial protocols, and I-70 corridor closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Springfield I-70 corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Hamilton guide for Butler County creative-river comparison, our Lima guide for Allen County budget positioning, our Lorain guide for Lake Erie waterfront living, our Sandusky guide for maritime tourism corridors, our Pennsylvania statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45503.',
         'I-70 logistics employment, Wittenberg University community energy, and Ohio Silicon Heartland manufacturing spillover shape neighborhood preferences across Springfield. Columbus-and-Dayton commuter households often target Northridge and Mad River inventory for I-70 access. Historic-district buyers gravitate toward South Fountain Victorians and walkable downtown corridors. Families frequently choose established suburban blocks near top-rated school zones. Wherever you land in Springfield, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -178,12 +178,12 @@ export const springfieldOhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const springfieldOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Springfield?',
       answer:
-        'From Illinois, Michigan, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,900 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Michigan, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,900 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Springfield compare to Columbus for moving costs?',

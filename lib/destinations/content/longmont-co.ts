@@ -7,7 +7,7 @@ export const longmontCoContent: CityHubContent = {
     title:
       'Moving to Longmont, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Longmont in Boulder and Weld counties? Compare FMCSA-verified movers serving the St Vrain corridor, NextLight fiber neighborhoods, and craft brewery districts, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Longmont in Boulder and Weld counties? Compare movers’ FMCSA records for the St Vrain corridor, NextLight fiber neighborhoods, and craft brewery districts, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to longmont co',
       'longmont colorado movers',
@@ -108,7 +108,7 @@ export const longmontCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Longmont delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on northern Front Range routes into Longmont. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office equipment critical for remote-worker relocations, garage workshop tools, patio furniture, and basement storage common among California spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Boulder and Weld County logistics. Historic downtown Longmont deliveries may require shuttle trucks on narrow streets during festival weekends. Weld County new-build subdivisions often mandate HOA move-day scheduling and gate coordination. Diagonal Highway and US-287 construction zones can affect carrier routing and delivery spread windows. California remote-worker inbound peaks (May–September) compress northern Front Range availability — book early and confirm accessorial line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Colorado-bound shipments from California, Texas, Washington, and Illinois.',
@@ -117,7 +117,7 @@ export const longmontCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Longmont corridor',
       paragraphs: [
-        'Boulder County is the primary jurisdiction for Longmont (ZIP 80501), historic downtown, St Vrain Greenway neighborhoods, and western Longmont inventory with Boulder commute access. Weld County covers eastern Longmont spillover and I-25-adjacent subdivisions. Our Boulder County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown shuttle coordination, Weld County HOA move-day protocols, and remote-worker closing-date alignment from California origins.',
+        'Boulder County is the primary jurisdiction for Longmont (ZIP 80501), historic downtown, St Vrain Greenway neighborhoods, and western Longmont inventory with Boulder commute access. Weld County covers eastern Longmont spillover and I-25-adjacent subdivisions. Our Boulder County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic downtown shuttle coordination, Weld County HOA move-day protocols, and remote-worker closing-date alignment from California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Washington, and Illinois into the northern Front Range. Pair a reputable interstate linehaul carrier with a Boulder or Weld County local crew for final-mile shuttle service when your historic downtown block, Greenway corridor property, or Weld County cul-de-sac requires it. Households still weighing Colorado corridors should cross-link to our Boulder guide for Flatirons premium comparison, our Fort Collins guide for CSU college-town alternatives, our Broomfield guide for Denver-adjacent options, and our Colorado statewide hub at /moving-to/colorado for side-by-side comparison before you commit to ZIP 80501.',
         'Fiber-forward and brewery-district relocation preferences shape delivery logistics across Longmont. Remote workers often target NextLight-served neighborhoods with dedicated office space requirements that inflate cubic footage surveys. Young professionals gravitate toward historic downtown and brewery-corridor walkability. Families explore St Vrain Greenway inventory for schools and trail access. Budget-conscious households cross into Weld County for newer subdivisions with different HOA rules. Wherever you land in Longmont, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -169,12 +169,12 @@ export const longmontCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

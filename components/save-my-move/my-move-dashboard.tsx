@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { GitCompare, Heart, LogOut, Package, Settings } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -29,6 +29,9 @@ import {
   deleteAccountAction,
 } from '@/actions/account';
 import { createBrowserSupabaseClient } from '@/lib/supabase/client';
+import { clearQuoteCheckOnAccountExit, handleMoveAuthIdentity } from '@/lib/my-move-plan/account-tab';
+import { MOVE_VIEWER_EVENT } from '@/lib/my-move-plan/storage';
+import { DASHBOARD_DEMO_USER_ID, dashboardDataChoice } from '@/lib/save-my-move/dashboard-viewer';
 import type { InventoryItem } from '@/store/calculator-store';
 import { parseInventoryJson } from '@/lib/save-my-move/types';
 import { generateInventoryPdf } from '@/lib/moving-calculator/pdf-export';
@@ -44,11 +47,67 @@ import type { MyMoveDashboardPayload } from '@/lib/save-my-move/dashboard-types'
 import {
   listLocalSavedMovers,
   removeLocalSavedMover,
+  updateLocalSavedMoverNotes,
   type LocalSavedMover,
 } from '@/lib/save-my-move/local-shortlist';
+import { clearAccountPartition } from '@/lib/save-my-move/device-partition';
 import { useCompareStore } from '@/store/compare-store';
 import { trackPdfDownloaded } from '@/components/ga-events';
 import { toast } from 'sonner';
+
+const EMPTY_NAMES: Record<string, string> = {};
+const HIDDEN_SAVED =
+  'Saved companies stay hidden until a live public listing confirms them.';
+
+function useLivePublicNames(slugs: string[]) {
+  const key = slugs.join('\n');
+  const [result, setResult] = useState<{
+    key: string;
+    names: Record<string, string>;
+    status: 'pending' | 'ready' | 'failed';
+  }>({ key: '', names: EMPTY_NAMES, status: 'ready' });
+  useEffect(() => {
+    const needed = key ? key.split('\n') : [];
+    if (needed.length === 0) {
+      setResult({ key, names: EMPTY_NAMES, status: 'ready' });
+      return;
+    }
+    let cancelled = false;
+    const run = async () => {
+      const found: Record<string, string> = {};
+      for (let index = 0; index < needed.length; index += 8) {
+        const chunk = needed.slice(index, index + 8);
+        const response = await fetch(
+          `/api/compare/companies?slugs=${chunk.map((slug) => encodeURIComponent(slug)).join(',')}`,
+        );
+        if (!response.ok) throw new Error('live listing failed');
+        const body = (await response.json()) as {
+          companies?: Array<{ slug?: string; name?: string }>;
+        };
+        for (const company of body.companies ?? []) {
+          if (company.slug && company.name) found[company.slug] = company.name;
+        }
+      }
+      return found;
+    };
+    run().then(
+      (found) => {
+        if (!cancelled) setResult({ key, names: found, status: 'ready' });
+      },
+      () => {
+        if (!cancelled) setResult({ key, names: EMPTY_NAMES, status: 'failed' });
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [key]);
+  const current = result.key === key;
+  return {
+    names: current ? result.names : EMPTY_NAMES,
+    status: current ? result.status : key ? 'pending' : 'ready',
+  } as const;
+}
 
 type Props = {
   initialData: MyMoveDashboardPayload | null;
@@ -93,28 +152,49 @@ export function MyMoveDashboard({
   const [planCount, setPlanCount] = useState(0);
   const [localMoversTick, setLocalMoversTick] = useState(0);
   const compareSlugs = useCompareStore((s) => s.selectedSlugs);
-  const compareSnapshots = useCompareStore((s) => s.snapshots);
   const compareHydrated = useCompareStore((s) => s.hasHydrated);
   const plansPrimary = planCount > 0;
 
   // Hydrate after mount so SSR and the first client render agree. Refresh when
   // returning to this workspace or when another tab changes device persistence.
   const [localMovers, setLocalMovers] = useState<LocalSavedMover[]>([]);
+  const previousUserId = useRef<string | null | undefined>(undefined);
   useEffect(() => {
     const refresh = () => setLocalMovers(listLocalSavedMovers());
     refresh();
     window.addEventListener('storage', refresh);
     window.addEventListener('pageshow', refresh);
     window.addEventListener('focus', refresh);
+    window.addEventListener(MOVE_VIEWER_EVENT, refresh);
     return () => {
       window.removeEventListener('storage', refresh);
       window.removeEventListener('pageshow', refresh);
       window.removeEventListener('focus', refresh);
+      window.removeEventListener(MOVE_VIEWER_EVENT, refresh);
     };
-  }, [localMoversTick]);
+  }, [localMoversTick, user?.id]);
+
+  useEffect(() => {
+    const next = user?.id ?? null;
+    const choice = dashboardDataChoice({
+      dataUserId: data?.user.id ?? null,
+      userId: next,
+      demo,
+      retryToken,
+      initialDataUserId: initialData?.user.id ?? null,
+      previousUserId: previousUserId.current,
+    });
+    if (choice.clearSelection) {
+      setSelectedMovers([]);
+      setCloudWarning(null);
+    }
+    previousUserId.current = next;
+  }, [user?.id, data, demo, retryToken, initialData]);
 
   const handleSignOut = async () => {
     // Always leave a clean page — never leave the user on a crashed client tree.
+    clearQuoteCheckOnAccountExit();
+    handleMoveAuthIdentity(null);
     try {
       setSettingsOpen(false);
       const supabase = createBrowserSupabaseClient();
@@ -144,13 +224,24 @@ export function MyMoveDashboard({
 
   useEffect(() => {
     if (demo && user) {
-      setData(buildMyMoveDemoData(user.email ?? 'you@example.com'));
-      setCloudWarning(null);
+      if (data?.user.id !== DASHBOARD_DEMO_USER_ID) {
+        setData(buildMyMoveDemoData(user.email ?? 'you@example.com'));
+        setCloudWarning(null);
+      }
       return;
     }
     if (!user) return;
-    // SSR already gave us a shell — skip client fetch unless Retry was requested
-    if (retryToken === 0 && initialData != null) return;
+    // Skip only when the payload held now belongs to this user. SSR data for A
+    // must not block a load after B, or after B returns to A.
+    const choice = dashboardDataChoice({
+      dataUserId: data?.user.id ?? null,
+      userId: user.id,
+      demo,
+      retryToken,
+      initialDataUserId: initialData?.user.id ?? null,
+      previousUserId: previousUserId.current,
+    });
+    if (choice.skipFetch) return;
 
     let cancelled = false;
 
@@ -163,6 +254,19 @@ export function MyMoveDashboard({
         try {
           const next = await getMyMoveDashboardData();
           if (cancelled) return;
+          if (next && next.user.id !== user!.id) {
+            // The server session is a different account than this tab. Do not keep
+            // or show that payload. Hold this tab's own empty shell with a warning,
+            // so the load stops and Retry stays available.
+            const mismatch = emptyHqPayload(
+              user!,
+              'Cloud plans unavailable. Tools on this device still work.'
+            );
+            setData(mismatch);
+            setCloudWarning(mismatch.cloudSyncWarning ?? null);
+            setDataLoading(false);
+            return;
+          }
           if (next) {
             setData(next);
             setCloudWarning(next.cloudSyncWarning ?? null);
@@ -200,29 +304,54 @@ export function MyMoveDashboard({
     };
   }, [user, demo, retryToken, initialData]);
 
-  // Signed-in shell: always have payload so HQ renders (empty = success)
+  const viewerChoice = dashboardDataChoice({
+    dataUserId: data?.user.id ?? null,
+    userId: user?.id ?? null,
+    demo,
+    retryToken,
+    initialDataUserId: initialData?.user.id ?? null,
+    previousUserId: previousUserId.current,
+  });
+  // Signed-in shell: show the held payload only when it belongs to this user.
+  // Demo data uses demo-user and is exempt. Never wipe the held payload on sign-out.
   const viewData =
-    data ??
-    (user
-      ? emptyHqPayload(user)
-      : null);
+    viewerChoice.showUserId && data
+      ? data
+      : user
+        ? emptyHqPayload(user)
+        : null;
 
-  /** Cloud movers + device-only shortlist rows not yet in cloud */
+  const accountListKnown = Boolean(user) && !demo && viewerChoice.showUserId === user?.id && !cloudWarning && !data?.cloudSyncWarning && !dataLoading;
+  const serverNames = viewData?.companyNames ?? EMPTY_NAMES;
+  const liveLookupSlugs = useMemo(() => {
+    const slugs = [...localMovers.map((mover) => mover.companySlug), ...compareSlugs];
+    return [
+      ...new Set(slugs.map((slug) => slug.trim()).filter((slug) => slug && !serverNames[slug])),
+    ].sort();
+  }, [localMovers, compareSlugs, serverNames]);
+  const liveNames = useLivePublicNames(liveLookupSlugs);
+  const confirmedDeviceName = (slug: string) => {
+    if (serverNames[slug]) return serverNames[slug];
+    if (liveNames.status !== 'ready') return null;
+    return liveNames.names[slug] ?? null;
+  };
   const displayMovers = useMemo(() => {
-    const cloud = viewData?.movers ?? [];
-    const cloudSlugs = new Set(cloud.map((m) => m.company_slug));
-    const localOnly = localMovers
-      .filter((m) => !cloudSlugs.has(m.companySlug))
-      .map((m) => ({
-        id: `local:${m.companySlug}`,
-        company_slug: m.companySlug,
-        notes: m.notes ?? null,
-        created_at: m.savedAt,
-        updated_at: m.savedAt,
-        _localName: m.companyName,
-        _local: true as const,
-      }));
-    return [...cloud.map((m) => ({ ...m, _local: false as const, _localName: undefined as string | undefined })), ...localOnly];
+    const cloud = (viewData?.movers ?? []).map((m) => ({
+      ...m,
+      _local: false as const,
+      sourceLabel: 'Account' as const,
+    }));
+    const localRows = localMovers.map((m) => ({
+      id: `local:${m.origin ?? 'guest'}:${m.companySlug}`,
+      company_slug: m.companySlug,
+      notes: m.notes ?? null,
+      created_at: m.savedAt,
+      updated_at: m.savedAt,
+      _local: true as const,
+      sourceLabel: 'This device' as const,
+      origin: m.origin,
+    }));
+    return { account: cloud, deviceOnly: localRows };
   }, [viewData?.movers, localMovers]);
 
   const readiness = useMemo(() => {
@@ -271,19 +400,41 @@ export function MyMoveDashboard({
   const guestShortlist = (
     <section aria-labelledby="guest-movers-heading" className="space-y-4">
       <h2 id="guest-movers-heading" className="text-lg font-semibold">Saved movers on this device</h2>
+      <p className="text-sm text-muted-foreground">
+        Have a written estimate?{' '}
+        <Link href="/tools/move-quote-check" className="font-semibold text-primary hover:underline">
+          Run Move Quote Check
+        </Link>
+        {' '}or{' '}
+        <Link href="/tools/move-quote-check/compare" className="font-semibold text-primary hover:underline">
+          compare two estimates
+        </Link>
+        . Research only — no ranking and no lead form.
+      </p>
       {localMovers.length === 0 ? (
         <MoveHqEmptyState icon={Heart} title="No saved movers"
           description="Save a mover from its profile to keep it here without signing in."
           ctaLabel="Browse movers" ctaHref="/companies" />
       ) : (
         <ul className="space-y-3">
-          {localMovers.map((mover) => (
+          {localMovers.map((mover) => {
+            const companyName = confirmedDeviceName(mover.companySlug);
+            return (
             <li key={mover.companySlug} className="flex items-center justify-between gap-4 rounded-xl border p-4">
-              <Link href={`/companies/${mover.companySlug}`} className="font-medium hover:underline">
-                {mover.companyName || mover.companySlug}
-              </Link>
+              <span className="min-w-0">
+                {companyName ? (
+                  <Link href={`/companies/${mover.companySlug}`} className="font-medium hover:underline">
+                    {companyName}
+                  </Link>
+                ) : (
+                  <span className="text-sm text-muted-foreground">
+                    {liveNames.status === 'pending' ? 'Checking live public listings…' : HIDDEN_SAVED}
+                  </span>
+                )}
+                <span className="mt-1 block text-xs text-muted-foreground">This device</span>
+              </span>
               <Button type="button" variant="outline" size="sm"
-                aria-label={`Remove ${mover.companyName || mover.companySlug} from this device`}
+                aria-label={companyName ? `Remove ${companyName} from this device` : 'Remove a saved company that is not on a live public listing'}
                 onClick={() => {
                   try {
                     removeLocalSavedMover(mover.companySlug);
@@ -295,7 +446,8 @@ export function MyMoveDashboard({
                   }
                 }}>Remove</Button>
             </li>
-          ))}
+            );
+          })}
         </ul>
       )}
     </section>
@@ -325,8 +477,8 @@ export function MyMoveDashboard({
         <div className="rounded-2xl border border-dashed bg-muted/20 p-6 text-center sm:p-8">
           <h2 className="text-lg font-semibold">Keep movers from any profile</h2>
           <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">
-            Save a mover on its profile, then choose “Keep this in My TrustHub”. No separate Move
-            account is needed.
+            Save a mover on its profile. That one Save keeps it on this device. My Move
+            remains the workspace for plans, inventories, reports, comparisons, and notes.
           </p>
           <Button asChild className="mt-4" variant="outline">
             <Link prefetch={false} href="/companies">Find movers</Link>
@@ -377,6 +529,7 @@ export function MyMoveDashboard({
 
   // --- Signed in: ALWAYS account chrome (even while cloud loads / soft-fails) ---
   const isDemoMode = demo;
+  const copyAllowed = isDemoMode || viewerChoice.showUserId === user.id;
   const shell = viewData!;
   const greetingName = greetingNameFromEmail(user.email ?? shell.user.email);
   const volumeTotal = totalInventoryVolume(shell.inventories);
@@ -387,7 +540,7 @@ export function MyMoveDashboard({
       <div className="min-w-0">
         <p className="text-sm text-muted-foreground">
           Signed in as{' '}
-          <span className="font-medium text-foreground break-all">
+          <span className="ph-no-capture font-medium text-foreground break-all" data-ph-mask="">
             {user.email ?? shell.user.email ?? 'Account'}
           </span>
         </p>
@@ -449,7 +602,16 @@ export function MyMoveDashboard({
     setDeleting(true);
     try {
       await deleteAccountAction();
+      try {
+        if (user?.id) {
+          clearAccountPartition(localStorage, user.id, ['mth-local-saved-movers', 'mth-my-move-plans-library-v1']);
+        }
+      } catch {
+        // A non-uuid id is not a device partition. The account delete already finished.
+      }
       toast.success('Account deleted');
+      clearQuoteCheckOnAccountExit();
+      handleMoveAuthIdentity(null);
       window.location.href = '/';
     } catch {
       toast.error('Could not delete account');
@@ -464,6 +626,7 @@ export function MyMoveDashboard({
     totalItems: number,
     movePreset: string | null
   ) => {
+    if (!copyAllowed) return;
     if (inventory.length === 0) {
       toast.error('Inventory is empty');
       return;
@@ -488,6 +651,7 @@ export function MyMoveDashboard({
     movePreset: string | null,
     inventoryId: string
   ) => {
+    if (!copyAllowed) return;
     setEmailingId(inventoryId);
     try {
       const res = await fetch('/api/save-my-move/email-inventory', {
@@ -505,11 +669,10 @@ export function MyMoveDashboard({
         return;
       }
 
-      const sentTo = user?.email ?? 'your inbox';
       toast.success('Inventory emailed', {
         description: payload?.pdfAttached
-          ? `Sent to ${sentTo} with PDF attached.`
-          : `Sent to ${sentTo}.`,
+          ? 'Sent to your email with PDF attached.'
+          : 'Sent to your email.',
       });
     } catch {
       toast.error('Could not send email. Check your connection and try again.');
@@ -532,15 +695,21 @@ export function MyMoveDashboard({
       toast.message('Demo mode — rename not saved');
       return;
     }
+    if (!copyAllowed) return;
     const inv = shell.inventories.find((i) => i.id === id);
     if (!inv) return;
-    await saveInventoryAction({
-      id,
-      name,
-      inventory: items,
-      mode: inv.mode ?? 'room',
-      movePreset: inv.move_preset,
-    });
+    try {
+      await saveInventoryAction({
+        id,
+        name,
+        inventory: items,
+        mode: inv.mode ?? 'room',
+        movePreset: inv.move_preset,
+      });
+    } catch {
+      toast.error('The account did not rename this inventory.');
+      return;
+    }
     toast.success('Inventory renamed');
     window.location.reload();
   };
@@ -555,14 +724,20 @@ export function MyMoveDashboard({
       toast.message('Demo mode — duplicate not saved');
       return;
     }
+    if (!copyAllowed) return;
     const inv = shell.inventories.find((i) => i.id === id);
     if (!inv) return;
-    await saveInventoryAction({
-      name: `${name} (copy)`,
-      inventory: items,
-      mode: inv.mode ?? 'room',
-      movePreset,
-    });
+    try {
+      await saveInventoryAction({
+        name: `${name} (copy)`,
+        inventory: items,
+        mode: inv.mode ?? 'room',
+        movePreset,
+      });
+    } catch {
+      toast.error('The account did not duplicate this inventory.');
+      return;
+    }
     toast.success('Inventory duplicated');
     window.location.reload();
   };
@@ -702,14 +877,25 @@ export function MyMoveDashboard({
                 </span>
               ) : null}
             </div>
-            {displayMovers.length === 0 ? (
+            <p className="text-sm text-muted-foreground">
+              Have a written estimate?{' '}
+              <Link href="/tools/move-quote-check" className="font-semibold text-primary hover:underline">
+                Run Move Quote Check
+              </Link>
+              {' '}or{' '}
+              <Link href="/tools/move-quote-check/compare" className="font-semibold text-primary hover:underline">
+                compare two estimates
+              </Link>
+              . Research only — no ranking and no lead form.
+            </p>
+            {displayMovers.account.length === 0 && displayMovers.deviceOnly.length === 0 ? (
               <MoveHqEmptyState
                 icon={Heart}
                 title="No saved movers"
                 description={
                   plansPrimary
                     ? 'Optional — movers on your plans are already shortlisted. Save more from the directory anytime.'
-                    : 'Shortlist FMCSA-licensed carriers from the directory — compare ratings side by side.'
+                    : 'Shortlist movers from the directory. Compare records side by side. Order is not a rating.'
                 }
                 ctaLabel="Browse movers"
                 ctaHref="/companies"
@@ -717,39 +903,91 @@ export function MyMoveDashboard({
               />
             ) : (
               <div className="space-y-3">
-                {displayMovers.map((mover) => (
-                  <MoverCard
-                    key={mover.id}
-                    id={mover.id}
-                    companySlug={mover.company_slug}
-                    companyName={
-                      mover._localName ??
-                      shell.companyNames[mover.company_slug] ??
-                      mover.company_slug.replace(/-/g, ' ')
-                    }
-                    summary={shell.companySummaries[mover.company_slug]}
-                    notes={mover.notes}
-                    selected={selectedMovers.includes(mover.company_slug)}
-                    onToggleSelect={toggleMoverSelect}
-                    onNotesChange={(id, notes) =>
-                      isDemoMode || String(id).startsWith('local:')
-                        ? Promise.resolve(toast.message('Notes sync when cloud shortlist is available'))
-                        : updateMoverNotesAction(id, notes).then(() => toast.success('Notes saved'))
-                    }
-                    onRemove={async (id) => {
-                      if (String(id).startsWith('local:')) {
-                        removeLocalSavedMover(mover.company_slug);
-                        setLocalMoversTick((n) => n + 1);
-                        toast.success('Removed from this device');
-                        return;
-                      }
-                      removeLocalSavedMover(mover.company_slug);
-                      setLocalMoversTick((n) => n + 1);
-                      await refreshAfter(() => removeSavedMoverAction(id));
-                    }}
-                    demo={isDemoMode}
-                  />
-                ))}
+                {accountListKnown && displayMovers.account.length === 0 ? (
+                  <p className="text-sm text-muted-foreground">None saved in this Move account.</p>
+                ) : null}
+                {[...displayMovers.account, ...displayMovers.deviceOnly].map((mover, index) => {
+                  const companyName = mover._local
+                    ? confirmedDeviceName(mover.company_slug)
+                    : serverNames[mover.company_slug] ?? null;
+                  return (
+                  <div key={mover.id}>
+                    {index === displayMovers.account.length && displayMovers.deviceOnly.length > 0 ? (
+                      <h3 className="pb-3 pt-2 text-sm font-semibold text-muted-foreground">On this device only</h3>
+                    ) : null}
+                    {companyName ? (
+                    <MoverCard
+                      id={mover.id}
+                      companySlug={mover.company_slug}
+                      companyName={companyName}
+                      summary={shell.companySummaries[mover.company_slug]}
+                      notes={mover.notes}
+                      sourceLabel={mover.sourceLabel}
+                      selected={selectedMovers.includes(mover.company_slug)}
+                      onToggleSelect={toggleMoverSelect}
+                      onNotesChange={(id, notes) => {
+                        if (isDemoMode) return Promise.resolve();
+                        if (String(id).startsWith('local:')) {
+                          const saved = updateLocalSavedMoverNotes(mover.company_slug, notes);
+                          if (!saved) {
+                            toast.error('Could not save notes on this device');
+                            return Promise.resolve();
+                          }
+                          setLocalMoversTick((n) => n + 1);
+                          toast.success('Notes saved on this device');
+                          return Promise.resolve();
+                        }
+                        return updateMoverNotesAction(id, notes).then(
+                          () => {
+                            toast.success('Notes saved');
+                          },
+                          () => {
+                            toast.error('The account did not save these notes.');
+                          },
+                        );
+                      }}
+                      onRemove={async (id) => {
+                        if (String(id).startsWith('local:')) {
+                          const origin = id.includes(':account:') ? 'account' : 'guest';
+                          removeLocalSavedMover(mover.company_slug, origin);
+                          setLocalMoversTick((n) => n + 1);
+                          toast.success('Removed from this device');
+                          return;
+                        }
+                        await refreshAfter(() => removeSavedMoverAction(id));
+                      }}
+                      demo={isDemoMode}
+                    />
+                    ) : (
+                      <div className="flex items-center justify-between gap-4 rounded-xl border p-4">
+                        <p className="text-sm text-muted-foreground">
+                          {mover._local && liveNames.status === 'pending'
+                            ? 'Checking live public listings…'
+                            : HIDDEN_SAVED}
+                        </p>
+                        <Button
+                          type="button"
+                          variant="outline"
+                          size="sm"
+                          aria-label="Remove a saved company that is not on a live public listing"
+                          onClick={() => {
+                            if (String(mover.id).startsWith('local:')) {
+                              const origin = mover.id.includes(':account:') ? 'account' : 'guest';
+                              removeLocalSavedMover(mover.company_slug, origin);
+                              setLocalMoversTick((n) => n + 1);
+                              toast.success('Removed from this device');
+                              return;
+                            }
+                            void refreshAfter(() => removeSavedMoverAction(mover.id));
+                          }}
+                        >
+                          Remove
+                        </Button>
+                      </div>
+                    )}
+                  </div>
+                  );
+                })}
               </div>
             )}
           </section>
@@ -774,13 +1012,19 @@ export function MyMoveDashboard({
                 </Button>
               </div>
               <ul className="rounded-xl border bg-card divide-y text-sm">
-                {compareSlugs.map((slug) => (
+                {compareSlugs.map((slug) => {
+                  const companyName = confirmedDeviceName(slug);
+                  return (
                   <li key={slug} className="px-3 py-2 flex justify-between gap-2">
-                    <Link href={`/companies/${slug}`} className="text-primary hover:underline truncate">
-                      {compareSnapshots[slug]?.name ??
-                        shell.companyNames[slug] ??
-                        slug.replace(/-/g, ' ')}
-                    </Link>
+                    {companyName ? (
+                      <Link href={`/companies/${slug}`} className="text-primary hover:underline truncate">
+                        {companyName}
+                      </Link>
+                    ) : (
+                      <span className="text-muted-foreground">
+                        {liveNames.status === 'pending' ? 'Checking live public listings…' : HIDDEN_SAVED}
+                      </span>
+                    )}
                     <button
                       type="button"
                       className="text-xs text-muted-foreground hover:text-foreground shrink-0"
@@ -789,7 +1033,8 @@ export function MyMoveDashboard({
                       Remove
                     </button>
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </section>
           ) : null}

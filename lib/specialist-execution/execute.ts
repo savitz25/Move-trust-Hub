@@ -1,10 +1,11 @@
 import 'server-only';
 
 import { authorityLabel, researchRole } from '@/lib/company/research-profile';
+import { extractStateCodeFromHeadquarters } from '@/lib/directory/coverage-filter';
 import { getLastDbDirectoryDiagnostics } from '@/lib/directory/query-db-directory-page';
 import { queryDirectoryPage } from '@/lib/directory/query-directory-page';
 import { directoryStateName, parseDirectoryResearchQuery } from '@/lib/directory/parse-directory-research-query';
-import { extractStateCodeFromHeadquarters } from '@/lib/directory/coverage-filter';
+import { recordedCitiesMatch } from '@/lib/geo/place-spelling';
 import { resolveMoveNetworkIdentity } from '@/lib/search/network-resolver';
 import { isSupabaseConfigured } from '@/lib/supabase/config';
 import type { Company, ServiceType } from '@/types';
@@ -419,7 +420,7 @@ export async function executeMoveSpecialist(raw: MoveSpecialistExecutionRequest)
   if (stateCode && rows.some((row) => row.recordedHq.state !== stateCode)) {
     throw new MoveSpecialistExecutionError('BACKEND_UNAVAILABLE', 'recorded-headquarters filter returned an incompatible row', 503, true);
   }
-  if (city && rows.some((row) => row.recordedHq.city?.toUpperCase() !== city.toUpperCase())) {
+  if (city && rows.some((row) => !recordedCitiesMatch(city, row.recordedHq.city))) {
     throw new MoveSpecialistExecutionError('BACKEND_UNAVAILABLE', 'recorded-headquarters city filter returned an incompatible row', 503, true);
   }
   const diagnostic = getLastDbDirectoryDiagnostics();

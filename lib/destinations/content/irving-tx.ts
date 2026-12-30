@@ -7,7 +7,7 @@ export const irvingTxContent: CityHubContent = {
     title:
       'Moving to Irving, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Irving? Compare FMCSA-verified movers serving Dallas County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Irving? Compare movers’ FMCSA records for Dallas County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to irving tx',
       'irving movers',
@@ -25,7 +25,7 @@ export const irvingTxContent: CityHubContent = {
       '2026 interstate moving costs to Irving TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Irving — Las Colinas corporate corridor and DFW International Airport adjacency in one of north Texas\'s most strategically located suburbs — combines Fortune 500 headquarters density, diverse international communities, and walkable urban villages minutes from the airport. California, Illinois, New York, and Florida consistently rank among the largest origin states for corporate transferees, aviation-adjacent professionals, and households seeking DFW employment without Collin County commute premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Dallas County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Irving — Las Colinas corporate corridor and DFW International Airport adjacency in one of north Texas\'s most strategically located suburbs — combines Fortune 500 headquarters density, diverse international communities, and walkable urban villages minutes from the airport. California, Illinois, New York, and Florida consistently rank among the largest origin states for corporate transferees, aviation-adjacent professionals, and households seeking DFW employment without Collin County commute premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Dallas County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into the Las Colinas headquarters corridor, relocating from New York or California for lower taxes and DFW Airport connectivity, or moving a young family from Florida into a Valley Ranch subdivision, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Irving moves involve north DFW logistics that generic state guides overlook: Las Colinas high-rise COI requirements, DFW Airport cargo-area traffic on SH-114 and SH-183, corporate relocation season (May–August) that compresses delivery windows, and international transferee volume requiring precise inventory documentation — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const irvingTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Irving delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Irving routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and international household goods common in corporate transferee moves. Send the same inventory to every carrier you compare.',
         'Ask about Las Colinas, airport-corridor, and suburban logistics. Las Colinas high-rises require COI filings, freight elevator reservations, and loading-dock scheduling. Canal-lined streets in the urban village may need shuttle trucks. Valley Ranch and south Irving typically allow straightforward suburban access but still require HOA coordination. These accessorials are standard in Irving — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const irvingTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Irving metro',
       paragraphs: [
-        'Dallas County is the primary jurisdiction for Irving, Las Colinas, Valley Ranch, and the city\'s full urban and suburban footprint. Tarrant County to the west serves Arlington and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Dallas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Las Colinas high-rise protocols and DFW Airport corridor scheduling.',
+        'Dallas County is the primary jurisdiction for Irving, Las Colinas, Valley Ranch, and the city\'s full urban and suburban footprint. Tarrant County to the west serves Arlington and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Dallas County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Las Colinas high-rise protocols and DFW Airport corridor scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, New York, and Florida into north Texas with corporate relocation expertise. Pair a reputable interstate linehaul carrier with a Dallas County local crew for final-mile shuttle service when your Las Colinas building, canal-district street, or HOA-gated community requires it. Cross-link to our Arlington and Grand Prairie guides if you are still deciding between central DFW alternatives.',
       ],
     },
@@ -137,7 +137,7 @@ export const irvingTxContent: CityHubContent = {
     },
     {
       title: 'Browse Dallas County local movers',
-      description: '10+ vetted companies with Las Colinas high-rise, suburban, and DFW move experience.',
+      description: '10+ checked companies with Las Colinas high-rise, suburban, and DFW move experience.',
       href: '/local-movers/texas/dallas',
     },
     {
@@ -167,12 +167,12 @@ export const irvingTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

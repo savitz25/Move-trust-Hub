@@ -7,7 +7,7 @@ export const albuquerqueNmContent: CityHubContent = {
     title:
       'Moving to Albuquerque, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Albuquerque in Bernalillo County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Major metro, universities, film production, diverse neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Albuquerque in Bernalillo County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Major metro, universities, film production, diverse neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to albuquerque nm',
       'albuquerque nm movers',
@@ -109,7 +109,7 @@ export const albuquerqueNmContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Albuquerque delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southwest corridors into Bernalillo County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among Texas and California spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Albuquerque and Bernalillo County logistics. Northeast Heights foothill properties frequently require long carries from street parking and careful staging on graded side streets. Downtown high-rise deliveries need elevator reservation fees and building move-in certificates. Monsoon-season scheduling (July–September) may affect carrier availability and delivery spread windows. Texas, Arizona, and California corporate transfer clusters (May–September) compress carrier availability on I-25 and I-40 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Mexico-bound shipments from Texas, Arizona, Colorado, and California.',
@@ -118,7 +118,7 @@ export const albuquerqueNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Albuquerque corridor',
       paragraphs: [
-        'Bernalillo County is the primary jurisdiction for Albuquerque city (ZIP 87102) and Corrales along the Rio Grande Bosque. Our Bernalillo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, Downtown elevator deliveries, Westside HOA shuttle coordination, and cross-state corporate closing coordination from Texas and California origins.',
+        'Bernalillo County is the primary jurisdiction for Albuquerque city (ZIP 87102) and Corrales along the Rio Grande Bosque. Our Bernalillo County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with foothill long carries, Downtown elevator deliveries, Westside HOA shuttle coordination, and cross-state corporate closing coordination from Texas and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Albuquerque Rio Grande corridor. Pair a reputable interstate linehaul carrier with a Bernalillo County local crew for final-mile shuttle service when your property, narrow historic street, or high-rise elevator window requires it. Households still weighing New Mexico corridors should cross-link to our Rio Rancho guide for #1-ranked master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Las Cruces guide for southern college-town affordability, our Farmington guide for Four Corners outdoor recreation, our Corrales guide for Rio Grande Bosque equestrian lifestyle, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87102.',
         'Diverse neighborhood character, university and national-laboratory employment, and film-production growth shape relocation preferences across Albuquerque. Families often target Northeast Heights and Westside subdivisions for school access and community amenities. Healthcare and aerospace professionals gravitate toward foothill and mid-city blocks for Sandia and Kirtland commute flexibility. Creative professionals and remote workers frequently choose Nob Hill and Downtown inventory with walkable restaurant culture and festival access. Wherever you land in Albuquerque, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const albuquerqueNmContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const albuquerqueNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Albuquerque?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or urban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or urban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Albuquerque compare to Rio Rancho for moving costs?',

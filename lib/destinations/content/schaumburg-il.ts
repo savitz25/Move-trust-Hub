@@ -7,7 +7,7 @@ export const schaumburgIlContent: CityHubContent = {
     title:
       'Moving to Schaumburg, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Schaumburg in Cook County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Corporate-retail powerhouse, Woodfield Mall corridor, healthcare employment, northwest Chicagoland commuter hub. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Schaumburg in Cook County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Corporate-retail powerhouse, Woodfield Mall corridor, healthcare employment, northwest Chicagoland commuter hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to schaumburg il',
       'schaumburg il movers',
@@ -109,7 +109,7 @@ export const schaumburgIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Schaumburg delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Midwest corridors into Cook County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among corporate headquarters relocations. Send the same inventory to every carrier you compare.',
         'Ask about Schaumburg and northwest Chicagoland logistics. Condo and townhome buildings frequently require elevator reservations and certificate-of-insurance paperwork. Woodfield corridor deliveries may face retail-traffic staging constraints on peak weekends. Wisconsin-border closing clusters (May–September) compress carrier availability on I-90 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const schaumburgIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Schaumburg corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Schaumburg city (ZIP 60193), Hoffman Estates, and northwest suburban communities along the I-90 corridor. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Schaumburg condo elevator deliveries, Woodfield corridor shuttle protocols, and Golf Road suburban accessorial coordination.',
+        'Cook County is the primary jurisdiction for Schaumburg city (ZIP 60193), Hoffman Estates, and northwest suburban communities along the I-90 corridor. Our Cook County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Schaumburg condo elevator deliveries, Woodfield corridor shuttle protocols, and Golf Road suburban accessorial coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Schaumburg northwest-corridor market. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your condo, townhome, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Elgin guide for affordable Kane County comparison, our Des Plaines guide for O\'Hare-proximate transit living, our Skokie guide for CTA-accessible north-shore character, our Bloomington guide for central-Illinois hub comparison, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60193.',
         'Corporate headquarters employment, healthcare campus hiring, and Woodfield corridor retail depth shape neighborhood preferences across Schaumburg. Expressway commuters often target Golf Road and Roselle Road inventory for I-90 access. Woodfield corridor buyers gravitate toward townhomes and condos near corporate campuses. Families frequently choose established subdivision blocks near top-rated school zones. Wherever you land in Schaumburg, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const schaumburgIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -234,7 +234,7 @@ export const schaumburgIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Schaumburg?',
       answer:
-        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, condo or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, condo or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Schaumburg compare to Elgin for moving costs?',

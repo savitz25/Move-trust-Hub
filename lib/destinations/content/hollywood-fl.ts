@@ -7,7 +7,7 @@ export const hollywoodFlContent: CityHubContent = {
     title:
       'Moving to Hollywood, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hollywood, Florida? Compare FMCSA-verified movers serving Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hollywood, Florida? Compare movers’ FMCSA records for Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hollywood fl',
       'hollywood florida movers',
@@ -24,7 +24,7 @@ export const hollywoodFlContent: CityHubContent = {
       '2026 interstate moving costs to Hollywood FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hollywood, Florida offers classic South Florida beach living along the iconic Broadwalk — positioned between Fort Lauderdale and Miami with family-friendly neighborhoods, arts-district energy, and more accessible housing than either neighbor. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Broward County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hollywood, Florida offers classic South Florida beach living along the iconic Broadwalk — positioned between Fort Lauderdale and Miami with family-friendly neighborhoods, arts-district energy, and more accessible housing than either neighbor. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Broward County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from the Midwest with a family household, downsizing from a Northeast suburban home into a Hollywood Beach condo, or moving into downtown Hollywood\'s ArtsPark district, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Hollywood moves involve Broadwalk-area condo protocols, snowbird-season scheduling, and Broward County traffic on I-95 and US-1 — factors that should appear on your written estimate before booking.',
@@ -106,7 +106,7 @@ export const hollywoodFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hollywood delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Family moves to Hollywood often include garage workshops, Broadwalk patio furniture, and kids\' room contents that phone estimates miss. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Broadwalk and beach-condo logistics. Buildings along the Hollywood Beach Broadwalk frequently restrict move days to weekdays and require elevator reservations. Street parking for loading zones can be limited during tourist season. These accessorials are legitimate cost drivers — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -115,7 +115,7 @@ export const hollywoodFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Hollywood corridor',
       paragraphs: [
-        'Broward County is the primary jurisdiction for Hollywood, Fort Lauderdale, and Pompano Beach. Miami-Dade County to the south serves Miami and Hallandale Beach spillover. Our Broward County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with Broadwalk and beach-condo protocols.',
+        'Broward County is the primary jurisdiction for Hollywood, Fort Lauderdale, and Pompano Beach. Miami-Dade County to the south serves Miami and Hallandale Beach spillover. Our Broward County directory lists local and regional movers with public registration records where available and county cost guides — including teams familiar with Broadwalk and beach-condo protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. A Broward County local crew can handle final-mile shuttle service when your building or street restricts full-size trailer access.',
       ],
     },
@@ -128,7 +128,7 @@ export const hollywoodFlContent: CityHubContent = {
     },
     {
       title: 'Browse Broward County local movers',
-      description: '10+ vetted companies with beach and suburban move experience.',
+      description: '10+ checked companies with beach and suburban move experience.',
       href: '/local-movers/florida/broward',
     },
     {
@@ -148,12 +148,12 @@ export const hollywoodFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

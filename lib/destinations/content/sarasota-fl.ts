@@ -7,7 +7,7 @@ export const sarasotaFlContent: CityHubContent = {
     title:
       'Moving to Sarasota, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sarasota? Compare FMCSA-verified movers serving Sarasota County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sarasota? Compare movers’ FMCSA records for Sarasota County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sarasota fl',
       'sarasota movers',
@@ -26,7 +26,7 @@ export const sarasotaFlContent: CityHubContent = {
       '2026 interstate moving costs to Sarasota FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Sarasota blends Gulf Coast beaches, a world-class arts scene anchored by the Ringling Museum, and a walkable downtown where retirees and younger professionals converge in 2026 — from Siesta Key\'s powder-sand shores to Lakewood Ranch master-planned living in neighboring Manatee County. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Sarasota County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Sarasota blends Gulf Coast beaches, a world-class arts scene anchored by the Ringling Museum, and a walkable downtown where retirees and younger professionals converge in 2026 — from Siesta Key\'s powder-sand shores to Lakewood Ranch master-planned living in neighboring Manatee County. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Sarasota County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Chicago with a corporate transfer into a downtown Sarasota high-rise, moving a Michigan household into a Siesta Key waterfront condo, or downsizing from New York into a Gulf Coast bungalow near the opera house and Bayfront Park, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Sarasota moves involve Gulf Coast logistics that inland guides overlook: bridge traffic to barrier islands, HOA move windows in gated Lakewood Ranch communities, sand and salt-air protection for flooring, and snowbird-season scheduling that tightens southbound carrier availability October through April.',
@@ -109,7 +109,7 @@ export const sarasotaFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Sarasota delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Gulf Coast routes. Use our room-by-room calculator to document cubic feet and estimated weight — include lanai furniture, beach chairs, art collections, and home-office equipment common in Sarasota relocations. Send the same inventory to every carrier you compare.',
         'Ask about island and downtown building logistics. Siesta Key and Lido Key deliveries often require shuttle trucks because full-size trailers cannot navigate bridge weight limits, narrow island streets, or tight condo loading zones. Downtown Sarasota towers near the opera house and Ringling Museum corridor frequently require certificates of insurance naming the building, freight elevator reservations, and padded hallway protection. Lakewood Ranch gated communities enforce vendor check-in and strict HOA move windows — share written building and community requirements with your carrier before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For waterfront condos, confirm whether your carrier provides floor runners and sand-protection materials — Siesta Key\'s powder-sand streets can damage lobby finishes when crews are unprepared.',
@@ -118,7 +118,7 @@ export const sarasotaFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Sarasota metro',
       paragraphs: [
-        'Sarasota County is the primary jurisdiction for Sarasota, Siesta Key, Longboat Key, and Palmer Ranch. Manatee County to the north serves Lakewood Ranch, Bradenton, and Palmetto for families comparing both sides of the metro — a common scenario when employers or healthcare networks span the county line. Our Sarasota County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with barrier-island protocols and downtown high-rise deliveries.',
+        'Sarasota County is the primary jurisdiction for Sarasota, Siesta Key, Longboat Key, and Palmer Ranch. Manatee County to the north serves Lakewood Ranch, Bradenton, and Palmetto for families comparing both sides of the metro — a common scenario when employers or healthcare networks span the county line. Our Sarasota County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with barrier-island protocols and downtown high-rise deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into Florida\'s Gulf Coast. Pair a reputable interstate linehaul carrier with a Sarasota County local crew for final-mile shuttle service when your Siesta Key condo or gated Lakewood Ranch community requires it. Charlotte County to the south and Hillsborough County across Tampa Bay provide regional backup when peak snowbird season books local crews months in advance.',
       ],
     },
@@ -131,7 +131,7 @@ export const sarasotaFlContent: CityHubContent = {
     },
     {
       title: 'Browse Sarasota County local movers',
-      description: '10+ vetted companies with island, waterfront, and downtown move experience.',
+      description: '10+ checked companies with island, waterfront, and downtown move experience.',
       href: '/local-movers/florida/sarasota',
     },
     {
@@ -156,12 +156,12 @@ export const sarasotaFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -209,7 +209,7 @@ export const sarasotaFlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sarasota?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,000 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, island or high-rise accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,000 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, island or high-rise accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect Siesta Key and downtown Sarasota moves?',

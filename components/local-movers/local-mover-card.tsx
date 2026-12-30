@@ -1,11 +1,12 @@
 import Link from 'next/link';
-import { Star, ShieldCheck, ExternalLink } from 'lucide-react';
+import { ShieldCheck, ExternalLink } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import type { LocalMover } from '@/lib/local-movers/types';
 import { buildCompanyProfileHref } from '@/lib/directory/profile-back-link';
 import { CompanyProfileLink } from '@/components/directory/company-profile-link';
 import {
+  countyCardAuthorityConfirmed,
   countyCardTypeScope,
   listedMoverProfileSlug,
 } from '@/lib/local-movers/county-card-authority';
@@ -28,7 +29,8 @@ export function LocalMoverCard({
   profileReturnPath,
 }: {
   mover: LocalMover;
-  rank: number;
+  /** Omit on public lists. A number is a list position, not a quality rank. */
+  rank?: number;
   countyLabel?: string;
   /** Page county state — used only for "Serves …" context, never as HQ state. */
   stateCode?: string;
@@ -56,23 +58,22 @@ export function LocalMoverCard({
     .filter(Boolean)
     .join(' · ');
 
-  const hasReviewBasis = (mover.reviewCount ?? 0) > 0 && (mover.rating ?? 0) > 0;
-  const isUnratedVerified = !hasReviewBasis && license.status === 'verified';
-
   return (
     <article
       id={`mover-${mover.id}`}
-      aria-label={`#${rank} ${mover.name}${countyLabel ? ` serving ${countyLabel}` : ''}`}
+      aria-label={`${mover.name}${countyLabel ? ` serving ${countyLabel}` : ''}`}
       className="rounded-2xl border bg-card p-5 sm:p-6 shadow-sm hover:border-primary/30 transition-colors"
     >
       <div className="flex flex-wrap items-start justify-between gap-3 mb-3">
         <div className="flex items-start gap-3 min-w-0">
-          <div
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary"
-            aria-hidden="true"
-          >
-            {rank}
-          </div>
+          {typeof rank === 'number' ? (
+            <div
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary"
+              aria-hidden="true"
+            >
+              {rank}
+            </div>
+          ) : null}
           <div className="min-w-0">
             <h3 className="text-lg font-semibold tracking-tight leading-tight">
               {profileSlug && profileHref ? (
@@ -151,6 +152,9 @@ export function LocalMoverCard({
                   usdotNumber: stateOnly ? undefined : mover.usdotNumber,
                   mcNumber: stateOnly ? undefined : mover.mcNumber,
                   services: mover.services,
+                  authorityActive: !stateOnly && countyCardAuthorityConfirmed(mover) ? true : mover.authorityActive,
+                  outOfService: mover.outOfService,
+                  usdotStatus: mover.usdotStatus,
                 }}
               />
             </div>
@@ -159,26 +163,6 @@ export function LocalMoverCard({
             ) : null}
           </div>
         </div>
-        {hasReviewBasis ? (
-          <div className="flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-1 text-sm font-semibold text-amber-700">
-            <Star className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
-            {mover.rating.toFixed(1)}
-            <span
-              className="text-xs font-normal text-muted-foreground"
-              title="Industry-reported volume from third-party platforms — not verified on Move Trust Hub"
-            >
-              ({mover.reviewCount.toLocaleString()} industry-reported)
-            </span>
-          </div>
-        ) : isUnratedVerified ? (
-          <div className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600">
-            Verified — awaiting reviews
-          </div>
-        ) : (
-          <div className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600">
-            No public rating yet
-          </div>
-        )}
       </div>
 
       <p className="text-sm text-muted-foreground leading-relaxed mb-4">
@@ -219,11 +203,6 @@ export function LocalMoverCard({
             FMCSA: {mover.fmcsaSafetyRating}
           </div>
         ) : null}
-        {mover.bbbRating && (
-          <div>
-            <span className="font-medium text-foreground">BBB:</span> {mover.bbbRating}
-          </div>
-        )}
       </div>
 
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">

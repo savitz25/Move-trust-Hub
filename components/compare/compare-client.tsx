@@ -13,16 +13,17 @@ import {
 import { useSearchParams } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { StarRating } from '@/components/ui/star-rating';
 import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
 import { X } from 'lucide-react';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
-import { authorityFieldsForDisplay } from '@/lib/fmcsa/authority-display';
 import { getLicenseDisplay, LICENSE_PENDING_MESSAGE } from '@/lib/trust/company-display-policy';
+import {
+  coverageCopyForRegulatoryEvidence,
+  resolveRegulatoryEvidenceFromCompany,
+} from '@/lib/fmcsa/regulatory-evidence';
+import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 import { SaveComparisonButton } from '@/components/save-my-move/save-comparison-button';
-import { resolveYearsInBusiness } from '@/lib/directory/normalize-company';
-import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
 import { BeforeYouReachOut } from '@/components/research/before-you-reach-out';
 
 interface Props {
@@ -35,8 +36,8 @@ function safeJoin(arr: unknown, sep: string): string {
 }
 
 function shownMcLabel(company: Company): string {
-  const auth = authorityFieldsForDisplay(company);
-  if (auth.citeSnapshot && auth.mcFormatted) return auth.mcFormatted;
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
+  if (evidence.mcFormatted) return evidence.mcFormatted;
   return company.mcNumber?.trim() || '';
 }
 
@@ -44,12 +45,6 @@ function safeLocale(n: unknown): string {
   const v = typeof n === 'number' ? n : Number(n);
   if (!Number.isFinite(v)) return '—';
   return v.toLocaleString();
-}
-
-function safeMoney(n: unknown): string {
-  const v = typeof n === 'number' ? n : Number(n);
-  if (!Number.isFinite(v) || v <= 0) return '—';
-  return `$${v.toLocaleString()}`;
 }
 
 export function CompareClient({ allCompanies }: Props) {
@@ -68,6 +63,7 @@ export function CompareClient({ allCompanies }: Props) {
   const [appliedQuery, setAppliedQuery] = useState(false);
   const [liveBySlug, setLiveBySlug] = useState<Record<string, Company>>({});
   const [liveLoading, setLiveLoading] = useState(false);
+  const [successfulLiveSlugs, setSuccessfulLiveSlugs] = useState<string[] | null>(null);
 
   // Finish hydration if persist already completed before mount
   useEffect(() => {
@@ -145,6 +141,7 @@ export function CompareClient({ allCompanies }: Props) {
       preliminary.length < slugs.length || preliminary.some((c) => isThinCompanyMetrics(c));
 
     let cancelled = false;
+    setSuccessfulLiveSlugs(null);
     if (needsBlocking) setLiveLoading(true);
 
     const qs = encodeURIComponent(slugs.join(','));
@@ -158,16 +155,28 @@ export function CompareClient({ allCompanies }: Props) {
       .then((data) => {
         if (cancelled) return;
         const companies = Array.isArray(data.companies) ? data.companies : [];
-        if (companies.length === 0) return;
-        hydrateCompanies(companies);
-        const map: Record<string, Company> = {};
-        for (const c of companies) {
-          if (c?.slug) map[c.slug.toLowerCase()] = c;
-        }
-        setLiveBySlug((prev) => ({ ...prev, ...map }));
+        const returned = companies
+          .map((company) => company?.slug?.trim().toLowerCase())
+          .filter((slug): slug is string => Boolean(slug));
+        const returnedSet = new Set(returned);
+        const omitted = slugs
+          .map((slug) => slug.trim().toLowerCase())
+          .filter((slug) => slug && !returnedSet.has(slug));
+        useCompareStore.getState().dropOmittedSnapshots(omitted);
+        if (companies.length > 0) hydrateCompanies(companies);
+        setLiveBySlug((prev) => {
+          const next = { ...prev };
+          for (const slug of omitted) delete next[slug];
+          for (const company of companies) {
+            if (company?.slug) next[company.slug.toLowerCase()] = company;
+          }
+          return next;
+        });
+        setSuccessfulLiveSlugs(returned);
       })
       .catch((e) => {
         console.warn('[CompareClient] live hydrate failed', e);
+        if (!cancelled) setSuccessfulLiveSlugs([]);
       })
       .finally(() => {
         if (!cancelled) setLiveLoading(false);
@@ -188,12 +197,17 @@ export function CompareClient({ allCompanies }: Props) {
         ...liveList,
         ...(Array.isArray(allCompanies) ? allCompanies : []),
       ];
-      return resolveCompareCompanies(selectedSlugs, pool, snapshots);
+      return resolveCompareCompanies(
+        selectedSlugs,
+        pool,
+        snapshots,
+        successfulLiveSlugs ? { successfulLiveSlugs } : undefined
+      );
     } catch (e) {
       console.error('[CompareClient] resolve failed', e);
       return [];
     }
-  }, [hasHydrated, selectedSlugs, allCompanies, snapshots, liveBySlug]);
+  }, [hasHydrated, selectedSlugs, allCompanies, snapshots, liveBySlug, successfulLiveSlugs]);
 
   if (!hasHydrated || (liveLoading && selected.length === 0 && selectedSlugs.length > 0)) {
     return (
@@ -201,6 +215,19 @@ export function CompareClient({ allCompanies }: Props) {
         <p className="text-sm text-muted-foreground">
           {liveLoading ? 'Loading company metrics…' : 'Loading your compare list…'}
         </p>
+      </Card>
+    );
+  }
+
+  if (selected.length === 0 && selectedSlugs.length > 0) {
+    return (
+      <Card className="p-8 text-center">
+        <p className="mb-4 text-muted-foreground">
+          Saved companies stay hidden until a live public listing confirms them.
+        </p>
+        <Link href="/companies">
+          <Button>Browse the Directory and Add Companies</Button>
+        </Link>
       </Card>
     );
   }
@@ -221,63 +248,16 @@ export function CompareClient({ allCompanies }: Props) {
   }
 
   const fields: { label: string; get: (c: Company) => React.ReactNode }[] = [
-    {
-      label: 'Customer Rating',
-      get: (c) => {
-        if (c.ratingProvenance?.withheldReason) {
-          return (
-            <span className="text-xs text-muted-foreground">
-              {withheldRatingLabel(c.ratingProvenance)}
-            </span>
-          );
-        }
-        const stars = displayedRatingValue(c);
-        if (stars == null) return '—';
-        const verifiedGoogle =
-          c.ratingProvenance?.source === 'google_places_api' &&
-          c.ratingProvenance.applicable === true;
-        return (
-          <span className="inline-flex flex-col gap-0.5">
-            <StarRating rating={stars} />
-            {verifiedGoogle ? (
-              <span className="text-[10px] text-muted-foreground">
-                {c.ratingProvenance?.sourceLabel} · {c.ratingProvenance?.scopeLabel}
-              </span>
-            ) : c.ratingProvenance ? (
-              <span className="text-[10px] text-muted-foreground">
-                {c.ratingProvenance.sourceLabel} · {c.ratingProvenance.scopeLabel}
-              </span>
-            ) : null}
-          </span>
-        );
-      },
-    },
-    {
-      label: 'Review Count',
-      get: (c) => {
-        const g = c.googleData;
-        const googleOk =
-          g?.status === 'ok' &&
-          g.review_count != null &&
-          g.review_count > 0;
-        const n = googleOk
-          ? Number(g!.review_count)
-          : Number(c.reviewCount) > 0
-            ? Number(c.reviewCount)
-            : 0;
-        return n > 0 ? n.toLocaleString() : '—';
-      },
-    },
-    { label: 'Avg. Price', get: (c) => safeMoney(c.avgPricePerMove) },
-    { label: 'Price Tier', get: (c) => c.priceRange || '—' },
+    { label: 'Avg. Price', get: () => '—' },
+    { label: 'Price Tier', get: () => '—' },
     {
       label: 'Years in Business',
-      get: (c) => resolveYearsInBusiness(c.yearsInBusiness, c.foundedYear) ?? '—',
+      get: () => '—',
     },
     {
       label: 'FMCSA Safety',
       get: (c) => {
-        const r = c.fmcsaSafetyRating || 'Not Rated';
+        const r = resolveRegulatoryEvidenceFromCompany(c).safetyRating || 'Not Rated';
         return (
           <Badge variant={r === 'Satisfactory' ? 'success' : 'warning'}>{r}</Badge>
         );
@@ -286,32 +266,31 @@ export function CompareClient({ allCompanies }: Props) {
     {
       label: 'Complaints (2yr)',
       get: (c) => {
+        if (c.fmcsaComplaintsRecorded !== true) return 'Not available';
         const n = Number(c.fmcsaComplaints);
-        const shipments = Number(c.fmcsaShipments);
-        if (!Number.isFinite(shipments) || shipments <= 0) return '—';
-        return Number.isFinite(n) ? String(n) : '—';
+        return Number.isFinite(n) ? String(n) : 'Not available';
       },
     },
     {
       label: 'Shipments Reported',
-      get: (c) => {
-        const n = Number(c.fmcsaShipments);
-        return Number.isFinite(n) && n > 0 ? n.toLocaleString() : '—';
-      },
+      get: () => '—',
     },
     {
-      label: 'BBB Rating',
+      label: 'Coverage',
       get: (c) => {
-        // Only surface a grade when column has a real value (not NR) —
-        // confirmed scrape grades are merged into bbbRating in mapRow.
-        const grade = c.bbbRating && c.bbbRating !== 'NR' ? c.bbbRating : null;
-        if (!grade) {
-          return <span className="text-muted-foreground text-xs">No confirmed BBB profile</span>;
-        }
-        return `${grade}${c.bbbAccredited ? ' (Accredited)' : ''}`;
+        const evidence = resolveRegulatoryEvidenceFromCompany(c);
+        const coverage = coverageCopyForRegulatoryEvidence(c.coverage, evidence);
+        return (
+          resolveCompanyCoverageDisplay({
+            coverage,
+            headquarters: c.headquarters,
+            entityType: evidence.entityType,
+            role: evidence.role,
+            interstateHhgAuthority: evidence.interstateHhgAuthority,
+          }).description || '—'
+        );
       },
     },
-    { label: 'Coverage', get: (c) => String(c.coverage || '—') },
     { label: 'Services', get: (c) => safeJoin(c.services, ', ') },
     { label: 'Specialties', get: (c) => safeJoin(c.specialties, ' • ') },
     {
@@ -444,10 +423,14 @@ export function CompareClient({ allCompanies }: Props) {
           summaryLines={selected.flatMap((c) => {
             try {
               const lic = getLicenseDisplay(c);
+              const evidence = resolveRegulatoryEvidenceFromCompany(c);
+              const mc = evidence.mcFormatted || lic.mc;
               const id =
                 lic.status === 'verified'
-                  ? `USDOT ${lic.usdot}${lic.mc ? ` / ${lic.mc}` : ''}`
-                  : 'License: verify on FMCSA';
+                  ? `USDOT ${lic.usdot}${mc ? ` / ${mc}` : ''}`
+                  : evidence.usdot
+                    ? `USDOT ${evidence.usdot}${mc ? ` / ${mc}` : ''}`
+                    : 'License: verify on FMCSA';
               return [
                 `${c.name} — ${id}`,
                 `https://www.movetrusthub.com/companies/${c.slug}`,

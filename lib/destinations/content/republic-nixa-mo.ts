@@ -7,7 +7,7 @@ export const republicNixaMoContent: CityHubContent = {
     title:
       'Moving to Republic & Nixa, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Republic or Nixa in Christian County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive southwest Ozark sprawl, new-build subdivisions, Springfield proximity, Ozark hillsides. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Republic or Nixa in Christian County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Explosive southwest Ozark sprawl, new-build subdivisions, Springfield proximity, Ozark hillsides. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to republic mo',
       'moving to nixa mo',
@@ -109,7 +109,7 @@ export const republicNixaMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Republic or Nixa delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-44 and I-49 corridor routes into Christian County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, garage workshop contents, and outdoor recreation gear common among Arkansas spillover and Texas transferee households. Send the same inventory to every carrier you compare.',
         'Ask about Christian County and Ozark logistics. Republic and Nixa hillside properties frequently require shuttle trucks when 53-foot trailers cannot navigate steep driveway grades or tight bluff turns. New-build subdivisions often need HOA move-day gate coordination and builder closing alignment that can add half a day to delivery scheduling. Summer builder closing season (May–September) compresses carrier availability along Highway 65 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Arkansas, Texas, Kansas, Illinois, and California.',
@@ -118,7 +118,7 @@ export const republicNixaMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Republic and Nixa corridor',
       paragraphs: [
-        'Christian County is the primary jurisdiction for Republic (ZIP 65738), Nixa, and surrounding southwest Missouri growth communities. Our Christian County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Ozark hillside shuttle staging, new-build HOA-gated deliveries, and Nixa bluff driveway protocols.',
+        'Christian County is the primary jurisdiction for Republic (ZIP 65738), Nixa, and surrounding southwest Missouri growth communities. Our Christian County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Ozark hillside shuttle staging, new-build HOA-gated deliveries, and Nixa bluff driveway protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and South-Central lanes from Arkansas, Texas, Kansas, Illinois, and California into Christian County. Pair a reputable interstate linehaul carrier with a Christian County local crew for final-mile shuttle service when your Ozark hillside home, Republic builder cul-de-sac, or Nixa bluff property requires it. Households still weighing Missouri destinations should cross-link to our Springfield guide for Ozark urban value comparison, our Columbia guide for Mizzou intellectual culture, our Kansas City guide for Northland corporate corridor inventory, our St. Louis guide for Central West End urban value, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 65738 or Nixa.',
         'Arkansas cross-border volume, new-build growth momentum, and Springfield employment spillover shape neighborhood preferences across Republic and Nixa. Young families and remote workers often target Republic new-builds for builder-community amenities and deliberate Springfield commute convenience. Established households gravitate toward Nixa hillside inventory for mature neighborhoods and Christian County school catchments. Arkansas spillover buyers frequently choose Ozark bluff properties for outdoor recreation and Table Rock Lake proximity at lower carrying costs than Bentonville alternatives. Texas transferees gravitate toward Republic subdivisions for new-construction inventory at Ozark price points. Wherever you land in Christian County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const republicNixaMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const republicNixaMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Republic or Nixa?',
       answer:
-        'From Arkansas, Texas, Kansas, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Ozark hillside or new-build accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Arkansas, Texas, Kansas, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Ozark hillside or new-build accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Republic/Nixa compare to Springfield for moving costs?',

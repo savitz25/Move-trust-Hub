@@ -7,7 +7,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     title:
       'Moving to Arlington & Alexandria, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Arlington or Alexandria in Northern Virginia? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban D.C. suburbs, top schools, Metro transit, Amazon HQ2, federal contractors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Arlington or Alexandria in Northern Virginia? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Urban D.C. suburbs, top schools, Metro transit, Amazon HQ2, federal contractors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to arlington va',
       'moving to alexandria va',
@@ -31,7 +31,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     'Arlington and Alexandria anchor Northern Virginia\'s urban D.C. suburbs — a Pentagon-corridor employment belt where top-ranked public schools, Metro-accessible neighborhoods, federal contractor and intelligence-community jobs, and Amazon HQ2 spillover in Crystal City and National Landing draw households from New York, California, Texas, and the Midwest at salaries that still stretch further than downtown D.C. housing math. Rosslyn high-rises, Clarendon walkability, Ballston transit villages, and Old Town Alexandria\'s waterfront charm make ZIP 22201 one of the nation\'s highest-intent inbound relocation markets for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Arlington County and the City of Alexandria. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Arlington and Alexandria continue to attract federal contractors, defense professionals, tech workers, young families, and corporate transferees relocating from New York, California, Texas, and the Midwest into Northern Virginia\'s most walkable, Metro-connected urban corridors. Whether you are accepting a Pentagon-adjacent contractor role in Crystal City, joining Amazon HQ2\'s National Landing ecosystem, moving into a Rosslyn high-rise with Potomac views, or settling an Old Town Alexandria rowhouse within walking distance of King Street, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why NoVA households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why NoVA households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Arlington (ZIP 22201), Rosslyn, Clarendon, Ballston, Crystal City, Pentagon City, Shirlington, and Alexandria\'s Old Town, Del Ray, and West End corridors — with Fairfax County spillover context for households still comparing Dulles corridor suburbs. Interstate deliveries into the Arlington–Alexandria urban core often involve high-rise COI filings, freight elevator reservations, Metro-adjacent parking limits, historic-district shuttle trucks, and federal fiscal-year relocation season (May–September) that compresses carrier schedules — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -111,7 +111,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Arlington or Alexandria delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-95 and I-66 corridors into Northern Virginia. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among federal contractor relocations and Amazon HQ2 transferees. Send the same inventory to every carrier you compare.',
         'Ask about NoVA urban logistics. Arlington and Alexandria high-rises require COI filings, freight elevator reservations, and loading-dock scheduling — Crystal City and Rosslyn towers often restrict move-in windows to weekdays. Old Town Alexandria\'s King Street and waterfront blocks may need shuttle trucks on narrow historic streets. Metro-adjacent buildings in Clarendon and Ballston frequently require street parking permits and timed loading-zone reservations. Pentagon City and National Landing corporate relocations may involve employer-coordinated move dates. These accessorials are standard in NoVA\'s premium urban market — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For federal contractor and corporate relocations tied to defense employers or Amazon HQ2 vendors, confirm whether your carrier coordinates with building management and understands binding versus non-binding estimate rules under federal fiscal-year transfer timelines.',
@@ -120,7 +120,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Arlington–Alexandria corridor',
       paragraphs: [
-        'Arlington County is the primary jurisdiction for Rosslyn, Clarendon, Ballston, Crystal City, Pentagon City, Shirlington, Lyon Park, and the county\'s full urban and residential footprint (ZIP 22201 and surrounding codes). The City of Alexandria — an independent jurisdiction — covers Old Town, Del Ray, Eisenhower Valley, and the West End corridors along the Potomac. Our Arlington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, Metro-adjacent parking logistics, and Pentagon-corridor corporate relocations.',
+        'Arlington County is the primary jurisdiction for Rosslyn, Clarendon, Ballston, Crystal City, Pentagon City, Shirlington, Lyon Park, and the county\'s full urban and residential footprint (ZIP 22201 and surrounding codes). The City of Alexandria — an independent jurisdiction — covers Old Town, Del Ray, Eisenhower Valley, and the West End corridors along the Potomac. Our Arlington County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with high-rise COI protocols, Metro-adjacent parking logistics, and Pentagon-corridor corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, California, Texas, and the Midwest into the I-95 and I-66 Northern Virginia corridors. Pair a reputable interstate linehaul carrier with an Arlington or Alexandria local crew for final-mile shuttle service when your high-rise, historic Old Town property, or Metro-adjacent building requires it. Households still weighing Virginia corridors should cross-link to our Leesburg & Fairfax guide for Dulles suburban comparison, our Winchester guide for Shenandoah Valley affordability, our Fredericksburg & Culpeper guide for I-95 commuter alternatives, and our Virginia statewide hub at /moving-to/virginia for side-by-side corridor comparison before you commit to ZIP 22201 or an Alexandria address.',
         'Amazon HQ2\'s National Landing footprint, the Pentagon\'s contractor ecosystem, and intelligence-community adjacency shape neighborhood demand across both jurisdictions. Defense professionals often target Crystal City, Pentagon City, and Rosslyn for commute proximity. Tech workers cluster in National Landing high-rises and Clarendon transit villages. Families with school-age children frequently choose Arlington\'s Lyon Park, Aurora Highlands, and Cherrydale neighborhoods or Alexandria\'s Del Ray and Rosemont corridors. Wherever you land in the urban NoVA core, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes in one of America\'s most logistics-intensive relocation markets.',
       ],
@@ -169,7 +169,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     },
     {
       title: 'Browse Arlington County local movers',
-      description: '10+ vetted companies with high-rise, Metro-adjacent, and Pentagon-corridor experience.',
+      description: '10+ checked companies with high-rise, Metro-adjacent, and Pentagon-corridor experience.',
       href: '/local-movers/virginia/arlington',
     },
     {
@@ -184,12 +184,12 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -242,7 +242,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Arlington or Alexandria?',
       answer:
-        'From New York, California, Texas, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,600 to $13,500 for full-service interstate transport in 2026 under NoVA premium pricing. Final price depends on exact volume, packing services, high-rise or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, California, Texas, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,600 to $13,500 for full-service interstate transport in 2026 under NoVA premium pricing. Final price depends on exact volume, packing services, high-rise or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Arlington compare to Leesburg and Fairfax County for moving costs?',

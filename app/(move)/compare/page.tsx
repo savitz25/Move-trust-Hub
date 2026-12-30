@@ -5,10 +5,13 @@ import {
   ResearchNextSteps,
   type ResearchNextLink,
 } from '@/components/research/research-next-steps';
-import { getAllCompanies } from '@/lib/data-server';
+import { getCompareFirstScreen } from '@/lib/compare/first-screen';
+import { CATALOG_UNAVAILABLE_MESSAGE } from '@/lib/companies/seed-data-mode';
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
+import { omitUnrecordedPublicComplaints } from '@/lib/provider/public-complaints';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
-import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
+import { JsonLd } from '@/lib/seo/json-ld';
+import { SITE_URL } from '@/lib/seo/site-metadata';
 
 const COMPARE_NEXT: ResearchNextLink[] = [
   {
@@ -44,20 +47,35 @@ export const revalidate = 60;
 export const metadata: Metadata = buildMovePageMetadata({
   title: 'Compare Movers Side-by-Side',
   description:
-    'Select up to 4 interstate moving companies and compare FMCSA authority, attributed reviews, pricing, licensing, services, and complaint records in one table. No proprietary score.',
+    'Select up to 4 interstate moving companies and compare FMCSA authority, pricing, licensing, services, and complaint records in one table. No proprietary score.',
   path: '/compare',
 });
 
 export default async function ComparePage() {
-  const companies = (await getAllCompanies()).filter(isPubliclyDisplayableCompany);
-  const featured = companies
-    .slice()
-    .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
-    .slice(0, 12)
-    .map(stripPublicReputationScore);
+  const firstScreen = await getCompareFirstScreen();
+  const featured =
+    firstScreen.status === 'ok'
+      ? firstScreen.companies.map((company) =>
+          omitUnrecordedPublicComplaints(stripPublicReputationScore(company))
+        )
+      : [];
 
   return (
     <div className="container mx-auto px-4 py-8">
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          name: 'Move Trust Hub Compare',
+          applicationCategory: 'UtilitiesApplication',
+          operatingSystem: 'Web',
+          url: `${SITE_URL}/compare`,
+          description:
+            'Side-by-side research comparison of up to four interstate moving companies. Not a ranking and not a score.',
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+          provider: { '@id': `${SITE_URL}/#organization` },
+        }}
+      />
       <h1 className="text-4xl font-semibold tracking-tight mb-1">Compare Movers</h1>
       <p className="text-muted-foreground mb-4 max-w-2xl">
         Select up to four companies from the{' '}
@@ -88,6 +106,16 @@ export default async function ComparePage() {
       </p>
 
       {/* Server-rendered discovery list — indexable without client JS */}
+      {firstScreen.status === 'unavailable' ? (
+        <p
+          role="status"
+          data-catalog-status="unavailable"
+          className="mb-8 rounded-xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900"
+        >
+          {CATALOG_UNAVAILABLE_MESSAGE}
+        </p>
+      ) : null}
+
       {featured.length > 0 ? (
         <section className="mb-8 rounded-xl border bg-muted/20 p-5" aria-labelledby="compare-featured-heading">
           <h2 id="compare-featured-heading" className="text-lg font-semibold tracking-tight mb-2">

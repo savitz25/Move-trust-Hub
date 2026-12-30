@@ -7,7 +7,7 @@ export const hickoryNcContent: CityHubContent = {
     title:
       'Moving to Hickory, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hickory? Compare FMCSA-verified movers serving Catawba County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hickory? Compare movers’ FMCSA records for Catawba County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hickory nc',
       'hickory movers',
@@ -25,7 +25,7 @@ export const hickoryNcContent: CityHubContent = {
       '2026 interstate moving costs to Hickory NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hickory — Catawba County\'s Blue Ridge foothills hub and one of North Carolina\'s most affordable Charlotte alternatives in 2026 — combines mountain-access geography, furniture-and-manufacturing employment, and housing costs well below Mecklenburg County with four-season living minutes from Lake Hickory and the Pisgah corridor. Florida, New York, Ohio, and Georgia consistently rank among the largest origin states for retirees, remote workers, and families priced out of Charlotte Uptown and Lake Norman premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Catawba County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hickory — Catawba County\'s Blue Ridge foothills hub and one of North Carolina\'s most affordable Charlotte alternatives in 2026 — combines mountain-access geography, furniture-and-manufacturing employment, and housing costs well below Mecklenburg County with four-season living minutes from Lake Hickory and the Pisgah corridor. Florida, New York, Ohio, and Georgia consistently rank among the largest origin states for retirees, remote workers, and families priced out of Charlotte Uptown and Lake Norman premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Catawba County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from Florida into a foothills ranch near Conover, relocating from Ohio into a Newton lakefront neighborhood, or accepting a Charlotte-area corporate transfer while targeting more affordable Catawba County inventory, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Hickory moves involve foothills logistics that generic Charlotte guides overlook: I-40 and US-321 mountain-grade congestion, rural driveway shuttle requirements in Burke and Alexander county spillover, lakefront narrow-road access near Lake Hickory, and fall leaf-season scheduling on Blue Ridge approach routes — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const hickoryNcContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hickory delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on foothills routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, porch furniture, lakefront outdoor gear, and basement storage common in Catawba County homes. Send the same inventory to every carrier you compare.',
         'Ask about mountain and rural logistics. Hillside properties in Burke and Alexander county spillover may require shuttle trucks when 53-foot trailers cannot navigate steep or narrow driveways. Lake Hickory lakefront streets often need staging on main roads. Historic downtown Hickory and Newton mill-village homes may have limited trailer turnaround. These accessorials are standard in the foothills — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For retiree relocations, confirm whether your carrier coordinates flexible delivery windows around closing dates and understands non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const hickoryNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Hickory metro',
       paragraphs: [
-        'Catawba County is the primary jurisdiction for Hickory, Conover, Newton, Claremont, and the county\'s lakefront and suburban footprint. Burke County to the west and Alexander County to the north cover hillside spillover addresses with mountain-terrain delivery requirements. Our Catawba County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothills shuttle logistics, lakefront staging, and rural driveway access.',
+        'Catawba County is the primary jurisdiction for Hickory, Conover, Newton, Claremont, and the county\'s lakefront and suburban footprint. Burke County to the west and Alexander County to the north cover hillside spillover addresses with mountain-terrain delivery requirements. Our Catawba County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with foothills shuttle logistics, lakefront staging, and rural driveway access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Florida, New York, Ohio, and Georgia into western North Carolina. Pair a reputable interstate linehaul carrier with a Catawba County local crew for final-mile shuttle service when your hillside property, lakefront street, or historic neighborhood requires it. Cross-link to our Charlotte and Mooresville guides if you are still deciding between foothills affordability and Charlotte metro employment options.',
       ],
     },
@@ -137,7 +137,7 @@ export const hickoryNcContent: CityHubContent = {
     },
     {
       title: 'Browse Catawba County local movers',
-      description: '10+ vetted companies with foothills, lakefront, and suburban move experience.',
+      description: '10+ checked companies with foothills, lakefront, and suburban move experience.',
       href: '/local-movers/north-carolina/catawba',
     },
     {
@@ -172,12 +172,12 @@ export const hickoryNcContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

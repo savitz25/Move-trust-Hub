@@ -23,7 +23,7 @@ export const delawareCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-95, Route 1, and Delaware Memorial Bridge traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes, townhome communities, and multi-floor loading zones.',
       'Book early for peak seasons (May–September), corporate transfer windows, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sussex: {
@@ -41,7 +41,7 @@ export const delawareCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist traffic and coastal bridge congestion significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value coastal homes, vacation properties, and elevated or flood-zone residences.',
       'Book early for peak tourist seasons (May–September) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kent: {
@@ -59,7 +59,7 @@ export const delawareCountyResearch: Record<string, CuratedCountyResearch> = {
       'Route 1 and Dover metro traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and state-government corridor relocations.',
       'Book early for peak seasons (May–September) and legislative session turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

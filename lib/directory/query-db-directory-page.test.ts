@@ -117,7 +117,7 @@ describe('Task 009A.1 directory contracts (pure)', () => {
     assert.equal(result[1]?.id, 'u');
   });
 
-  it('complaints sorts unknown shipment volume last', () => {
+  it('a complaint-ratio sort request gets name order', () => {
     const unknown = company({
       id: 'u',
       slug: 'u',

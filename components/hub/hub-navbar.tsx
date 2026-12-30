@@ -19,7 +19,11 @@ export function HubNavbar({ hubId }: { hubId: HubId }) {
   const isInsuranceHub = hubId === 'insurance';
 
   if (isMoveHub) {
-    return <MoveNetworkHeader />;
+    return (
+      <div className="relative w-full min-w-0 shrink-0 overflow-visible">
+        <MoveNetworkHeader />
+      </div>
+    );
   }
 
   return (

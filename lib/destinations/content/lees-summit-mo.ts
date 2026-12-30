@@ -7,7 +7,7 @@ export const leesSummitMoContent: CityHubContent = {
     title:
       'Moving to Lee\'s Summit, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lee\'s Summit in Jackson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Premier KC suburb, Longview Lake prestige, R-7 school districts, downtown Lee\'s Summit charm. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lee\'s Summit in Jackson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Premier KC suburb, Longview Lake prestige, R-7 school districts, downtown Lee\'s Summit charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lees summit mo',
       'lees summit missouri movers',
@@ -109,7 +109,7 @@ export const leesSummitMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lee\'s Summit delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-70 and I-35 corridor routes into Jackson County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, wine collections, patio furniture, and lake-recreation gear common among corporate relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Jackson County and Lee\'s Summit suburban logistics. Woodland Hills and Longview Lake cul-de-sacs frequently require HOA move-day reservations, gate coordination, and shuttle trucks when 53-foot trailers cannot navigate tight turns or low tree canopy. Lakewood builder subdivisions often need driveway long carries and summer closing-cluster scheduling. Downtown Lee\'s Summit deliveries may involve parking permits and walk-up constraints. Summer school-district closing season (May–September) compresses carrier availability along I-470 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Illinois, Kansas, Texas, California, Arkansas, and Florida.',
@@ -118,7 +118,7 @@ export const leesSummitMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lee\'s Summit corridor',
       paragraphs: [
-        'Jackson County is the primary jurisdiction for Lee\'s Summit (ZIP 64063), Kansas City, and surrounding western Missouri communities on the KC metro corridor. Our Jackson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Longview Lake shuttle staging, Woodland Hills estate deliveries, and Lakewood subdivision accessorial protocols.',
+        'Jackson County is the primary jurisdiction for Lee\'s Summit (ZIP 64063), Kansas City, and surrounding western Missouri communities on the KC metro corridor. Our Jackson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Longview Lake shuttle staging, Woodland Hills estate deliveries, and Lakewood subdivision accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, and California into the Lee\'s Summit Kansas City suburban corridor. Pair a reputable interstate linehaul carrier with a Jackson County local crew for final-mile shuttle service when your Woodland Hills estate, Longview Lake cul-de-sac, or Lakewood builder driveway requires it. Households still weighing Missouri destinations should cross-link to our Kansas City guide for riverfront-and-Northland cultural comparison, our Liberty guide for KC Northland square charm, our Columbia guide for central Missouri Mizzou value, our O\'Fallon guide for St. Louis master-planned family corridors, our Overland Park guide for Johnson County school comparison, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 64063.',
         'R-7 school district prestige, Kansas City corporate headquarters spillover, and Illinois-Texas-California inbound volume shape neighborhood preferences across Lee\'s Summit. Corporate professionals often target downtown Lee\'s Summit and Lakewood for walkable amenities and newer-build inventory. Families prioritizing estate living gravitate toward Woodland Hills and Longview Lake while preserving R-7 catchments. Kansas spillover buyers frequently choose Lakewood and Longview Lake corridors for lake lifestyle at lower carrying costs than comparable Johnson County inventory. Illinois and Texas transferees gravitate toward Woodland Hills colonials for established neighborhood character. Wherever you land in Lee\'s Summit, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const leesSummitMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const leesSummitMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lee\'s Summit?',
       answer:
-        'From Illinois, Kansas, Texas, California, Arkansas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Longview Lake or Woodland Hills accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Texas, California, Arkansas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Longview Lake or Woodland Hills accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lee\'s Summit compare to Overland Park for moving costs?',

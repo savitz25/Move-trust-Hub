@@ -341,7 +341,6 @@ async function main() {
     const chrome = buildStateOnlyProfileChrome({
       displayName: String(c?.name ?? m.slug),
       fdacsNumber: m.fdacsIm,
-      fdacsStatus: 'active',
       hasFederalId: Boolean(c?.usdot_number),
     });
     const sd = simulateStateOnlyStructuredData({

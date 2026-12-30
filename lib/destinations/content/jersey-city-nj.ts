@@ -7,7 +7,7 @@ export const jerseyCityNjContent: CityHubContent = {
     title:
       'Moving to Jersey City, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jersey City in Hudson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. PATH and ferry access, Manhattan skyline views, diverse dining corridors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jersey City in Hudson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. PATH and ferry access, Manhattan skyline views, diverse dining corridors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jersey city nj',
       'jersey city nj movers',
@@ -109,7 +109,7 @@ export const jerseyCityNjContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Jersey City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Hudson River corridor routes into Jersey City. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and NYC spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Hudson County and Jersey City urban logistics. Newport, Exchange Place, and downtown high-rises require COI filings, freight elevator reservations, and loading-dock scheduling — often with strict move-in windows and building management coordination. Paulus Hook, the Heights, and historic blocks may need shuttle trucks on narrow colonial-era streets where 53-foot trailers cannot access. PATH-adjacent parking permit limits and month-end lease turnover compress delivery scheduling May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Jersey-bound shipments.',
@@ -118,7 +118,7 @@ export const jerseyCityNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Jersey City corridor',
       paragraphs: [
-        'Hudson County is the primary jurisdiction for Jersey City (ZIP 07302), Hoboken, Union City, Bayonne, and the greater Gold Coast PATH corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, waterfront shuttle staging, and narrow-street final-mile deliveries.',
+        'Hudson County is the primary jurisdiction for Jersey City (ZIP 07302), Hoboken, Union City, Bayonne, and the greater Gold Coast PATH corridor. Our Hudson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with high-rise COI protocols, waterfront shuttle staging, and narrow-street final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Hudson River NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your high-rise building, historic brownstone, or tight downtown street requires it. Households still weighing Hudson County corridors should cross-link to our Hoboken guide for walkable nightlife alternatives, our Newark guide for Essex County comparison, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07302.',
         'Jersey City\'s Goldman Sachs and JP Morgan Chase campus adjacency, expanding Newport and Journal Square residential towers, and Hudson County\'s position as Manhattan\'s most transit-connected neighbor shape neighborhood demand across the county. Finance and tech professionals often target Newport and Exchange Place waterfront towers. PATH commuters frequently choose Journal Square and downtown for walkable transit access. Families seeking brownstone character cluster in the Heights and Paulus Hook. Wherever you land in Hudson County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,12 +157,12 @@ export const jerseyCityNjContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const jerseyCityNjContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Jersey City?',
       answer:
-        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Jersey City compare to Hoboken for moving costs?',

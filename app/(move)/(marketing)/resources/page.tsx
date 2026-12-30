@@ -45,6 +45,28 @@ export default function ResourcesPage() {
         , or{' '}
         <Link href="/companies" className="text-primary underline underline-offset-2">compare movers</Link>.
       </p>
+      <p className="text-base text-muted-foreground mb-6 max-w-3xl">
+        Guides sit next to the records. See the{' '}
+        <Link href="/evidence" className="text-primary underline underline-offset-2">evidence inventory</Link>{' '}
+        for official sources and the{' '}
+        <Link href="/about/methodology" className="text-primary underline underline-offset-2">methodology</Link>{' '}
+        for how licensing, complaints, and reviews are shown. Not a ranking. You decide.
+      </p>
+
+      <section className="mb-8 rounded-xl border bg-card p-5">
+        <h2 className="text-xl font-semibold tracking-tight">
+          <Link href="/resources/intrastate-movers-state-license" className="hover:text-primary transition-colors">
+            Intrastate movers: how to check a mover&apos;s state license
+          </Link>
+        </h2>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Use the state-by-state table to find the regulator, official lookup, and a Move Trust Hub
+          state lookup where one exists.
+        </p>
+        <Link href="/resources/intrastate-movers-state-license" className="mt-3 inline-block text-sm font-medium text-primary">
+          Check state licensing sources →
+        </Link>
+      </section>
 
       <PageHeroCta />
 
@@ -103,7 +125,7 @@ export default function ResourcesPage() {
         <h2 className="text-xl font-semibold tracking-tight mb-2">Destination Moving Guides</h2>
         <p className="text-sm text-muted-foreground mb-4">
           In-depth editorial guides for popular inbound relocation markets — neighborhoods,
-          timing, and mover-vetting checklists.
+          timing, and mover-checking checklists.
         </p>
         <div className="grid sm:grid-cols-2 gap-3 mb-10">
           {destinationGuides.map((guide) => (
@@ -154,7 +176,7 @@ export default function ResourcesPage() {
         </h2>
         <ul className="list-disc pl-5 text-sm space-y-1 text-muted-foreground">
           <li>Always ask for the mover&apos;s USDOT and MC numbers and look them up yourself on fmcsa.dot.gov.</li>
-          <li>Prefer companies with “Satisfactory” safety rating and low complaint-to-shipment ratios.</li>
+          <li>Check the safety rating and FMCSA complaint count when a real count exists.</li>
           <li>Brokers must be registered. If a company only brokers your move, they still need proper authority.</li>
           <li>Get everything in writing — especially pickup/delivery windows and valuation options.</li>
         </ul>
@@ -174,7 +196,7 @@ export default function ResourcesPage() {
       </div>
 
       <TestimonialsSection
-        title="Trusted by Families Planning Interstate Moves"
+        title="Used by Families Planning Interstate Moves"
         subtitle="Real experiences from customers who used our guides, calculator, and directory before booking."
         className="mt-12 border rounded-xl"
         columns={2}

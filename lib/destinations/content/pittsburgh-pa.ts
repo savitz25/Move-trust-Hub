@@ -7,7 +7,7 @@ export const pittsburghPaContent: CityHubContent = {
     title:
       'Moving to Pittsburgh, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Pittsburgh in Allegheny County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech, robotics, and healthcare boom, affordable housing, cultural revival. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Pittsburgh in Allegheny County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tech, robotics, and healthcare boom, affordable housing, cultural revival. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to pittsburgh pa',
       'pittsburgh pa movers',
@@ -109,7 +109,7 @@ export const pittsburghPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Pittsburgh delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Appalachian routes into Allegheny County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, robotics lab gear, patio furniture, and home-office setups common among tech relocations and healthcare professionals. Send the same inventory to every carrier you compare.',
         'Ask about three-rivers and Allegheny County logistics. Downtown Pittsburgh condos and riverfront buildings may require COI filings, freight elevator reservations, and loading-dock scheduling. Lawrenceville, Strip District, and South Side properties on narrow streets frequently need shuttle trucks staged on main corridors. Mount Washington and South Oakland hillside driveways often cannot accommodate 53-foot trailers. Bridge crossings on I-376, I-279, and local river bridges can affect carrier routing and delivery timing. Winter weather on Appalachian corridors (November–March) may extend transit windows — confirm delivery spread clauses in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments.',
@@ -118,7 +118,7 @@ export const pittsburghPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Pittsburgh corridor',
       paragraphs: [
-        'Allegheny County is coterminous with the City of Pittsburgh and serves ZIP 15222, Lawrenceville, Shadyside, Squirrel Hill, Mount Lebanon, Cranberry Township, and the full three-rivers metro footprint. Our Allegheny County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with bridge-crossing deliveries, hillside shuttle protocols, and robotics-corridor corporate relocations.',
+        'Allegheny County is coterminous with the City of Pittsburgh and serves ZIP 15222, Lawrenceville, Shadyside, Squirrel Hill, Mount Lebanon, Cranberry Township, and the full three-rivers metro footprint. Our Allegheny County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with bridge-crossing deliveries, hillside shuttle protocols, and robotics-corridor corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, California, Ohio, and Maryland into the I-76 and I-79 Western Pennsylvania corridor. Pair a reputable interstate linehaul carrier with an Allegheny County local crew for final-mile shuttle service when your hillside property, downtown condo, or narrow Lawrenceville street requires it. Households still weighing Pennsylvania corridors should cross-link to our Philadelphia guide for dense urban rowhome comparison, our Harrisburg guide for state-government employment, our Erie guide for Lake Erie northwest markets, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 15222.',
         'Pittsburgh\'s UPMC campus network, Carnegie Mellon research corridor, and expanding Strip District and Lawrenceville development shape neighborhood demand across Allegheny County. Robotics and tech professionals often target Lawrenceville, Shadyside, and East Liberty warehouse conversions. Healthcare workers cluster near Oakland hospital campuses and South Side riverfront inventory. Families frequently choose Mount Lebanon, Upper St. Clair, and Cranberry Township for school quality and suburban space. Wherever you land in Allegheny County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const pittsburghPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const pittsburghPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Pittsburgh?',
       answer:
-        'From New York, New Jersey, California, Ohio, Maryland, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, California, Ohio, Maryland, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Pittsburgh compare to Philadelphia for moving costs?',

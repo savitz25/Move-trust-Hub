@@ -116,7 +116,6 @@ test('state-only chrome is not FMCSA-led and is not an endorsement', () => {
   const chrome = buildStateOnlyProfileChrome({
     displayName: 'Gentletouch Moving Company',
     fdacsNumber: 'IM1025',
-    fdacsStatus: 'active',
     hasFederalId: false,
   });
   assert.equal(chrome.headline, 'Florida Intrastate Mover');
@@ -139,6 +138,32 @@ test('FDACS evidence block copy is registration fact, not certification', () => 
   assert.equal(isUnsafeEndorsementCopy('TrustHub Approved'), true);
   assert.equal(isUnsafeEndorsementCopy('Fully insured'), false);
   assert.match(FL_STATE_ONLY_REGISTRATION_COPY, /intrastate household-goods mover/i);
+});
+
+test('a state-only mover keeps its registration when the term ended or cannot be read', () => {
+  const now = new Date('2026-12-29T17:00:00Z');
+  const block = (status: string | null, expirationDate: string | null) =>
+    floridaFdacsEvidenceBlock({
+      authorityNumber: 'IM1103',
+      status,
+      expirationDate,
+      retrievedAt: '2026-08-21T17:11:52Z',
+      now,
+    });
+  const current = block('active', '2027-07-06');
+  assert.equal(current.currency, 'current');
+  assert.equal(current.detail, FL_STATE_ONLY_REGISTRATION_COPY);
+  for (const [status, expires, currency] of [
+    ['active', '2026-10-25', 'renewal_verification_required'],
+    ['active', '2026-01-01', 'expired'],
+    [null, null, 'unknown'],
+  ] as const) {
+    const other = block(status, expires);
+    assert.equal(other.currency, currency);
+    assert.equal(other.registrationNumber, 'IM1103');
+    assert.equal(other.headline, 'Florida Intrastate Mover');
+    assert.doesNotMatch(`${other.status} ${other.detail}`, /\bactive\b|\bcurrent\b|^Registered with/i);
+  }
 });
 
 test('dual-authority presentation keeps federal and Florida separate', () => {

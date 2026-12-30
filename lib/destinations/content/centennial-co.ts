@@ -7,7 +7,7 @@ export const centennialCoContent: CityHubContent = {
     title:
       'Moving to Centennial, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Centennial in Arapahoe County? Compare FMCSA-verified movers serving the Denver Tech Center corridor, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Centennial in Arapahoe County? Compare movers’ FMCSA records for the Denver Tech Center corridor, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to centennial co',
       'centennial colorado movers',
@@ -108,7 +108,7 @@ export const centennialCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Centennial delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-25 corridor routes into Centennial. Use our room-by-room calculator to document cubic feet and estimated weight — include finished-basement furnishings, three-car garage workshop equipment, patio furniture, and home-office setups common among California and Illinois spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Arapahoe County and DTC-corridor logistics. Willow Creek and Southglenn HOAs frequently require advance move-day scheduling, gate codes, and shuttle-truck staging when 53-foot trailers cannot reach interior cul-de-sacs. Ranch homes with finished basements add meaningful cubic footage that phone surveys miss. Corporate relocation season (May–August) compresses carrier availability on south-metro routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Colorado-bound shipments from California, Texas, Illinois, and New York.',
@@ -117,7 +117,7 @@ export const centennialCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Centennial corridor',
       paragraphs: [
-        'Arapahoe County is the primary jurisdiction for Centennial (ZIP 80112), Willow Creek, Southglenn, and the Denver Tech Center employment corridor. Our Arapahoe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, finished-basement inventory surveys, and corporate closing-date alignment from California and Northeast origins.',
+        'Arapahoe County is the primary jurisdiction for Centennial (ZIP 80112), Willow Creek, Southglenn, and the Denver Tech Center employment corridor. Our Arapahoe County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with HOA move-day coordination, finished-basement inventory surveys, and corporate closing-date alignment from California and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Illinois, and New York into the I-25 south-metro corridor. Pair a reputable interstate linehaul carrier with an Arapahoe County local crew for final-mile shuttle service when your Willow Creek cul-de-sac, Southglenn townhome cluster, or narrow side street requires it. Households still weighing Colorado corridors should cross-link to our Denver guide for urban alternatives, our Parker guide for Douglas County Mainstreet charm, our Castle Rock guide for newer master-planned inventory, and our Colorado statewide hub at /moving-to/colorado for side-by-side comparison before you commit to ZIP 80112.',
         'Professional-family relocation preferences shape delivery logistics across Centennial. Dual-income households often target Willow Creek and Southglenn for school access and established neighborhood character. DTC commuters gravitate toward inventory that minimizes I-25 drive time during peak tech-sector hiring windows. Remote workers frequently choose ranch homes with finished basements and dedicated office space over closer-in urban density. Wherever you land in Centennial, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -169,12 +169,12 @@ export const centennialCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

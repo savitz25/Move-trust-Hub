@@ -31,7 +31,7 @@ export const louisianaClusterContent: LouisianaClusterContent = {
     title:
       'Moving to Louisiana (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Louisiana inbound moving guides for Metairie, Kenner, Slidell, Lafayette, Lake Charles, Bossier City, Houma, Mandeville, Prairieville, and Baton Rouge. Gulf Coast affordability, Cajun culture, industrial growth. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Louisiana inbound moving guides for Metairie, Kenner, Slidell, Lafayette, Lake Charles, Bossier City, Houma, Mandeville, Prairieville, and Baton Rouge. Gulf Coast affordability, Cajun culture, industrial growth. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to louisiana',
       'louisiana movers',
@@ -47,7 +47,7 @@ export const louisianaClusterContent: LouisianaClusterContent = {
     canonicalPath: '/moving-to/louisiana',
   },
   heroSubheadline:
-    'Louisiana ranks among the Gulf Coast\'s most culturally distinctive and competitively affordable inbound relocation markets for 2026 — a state where competitive cost of living, port and energy infrastructure, Cajun and Creole heritage, and industrial growth corridors coexist with family-first New Orleans suburbs, Northshore lake communities, Acadiana tech-and-culture capitals, capital-region LSU employment, and Bossier City\'s modern tech-forward Shreveport spillover. Metairie leads statewide inbound intent as Louisiana\'s #1 destination with strong value and transit access; Kenner delivers Louis Armstrong airport connectivity and retirement-friendly affordability; Mandeville anchors affluent Lake Pontchartrain waterfront living; Lafayette channels Cajun Country cultural capital with education and tech momentum; and Baton Rouge concentrates state-government, LSU, and port-industrial employment along the Mississippi. Our independent directory covers FMCSA-licensed interstate movers, parish-level local directories, and ten city-specific guides with cost tables and trusted mover research tools.',
+    'Louisiana ranks among the Gulf Coast\'s most culturally distinctive and competitively affordable inbound relocation markets for 2026 — a state where competitive cost of living, port and energy infrastructure, Cajun and Creole heritage, and industrial growth corridors coexist with family-first New Orleans suburbs, Northshore lake communities, Acadiana tech-and-culture capitals, capital-region LSU employment, and Bossier City\'s modern tech-forward Shreveport spillover. Metairie leads statewide inbound intent as Louisiana\'s #1 destination with strong value and transit access; Kenner delivers Louis Armstrong airport connectivity and retirement-friendly affordability; Mandeville anchors affluent Lake Pontchartrain waterfront living; Lafayette channels Cajun Country cultural capital with education and tech momentum; and Baton Rouge concentrates state-government, LSU, and port-industrial employment along the Mississippi. Our independent directory covers FMCSA-licensed interstate movers, parish-level local directories, and ten city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Metairie\'s #1-ranked Louisiana livability as a family-first New Orleans suburb with strong value and transit, Kenner\'s airport-accessible affordable housing, Slidell\'s peaceful Northshore nature community on Lake Pontchartrain, Lafayette\'s Cajun Country cultural capital with tech and education growth, Lake Charles\' industrial and energy boom corridor, Bossier City\'s modern tech-forward suburb across from Shreveport with military influence, Houma\'s authentic bayou affordability, Mandeville\'s affluent waterfront schools, Prairieville\'s fast-growing Baton Rouge suburb excellence, or Baton Rouge\'s state-capital LSU and port-industrial employment, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Louisiana moves involve Gulf Coast logistics that generic relocation guides overlook: hurricane-season scheduling windows, Causeway bridge traffic on Northshore deliveries, elevated-home and flood-zone access planning in coastal parishes, petrochemical-corridor industrial scheduling near Lake Charles and Houma, LSU and state-government closing-date clusters in Baton Rouge, and fewer dedicated Louisiana carrier lanes than Texas routes — factors our city guides surface so you can plan with confidence.',
@@ -134,7 +134,7 @@ export const louisianaClusterContent: LouisianaClusterContent = {
     {
       heading: 'How to choose an interstate mover for a Louisiana delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-10, I-12, and I-49 corridors into Louisiana. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Louisiana-specific accessorials. Coastal and bayou parishes may involve elevated-home stairs, long driveway carries, or hurricane-season scheduling constraints. Northshore Causeway bridge traffic can affect Mandeville and Slidell delivery windows. Petrochemical-corridor addresses near Lake Charles and Houma may need industrial-access coordination. Fewer carriers operate dedicated Louisiana lanes than Texas routes — confirm direct parish delivery versus regional hub consolidation.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -153,12 +153,12 @@ export const louisianaClusterContent: LouisianaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -7,7 +7,7 @@ export const daphneAlContent: CityHubContent = {
     title:
       'Moving to Daphne, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Daphne or eastern Mobile Bay? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Jubilee City, eastern shore safety, premium quality of life on Mobile Bay. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Daphne or eastern Mobile Bay? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Jubilee City, eastern shore safety, premium quality of life on Mobile Bay. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to daphne al',
       'daphne al movers',
@@ -28,7 +28,7 @@ export const daphneAlContent: CityHubContent = {
     'Daphne defines eastern Mobile Bay living — the "Jubilee City" where rare tidal phenomena draw crowds to shoreline neighborhoods prized for safety, top-rated Baldwin County schools, and a quality-of-life profile that attracts Florida, Texas, Georgia, and Northeast households seeking bay-front tranquility without Pensacola or New Orleans urban intensity. Tree-lined streets, bluff-top views over Mobile Bay, and a commuter-friendly position between Mobile employers and Gulf beaches make Daphne a premier Baldwin County address. Our independent directory lets you compare FMCSA-licensed interstate movers serving Daphne, Spanish Fort spillover, and the greater eastern shore corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Daphne and the eastern Mobile Bay shore rank among Alabama\'s most desirable inbound moving destinations for 2026. Whether you are relocating from Jacksonville, Atlanta, Houston, Chicago, or a Mid-Atlantic metro chasing Jubilee City bay living and Baldwin County\'s safety reputation, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Daphne, Montrose, Fairhope-adjacent bay communities, and Spanish Fort spillover on the eastern shore, with corridor context for Mobile Bay Causeway deliveries and shared I-10 access lanes. Interstate shipments into Daphne often involve bluff-top long carries, HOA-governed bay neighborhoods, summer peak-season demand overlapping hurricane contingency windows, and Causeway traffic that affects delivery scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const daphneAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Daphne delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-10 and Mobile Bay Causeway corridors into Baldwin County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Daphne deliveries into bluff-top homes, bay-view townhouses, and HOA-governed neighborhoods along the eastern shore each create different accessorial profiles — disclose driveway grade, stair counts, and gate restrictions early.',
         'Ask about eastern-shore logistics and Gulf Coast accessorials. Bluff properties along Mobile Bay may require long carries from the street when driveways cannot accommodate 53-foot trailers. Bay-adjacent subdivisions may need shuttle staging from US-98 or I-10 frontage roads. Summer peak season and hurricane contingency windows (June–November) can delay deliveries — confirm whether your quote includes weather-delay provisions. Causeway traffic during summer weekends and tropical evacuations affects scheduling — get delivery spread language in writing for tight closing dates.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alabama-bound shipments.',
@@ -117,7 +117,7 @@ export const daphneAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Daphne eastern shore',
       paragraphs: [
-        'Baldwin County is the primary jurisdiction for Daphne, Spanish Fort, Fairhope, Foley, and Gulf Shores — Alabama\'s coastal growth powerhouse. Our Baldwin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Daphne\'s established neighborhoods and premium subdivisions often involve HOA move-in certificates, COI requirements, and bluff-top access challenges that differ from Foley\'s inland retail corridor or Gulf Shores\' beachfront condo logistics.',
+        'Baldwin County is the primary jurisdiction for Daphne, Spanish Fort, Fairhope, Foley, and Gulf Shores — Alabama\'s coastal growth powerhouse. Our Baldwin County directory lists local and regional movers with public registration records where available and county cost guides. Daphne\'s established neighborhoods and premium subdivisions often involve HOA move-in certificates, COI requirements, and bluff-top access challenges that differ from Foley\'s inland retail corridor or Gulf Shores\' beachfront condo logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, Georgia, Texas, and the Northeast into coastal Alabama. Pair a reputable interstate linehaul carrier with a Baldwin County local crew for final-mile shuttle service when your Daphne bluff property or gated bay neighborhood requires it. Compare Daphne against Foley for inland retail-growth value, and Fairhope & Gulf Shores for artistic downtown culture and resort beach living — all linked from /moving-to/alabama.',
       ],
     },
@@ -143,12 +143,12 @@ export const daphneAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -170,7 +170,7 @@ export const daphneAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our family moved from Jacksonville for the Baldwin County schools. Comparing four FMCSA-verified carriers on identical inventory saved us $1,600 — and the bluff-top long carry from the street was quoted upfront instead of surprising us on delivery day.',
+        'Our family moved from Jacksonville for the Baldwin County schools. Comparing four carriers’ FMCSA records on identical inventory saved us $1,600 — and the bluff-top long carry from the street was quoted upfront instead of surprising us on delivery day.',
       name: 'Angela & Robert H.',
       detail: 'Family relocation from Florida to Daphne · July 2026',
     },
@@ -206,7 +206,7 @@ export const daphneAlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Daphne?',
       answer:
-        'From Florida, Georgia, Texas, and Northeast origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, bluff-top long carries, stair fees, season, and hurricane-season scheduling. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Florida, Georgia, Texas, and Northeast origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, bluff-top long carries, stair fees, season, and hurricane-season scheduling. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does hurricane season affect moves to Daphne?',

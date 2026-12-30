@@ -7,7 +7,7 @@ export const eastonMdContent: CityHubContent = {
     title:
       'Moving to Easton, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Easton in Talbot County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Eastern Shore gem, arts district, Chesapeake bay access, Idlewild, St. Michaels spillover. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Easton in Talbot County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Eastern Shore gem, arts district, Chesapeake bay access, Idlewild, St. Michaels spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to easton md',
       'easton md movers',
@@ -109,7 +109,7 @@ export const eastonMdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Easton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on US-50 and Chesapeake Bay Bridge corridor routes into Talbot County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, art collections, and patio furniture common among Virginia spillover households and Eastern Shore relocations. Send the same inventory to every carrier you compare.',
         'Ask about Talbot County and Easton Eastern Shore logistics. Downtown Easton historic buildings frequently require narrow-street shuttle staging, stairwell long carries, and parking permits that can add half a day to delivery scheduling. Idlewild and established neighborhoods often need tree-canopy clearance coordination for larger trucks. St. Michaels spillover and bay-access properties frequently require bridge-timing scheduling when Chesapeake Bay Bridge summer traffic compresses US-50 windows. Eastern Shore arts-festival season (May–October) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maryland-bound shipments from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins.',
@@ -118,7 +118,7 @@ export const eastonMdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Easton corridor',
       paragraphs: [
-        'Talbot County is the primary jurisdiction for Easton (ZIP 21601), Downtown Easton, Idlewild, St. Michaels spillover, and the Talbot County arts corridor. Our Talbot County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Easton historic-district shuttle staging, Idlewild tree-canopy long carries, and bay-access long-driveway protocols.',
+        'Talbot County is the primary jurisdiction for Easton (ZIP 21601), Downtown Easton, Idlewild, St. Michaels spillover, and the Talbot County arts corridor. Our Talbot County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Downtown Easton historic-district shuttle staging, Idlewild tree-canopy long carries, and bay-access long-driveway protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover into Talbot County. Pair a reputable interstate linehaul carrier with a Talbot County local crew for final-mile shuttle service when your Downtown Easton historic home, Idlewild cul-de-sac, or St. Michaels spillover bay-access property requires it. Households still weighing Maryland destinations should cross-link to our Annapolis guide for Naval Academy waterfront culture, our Baltimore guide for Fells Point urban value, our Frederick guide for Catoctin mountain-town culture, our Severna Park guide for Severn River peninsula prestige, our Bethesda guide for NIH corridor employment, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21601.',
         'Arts-district culture, remote-work lifestyle demand, and Virginia spillover volume shape neighborhood preferences across Easton. Retirees and remote workers often target Downtown Easton and Idlewild for walkable amenities and colonial character. Bay-access enthusiasts frequently choose St. Michaels spillover inventory with deliberate bridge-timing logistics planning. New York and California spillover households gravitate toward Downtown Easton colonials for space at lower per-square-foot costs than coastal metros. Pennsylvania families often compare Easton against Annapolis when weighing Eastern Shore pace versus Naval Academy waterfront employment. Wherever you land in Easton, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const eastonMdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const eastonMdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Easton?',
       answer:
-        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown Easton or Idlewild accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown Easton or Idlewild accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Easton compare to Annapolis for moving costs?',

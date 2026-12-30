@@ -7,7 +7,7 @@ export const manchesterNhContent: CityHubContent = {
     title:
       'Moving to Manchester, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Manchester in Hillsborough County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Largest NH city, Millyard revitalization, tech and healthcare hub. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Manchester in Hillsborough County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Largest NH city, Millyard revitalization, tech and healthcare hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to manchester nh',
       'manchester nh movers',
@@ -109,7 +109,7 @@ export const manchesterNhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Manchester delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Hillsborough County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and studio equipment common among Millyard creative-economy relocations. Send the same inventory to every carrier you compare.',
         'Ask about Manchester urban logistics. Millyard loft conversions frequently require COI filings and freight elevator reservations. Downtown walk-ups may need shuttle trucks and stairwell long carries. Healthcare hiring transitions and summer closing clusters (May–September) compress carrier availability on I-93 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Hampshire-bound shipments from Massachusetts, New York, Connecticut, and beyond.',
@@ -118,7 +118,7 @@ export const manchesterNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Manchester corridor',
       paragraphs: [
-        'Hillsborough County is the primary jurisdiction for Manchester city (ZIP 03101), Nashua, and Bedford. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Millyard loft COI deliveries, downtown walk-up shuttle accessorial protocols, and suburban staging coordination.',
+        'Hillsborough County is the primary jurisdiction for Manchester city (ZIP 03101), Nashua, and Bedford. Our Hillsborough County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Millyard loft COI deliveries, downtown walk-up shuttle accessorial protocols, and suburban staging coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Manchester urban corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your loft conversion, walk-up, or narrow downtown street requires it. Households still weighing New Hampshire corridors should cross-link to our Nashua guide for border-commuter comparison, our Bedford guide for affluent-suburb schools, our Concord guide for capital-region stability, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03101.',
         'Millyard tech hiring, healthcare leadership demand, and Massachusetts urban spillover shape neighborhood preferences across Manchester. Creative professionals often target Millyard loft corridors for employment proximity. Healthcare workers frequently choose North End and downtown inventory near hospital campuses. Families gravitate toward established suburban blocks within city limits. Wherever you land in Manchester, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const manchesterNhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const manchesterNhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Manchester?',
       answer:
-        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, loft or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, loft or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Manchester compare to Nashua for moving costs?',

@@ -7,7 +7,7 @@ export const grandForksNdContent: CityHubContent = {
     title:
       'Moving to Grand Forks, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Grand Forks in Grand Forks County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. UND academic ecosystem, Grand Sky aerospace innovation, downtown, Riverside, South End, University Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Grand Forks in Grand Forks County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. UND academic ecosystem, Grand Sky aerospace innovation, downtown, Riverside, South End, University Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to grand forks nd',
       'grand forks north dakota movers',
@@ -109,7 +109,7 @@ export const grandForksNdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Grand Forks delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-29 and Grand Forks County corridor routes into Grand Forks. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, snow blowers, and outdoor recreation gear common among UND faculty relocations, Grand Sky aerospace transfers, and Minnesota spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Grand Forks County and Grand Forks logistics. University Park cul-de-sacs frequently require shuttle trucks and staging on narrow blocks when 53-foot trailers cannot navigate tree-canopy approaches. Downtown walk-ups often need narrow-street shuttle coordination and DeMers Avenue parking restrictions during UND event weekends. Grand Forks County school-year closing clusters (May and August) and UND semester peaks compress carrier availability — book early and confirm delivery spread windows in writing. South End builder-subdivision HOA move-day reservations and gate coordination are standard — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for North Dakota-bound shipments from Minnesota, South Dakota, Montana, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const grandForksNdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Grand Forks corridor',
       paragraphs: [
-        'Grand Forks County is the primary jurisdiction for Grand Forks (ZIP 58201) and surrounding Red River Valley communities. Our Grand Forks County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with University Park cul-de-sac shuttle deliveries, downtown narrow-street protocols, and South End builder-subdivision accessorial requirements.',
+        'Grand Forks County is the primary jurisdiction for Grand Forks (ZIP 58201) and surrounding Red River Valley communities. Our Grand Forks County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with University Park cul-de-sac shuttle deliveries, downtown narrow-street protocols, and South End builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from Minnesota, South Dakota, Montana, and Texas into the Grand Forks corridor. Pair a reputable interstate linehaul carrier with a Grand Forks County local crew for final-mile shuttle service when your University Park cul-de-sac, downtown walk-up, or South End HOA-gated home requires it. Households still weighing North Dakota destinations should cross-link to our Fargo guide for Silicon Prairie tech-and-culture comparison, our West Fargo guide for Cass County family-suburb growth, our Bismarck guide for Missouri River capital stability, our Wahpeton guide for affordable southern Red River Valley alternatives, our Horace guide for southern Cass County luxury-lot inventory, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58201.',
         'UND academic employment density, Grand Sky aerospace-sector demand, and Minnesota affordable-housing spillover shape neighborhood preferences across Grand Forks. Faculty and aerospace professionals often target University Park and South End for employment-corridor alignment and deliberate Grand Sky commute access. Families prioritizing downtown riverfront walkability gravitate toward DeMers Avenue corridors while preserving Grand Forks County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Riverside and University Park corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Red River Valley metro premiums versus rural Grand Forks County alternatives. Wherever you land in Grand Forks, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const grandForksNdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const grandForksNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Grand Forks?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, University Park or South End accessorials, and season. Minnesota origins often see lower linehaul due to shorter I-29 regional distances. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, University Park or South End accessorials, and season. Minnesota origins often see lower linehaul due to shorter I-29 regional distances. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Grand Forks compare to Fargo for moving costs?',

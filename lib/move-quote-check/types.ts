@@ -46,12 +46,16 @@ export type ValuationType =
 
 export type YesNoUnsure = 'yes' | 'no' | 'not_sure';
 
+export type MoveScope = 'interstate' | 'intrastate' | 'unknown';
+
 export type QuoteCheckAnswers = {
   estimateType: EstimateType;
   companyName: string;
   usdot: string;
   mcNumber: string;
   companyRole: CompanyRole;
+  /** Phrase from the estimate that suggests a broker arranges the move. Empty if none. */
+  brokerWordingPhrase: string;
   surveyBasis: SurveyBasis;
   inventoryDetail: InventoryDetail;
   estimatedTotal: string;
@@ -73,6 +77,20 @@ export type QuoteCheckAnswers = {
   originDestinationPresent: YesNoUnsure;
   rightsBookletReferenced: YesNoUnsure;
   blankOrSubjectToChange: YesNoUnsure;
+  /** Interstate when origin and destination states differ. Unknown until the estimate says. */
+  moveScope: MoveScope;
+  /** Explicit waiver of a physical in-home survey. */
+  surveyWaived: YesNoUnsure;
+  /** Estimate says an itemized inventory is not attached. */
+  itemizedInventoryMissing: YesNoUnsure;
+  /** Days before the move when the deposit becomes non-refundable. Empty if unstated. */
+  depositNonRefundableWithinDays: string;
+  /** Deposit is non-refundable even when the estimate states no day count. */
+  depositNonRefundable: YesNoUnsure;
+  /** Pickup or delivery window copied from the estimate. */
+  serviceWindowPhrase: string;
+  /** Stairs, shuttle, long carry, or packing called out as extra. */
+  extraFeesNoted: YesNoUnsure;
 };
 
 export type FindingSeverity = 'info' | 'review' | 'high';
@@ -106,7 +124,7 @@ export type QuoteCheckReport = {
   highCount: number;
   infoCount: number;
   findings: QuoteCheckFinding[];
-  /** Educational 110% figure when non-binding + total provided */
+  /** Educational delivery cap when non-binding + total provided (110% of the estimate) */
   exposureNote: {
     estimatedTotal: number;
     educationalMaxAtDelivery: number;
@@ -116,13 +134,27 @@ export type QuoteCheckReport = {
   inventoryComparison: InventoryComparisonResult | null;
   questions: string[];
   verifyDotHref: string | null;
+  /** Five consumer questions. Leads are template text, not a verdict. */
+  sections: QuoteCheckSection[];
+};
+
+export type QuoteCheckSectionId = 'legitimate' | 'price' | 'agreeing' | 'increase' | 'next';
+
+export type QuoteCheckSection = {
+  id: QuoteCheckSectionId;
+  question: string;
+  lead: string;
 };
 
 /** Phase 3 comparison payload (also defined behaviorally in inventory-compare.ts) */
 export type InventoryComparisonStatus =
   | 'aligned'
+  | 'below'
+  | 'above'
   | 'moderate_mismatch'
   | 'material_mismatch'
+  | 'awaiting_confirmation'
+  | 'declined'
   | 'unavailable';
 
 export type InventoryComparisonResult = {
@@ -140,6 +172,8 @@ export type InventoryComparisonResult = {
   headline: string;
   body: string;
   prompt?: string;
+  /** True when the saved list is short, small, or older than 60 days. */
+  looksIncompleteOrOld?: boolean;
 };
 
 export const DEFAULT_ANSWERS: QuoteCheckAnswers = {
@@ -148,6 +182,7 @@ export const DEFAULT_ANSWERS: QuoteCheckAnswers = {
   usdot: '',
   mcNumber: '',
   companyRole: 'unclear',
+  brokerWordingPhrase: '',
   surveyBasis: 'not_sure',
   inventoryDetail: 'not_sure',
   estimatedTotal: '',
@@ -166,4 +201,11 @@ export const DEFAULT_ANSWERS: QuoteCheckAnswers = {
   originDestinationPresent: 'not_sure',
   rightsBookletReferenced: 'not_sure',
   blankOrSubjectToChange: 'not_sure',
+  moveScope: 'unknown',
+  surveyWaived: 'not_sure',
+  itemizedInventoryMissing: 'not_sure',
+  depositNonRefundableWithinDays: '',
+  depositNonRefundable: 'not_sure',
+  serviceWindowPhrase: '',
+  extraFeesNoted: 'not_sure',
 };

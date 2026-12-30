@@ -23,7 +23,7 @@ export const JOURNEY_STEPS: {
   {
     id: 'research',
     label: 'Browse movers',
-    coachTip: 'Look beyond star ratings. FMCSA complaint ratios tell the real story.',
+    coachTip: 'Open each mover’s public record before you ask for an estimate.',
     href: '/companies',
   },
   {
@@ -40,8 +40,8 @@ export const JOURNEY_STEPS: {
   },
   {
     id: 'review',
-    label: 'Read attributed reviews',
-    coachTip: 'Attributed reviews from verified moves help you spot patterns other sites miss.',
+    label: 'Read community reviews',
+    coachTip: 'Moderated community reviews appear after our team reads them. Third-party review text is not republished.',
     href: '/review',
   },
 ];

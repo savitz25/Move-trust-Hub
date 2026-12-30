@@ -7,7 +7,7 @@ export const eriePaContent: CityHubContent = {
     title:
       'Moving to Erie, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Erie in Erie County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside maritime community, Great Lakes access, affordable waterfront. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Erie in Erie County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside maritime community, Great Lakes access, affordable waterfront. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to erie pa',
       'erie pa movers',
@@ -110,7 +110,7 @@ export const eriePaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Erie delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Great Lakes corridors into Erie County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and Northeast spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Erie County and Great Lakes logistics. Downtown bayfront condos and mixed-use towers require COI filings, freight elevator reservations, and loading-dock scheduling. Presque Isle Parkway summer tourism traffic compresses carrier schedules May–September. Lake-effect snow windows on I-90 affect winter delivery scheduling November–March. Narrow downtown State Street properties may need shuttle trucks — book early during peak season and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from New York, New Jersey, and beyond.',
@@ -119,7 +119,7 @@ export const eriePaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Erie corridor',
       paragraphs: [
-        'Erie County is the primary jurisdiction for Erie city (ZIP 16501), Millcreek Township, Harborcreek, Lawrence Park, and the greater I-90 Great Lakes corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with bayfront COI protocols, Presque Isle Parkway routing, and suburban shuttle staging.',
+        'Erie County is the primary jurisdiction for Erie city (ZIP 16501), Millcreek Township, Harborcreek, Lawrence Park, and the greater I-90 Great Lakes corridor. Our Erie County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with bayfront COI protocols, Presque Isle Parkway routing, and suburban shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, Ohio, and Pennsylvania into the Erie County corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your bayfront building, downtown property, or tight suburban street requires it. Households still weighing Pennsylvania corridors should cross-link to our Pittsburgh guide for Western PA tech comparison, our Altoona guide for Allegheny Mountains affordability, our Williamsport guide for north-central value, our Lancaster guide, our Chambersburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 16501.',
         'UPMC Hamot, Erie\'s maritime downtown revitalization, and the county\'s position as Pennsylvania\'s only Great Lakes port city shape neighborhood demand across Erie County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Millcreek Township and Harborcreek subdivisions for school quality and lake access. Remote workers cluster in downtown bayfront conversions. Lake-adjacent buyers prioritize Presque Isle trail and beach proximity. Wherever you land in Erie County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -183,12 +183,12 @@ export const eriePaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -241,7 +241,7 @@ export const eriePaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Erie?',
       answer:
-        'From New York, New Jersey, Maryland, Virginia, Pennsylvania, Ohio, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,300 to $9,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, bayfront or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Maryland, Virginia, Pennsylvania, Ohio, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,300 to $9,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, bayfront or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Erie compare to Pittsburgh for moving costs?',

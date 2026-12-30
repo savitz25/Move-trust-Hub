@@ -7,7 +7,7 @@ export const milfordCtContent: CityHubContent = {
     title:
       'Moving to Milford, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Milford in New Haven County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. 17 miles of coastline, historic town green, Walnut Beach, Charles Island. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Milford in New Haven County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. 17 miles of coastline, historic town green, Walnut Beach, Charles Island. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to milford ct',
       'milford ct movers',
@@ -109,7 +109,7 @@ export const milfordCtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Milford delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into New Haven County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage beach equipment, patio furniture, kayak storage, basement contents, and home-office setups common among shoreline relocations and Long Island spillover households. Send the same inventory to every carrier you compare.',
         'Ask about New Haven County and Milford shoreline logistics. Walnut Beach properties frequently require flood-zone delivery planning and narrow street shuttle staging. Woodmont peninsula blocks often need long carries from streets that cannot accommodate 53-foot trailers. Devon waterfront homes may involve dock-adjacent access coordination. Summer beach-traffic congestion on I-95 and Route 1 (May–September) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Connecticut-bound shipments from New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const milfordCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Milford corridor',
       paragraphs: [
-        'New Haven County is the primary jurisdiction for Milford city (ZIP 06460), New Haven, West Haven, and surrounding greater New Haven metro communities. Our New Haven County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Walnut Beach flood-zone deliveries, Woodmont peninsula shuttle protocols, and Devon waterfront long-carry staging.',
+        'New Haven County is the primary jurisdiction for Milford city (ZIP 06460), New Haven, West Haven, and surrounding greater New Haven metro communities. Our New Haven County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Walnut Beach flood-zone deliveries, Woodmont peninsula shuttle protocols, and Devon waterfront long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the New Haven shoreline corridor. Pair a reputable interstate linehaul carrier with a New Haven County local crew for final-mile shuttle service when your Walnut Beach cape, Woodmont peninsula block, or Devon waterfront property requires it. Households still weighing Connecticut corridors should cross-link to our Norwalk guide for affordable Gold Coast comparison, our Fairfield guide for university-town beach culture, our New Haven guide for Yale corridor urban access, our Westport guide for Compo Beach prestige, our New York statewide hub, our New Jersey statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06460.',
         'Extended shoreline access, Walnut Beach summer-community culture, and Long Island spillover volume shape neighborhood preferences across Milford. Beach-focused buyers often target Walnut Beach and Gulf Beach for boardwalk proximity. Village-oriented households gravitate toward Woodmont peninsula character. New Haven professionals frequently choose Devon and town-green corridors for commute balance. Wherever you land in Milford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -170,12 +170,12 @@ export const milfordCtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,7 +228,7 @@ export const milfordCtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Milford?',
       answer:
-        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,200 to $11,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shoreline accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,200 to $11,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shoreline accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Milford compare to Norwalk for moving costs?',

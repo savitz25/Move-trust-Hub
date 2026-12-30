@@ -7,7 +7,7 @@ export const parmaOhContent: CityHubContent = {
     title:
       'Moving to Parma, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Parma in Cuyahoga County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Safe Cleveland suburb, community-centric, family-friendly. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Parma in Cuyahoga County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Safe Cleveland suburb, community-centric, family-friendly. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to parma oh',
       'parma oh movers',
@@ -109,7 +109,7 @@ export const parmaOhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Parma delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast Ohio corridors into Cuyahoga County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, basement storage, and patio furniture common among Michigan and Pennsylvania spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Parma and Cleveland-suburb logistics. Polish Village narrow streets frequently require shuttle trucks. Ranch homes with basement stairwells may need long carries and additional labor. Suburban cul-de-sacs may need street staging. Michigan and Pennsylvania cross-border closing clusters (May–September) compress carrier availability on I-71 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ohio-bound shipments from Michigan, Pennsylvania, New York, and beyond.',
@@ -118,7 +118,7 @@ export const parmaOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Parma corridor',
       paragraphs: [
-        'Cuyahoga County is the primary jurisdiction for Parma city (ZIP 44129), Cleveland, and surrounding inner-ring suburbs. Our Cuyahoga County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Polish Village shuttle deliveries, ranch-home basement accessorial protocols, and cross-border closing coordination from Michigan and Pennsylvania origins.',
+        'Cuyahoga County is the primary jurisdiction for Parma city (ZIP 44129), Cleveland, and surrounding inner-ring suburbs. Our Cuyahoga County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Polish Village shuttle deliveries, ranch-home basement accessorial protocols, and cross-border closing coordination from Michigan and Pennsylvania origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Michigan, Pennsylvania, New York, and California into the Parma Cleveland-suburb corridor. Pair a reputable interstate linehaul carrier with a Cuyahoga County local crew for final-mile shuttle service when your narrow street, basement stairwell, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Mentor guide for lakefront comparison, our Cleveland guide for urban healthcare-hub living, our Columbus guide for Silicon Heartland growth, our Pennsylvania statewide hub, our Michigan statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 44129.',
         'Community-centric suburban living, Cleveland healthcare hiring, and family-friendly neighborhood character shape preferences across Parma. Families often target Ridge Road and established blocks for school reputation and retail access. Polish Village buyers gravitate toward cultural corridor bungalows with walkable dining. Professionals frequently choose ranch inventory near I-480 and I-71 corridor employment. Wherever you land in Parma, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const parmaOhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const parmaOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Parma?',
       answer:
-        'From Michigan, Pennsylvania, New York, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, ranch or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Michigan, Pennsylvania, New York, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, ranch or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Parma compare to Cleveland for moving costs?',

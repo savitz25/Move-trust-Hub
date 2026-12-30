@@ -7,7 +7,7 @@ export const kansasCityMoContent: CityHubContent = {
     title:
       'Moving to Kansas City, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kansas City in Jackson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural giant with Crossroads Arts District, River Market, Northland growth, BBQ heritage, Union Station, and Power & Light. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kansas City in Jackson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Cultural giant with Crossroads Arts District, River Market, Northland growth, BBQ heritage, Union Station, and Power & Light. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kansas city mo',
       'kansas city mo movers',
@@ -109,7 +109,7 @@ export const kansasCityMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Kansas City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-70, I-35, and I-435 corridor routes into Jackson County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, wine collections, and patio furniture common among corporate relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Jackson County and Kansas City metro logistics. Crossroads Arts District and Power & Light buildings frequently require COI filings, freight elevator reservations, and HOA move-day gate coordination that can add half a day to delivery scheduling. River Market walk-ups and Northland cul-de-sacs in Parkville and Gladstone often need shuttle trucks when 53-foot trailers cannot navigate tight turns or low tree canopy. Summer corporate closing season (May–September) compresses carrier availability along I-70 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Illinois, Kansas, Texas, California, and New York.',
@@ -118,7 +118,7 @@ export const kansasCityMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Kansas City corridor',
       paragraphs: [
-        'Jackson County is the primary jurisdiction for Kansas City (ZIP 64108), Lee\'s Summit, Independence, and surrounding Missouri-side metro communities. Our Jackson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crossroads Arts District tower protocols, River Market shuttle staging, and Northland HOA move-day reservations in Parkville and Gladstone.',
+        'Jackson County is the primary jurisdiction for Kansas City (ZIP 64108), Lee\'s Summit, Independence, and surrounding Missouri-side metro communities. Our Jackson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Crossroads Arts District tower protocols, River Market shuttle staging, and Northland HOA move-day reservations in Parkville and Gladstone.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and New York into Jackson County. Pair a reputable interstate linehaul carrier with a Jackson County local crew for final-mile shuttle service when your Crossroads high-rise, River Market walk-up, or Northland cul-de-sac requires it. Households still weighing Missouri destinations should cross-link to our Lee\'s Summit guide for Longview Lake prestige and top-school comparison, our Liberty guide for Northland square charm, our Chesterfield guide for St. Louis west-county executive inventory, our Springfield guide for Ozark urban value, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 64108.',
         'Corporate transfer volume, Crossroads creative inbound, and Kansas state-line spillover shape neighborhood preferences across Kansas City. Cerner and Hallmark professionals often target the Crossroads Arts District and Power & Light for walk-to-work proximity and downtown culture. Families prioritizing Northland new-build inventory gravitate toward Parkville and Gladstone while preserving Jackson County school catchments. Illinois and New York spillover buyers frequently choose River Market townhomes for walkable food-and-farm culture at lower carrying costs than coastal metros. Texas and California transferees gravitate toward Crossroads lofts for gallery district amenities. Wherever you land in Kansas City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const kansasCityMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const kansasCityMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kansas City?',
       answer:
-        'From Illinois, Kansas, Texas, California, and New York origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Crossroads or Northland accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Texas, California, and New York origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Crossroads or Northland accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kansas City compare to Lee\'s Summit for moving costs?',

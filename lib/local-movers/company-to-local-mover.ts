@@ -3,6 +3,7 @@ import {
   deriveUsdotRegistrationStatus,
   hasFmcsaOutOfServiceOrder,
 } from '@/lib/fmcsa/carrier-fields';
+import { matchedFmcsaCarrierRecord, storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import type { LocalMover, RegulatoryStanding } from '@/lib/local-movers/types';
 
@@ -14,9 +15,6 @@ type CompanyMoverSource = {
   usdot_number?: string | null;
   mc_number?: string | null;
   fmcsa_safety_rating?: string | null;
-  bbb_rating?: string | null;
-  overall_rating?: number | null;
-  review_count?: number | null;
   services?: unknown;
   specialties?: unknown;
   service_scope?: string | null;
@@ -32,12 +30,6 @@ type CompanyMoverSource = {
 
 const RECENT_MS = 1000 * 60 * 60 * 24 * 30; // 30 days
 
-function asCarrier(value: unknown): Record<string, unknown> | null {
-  return value && typeof value === 'object' && !Array.isArray(value)
-    ? (value as Record<string, unknown>)
-    : null;
-}
-
 /**
  * public.companies has no usdot_status column.
  * USDOT registration comes only from fmcsa_raw.statusCode.
@@ -45,7 +37,8 @@ function asCarrier(value: unknown): Record<string, unknown> | null {
  * state licenses stay separate and are never collapsed into that label.
  */
 export function resolveRegulatoryStanding(company: CompanyMoverSource): RegulatoryStanding {
-  const carrier = asCarrier(company.fmcsa_raw);
+  // Only a carrier record for this USDOT. A failed lookup or another USDOT's record says nothing.
+  const carrier = matchedFmcsaCarrierRecord(company.fmcsa_raw, company.usdot_number);
   const registration = deriveUsdotRegistrationStatus(carrier);
   const hasRegistrationEvidence =
     carrier != null && Object.prototype.hasOwnProperty.call(carrier, 'statusCode');
@@ -103,8 +96,6 @@ export function companyToLocalMover(company: CompanyMoverSource): LocalMover {
     id: `directory-${company.slug}`,
     name: company.name,
     profileSlug: company.slug,
-    rating: Number(company.overall_rating) || 0,
-    reviewCount: company.review_count || 0,
     shortDescription: company.short_description || '',
     services: mapServices(company.services),
     specialties: Array.isArray(company.specialties) ? (company.specialties as string[]) : [],
@@ -112,7 +103,6 @@ export function companyToLocalMover(company: CompanyMoverSource): LocalMover {
     mcNumber: company.mc_number || undefined,
     fmcsaSafetyRating:
       (company.fmcsa_safety_rating as LocalMover['fmcsaSafetyRating']) || 'Not Rated',
-    bbbRating: company.bbb_rating || undefined,
     city: hq.city,
     headquartersState: hq.stateCode,
     listingSource: 'directory',
@@ -121,9 +111,11 @@ export function companyToLocalMover(company: CompanyMoverSource): LocalMover {
     entityType: company.entity_type ?? null,
     lastUpdated: lastUpdated || undefined,
     recentlyAdded: isRecentlyAdded(lastUpdated),
-    outOfService: regulatoryStanding.outOfServiceOrder,
-    authorityActive:
-      company.authority_active === undefined ? null : company.authority_active,
+    outOfService:
+      regulatoryStanding.outOfServiceOrder ||
+      // False is the column's default. It means "no order" only with an FMCSA record stored.
+      (company.out_of_service === false && company.fmcsa_raw ? false : undefined),
+    authorityActive: storedAuthorityActive(company),
     usdotStatus: resolveUsdotStatus(regulatoryStanding),
     regulatoryStanding,
   };

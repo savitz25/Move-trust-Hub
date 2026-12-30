@@ -31,7 +31,7 @@ export const indianaClusterContent: IndianaClusterContent = {
     title:
       'Moving to Indiana (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Indiana inbound moving guides for Carmel, Fishers, Indianapolis, Noblesville, Greenwood, Columbus, Fort Wayne, Bloomington, Muncie, and Evansville. Exceptional affordability, Silicon Heartland tech growth, top-ranked suburbs, manufacturing & healthcare jobs. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Indiana inbound moving guides for Carmel, Fishers, Indianapolis, Noblesville, Greenwood, Columbus, Fort Wayne, Bloomington, Muncie, and Evansville. Exceptional affordability, Silicon Heartland tech growth, top-ranked suburbs, manufacturing & healthcare jobs. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to indiana',
       'indiana movers',
@@ -48,7 +48,7 @@ export const indianaClusterContent: IndianaClusterContent = {
     canonicalPath: '/moving-to/indiana',
   },
   heroSubheadline:
-    'Indiana ranks among the Midwest\'s most strategically attractive inbound relocation markets for 2026 — a Hoosier State where exceptional housing affordability, Silicon Heartland tech and manufacturing growth, healthcare employment stability, and nationally ranked suburban school districts coexist with distinct lifestyle corridors from Carmel\'s #1-in-America master-planned prestige and Fishers\' #2-ranked entrepreneurial energy to Indianapolis\'s thriving capital tech boom, Columbus\'s Cummins-powered architectural gem economy, Fort Wayne\'s riverfront redevelopment, Bloomington\'s Indiana University vibrancy, and Evansville\'s tri-state river-city value. Whether you prioritize Hamilton County elite schools, Indy southside commercial convenience, heartland corporate corridors, or college-town affordability, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Indiana ranks among the Midwest\'s most strategically attractive inbound relocation markets for 2026 — a Hoosier State where exceptional housing affordability, Silicon Heartland tech and manufacturing growth, healthcare employment stability, and nationally ranked suburban school districts coexist with distinct lifestyle corridors from Carmel\'s #1-in-America master-planned prestige and Fishers\' #2-ranked entrepreneurial energy to Indianapolis\'s thriving capital tech boom, Columbus\'s Cummins-powered architectural gem economy, Fort Wayne\'s riverfront redevelopment, Bloomington\'s Indiana University vibrancy, and Evansville\'s tri-state river-city value. Whether you prioritize Hamilton County elite schools, Indy southside commercial convenience, heartland corporate corridors, or college-town affordability, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a tech role along Indianapolis\'s Silicon Heartland corridor, settling Carmel\'s #1-ranked master-planned schools and arts district, joining Fishers\' Geist Reservoir entrepreneurial suburbs, relocating to Noblesville\'s historic county-seat acreage near Ruoff Music Center, targeting Greenwood\'s southside parks with a short Indy commute, moving into Columbus\'s Cummins-powered architectural community, choosing Fort Wayne\'s second-largest-city riverfront growth, enrolling in Bloomington\'s Indiana University arts-and-outdoor lifestyle, downsizing to Muncie\'s affordable Ball State corridor, or settling Evansville\'s tri-state manufacturing-and-healthcare hub, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Indiana moves involve Midwest corridor logistics that generic relocation guides overlook: Hamilton County master-planned cul-de-sac shuttle staging, Indianapolis downtown loft COI coordination, I-65 and I-70 cross-state closing clusters, Geist Reservoir driveway accessorials in Fishers, Cummins corporate relocation peaks in Columbus, Fort Wayne riverfront narrow-street deliveries, Indiana University semester closing clusters in Bloomington, and Ohio River bridge scheduling near Evansville — factors our city guides surface so you can plan with confidence.',
@@ -135,7 +135,7 @@ export const indianaClusterContent: IndianaClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Indiana delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-65, I-70, and I-69 corridors into Indiana. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Indiana-specific accessorials. Hamilton County master-planned cul-de-sacs frequently require shuttle trucks. Indianapolis downtown lofts may need COI coordination and elevator reservations. Geist Reservoir properties in Fishers may need long carries. Indiana University semester closings (August) and Cummins corporate relocation peaks compress schedules — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -154,12 +154,12 @@ export const indianaClusterContent: IndianaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

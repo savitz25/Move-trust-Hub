@@ -7,7 +7,7 @@ export const camdenMeContent: CityHubContent = {
     title:
       'Moving to Camden, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Camden in Knox County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Jewel of the Coast, Camden Harbor, Megunticook River, Camden Hills State Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Camden in Knox County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Jewel of the Coast, Camden Harbor, Megunticook River, Camden Hills State Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to camden me',
       'camden maine movers',
@@ -109,7 +109,7 @@ export const camdenMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Camden delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast and cross-country corridors into Knox County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, boating and outdoor recreation gear, antique collections, and patio furniture common among harbor-village relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Knox County and Camden harbor-village logistics. Camden Harbor village deliveries frequently require shuttle trucks on narrow Main Street and High Street lanes with limited truck access. Beauchamp Point waterfront properties often need driveway long carries and careful scheduling around Megunticook River bridge traffic. Summer tourism closing clusters (May–September) compress carrier availability on Route 1 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New Hampshire, New York, California, Texas, Florida, and beyond.',
@@ -118,7 +118,7 @@ export const camdenMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Camden corridor',
       paragraphs: [
-        'Knox County is the primary jurisdiction for Camden (ZIP 04843) and surrounding Midcoast Maine communities including Rockland and Thomaston. Our Knox County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Camden Harbor village shuttle deliveries, Beauchamp Point waterfront accessorial protocols, and Camden Hills hillside staging.',
+        'Knox County is the primary jurisdiction for Camden (ZIP 04843) and surrounding Midcoast Maine communities including Rockland and Thomaston. Our Knox County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Camden Harbor village shuttle deliveries, Beauchamp Point waterfront accessorial protocols, and Camden Hills hillside staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Camden Midcoast corridor, with California, Texas, and Florida cross-country routes serving harbor-village relocations seasonally. Pair a reputable interstate linehaul carrier with a Knox County local crew for final-mile shuttle service when your village walk-up, waterfront estate, or hillside property requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Brunswick guide for Bowdoin college-town living, our Falmouth guide for affluent-suburban comparison, our South Portland guide for waterfront commercial corridors, our Bangor guide for central Maine value, our Biddeford guide for mill-district comeback comparison, our Kennebunk guide for historic coastal luxury, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our Texas statewide hub, our Florida statewide hub, our California statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04843.',
         'Harbor-village prestige demand, Megunticook River recreation growth, and Massachusetts-California Midcoast spillover shape neighborhood preferences across Camden. Healthcare and arts professionals often target the village core and High Street for Rockland employment proximity. Waterfront buyers gravitate toward Beauchamp Point and Camden Harbor inventory. Outdoor-recreation households frequently choose Camden Hills and Megunticook Lake for summit and lake access. Retirees from Florida and California target captain\'s homes for village walkability. Wherever you land in Camden, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -187,12 +187,12 @@ export const camdenMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -245,7 +245,7 @@ export const camdenMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Camden?',
       answer:
-        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, harbor-village or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, harbor-village or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Camden compare to Portland for moving costs?',

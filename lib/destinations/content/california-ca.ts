@@ -31,7 +31,7 @@ export const californiaClusterContent: CaliforniaClusterContent = {
     title:
       'Moving to California (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore California inbound moving guides for Sacramento, Inland Empire, Bakersfield, Fresno, Stockton, Modesto, San Diego, Ventura/Oxnard, Palmdale/Lancaster, and Redding. Inland affordability vs coastal costs, FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore California inbound moving guides for Sacramento, Inland Empire, Bakersfield, Fresno, Stockton, Modesto, San Diego, Ventura/Oxnard, Palmdale/Lancaster, and Redding. Inland affordability vs coastal costs, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to california',
       'california movers',
@@ -47,7 +47,7 @@ export const californiaClusterContent: CaliforniaClusterContent = {
     canonicalPath: '/moving-to/california',
   },
   heroSubheadline:
-    'California remains America\'s largest domestic relocation market in 2026 — but the migration story has shifted. Coastal metros like San Francisco and Los Angeles continue to see net outbound volume toward Texas, Arizona, Idaho, and Nevada, while Sacramento, the Central Valley, Inland Empire, and select affordable Southern California corridors absorb households seeking California jobs, climate, and lifestyle at lower housing costs. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'California remains America\'s largest domestic relocation market in 2026 — but the migration story has shifted. Coastal metros like San Francisco and Los Angeles continue to see net outbound volume toward Texas, Arizona, Idaho, and Nevada, while Sacramento, the Central Valley, Inland Empire, and select affordable Southern California corridors absorb households seeking California jobs, climate, and lifestyle at lower housing costs. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are relocating from the Bay Area to Sacramento for capital-region tech and government jobs, from Los Angeles to Riverside or San Bernardino for logistics employment and suburban affordability, from Seattle or Texas into Fresno or Bakersfield for Central Valley family living, or from coastal premiums into San Diego North County, Ventura/Oxnard, or Antelope Valley master-planned communities, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. California moves involve logistics that generic guides overlook: intrastate Bay Area-to-Central Valley lane congestion, summer heat loading windows in the San Joaquin Valley, Inland Empire warehouse-corridor traffic, HOA move-day scheduling across master-planned subdivisions, and wildfire-season delivery contingency planning — factors our city guides surface so you can plan with confidence.',
@@ -133,7 +133,7 @@ export const californiaClusterContent: CaliforniaClusterContent = {
     {
       heading: 'How to choose an interstate or intrastate mover for a California delivery',
       paragraphs: [
-        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. For pure California intrastate moves (for example, San Jose to Fresno), verify the carrier\'s California PUC authority in addition to FMCSA credentials when applicable.',
+        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. For pure California intrastate moves (for example, San Jose to Fresno), verify the carrier\'s California PUC authority in addition to FMCSA credentials when applicable.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-5, I-80, and I-10 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about California-specific accessorials. Master-planned HOA communities across the Inland Empire, Antelope Valley, and Sacramento suburbs may require move-in certificates, COI paperwork, and shuttle staging. Central Valley agricultural properties can involve long driveway carries. San Diego high-rises and downtown Sacramento condos need elevator reservations. Wildfire season (late summer through fall) may affect northern corridor delivery windows — confirm contingency language in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -150,12 +150,12 @@ export const californiaClusterContent: CaliforniaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

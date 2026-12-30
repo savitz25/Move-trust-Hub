@@ -7,7 +7,7 @@ export const stillwaterMnContent: CityHubContent = {
     title:
       'Moving to Stillwater, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Stillwater in Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic St. Croix River escape, river bluffs, lift bridge, downtown Stillwater charm. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Stillwater in Washington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic St. Croix River escape, river bluffs, lift bridge, downtown Stillwater charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to stillwater mn',
       'stillwater mn movers',
@@ -109,7 +109,7 @@ export const stillwaterMnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Stillwater delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-94 and Highway 36 corridor routes into Washington County. Use our room-by-room calculator to document cubic feet and estimated weight — include antique collections, basement storage, and patio furniture common among lifestyle relocations and Wisconsin spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Washington County and Stillwater river-town logistics. Downtown Stillwater buildings frequently require shuttle trucks, narrow-street staging, and summer tourism-traffic scheduling that can add half a day to delivery windows. South Hill bluff estates often need long carries up graded driveways when standard trailers cannot safely navigate steep approaches. Summer tourism season (May–September) compresses carrier availability along the lift bridge corridor — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Minnesota-bound shipments from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const stillwaterMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Stillwater corridor',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Stillwater (ZIP 55082), Woodbury, and surrounding east-metro and St. Croix River communities. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Stillwater narrow-street shuttle staging, South Hill bluff long carries, and Brown\'s Creek trail-corridor deliveries.',
+        'Washington County is the primary jurisdiction for Stillwater (ZIP 55082), Woodbury, and surrounding east-metro and St. Croix River communities. Our Washington County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown Stillwater narrow-street shuttle staging, South Hill bluff long carries, and Brown\'s Creek trail-corridor deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Washington County. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your downtown Stillwater walk-up, South Hill bluff estate, or Brown\'s Creek cul-de-sac requires it. Households still weighing Minnesota destinations should cross-link to our Woodbury guide for east-metro master-planned comparison, our Eagan guide for MSP airport south-metro convenience, our Edina guide for Galleria prestige, our Plymouth guide for Medicine Lake west-metro balance, our Rochester guide for Mayo Clinic med-tech corridor, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55082.',
         'Wisconsin cross-river spillover, lifestyle relocation demand, and St. Croix River recreation culture shape neighborhood preferences across Stillwater. Wisconsin households often target downtown Stillwater and Oak Park Heights for cross-river convenience and walkable density. Illinois and Iowa spillover buyers frequently choose South Hill bluff colonials for recreation access and historic character. Florida and New York retirees gravitate toward Brown\'s Creek trail corridors and river-view inventory. Wherever you land in Stillwater, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const stillwaterMnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const stillwaterMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Stillwater?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or South Hill accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or South Hill accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Stillwater compare to Woodbury for moving costs?',

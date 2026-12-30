@@ -7,7 +7,7 @@ export const charlestonWvContent: CityHubContent = {
     title:
       'Moving to Charleston, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Charleston, West Virginia\'s state capital? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Government, healthcare, and finance employment with a growing arts and food scene along the Kanawha River. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Charleston, West Virginia\'s state capital? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Government, healthcare, and finance employment with a growing arts and food scene along the Kanawha River. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to charleston wv',
       'charleston wv movers',
@@ -109,7 +109,7 @@ export const charlestonWvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Charleston delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-64 and I-77 corridors into Kanawha County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups common among state employees, and arts-district loft furnishings. Send the same inventory to every carrier you compare.',
         'Ask about Kanawha County and Charleston urban logistics. Historic East End properties may require shuttle trucks on narrow streets near the Capitol Complex. South Hills hillside driveways frequently cannot accommodate 53-foot trailers. Riverfront condos may need elevator reservations and building COI paperwork. Legislative-session turnover (January–March) and summer family-relocation peaks compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for West Virginia-bound shipments.',
@@ -118,7 +118,7 @@ export const charlestonWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Charleston corridor',
       paragraphs: [
-        'Kanawha County is the primary jurisdiction for Charleston (ZIP 25301), South Hills, Kanawha City, Cross Lanes, Dunbar, and the greater I-64 central West Virginia corridor. Our Kanawha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Capitol Complex session-season deliveries, historic East End shuttle protocols, and South Hills hillside staging.',
+        'Kanawha County is the primary jurisdiction for Charleston (ZIP 25301), South Hills, Kanawha City, Cross Lanes, Dunbar, and the greater I-64 central West Virginia corridor. Our Kanawha County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Capitol Complex session-season deliveries, historic East End shuttle protocols, and South Hills hillside staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Ohio, Kentucky, and North Carolina into the I-64 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Kanawha County local crew for final-mile shuttle service when your historic downtown property, hillside home, or condo building requires it. Households still weighing Appalachian urban corridors should cross-link to our Hurricane & Teays Valley guide for I-64 suburban family growth, our Morgantown guide for WVU research-market comparison, our Bridgeport guide for Harrison County schools, our Richmond guide for Virginia capital-city comparison, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25301.',
         'Charleston\'s CAMC and Thomas Health campuses, Capitol Complex employment, and East End arts corridor shape neighborhood demand across Kanawha County. State employees often target downtown and South Hills proximity to government offices. Healthcare professionals cluster near hospital campuses in Kanawha City and South Hills. Young professionals and creatives favor East End walkability and riverfront trail access. Wherever you land in the county, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const charlestonWvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const charlestonWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Charleston?',
       answer:
-        'From Virginia, Ohio, Kentucky, North Carolina, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Ohio, Kentucky, North Carolina, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Charleston compare to Richmond for moving costs?',

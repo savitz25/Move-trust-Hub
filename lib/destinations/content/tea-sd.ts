@@ -7,7 +7,7 @@ export const teaSdContent: CityHubContent = {
     title:
       'Moving to Tea, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Tea in Lincoln County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Neighborly commuter safe-haven, Legacy Parkway corridor, between Sioux Falls and Harrisburg. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Tea in Lincoln County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Neighborly commuter safe-haven, Legacy Parkway corridor, between Sioux Falls and Harrisburg. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tea sd',
       'tea south dakota movers',
@@ -109,7 +109,7 @@ export const teaSdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Tea delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-29 and Lincoln County corridor routes into Tea. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among Sioux Falls corporate relocations and Minnesota spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Lincoln County and Tea logistics. Legacy Parkway builder subdivisions frequently require HOA move-day reservations and gate coordination during May–September closing clusters. Cul-de-sac neighborhoods on newer blocks may need shuttle trucks when 53-foot trailers cannot navigate dead-end approaches. Lincoln County school-year peaks (May and August) compress carrier availability — book early and confirm delivery spread windows in writing. Winter moves (November–March) require cold-weather handling protocols on I-29 routes from Minnesota and Iowa origins.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for South Dakota-bound shipments from Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const teaSdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Tea corridor',
       paragraphs: [
-        'Lincoln County is the primary jurisdiction for Tea (ZIP 57064), Harrisburg, and surrounding Sioux Falls metro southern growth communities. Our Lincoln County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Legacy Parkway builder-subdivision deliveries, cul-de-sac shuttle protocols, and HOA move-day accessorial requirements.',
+        'Lincoln County is the primary jurisdiction for Tea (ZIP 57064), Harrisburg, and surrounding Sioux Falls metro southern growth communities. Our Lincoln County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Legacy Parkway builder-subdivision deliveries, cul-de-sac shuttle protocols, and HOA move-day accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-29 lanes from Minnesota, Iowa, Nebraska, and Colorado into the Tea Lincoln corridor. Pair a reputable interstate linehaul carrier with a Lincoln County local crew for final-mile shuttle service when your Legacy Parkway subdivision, cul-de-sac colonial, or patio-home delivery requires it. Households still weighing South Dakota destinations should cross-link to our Sioux Falls guide for economic powerhouse comparison, our Harrisburg guide for explosive master-planned growth inventory, our Brandon guide for Brandon Valley premium school enclave comparison, our Brookings guide for SDSU college-town culture, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57064.',
         'Legacy Parkway corridor development, Sioux Falls employment density, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Tea. Corporate commuters often target Legacy Parkway subdivisions for deliberate Sioux Falls-Harrisburg arterial access and newer-build inventory. Families prioritizing established community character gravitate toward mature Tea neighborhoods while preserving Lincoln County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose patio ranches and builder colonials for growth-suburb value at lower carrying costs than coastal metros — though still at Lincoln County metro premiums versus rural South Dakota alternatives. Wherever you land in Tea, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const teaSdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const teaSdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Tea?',
       answer:
-        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Legacy Parkway or cul-de-sac accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Legacy Parkway or cul-de-sac accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Tea compare to Harrisburg for moving costs?',

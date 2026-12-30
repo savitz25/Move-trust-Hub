@@ -7,7 +7,7 @@ export const bowlingGreenKyContent: CityHubContent = {
     title:
       'Moving to Bowling Green, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bowling Green in Warren County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Booming industrial engine, WKU, Corvette plant. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bowling Green in Warren County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Booming industrial engine, WKU, Corvette plant. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bowling green ky',
       'bowling green ky movers',
@@ -109,7 +109,7 @@ export const bowlingGreenKyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bowling Green delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-65 corridor routes into Warren County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, and garage storage common among Tennessee spillover households and Corvette plant relocations. Send the same inventory to every carrier you compare.',
         'Ask about Warren County and Bowling Green suburban logistics. Plum Springs and newer Scottsville Road subdivisions frequently require HOA move-day reservations, gate codes, and driveway weight restrictions that can add half a day to delivery coordination. Downtown Bowling Green historic homes may need narrow-street shuttle staging. WKU-adjacent buildings may need elevator scheduling during campus move-in peaks. Summer builder closing season (May–September) compresses carrier availability along I-65 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kentucky-bound shipments from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const bowlingGreenKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bowling Green corridor',
       paragraphs: [
-        'Warren County is the primary jurisdiction for Bowling Green (ZIP 42101), Plum Springs, Smiths Grove, and surrounding western Kentucky communities along I-65. Our Warren County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Corvette plant corridor HOA protocols, Plum Springs new-build accessorials, and downtown Bowling Green historic-district scheduling.',
+        'Warren County is the primary jurisdiction for Bowling Green (ZIP 42101), Plum Springs, Smiths Grove, and surrounding western Kentucky communities along I-65. Our Warren County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Corvette plant corridor HOA protocols, Plum Springs new-build accessorials, and downtown Bowling Green historic-district scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper South and Midwest lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Warren County. Pair a reputable interstate linehaul carrier with a Warren County local crew for final-mile shuttle service when your Plum Springs townhome, downtown Bowling Green historic home, Scottsville Road cul-de-sac, or WKU-adjacent building requires it. Households still weighing Kentucky destinations should cross-link to our Elizabethtown guide for EV battery Hub City growth along I-65, our Owensboro guide for riverfront affordability, our Louisville guide for Jefferson County cultural depth, our Lexington guide for Bluegrass intellectual culture, our Georgetown guide for Toyota manufacturing stability, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 42101.',
         'Corvette plant employment, WKU academic demand, and Tennessee spillover volume shape neighborhood preferences across Bowling Green. Manufacturing and supply-chain professionals often target Plum Springs and the Corvette plant corridor for commute alignment and new-build inventory. WKU faculty and students frequently choose campus-adjacent neighborhoods with deliberate academic-calendar move timing. Families prioritizing retail convenience gravitate toward the Scottsville Road corridor while preserving Warren County school access. Tennessee and Illinois spillover buyers gravitate toward Plum Springs subdivisions for large-lot value at lower per-square-foot costs than origin-state suburbs. Wherever you land in Bowling Green, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const bowlingGreenKyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const bowlingGreenKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bowling Green?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Plum Springs or Scottsville Road accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Plum Springs or Scottsville Road accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bowling Green compare to Elizabethtown for moving costs?',

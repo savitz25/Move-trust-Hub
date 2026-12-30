@@ -7,7 +7,7 @@ export const fredericksburgCulpeperVaContent: CityHubContent = {
     title:
       'Moving to Fredericksburg & Culpeper, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fredericksburg or Culpeper along Virginia\'s I-95 corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. NoVA spillover, D.C. commute access, historic downtown. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fredericksburg or Culpeper along Virginia\'s I-95 corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. NoVA spillover, D.C. commute access, historic downtown. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fredericksburg va',
       'fredericksburg va movers',
@@ -29,7 +29,7 @@ export const fredericksburgCulpeperVaContent: CityHubContent = {
     'Fredericksburg and Culpeper anchor Virginia\'s fastest-growing I-95 corridor stretch north of Richmond — a market where families priced out of Arlington, Fairfax, and closer Northern Virginia suburbs trade a longer D.C. commute for historic downtown charm, Stafford and Spotsylvania new-build inventory, and Culpeper County wine-country acreage at meaningfully lower housing costs. VRE commuter-rail access, Marine Corps Base Quantico adjacency, and direct I-95 linehaul from Northeast metros make ZIP 22401 and surrounding corridor communities one of Virginia\'s highest-intent inbound relocation markets for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Fredericksburg city and Culpeper County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fredericksburg and the greater I-95 corridor continue to attract federal employees, defense contractors, remote workers, military families, and young households relocating from closer Northern Virginia, the District of Columbia, New York, New Jersey, and Pennsylvania. Whether you are accepting a Quantico-area assignment, downsizing from a Fairfax townhouse into a Stafford subdivision, or trading a D.C. rental for a Culpeper County farmhouse with weekend vineyard access, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why I-95 corridor households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why I-95 corridor households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Fredericksburg (ZIP 22401), Stafford, Spotsylvania, Massaponax, Lake of the Woods, and Culpeper County\'s full suburban and rural footprint — with cross-links to Richmond, Northern Virginia hubs, and North Carolina and South Carolina corridors for households still comparing Mid-Atlantic relocation markets. Interstate deliveries into the corridor often involve historic-district shuttle trucks, I-95 summer travel congestion, and gated-community trailer restrictions in Stafford subdivisions — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const fredericksburgCulpeperVaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fredericksburg corridor delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-95 corridor routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among federal remote-work households and NoVA downsizers. Send the same inventory to every carrier you compare.',
         'Ask about historic, suburban, and rural logistics. Downtown Fredericksburg\'s historic district requires shuttle trucks on narrow cobblestone-adjacent streets and careful coordination around tourism traffic. Stafford and Spotsylvania gated communities often prohibit 53-foot trailers on interior cul-de-sacs. Culpeper County rural properties may need long carries, gravel-driveway shuttle staging, or smaller equipment on winding Rappahannock-area roads. I-95 summer congestion between Quantico and Fredericksburg routinely delays delivery windows — confirm arrival clauses in writing. These accessorials are standard in the corridor — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For federal and military relocations, confirm whether your carrier coordinates with building management, understands government relocation vendor rules, and distinguishes binding versus non-binding estimate types.',
@@ -118,7 +118,7 @@ export const fredericksburgCulpeperVaContent: CityHubContent = {
       heading: 'County-level mover coverage across Fredericksburg and Culpeper',
       paragraphs: [
         'Fredericksburg city is an independent jurisdiction serving downtown ZIP 22401, the historic district, Central Park commercial corridor, and immediate urban neighborhoods along the Rappahannock River. Stafford County to the northeast captures the highest-volume suburban inbound corridor — Massaponax, North Stafford, and Aquia Harbour communities where NoVA spillover concentrates. Spotsylvania County to the south and west serves Lake of the Woods, Chancellor, and subdivisions popular with Quantico-adjacent military families. Culpeper County to the northwest offers wine-country inventory, rural acreage, and lower price points for households willing to extend the D.C. commute in exchange for land and Shenandoah foothill access.',
-        'Our Fredericksburg directory lists local and regional movers with FMCSA licensing, Google ratings, and corridor cost guides — including teams experienced with historic-district deliveries, Stafford gated-community protocols, and Culpeper rural final-mile logistics. Browse Culpeper County local movers separately if your destination sits west of the city in Brandy Station, Rapidan, or county vineyard communities. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 Northeast lanes from New York, New Jersey, Pennsylvania, and Northern Virginia into the Fredericksburg corridor. Pair a reputable interstate linehaul carrier with a Fredericksburg-area local crew for final-mile shuttle service when your historic street, gated subdivision, or Culpeper gravel driveway requires it.',
+        'Our Fredericksburg directory lists local and regional movers with public registration records where available and corridor cost guides — including teams experienced with historic-district deliveries, Stafford gated-community protocols, and Culpeper rural final-mile logistics. Browse Culpeper County local movers separately if your destination sits west of the city in Brandy Station, Rapidan, or county vineyard communities. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 Northeast lanes from New York, New Jersey, Pennsylvania, and Northern Virginia into the Fredericksburg corridor. Pair a reputable interstate linehaul carrier with a Fredericksburg-area local crew for final-mile shuttle service when your historic street, gated subdivision, or Culpeper gravel driveway requires it.',
         'Households still weighing Mid-Atlantic corridors should cross-link to our Richmond guide for state-capital urban alternatives, our Charlotte and Raleigh–Durham North Carolina guides for Piedmont employment markets, and our Greenville and Spartanburg South Carolina guides for even lower Upstate housing costs. The Fredericksburg corridor\'s VRE stations, I-95 express-lane expansion, and continued Stafford new-build pipeline mean inbound demand will stay elevated through 2026 — medical professionals often target Spotsylvania, federal contractors cluster in Stafford subdivisions with beltway-adjacent highway access, and retirees priced out of closer NoVA frequently land in Culpeper County for four-season wine-country living without surrendering occasional D.C. visits.',
       ],
     },
@@ -156,7 +156,7 @@ export const fredericksburgCulpeperVaContent: CityHubContent = {
     },
     {
       title: 'Browse Fredericksburg local movers',
-      description: '10+ vetted companies with historic-district, Stafford, and I-95 corridor experience.',
+      description: '10+ checked companies with historic-district, Stafford, and I-95 corridor experience.',
       href: '/local-movers/virginia/fredericksburg',
     },
     {
@@ -166,12 +166,12 @@ export const fredericksburgCulpeperVaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -224,7 +224,7 @@ export const fredericksburgCulpeperVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fredericksburg?',
       answer:
-        'From Northern Virginia, D.C., New York, New Jersey, and Pennsylvania origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $10,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or gated-community accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northern Virginia, D.C., New York, New Jersey, and Pennsylvania origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $10,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or gated-community accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Fredericksburg compare to closer Northern Virginia for moving costs?',

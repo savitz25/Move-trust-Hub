@@ -7,7 +7,7 @@ export const laVistaNeContent: CityHubContent = {
     title:
       'Moving to La Vista, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to La Vista in Sarpy County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Civic innovation hub, City Centre development, La Vista Sports Complex, Portal Village amenities. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to La Vista in Sarpy County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Civic innovation hub, City Centre development, La Vista Sports Complex, Portal Village amenities. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to la vista ne',
       'la vista nebraska movers',
@@ -109,7 +109,7 @@ export const laVistaNeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a La Vista delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 and I-29 corridors into La Vista. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and sports equipment common among Iowa and Kansas spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Sarpy County and La Vista logistics. City Centre properties frequently require elevator reservations, COI filings, and loading-dock scheduling during peak development occupancy. La Vista Sports Complex corridor streets may need shuttle trucks during tournament weekends when parking and traffic compress final-mile windows. Portal Village and established subdivisions often require HOA move-day reservations and cul-de-sac shuttle coordination. School-year family relocations (August) and summer closing clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nebraska-bound shipments from Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const laVistaNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the La Vista corridor',
       paragraphs: [
-        'Sarpy County is the primary jurisdiction for La Vista (ZIP 68128), City Centre, Portal Village, Papillion, Gretna, and surrounding Omaha Metro communities. Our Sarpy County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with City Centre elevator deliveries, La Vista Sports Complex corridor shuttle protocols, and Portal Village HOA move-day coordination.',
+        'Sarpy County is the primary jurisdiction for La Vista (ZIP 68128), City Centre, Portal Village, Papillion, Gretna, and surrounding Omaha Metro communities. Our Sarpy County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with City Centre elevator deliveries, La Vista Sports Complex corridor shuttle protocols, and Portal Village HOA move-day coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the La Vista Sarpy corridor. Pair a reputable interstate linehaul carrier with a Sarpy County local crew for final-mile shuttle service when your City Centre property, sports-complex cul-de-sac, or Portal Village gated community requires it. Households still weighing Nebraska destinations should cross-link to our Papillion guide for top-ranked Sarpy County suburb comparison, our Gretna guide for Omaha–Lincoln corridor growth, our Elkhorn guide for West Omaha elite schools, our Omaha guide for economic powerhouse employment, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68128.',
         'Omaha corporate employment, City Centre civic reinvestment, and La Vista Sports Complex family culture shape neighborhood preferences across the community. Young professionals often target City Centre for walkable restaurant and retail density with Omaha commute flexibility. Sports-oriented families gravitate toward La Vista Sports Complex corridors for tournament recreation and youth athletics culture. Iowa, Kansas, South Dakota, and Texas remote workers frequently choose Portal Village and established La Vista blocks for metro-tier affordability without Gretna builder premiums. California and New York downsizers increasingly anchor in City Centre when walkability and civic amenities outweigh suburban cul-de-sac preferences. Wherever you land in La Vista, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const laVistaNeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const laVistaNeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to La Vista?',
       answer:
-        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, City Centre or sports-complex accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, City Centre or sports-complex accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does La Vista compare to Gretna for moving costs?',

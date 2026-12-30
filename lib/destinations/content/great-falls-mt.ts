@@ -7,7 +7,7 @@ export const greatFallsMtContent: CityHubContent = {
     title:
       'Moving to Great Falls, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Great Falls in Cascade County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Montana\'s best budget play, Missouri River corridor, Malmstrom AFB, Gibson Park, River Drive. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Great Falls in Cascade County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Montana\'s best budget play, Missouri River corridor, Malmstrom AFB, Gibson Park, River Drive. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to great falls mt',
       'great falls montana movers',
@@ -109,7 +109,7 @@ export const greatFallsMtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Great Falls delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 and central Montana corridor routes into Cascade County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, hunting and fishing gear, and outdoor recreation equipment common among Malmstrom relocations and Washington spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cascade County and Great Falls logistics. River Drive Missouri River bluff properties frequently require long carries up graded driveways and careful staging on narrow bluff roads. Gibson Park narrow streets often need shuttle trucks and tree-canopy clearance planning. Malmstrom PCS closing clusters (May–September and winter holiday windows) and summer family relocations compress carrier availability along 10th Avenue South and Malmstrom corridor routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Montana-bound shipments from Washington, Idaho, California, Texas, Colorado, New York, and Florida.',
@@ -118,7 +118,7 @@ export const greatFallsMtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Great Falls corridor',
       paragraphs: [
-        'Cascade County is the primary jurisdiction for Great Falls (ZIP 59405) and surrounding central Montana communities along the Missouri River and I-15 corridors. Our Cascade County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with River Drive bluff long carries, Gibson Park shuttle staging, and Malmstrom corridor suburban accessorial protocols.',
+        'Cascade County is the primary jurisdiction for Great Falls (ZIP 59405) and surrounding central Montana communities along the Missouri River and I-15 corridors. Our Cascade County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with River Drive bluff long carries, Gibson Park shuttle staging, and Malmstrom corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, Idaho, California, Texas, Colorado, New York, and Florida into the Great Falls central Montana corridor. Pair a reputable interstate linehaul carrier with a Cascade County local crew for final-mile shuttle service when your River Drive bluff home, Gibson Park narrow street, or Malmstrom corridor cul-de-sac requires it. Households still weighing Montana destinations should cross-link to our Helena guide for state-capital stability comparison, our Billings guide for eastern Montana economic powerhouse scale, our Bozeman guide for Gallatin Valley tech-and-outdoor premiums, our Missoula guide for Clark Fork creative capital culture, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59405.',
         'Malmstrom AFB employment density, Benefis Health System and regional energy-sector hiring, and Washington-California affordable-housing spillover shape neighborhood preferences across Great Falls. Military families often target the Malmstrom corridor and Gibson Park for base-proximate access and established school catchments. River Drive households prioritize Missouri River recreation, bluff views, and trail networks connecting to Giant Springs State Park. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Great Falls, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const greatFallsMtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -230,7 +230,7 @@ export const greatFallsMtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Great Falls?',
       answer:
-        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, River Drive or Malmstrom accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, River Drive or Malmstrom accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Great Falls compare to Bozeman for moving costs?',

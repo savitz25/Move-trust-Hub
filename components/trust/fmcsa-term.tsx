@@ -39,22 +39,22 @@ export function FmcsaTerm({
         title="What is FMCSA?"
         description={description}
         learnMoreHref={showVetLink ? HOW_WE_VET_HREF : FMCSA_GUIDE_HREF}
-        learnMoreLabel={showVetLink ? 'See how we vet movers →' : 'FMCSA guide →'}
+        learnMoreLabel={showVetLink ? 'See how we check movers →' : 'FMCSA guide →'}
         triggerLabel="What does FMCSA mean?"
       />
     </span>
   );
 }
 
-/** Compact helper for “FMCSA Verified” style claims. */
+/** Compact helper for FMCSA record-check claims. */
 export function FmcsaVerifiedExplainer({ className }: { className?: string }) {
   return (
     <InfoTooltip
-      title="FMCSA Verified"
+      title="FMCSA record checked"
       description={FMCSA_VERIFIED_TOOLTIP}
       learnMoreHref={HOW_WE_VET_HREF}
-      learnMoreLabel="See how we vet movers →"
-      triggerLabel="About FMCSA Verified"
+      learnMoreLabel="See how we check movers →"
+      triggerLabel="About this FMCSA record check"
       className={className}
     />
   );

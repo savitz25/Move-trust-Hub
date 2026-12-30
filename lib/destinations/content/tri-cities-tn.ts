@@ -7,7 +7,7 @@ export const triCitiesTnContent: CityHubContent = {
     title:
       'Moving to Johnson City / Kingsport, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to the Tri-Cities? Compare FMCSA-verified movers serving Washington and Sullivan counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to the Tri-Cities? Compare movers’ FMCSA records for Washington and Sullivan counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tri cities tn',
       'johnson city movers',
@@ -25,7 +25,7 @@ export const triCitiesTnContent: CityHubContent = {
       '2026 interstate moving costs to Tri-Cities TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'The Tri-Cities — Johnson City, Kingsport, and Bristol at the Tennessee–Virginia–North Carolina border — combine Appalachian mountain scenery, regional healthcare employment, East Tennessee State University, and pricing well below the Nashville metro in 2026. Florida, North Carolina, Virginia, and Ohio households increasingly choose the Tri-Cities for retirement, remote work, and healthcare careers without surrendering four-season outdoor access. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Washington and Sullivan County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'The Tri-Cities — Johnson City, Kingsport, and Bristol at the Tennessee–Virginia–North Carolina border — combine Appalachian mountain scenery, regional healthcare employment, East Tennessee State University, and pricing well below the Nashville metro in 2026. Florida, North Carolina, Virginia, and Ohio households increasingly choose the Tri-Cities for retirement, remote work, and healthcare careers without surrendering four-season outdoor access. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Washington and Sullivan County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Florida into a Johnson City hillside home with mountain views, moving for an ETSU affiliation in Johnson City, accepting a healthcare transfer into Kingsport\'s regional medical corridor, or downsizing from Ohio into a Sullivan County retirement community, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Tri-Cities moves involve East Tennessee logistics that generic statewide guides overlook: mountain-grade driveways, rural gravel access roads, I-26 and I-81 interchange traffic, and historic downtown streets in Johnson City and Kingsport that may not accommodate full-size trailers — all legitimate cost drivers that should appear in writing before you book.',
@@ -34,22 +34,22 @@ export const triCitiesTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Florida → Tri-Cities',
-      href: '/from-florida-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈680 miles',
     },
     {
       label: 'North Carolina → Tri-Cities',
-      href: '/from-north-carolina-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈120 miles',
     },
     {
       label: 'Virginia → Tri-Cities',
-      href: '/from-virginia-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈90 miles',
     },
     {
       label: 'Ohio → Tri-Cities',
-      href: '/from-ohio-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈420 miles',
     },
   ],
@@ -107,7 +107,7 @@ export const triCitiesTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Tri-Cities delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on East Tennessee mountain routes. Use our room-by-room calculator to document cubic feet and estimated weight — include porch furniture, basement storage, workshop equipment, and downsizing inventory common in Florida and Ohio retirement relocations. Send the same inventory to every carrier you compare.',
         'Ask about mountain and rural logistics. Hillside Johnson City homes, Kingsport river-bluff properties, and rural Sullivan County driveways frequently require shuttle trucks, winch-assisted equipment, or long carries when 53-foot trailers cannot navigate grades or gravel access roads. Historic downtown streets in Johnson City and Kingsport may limit trailer parking. ETSU-area turnover peaks May–August. These accessorials are standard in the Tri-Cities — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Confirm binding or not-to-exceed estimate terms in writing before your load leaves origin.',
@@ -116,7 +116,7 @@ export const triCitiesTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Tri-Cities region',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Johnson City, Jonesborough, and western Tri-Cities communities along the I-26 corridor. Sullivan County covers Kingsport, Bristol, and eastern Tri-Cities neighborhoods bordering Virginia, with Carter County links for Elizabethton and rural mountain addresses. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain shuttle protocols and healthcare-corridor deliveries.',
+        'Washington County is the primary jurisdiction for Johnson City, Jonesborough, and western Tri-Cities communities along the I-26 corridor. Sullivan County covers Kingsport, Bristol, and eastern Tri-Cities neighborhoods bordering Virginia, with Carter County links for Elizabethton and rural mountain addresses. Our Washington County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with mountain shuttle protocols and healthcare-corridor deliveries.',
         'Sullivan County movers serve Kingsport, Bristol, and cross-border Virginia spillover for households comparing both sides of the state line. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Florida, the Carolinas, Virginia, and Ohio into northeast Tennessee. Pair a reputable interstate linehaul carrier with a Washington or Sullivan County local crew for final-mile shuttle service when your hillside driveway or historic downtown street requires it.',
       ],
     },
@@ -162,12 +162,12 @@ export const triCitiesTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

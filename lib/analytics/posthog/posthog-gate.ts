@@ -31,9 +31,14 @@ export function createPosthogClientGate<T>(load: () => Promise<T | null>) {
     inflight = null;
   }
 
+  function peek(): T | null {
+    return client;
+  }
+
   return {
     get,
     reset,
+    peek,
     getStartCount: () => startCount,
   };
 }

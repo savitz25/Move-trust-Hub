@@ -7,7 +7,7 @@ export const middletownDeContent: CityHubContent = {
     title:
       'Moving to Middletown, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Middletown in New Castle County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, Appoquinimink schools, Canterbury master-planned. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Middletown in New Castle County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, Appoquinimink schools, Canterbury master-planned. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to middletown de',
       'middletown de movers',
@@ -109,7 +109,7 @@ export const middletownDeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Middletown delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Route 301 corridor routes into Middletown. Use our room-by-room calculator to document cubic feet and estimated weight — include playroom setups, garage workshop contents, and patio furniture common among growing-family relocations. Send the same inventory to every carrier you compare.',
         'Ask about Middletown-specific builder and HOA logistics. Canterbury and similar master-planned communities often restrict delivery hours, require HOA notification, and coordinate with builders who may not have finished paving driveways when your closing date arrives. Odessa-area historic properties may need shuttle trucks on lanes that prohibit 53-foot trailers. Route 301 construction zones can force detours that add transit time and staging complexity. Confirm delivery spread windows in writing and align them with your builder\'s certificate-of-occupancy timeline.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Delaware-bound shipments from Pennsylvania, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const middletownDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Middletown corridor',
       paragraphs: [
-        'New Castle County is the primary jurisdiction for Middletown (ZIP 19709), Wilmington, Newark, Hockessin, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Canterbury builder deliveries, Odessa historic-property access, and Route 301 corridor staging.',
+        'New Castle County is the primary jurisdiction for Middletown (ZIP 19709), Wilmington, Newark, Hockessin, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Canterbury builder deliveries, Odessa historic-property access, and Route 301 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 and Route 301 corridor lanes from Pennsylvania, Maryland, New Jersey, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Canterbury cul-de-sac, Odessa lane, or active construction street requires it. Households still weighing Delaware growth corridors should cross-link to our Smyrna guide for Kent County Route 1 commuter comparison, our Newark guide for college-town walkability, our Wilmington guide for corporate urban living, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19709.',
         'Appoquinimink school demand, builder pipeline volume, and Philadelphia commuter spillover shape neighborhood preferences across Middletown. Families prioritizing new construction and community amenities often target Canterbury and Whitehall. Buyers seeking historic character gravitate toward Odessa-area renovations. Commuters wanting retail convenience choose Route 301 corridor townhomes. Wherever you land in Middletown, equal cubic-footage quotes, builder-coordination disclosure, and written HOA requirements remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const middletownDeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const middletownDeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Middletown?',
       answer:
-        'From New York, New Jersey, Pennsylvania, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Canterbury or Odessa accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Pennsylvania, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Canterbury or Odessa accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Middletown compare to Smyrna for moving costs?',

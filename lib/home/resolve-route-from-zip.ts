@@ -1,7 +1,8 @@
 import 'server-only';
 
-import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
+import { hasConfirmedInterstateAuthority } from '@/lib/fmcsa/interstate-authority';
 import { getUnifiedDirectoryCompanies } from '@/lib/directory/unified-directory';
+import { companiesForHomeRoute } from '@/lib/home/home-route-companies';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import {
   resolveCountyFromCoords,
@@ -12,8 +13,21 @@ import {
   resolveLocalMoversHref,
   type CountyMatchMethod,
 } from '@/lib/home/resolve-local-movers-href';
-import type { MoverCoverageTier } from '@/lib/home/rank-movers-for-route';
+import { applyShopperBrand } from '@/lib/companies/shopper-brand';
+import {
+  backfillDeniesHouseholdGoodsMotorCarrier,
+  hasBackfilledHouseholdGoodsMotorCarrier,
+} from '@/lib/fmcsa/hhg-authority-backfill';
+import {
+  fmcsaComplaintsOnFile,
+  servesStateOnFile,
+  yearsOnFile,
+  type HouseholdGoodsEvidence,
+  type MoverCoverageTier,
+  type RankedCompany,
+} from '@/lib/home/rank-movers-for-route';
 import type { Company } from '@/types';
+import type { RatingProvenance } from '@/lib/verification/rating-provenance';
 
 export type { CountyMatchMethod };
 export {
@@ -26,16 +40,38 @@ export type HomeRouteMover = {
   name: string;
   headquarters: string;
   overallRating: number;
-  reviewCount: number;
+  /** Null when no review count is on file. Zero is an explicit zero. */
+  reviewCount: number | null;
   reputationScore: number;
   isVerified: boolean;
   usdotNumber: string;
   mcNumber: string;
+  entityType?: string | null;
   shortDescription: string;
   services: string[];
   /** local (county) → state → national for shortlist ranking UI */
   coverageTier?: MoverCoverageTier;
+  /** Fact that confirmed household-goods eligibility for this shortlist. */
+  householdGoodsEvidence?: HouseholdGoodsEvidence | null;
+  /** SAFER HHG audit, cargo, reviewed SAFER, or the FL/NJ SAFER licensing backfill. Not the default gate. */
+  householdGoodsAuthorityOnFile?: boolean;
+  /** Named review source. A catalog rating without this stays off the card. */
+  ratingProvenance?: RatingProvenance | null;
+  /**
+   * Miles from the pickup point to the headquarters city, for display. Null when
+   * unknown or only county-level (the list is still ordered by the county estimate).
+   */
+  pickupMiles?: number | null;
+  /** Record says it serves the destination state. Null when not on file or no destination. */
+  servesDestinationState?: boolean | null;
+  /** Years in business on file. Null when not on file. */
+  yearsOnFile?: number | null;
+  /** FMCSA complaints on file (last 2 years). Null when FMCSA was never checked. */
+  fmcsaComplaints?: number | null;
 };
+
+/** Movers sent per route. The wizard filters this pool on the page. */
+export const ROUTE_MOVER_POOL = 30;
 
 export type HomeRouteResult = {
   from: UsZipPlace;
@@ -45,6 +81,10 @@ export type HomeRouteResult = {
   calculatorHref: string;
   localAreaLabel: string;
   topMovers: HomeRouteMover[];
+  /** Companies on file that are not confirmed household-goods movers. */
+  extraMovers: HomeRouteMover[];
+  /** How many of those companies are on file for this pickup. */
+  hiddenOnFile: number;
   /** How the county page was chosen (analytics / debugging). */
   countyMatchMethod?: CountyMatchMethod;
 };
@@ -53,9 +93,10 @@ export function toHomeRouteMover(
   company: Company,
   coverageTier?: MoverCoverageTier
 ): HomeRouteMover {
+  const shown = applyShopperBrand(company);
   return {
-    slug: company.slug,
-    name: company.name,
+    slug: shown.slug,
+    name: shown.name,
     headquarters: company.headquarters,
     overallRating: company.overallRating,
     reviewCount: company.reviewCount,
@@ -63,9 +104,52 @@ export function toHomeRouteMover(
     isVerified: company.isVerified,
     usdotNumber: company.usdotNumber,
     mcNumber: company.mcNumber,
+    entityType: company.entityType ?? null,
     shortDescription: company.shortDescription,
     services: (company.services || []).slice(0, 2),
     coverageTier,
+    ratingProvenance: company.ratingProvenance ?? null,
+  };
+}
+
+/**
+ * "Has household-goods authority" filter fact. With a SAFER HHG audit on file, the audit
+ * must say authorized and no other source may contradict it.
+ */
+export function householdGoodsAuthorityOnFile(company: RankedCompany): boolean {
+  if (company.saferHhgAuditCategory != null) {
+    return (
+      company.saferHhgAuditCategory === 'authorized_hhg_mover' &&
+      company.authorityActive !== false &&
+      company.householdGoodsCargoListed !== false &&
+      !backfillDeniesHouseholdGoodsMotorCarrier(company.usdotNumber)
+    );
+  }
+  return (
+    // A cargo listing is not authority, so it counts only with active authority on file.
+    (company.householdGoodsEvidence === 'fmcsa_cargo' && hasConfirmedInterstateAuthority(company)) ||
+    company.householdGoodsEvidence === 'reviewed_safer' ||
+    hasBackfilledHouseholdGoodsMotorCarrier(company.usdotNumber)
+  );
+}
+
+/** Shortlist mover with the facts the wizard filters on. */
+export function toRouteShortlistMover(
+  company: RankedCompany,
+  to: UsZipPlace | null,
+  currentYear: number
+): HomeRouteMover {
+  return {
+    ...toHomeRouteMover(company, company.coverageTier),
+    householdGoodsEvidence: company.householdGoodsEvidence,
+    householdGoodsAuthorityOnFile: householdGoodsAuthorityOnFile(company),
+    pickupMiles:
+      typeof company.pickupMiles === 'number' && Number.isFinite(company.pickupMiles)
+        ? Math.round(company.pickupMiles * 10) / 10
+        : null,
+    servesDestinationState: to?.stateCode ? servesStateOnFile(company, to.stateCode) : null,
+    yearsOnFile: yearsOnFile(company, currentYear),
+    fmcsaComplaints: fmcsaComplaintsOnFile(company),
   };
 }
 
@@ -78,14 +162,16 @@ export async function buildStateRouteResult(
   from: UsZipPlace,
   to: UsZipPlace | null
 ): Promise<HomeRouteResult> {
-  const all = prepareCompaniesForDirectoryClient(await getUnifiedDirectoryCompanies());
-  const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
+  const all = companiesForHomeRoute(await getUnifiedDirectoryCompanies());
+  const { collectShortlist } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
-  const ranked = rankMoversForPickup(all, from, null, {
-    limit: 10,
+  const pools = collectShortlist(all, from, null, {
+    perTierLimit: 40,
     interstate,
-    order: 'name',
   });
+  const year = new Date().getFullYear();
+  const topMovers = pools.confirmed.map((c) => toRouteShortlistMover(c, to, year));
+  const extraMovers = pools.hidden.slice(0, 80).map((c) => toRouteShortlistMover(c, to, year));
 
   return {
     from,
@@ -94,7 +180,9 @@ export async function buildStateRouteResult(
     directoryHref: `/companies?search=${encodeURIComponent(from.stateName)}`,
     calculatorHref: '/moving-calculator',
     localAreaLabel: from.stateName,
-    topMovers: ranked.map((c) => toHomeRouteMover(c, c.coverageTier)),
+    topMovers,
+    extraMovers,
+    hiddenOnFile: pools.hidden.length,
   };
 }
 
@@ -120,9 +208,7 @@ export async function buildHomeRouteResult(
   calcParams.set('toCity', to?.city ?? '');
   const calculatorHref = `/moving-calculator?${calcParams.toString()}`;
 
-  const all = prepareCompaniesForDirectoryClient(
-    await getUnifiedDirectoryCompanies()
-  );
+  const all = companiesForHomeRoute(await getUnifiedDirectoryCompanies());
 
   // Prefer companies assigned to this county when available (true "local" set).
   let localSlugs: Set<string> | undefined;
@@ -147,16 +233,17 @@ export async function buildHomeRouteResult(
     }
   }
 
-  const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
+  const { collectShortlist } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
-  const ranked = rankMoversForPickup(all, from, local.county, {
-    limit: 10,
+  const pools = collectShortlist(all, from, local.county, {
+    perTierLimit: 40,
     localSlugs,
     interstate,
-    order: 'proximity',
   });
 
-  const topMovers = ranked.map((c) => toHomeRouteMover(c, c.coverageTier));
+  const year = new Date().getFullYear();
+  const topMovers = pools.confirmed.map((c) => toRouteShortlistMover(c, to, year));
+  const extraMovers = pools.hidden.slice(0, 80).map((c) => toRouteShortlistMover(c, to, year));
 
   return {
     from,
@@ -166,6 +253,8 @@ export async function buildHomeRouteResult(
     calculatorHref,
     localAreaLabel: local.label,
     topMovers,
+    extraMovers,
+    hiddenOnFile: pools.hidden.length,
     countyMatchMethod: local.method,
   };
 }

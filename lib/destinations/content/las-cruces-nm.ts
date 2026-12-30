@@ -7,7 +7,7 @@ export const lasCrucesNmContent: CityHubContent = {
     title:
       'Moving to Las Cruces, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Las Cruces in Doña Ana County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Southern college town, Organ Mountains views, affordability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Las Cruces in Doña Ana County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Southern college town, Organ Mountains views, affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to las cruces nm',
       'las cruces nm movers',
@@ -109,7 +109,7 @@ export const lasCrucesNmContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Las Cruces delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-10 corridors into Doña Ana County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among Texas and Arizona spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Las Cruces and Doña Ana County logistics. Organ Mountains foothill properties frequently require long carries from street parking and careful staging on graded driveways. East Mesa HOA-gated subdivisions may need shuttle trucks and move-day scheduling windows. Military PCS relocations from White Sands and Holloman spillover may involve tight delivery-date requirements. Monsoon-season scheduling (July–September) may affect carrier availability. Texas and Arizona corporate transfer clusters (May–September) compress carrier availability on I-10 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Mexico-bound shipments from Texas, Arizona, Colorado, and California.',
@@ -118,7 +118,7 @@ export const lasCrucesNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Las Cruces corridor',
       paragraphs: [
-        'Doña Ana County is the primary jurisdiction for Las Cruces city (ZIP 88001), Mesilla, and surrounding Mesilla Valley communities. Our Doña Ana County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, I-10 corridor shuttle deliveries, military PCS coordination, and cross-state corporate closing coordination from Texas and Arizona origins.',
+        'Doña Ana County is the primary jurisdiction for Las Cruces city (ZIP 88001), Mesilla, and surrounding Mesilla Valley communities. Our Doña Ana County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with foothill long carries, I-10 corridor shuttle deliveries, military PCS coordination, and cross-state corporate closing coordination from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Las Cruces southern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Doña Ana County local crew for final-mile shuttle service when your property, HOA-gated subdivision, or foothill driveway requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for #1-ranked master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Farmington guide for Four Corners outdoor recreation, our Alamogordo guide for White Sands military-family desert living, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 88001.',
         'College-town culture, Organ Mountains recreation, and southern-border affordability shape neighborhood preferences across Las Cruces. Families often target Sonoma Ranch and East Mesa subdivisions for school access and master-planned community amenities. University and healthcare professionals gravitate toward University Avenue and mid-city blocks for NMSU and medical-center commute flexibility. Military families frequently choose employment-corridor inventory with White Sands and Holloman access. Retirees and outdoor enthusiasts target Mesilla and Organ foothill neighborhoods with hiking, farmers-market culture, and historic adobe charm. Wherever you land in Las Cruces, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const lasCrucesNmContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const lasCrucesNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Las Cruces?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or HOA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or HOA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Las Cruces compare to Albuquerque for moving costs?',

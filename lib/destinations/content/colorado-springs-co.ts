@@ -7,7 +7,7 @@ export const coloradoSpringsCoContent: CityHubContent = {
     title:
       'Moving to Colorado Springs, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Colorado Springs? Compare FMCSA-verified movers serving El Paso County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Pikes Peak, military corridors, Garden of the Gods. Independent directory. No affiliation with listed companies.',
+      'Planning a move to Colorado Springs? Compare movers’ FMCSA records for El Paso County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Pikes Peak, military corridors, Garden of the Gods. Independent directory. No affiliation with listed companies.',
     keywords: [
       'moving to colorado springs co',
       'colorado springs movers',
@@ -107,7 +107,7 @@ export const coloradoSpringsCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Colorado Springs delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on southern Front Range routes into El Paso County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, military household goods, and home-office setups. Send the same inventory to every carrier you compare.',
         'Ask about Colorado Springs and El Paso County logistics. West-side foothill properties frequently require long carries from street parking and careful staging on graded driveways. Briargate and north-side HOA-gated subdivisions may prohibit 53-foot trailers on interior streets. Military-housing deliveries need coordination with base housing offices and strict delivery windows. Wildfire-season scheduling (June–September) may affect carrier routing — book early and confirm delivery spread windows in writing.',
       ],
@@ -115,7 +115,7 @@ export const coloradoSpringsCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Colorado Springs corridor',
       paragraphs: [
-        'El Paso County is the primary jurisdiction for Colorado Springs city (ZIP 80903), Fountain, Monument spillover, and the full southern Front Range urban and suburban footprint. Our El Paso County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS coordination, foothill long carries, and Briargate HOA shuttle logistics.',
+        'El Paso County is the primary jurisdiction for Colorado Springs city (ZIP 80903), Fountain, Monument spillover, and the full southern Front Range urban and suburban footprint. Our El Paso County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with military PCS coordination, foothill long carries, and Briargate HOA shuttle logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-25 lanes from California, Texas, Florida, and New York into the Colorado Springs corridor. Pair a reputable interstate linehaul carrier with an El Paso County local crew for final-mile shuttle service when your west-side foothill property, HOA-gated subdivision, or narrow Old Colorado City street requires it.',
         'Households still weighing southern Front Range options should cross-link to our Denver guide for urban employment diversity, our Castle Rock guide for Douglas County master-planned suburbs between Denver and Springs, and our Pueblo guide for Arkansas River corridor affordability. Colorado\'s statewide hub at /moving-to/colorado offers side-by-side comparison before you commit to ZIP 80903.',
       ],
@@ -162,12 +162,12 @@ export const coloradoSpringsCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

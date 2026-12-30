@@ -1,13 +1,14 @@
 import Link from 'next/link';
 import { MoveQuoteCheckClient } from '@/components/move-quote-check/move-quote-check-client';
+import { QuoteCheckPublicCopy } from '@/components/move-quote-check/quote-check-public-copy';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 
 export const metadata = buildResourceMetadata(
   '/tools/move-quote-check',
-  'Move Quote Check — Know What You’re Signing',
-  'Educational review of moving estimate terms before you sign or pay a deposit. Binding vs non-binding, USDOT identity, inventory, deposits, and valuation checklist. No lead form. Not legal advice.'
+  'Check a Moving Estimate',
+  'Review a written moving estimate: identity, carrier or broker, price per cubic foot, deposit, valuation, and inventory. Free. It does not pick a winner. You decide.'
 );
 
 const canonical = `${SITE_URL}/tools/move-quote-check`;
@@ -48,6 +49,7 @@ export default function MoveQuoteCheckPage() {
         </nav>
 
         <MoveQuoteCheckClient />
+        <QuoteCheckPublicCopy />
       </div>
     </div>
   );

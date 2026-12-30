@@ -7,7 +7,7 @@ export const bocaRatonFlContent: CityHubContent = {
     title:
       'Moving to Boca Raton, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boca Raton? Compare FMCSA-verified movers serving Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Mizner Park, West Boca gated estates, and A1A tower logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Boca Raton? Compare movers’ FMCSA records for Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Mizner Park, West Boca gated estates, and A1A tower logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to boca raton fl',
       'boca raton movers',
@@ -110,7 +110,7 @@ export const bocaRatonFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Boca Raton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on luxury South Florida routes. Use our room-by-room calculator to document cubic feet and estimated weight — include wine collections, gym equipment, and outdoor lanai furniture that Northeast homes often accumulate. Send the same inventory to every carrier you compare.',
         'Ask about luxury building logistics. Towers along Mizner Boulevard, Spanish River, and the Intracoastal frequently require certificates of insurance naming the building, freight elevator reservations, and time-limited loading dock windows. Gated communities in West Boca may need shuttle trucks because full-size trailers cannot clear entrance gates or navigate cul-de-sacs. These accessorials are standard in Boca Raton — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how premium your household goods may be.',
@@ -119,7 +119,7 @@ export const bocaRatonFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Boca Raton corridor',
       paragraphs: [
-        'Palm Beach County is the primary jurisdiction for Boca Raton, with Broward County to the south serving Deerfield Beach and Pompano Beach spillover for families comparing both sides of the county line. Our Palm Beach County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with luxury high-rise protocols.',
+        'Palm Beach County is the primary jurisdiction for Boca Raton, with Broward County to the south serving Deerfield Beach and Pompano Beach spillover for families comparing both sides of the county line. Our Palm Beach County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with luxury high-rise protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. Pair a reputable interstate linehaul carrier with a Palm Beach County local crew for final-mile shuttle service when your building requires it.',
       ],
     },
@@ -148,7 +148,7 @@ export const bocaRatonFlContent: CityHubContent = {
     },
     {
       title: 'Browse Palm Beach County local movers',
-      description: '10+ vetted companies with ratings, services, and luxury-move experience.',
+      description: '10+ checked companies with ratings, services, and luxury-move experience.',
       href: '/local-movers/florida/palm-beach',
     },
     {
@@ -158,12 +158,12 @@ export const bocaRatonFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -226,7 +226,7 @@ export const bocaRatonFlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Boca Raton?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,800 to $13,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, luxury building accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,800 to $13,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, luxury building accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect Boca Raton high-rise moves?',

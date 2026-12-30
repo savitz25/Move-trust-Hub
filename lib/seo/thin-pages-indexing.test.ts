@@ -219,7 +219,7 @@ test('a county with zero listed movers does not claim those listings exist', () 
   assert.match(listedBest?.answer ?? '', /Carriers and brokers below serve it regionally/);
 
   const withListings = buildCountyHeroIntro(countyLabel, 2, false);
-  assert.match(withListings, /Compare 2 FMCSA-licensed movers serving Baldwin County/);
+  assert.match(withListings, /Compare 2 movers on file for Baldwin County/);
 
   assert.match(page, /isRegionalFallback && listedMovers\.length > 0/);
   assert.match(page, /No movers are listed for this county\. Search/);

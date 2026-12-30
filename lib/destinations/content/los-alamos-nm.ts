@@ -7,7 +7,7 @@ export const losAlamosNmContent: CityHubContent = {
     title:
       'Moving to Los Alamos, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Los Alamos in Los Alamos County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-income mesa community, Los Alamos National Laboratory, exceptional quality of life. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Los Alamos in Los Alamos County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-income mesa community, Los Alamos National Laboratory, exceptional quality of life. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to los alamos nm',
       'los alamos nm movers',
@@ -109,7 +109,7 @@ export const losAlamosNmContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Los Alamos delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southwest corridors into Los Alamos County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, outdoor recreation gear, and home-office setups common among Colorado and California spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Los Alamos and Pajarito Plateau logistics. Mesa homes and canyon properties frequently require long carries from street parking and careful staging on NM 502 and NM 4 grade changes. Winter snow-season scheduling (November–March) may affect carrier availability and delivery spread windows. Texas and Colorado corporate transfer clusters (May–September) compress carrier availability on I-25 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Mexico-bound shipments from Texas, Arizona, Colorado, and California.',
@@ -118,7 +118,7 @@ export const losAlamosNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Los Alamos corridor',
       paragraphs: [
-        'Los Alamos County is the primary jurisdiction for Los Alamos city (ZIP 87544) and White Rock. Our Los Alamos County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mesa driveway grades, canyon long carries, and cross-state corporate closing coordination from Texas and Colorado origins.',
+        'Los Alamos County is the primary jurisdiction for Los Alamos city (ZIP 87544) and White Rock. Our Los Alamos County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with mesa driveway grades, canyon long carries, and cross-state corporate closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Los Alamos Northern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Los Alamos County local crew for final-mile shuttle service when your property, canyon driveway, or winter-road window requires it. Households still weighing New Mexico corridors should cross-link to our Santa Fe guide for arts-capital prestige, our Taos guide for artistic mountain-town character, our Rio Rancho guide for Intel corridor affordability, our Albuquerque guide for major-metro employment diversity, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87544.',
         'High-income mesa living, LANL employment stability, and Jemez Mountain recreation shape neighborhood preferences across Los Alamos. Research families often target downtown Los Alamos subdivisions for school access and laboratory-corridor commute flexibility. Outdoor enthusiasts gravitate toward White Rock and canyon-adjacent blocks for Rio Grande gorge access. Remote workers frequently choose Pajarito Plateau inventory with Bandelier trailheads and Santa Fe cultural outings a short drive away. Wherever you land in Los Alamos County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const losAlamosNmContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const losAlamosNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Los Alamos?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, mesa or canyon accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, mesa or canyon accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Los Alamos compare to Santa Fe for moving costs?',

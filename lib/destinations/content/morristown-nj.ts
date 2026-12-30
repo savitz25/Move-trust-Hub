@@ -7,7 +7,7 @@ export const morristownNjContent: CityHubContent = {
     title:
       'Moving to Morristown, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Morristown in Morris County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Top-ranked desirable suburb, historic downtown, NJ Transit Midtown Direct train. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Morristown in Morris County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Top-ranked desirable suburb, historic downtown, NJ Transit Midtown Direct train. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to morristown nj',
       'morristown nj movers',
@@ -109,7 +109,7 @@ export const morristownNjContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Morristown delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Morris County routes into Morristown. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, basement storage, and home-office setups common among corporate transferees and Midtown Direct commuter households. Send the same inventory to every carrier you compare.',
         'Ask about Morris County and Morristown suburban logistics. Historic downtown South Street and Green-adjacent properties may require shuttle trucks on narrow colonial-era streets. Morris Township estates frequently involve long carries from the nearest paved staging area when driveways cannot accommodate 53-foot trailers. I-287 and Route 24 corridor congestion affects delivery scheduling during rush hour. Summer school-district closings compress carrier availability May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Jersey-bound shipments.',
@@ -118,7 +118,7 @@ export const morristownNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Morristown corridor',
       paragraphs: [
-        'Morris County is the primary jurisdiction for Morristown (ZIP 07960), Morris Township, Madison, Chatham, Parsippany, and the greater I-287 corporate corridor. Our Morris County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-downtown shuttle protocols, colonial estate long carries, and school-season closing coordination.',
+        'Morris County is the primary jurisdiction for Morristown (ZIP 07960), Morris Township, Madison, Chatham, Parsippany, and the greater I-287 corporate corridor. Our Morris County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic-downtown shuttle protocols, colonial estate long carries, and school-season closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Morris County suburban corridor. Pair a reputable interstate linehaul carrier with a Morris County local crew for final-mile shuttle service when your historic downtown property, estate driveway, or tight colonial street requires it. Households still weighing Morris County corridors should cross-link to our Montclair guide for Essex County arts-suburb comparison, our Clifton guide for Passaic County value alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07960.',
         'Morristown\'s Morristown Medical Center campus, Mayo Performing Arts Center programming, and Morris County\'s position as a Fortune 500 and pharma employment hub shape neighborhood demand across the county. Healthcare and corporate professionals often target Morris Township estates and established neighborhoods near downtown. Midtown Direct commuters frequently choose walkable Morristown addresses near the train station. School-focused families cluster in Morris Township, Madison, and Chatham within the same top-rated district orbit. Wherever you land in Morris County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,12 +157,12 @@ export const morristownNjContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const morristownNjContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Morristown?',
       answer:
-        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,500 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district or estate accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,500 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district or estate accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Morristown compare to Montclair for moving costs?',

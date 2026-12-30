@@ -1,8 +1,25 @@
 import { AskMoveResultCard } from './ask-move-result-card';
 import { MoveJourneyResearch } from './move-journey-research';
+import { CarrierCheckForm } from './resources/carrier-check-form';
 import Link from 'next/link';
 import { ASK_DEFINITIONS, MOVE_ASK_PAGE_SIZE } from '@/lib/move-ask/contract';
 import type { MoveAskResult } from '@/lib/move-ask/execute';
+import { journeyConsent, journeyHref } from '@/lib/move-ask/journey';
+import { directoryStateName } from '@/lib/directory/parse-directory-research-query';
+
+export type AskLocalityContext = {
+  city: string;
+  stateCode: string;
+  stateName: string;
+  label: string;
+  countyHref: string;
+  countyLabel: string;
+  assumed: boolean;
+  also: Array<{ label: string; href: string }>;
+  nameSearchHref: string | null;
+  nameSearchLabel: string | null;
+  zipNote: string | null;
+};
 
 function href(q: string, page?: number, overrides?: Record<string, string | undefined>) {
   const params = new URLSearchParams({ q });
@@ -11,9 +28,10 @@ function href(q: string, page?: number, overrides?: Record<string, string | unde
   return `/ask?${params.toString()}`;
 }
 
-export function AskMoveResultView({ result }: { result: MoveAskResult }) {
+export function AskMoveResultView({ result, locality }: { result: MoveAskResult; locality?: AskLocalityContext | null }) {
   const q = result.parsed.query;
   const def = q.definitionId ? ASK_DEFINITIONS[q.definitionId] : undefined;
+  const cityResults = Boolean(locality && (q.directoryRequest?.geography?.city || q.recordedCity));
 
   return (
     <div className="min-w-0 space-y-8 break-words">
@@ -49,6 +67,60 @@ export function AskMoveResultView({ result }: { result: MoveAskResult }) {
           </button>
         </form>
       </section>
+
+      {cityResults && locality ? (
+        <section className="rounded-2xl border border-[#E2E8F0] bg-white p-5" data-ask-locality="place">
+          <p className="text-sm font-semibold text-[#0A2540]">
+            {locality.assumed ? `Showing ${locality.label}.` : `Recorded headquarters in ${locality.label}.`}
+            {locality.zipNote ? ` ${locality.zipNote}` : ''}
+          </p>
+          {locality.also.length ? (
+            <div className="mt-3">
+              <p className="text-sm text-[#1E293B]">Also:</p>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {locality.also.map((option) => (
+                  <li key={option.label}>
+                    <Link href={option.href} className="inline-flex min-h-11 items-center rounded-full border border-[#E2E8F0] px-4 text-sm font-semibold text-[#0A2540]">
+                      {option.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+          <p className="mt-3 text-sm text-[#475569]">Order is not a ranking. Names stay in name order. You decide. A recorded city address is not a service area.</p>
+          {locality.stateCode ? (
+            <p className="mt-3 text-sm">
+              <Link
+                href={journeyHref(result.queryText, {
+                  ...q.overrides,
+                  research: 'recorded_state',
+                  consent: journeyConsent(result.queryText),
+                })}
+                className="font-semibold text-[#C2410C] underline-offset-2 hover:underline"
+              >
+                Optional: search {directoryStateName(locality.stateCode) ?? locality.stateCode} recorded identities instead
+              </Link>
+            </p>
+          ) : null}
+          <div className="mt-3 flex flex-wrap gap-2" aria-label="Role">
+            <Link href={href(result.queryText)} className="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold">All</Link>
+            <Link href={href(result.queryText, undefined, { role: 'carrier' })} className="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold">Carriers</Link>
+            <Link href={href(result.queryText, undefined, { role: 'broker' })} className="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold">Brokers</Link>
+          </div>
+          <ul className="mt-4 space-y-2 text-sm font-semibold">
+            <li><Link href={locality.countyHref} className="text-[#C2410C] underline-offset-2 hover:underline">{locality.countyLabel}</Link></li>
+            <li><Link href={`/my-move?from=${encodeURIComponent(`${locality.city}, ${locality.stateCode}`)}`} className="text-[#C2410C] underline-offset-2 hover:underline">Start a Move Plan from {locality.city}, {locality.stateCode}</Link></li>
+            <li><Link href="/tools/move-quote-check" className="text-[#C2410C] underline-offset-2 hover:underline">Check an estimate</Link></li>
+          </ul>
+          {locality.nameSearchHref && locality.nameSearchLabel ? (
+            <p className="mt-4 text-sm text-[#1E293B]">
+              Looking for a company named “{locality.nameSearchLabel}”?{' '}
+              <Link href={locality.nameSearchHref} className="font-semibold text-[#C2410C] underline-offset-2 hover:underline">Search company names</Link>
+            </p>
+          ) : null}
+        </section>
+      ) : null}
 
       {result.terminalState === 'SOURCE_CONFLICT' ? <section role="status" className="rounded-2xl border p-5"><h2 className="text-2xl font-semibold">Identifier association needs review</h2><p className="mt-3">A stored record contains the requested number, but the company relationship is not confirmed. This is not a finding of an invalid identifier or zero movers.</p></section> : null}
       {result.terminalState === 'UNAVAILABLE'  ? <section role="status" className="rounded-2xl border p-5"><h2 className="text-2xl font-semibold">Research is temporarily unavailable</h2><p className="mt-3">The source could not be checked. Try again; this is not a zero-result search.</p></section> : null}
@@ -99,9 +171,17 @@ export function AskMoveResultView({ result }: { result: MoveAskResult }) {
         <section className="rounded-2xl border border-[#E2E8F0] bg-white p-5">
           <h2 className="text-2xl font-semibold text-[#0A2540]">No matching research identities in this extract</h2>
           <p className="mt-3 text-sm leading-relaxed text-[#1E293B]">
-            {q.nameQuery ? `No plausible match for "${q.nameQuery}" was found in the published legal/display-name index. Refine the name above or enter a labeled USDOT/MC identifier. ` : ''}Absence is not inactive, unauthorized, fraudulent, or a clean record. Not available in the current indexed
+            {q.nameQuery ? `No published name match for “${q.nameQuery}”. ` : ''}Absence is not inactive, unauthorized, fraudulent, or a clean record. Not available in the current indexed
             source.
           </p>
+          {q.nameQuery ? (
+            <CarrierCheckForm id="ask-name-check" defaultValue={q.nameQuery} variant="inline" />
+          ) : null}
+          {q.nameQuery ? (
+            <p className="mt-3 text-sm">
+              <Link href="/resources/carrier-vs-broker?check=one" className="font-semibold text-[#C2410C] underline-offset-2 hover:underline">Read carrier vs broker</Link>
+            </p>
+          ) : null}
         </section>
       ) : null}
 

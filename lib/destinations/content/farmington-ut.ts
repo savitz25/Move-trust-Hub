@@ -7,7 +7,7 @@ export const farmingtonUtContent: CityHubContent = {
     title:
       'Moving to Farmington, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Farmington in Davis County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Davis County jewel, Station Park, FrontRunner rail, Lagoon adjacency. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Farmington in Davis County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Davis County jewel, Station Park, FrontRunner rail, Lagoon adjacency. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to farmington ut',
       'farmington utah movers',
@@ -109,7 +109,7 @@ export const farmingtonUtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Farmington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 routes into Farmington. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among California spillover and Salt Lake Metro corporate relocations. Send the same inventory to every carrier you compare.',
         'Ask about Davis County and Farmington logistics. Station Park corridor townhomes frequently require elevator reservations and retail-adjacent parking coordination during holiday weekends. Lagoon-adjacent cul-de-sacs often need narrow-block shuttle staging when 53-foot trailers cannot navigate summer-season traffic patterns. Davis County school-year closing clusters (May and August) and builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Master-planned HOA move-day reservations and gate coordination are standard in FrontRunner corridor subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Utah-bound shipments from California, Arizona, Texas, Colorado, New York, and Florida.',
@@ -118,7 +118,7 @@ export const farmingtonUtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Farmington corridor',
       paragraphs: [
-        'Davis County is the primary jurisdiction for Farmington (ZIP 84025), Layton, Bountiful, Kaysville, and surrounding northern Wasatch Front communities. Our Davis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Station Park corridor shuttle deliveries, Lagoon-adjacent HOA protocols, and FrontRunner subdivision accessorial requirements.',
+        'Davis County is the primary jurisdiction for Farmington (ZIP 84025), Layton, Bountiful, Kaysville, and surrounding northern Wasatch Front communities. Our Davis County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Station Park corridor shuttle deliveries, Lagoon-adjacent HOA protocols, and FrontRunner subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Farmington Davis corridor. Pair a reputable interstate linehaul carrier with a Davis County local crew for final-mile shuttle service when your Station Park townhome, Lagoon-adjacent cul-de-sac, or FrontRunner corridor home requires it. Households still weighing Utah destinations should cross-link to our Draper guide for Salt Lake County foothill luxury comparison, our Salt Lake City guide for urban basecamp inventory, our Ogden guide for northern Weber County value, our Lehi guide for Silicon Slopes epicenter corridors, our American Fork guide for Utah County walkable hybrid living, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84025.',
         'Salt Lake Metro employment density, Davis County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Farmington. Corporate professionals often target Station Park and FrontRunner corridors for school-outcome prestige and deliberate rail-transit commute alignment. Families prioritizing Lagoon-adjacent recreation culture gravitate toward summer-season neighborhoods while preserving Davis County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Davis County ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Salt Lake Metro premiums versus southern Utah alternatives. Wherever you land in Farmington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const farmingtonUtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const farmingtonUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Farmington?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Station Park or Lagoon-adjacent accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Station Park or Lagoon-adjacent accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Farmington compare to Draper for moving costs?',

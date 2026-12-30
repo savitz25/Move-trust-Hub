@@ -7,7 +7,7 @@ export const ofallonMoContent: CityHubContent = {
     title:
       'Moving to O\'Fallon, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to O\'Fallon in St. Charles County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. St. Louis family powerhouse, master-planned excellence, Fort Zumwalt schools, Winghaven community. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to O\'Fallon in St. Charles County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. St. Louis family powerhouse, master-planned excellence, Fort Zumwalt schools, Winghaven community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ofallon mo',
       'ofallon missouri movers',
@@ -109,7 +109,7 @@ export const ofallonMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an O\'Fallon delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-70 and I-64 corridor routes into St. Charles County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, garage storage systems, and outdoor recreation gear common among Illinois spillover relocations and master-planned community buyers. Send the same inventory to every carrier you compare.',
         'Ask about St. Charles County and O\'Fallon suburban logistics. Winghaven and master-planned subdivisions frequently require HOA move-day reservations, gate coordination, and community amenity center scheduling that can add half a day to delivery windows. Lake Saint Louis spillover cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns or active builder construction zones. Fort Zumwalt corridor builder closings cluster May through September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Illinois, Kansas, Arkansas, Texas, California, and Florida.',
@@ -118,7 +118,7 @@ export const ofallonMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the O\'Fallon corridor',
       paragraphs: [
-        'St. Charles County is the primary jurisdiction for O\'Fallon (ZIP 63366), St. Charles, Lake Saint Louis spillover communities, and surrounding western St. Louis metro neighborhoods. Our St. Charles County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Winghaven gated-community deliveries, master-planned subdivision HOA protocols, and Fort Zumwalt corridor builder accessorial staging.',
+        'St. Charles County is the primary jurisdiction for O\'Fallon (ZIP 63366), St. Charles, Lake Saint Louis spillover communities, and surrounding western St. Louis metro neighborhoods. Our St. Charles County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Winghaven gated-community deliveries, master-planned subdivision HOA protocols, and Fort Zumwalt corridor builder accessorial staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Arkansas, and Texas into the O\'Fallon St. Louis suburban corridor. Pair a reputable interstate linehaul carrier with a St. Charles County local crew for final-mile shuttle service when your Winghaven estate, Lake Saint Louis spillover cul-de-sac, or Fort Zumwalt corridor builder driveway requires it. Households still weighing Missouri destinations should cross-link to our St. Charles guide for historic Katy Trail river-city comparison, our Chesterfield guide for west-county executive inventory, our St. Louis guide for Central West End urban value, our Lee\'s Summit guide for premier Kansas City suburb comparison, our Columbia guide for central Missouri Mizzou corridors, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 63366.',
         'Fort Zumwalt school district prestige, St. Louis corporate headquarters spillover, and Illinois Metro East inbound volume shape neighborhood preferences across O\'Fallon. Illinois spillover families often target Winghaven and Fort Zumwalt corridor subdivisions for short-haul convenience and master-planned community amenities. Kansas and Texas transferees gravitate toward Lake Saint Louis spillover inventory and newer builder stock. California remote workers frequently choose master-planned O\'Fallon communities for HOA-governed neighborhood polish at lower carrying costs than coastal metros. St. Louis inner-ring households upgrading to suburban inventory target Winghaven and Fort Zumwalt catchments for school outcomes. Wherever you land in O\'Fallon, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const ofallonMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const ofallonMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to O\'Fallon?',
       answer:
-        'From Illinois, Kansas, Arkansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Winghaven or Fort Zumwalt corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Arkansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Winghaven or Fort Zumwalt corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does O\'Fallon compare to Chesterfield for moving costs?',

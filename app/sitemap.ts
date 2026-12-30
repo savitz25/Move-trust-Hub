@@ -1,6 +1,12 @@
 import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
 import { MetadataRoute } from 'next';
-import { getAllAutoTransportCompanies, getIndexableCompanySitemapEntries } from '@/lib/data-server';
+import { createClient } from '@supabase/supabase-js';
+import { getAllAutoTransportCompanies } from '@/lib/data-server';
+import { projectCompanyAssociation } from '@/lib/fmcsa/association-integrity';
+import { mapCompanyRow } from '@/lib/supabase/queries/companies';
+import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
+import { getSupabaseAnonKey, getSupabaseUrl } from '@/lib/supabase/config';
+import type { Company } from '@/types';
 import { getPublishedCityHubSlugs } from '@/lib/destinations/content';
 import {
   getClusterParentMarkets,
@@ -13,17 +19,23 @@ import { routeGuides } from '@/lib/resources/routes';
 import { getExtendedRouteSlugs } from '@/lib/resources/routes/content';
 import {
   CITY_HUBS_CONTENT_UPDATED,
-  DESTINATION_CLUSTERS_CONTENT_UPDATED,
-  RESOURCES_CONTENT_UPDATED,
 } from '@/lib/seo/content-dates';
-import { getMovingCompanySlugsForSitemap } from '@/lib/reviews/bridge';
+import { consumerSitemapLastModified } from '@/lib/seo/consumer-sitemap-lastmod';
 import {
   getCityHubSitemapPriority,
   getRouteGuideSitemapPriority,
 } from '@/lib/seo/sitemap-priority';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
+import { isIndexDeskNoindexCityHub } from '@/lib/seo/moving-to-index-desk';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
+import {
+  isRedirectedAutoTransportSlug,
+  isUnresolvedAutoTransportSlug,
+} from '@/lib/seo/auto-transport-profile-redirects';
+import { readProfileSitemapRows, type ProfileSitemapPage } from '@/lib/seo/profile-sitemap-rows';
+import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 
 const SITE = 'https://www.movetrusthub.com';
 
@@ -49,21 +61,92 @@ const PRIORITY_ROUTE_SLUGS = new Set([
   'san-diego-to-houston',
 ]);
 
-// Next prerenders this metadata route during `next build`. The company and
-// review reads can hang on Supabase and fail the deploy. Same URLs are built
-// on request.
+// Next prerenders this metadata route during `next build`. The company
+// read can hang on Supabase and fail the deploy. Same URLs are built
+// on request. Profiles stay in this sitemap: generateSitemaps on this
+// route exhausted the preview build's memory.
+// The full directory cache is about 22MB, over the 2MB data-cache limit, so
+// profile URLs are read page by page and not cached.
 export const dynamic = 'force-dynamic';
+export const maxDuration = 60;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const [pages, profiles] = await Promise.all([pageSitemap(), profileSitemap()]);
+  return [...pages, ...profiles];
+}
+
+const PROFILE_SITEMAP_COLUMNS = [
+  'id',
+  'slug',
+  'name',
+  'headquarters',
+  'usdot_number',
+  'mc_number',
+  'fmcsa_legal_name',
+  'fmcsa_safety_rating',
+  'fmcsa_last_checked',
+  'authority_active',
+  'out_of_service',
+  'entity_type',
+  'fmcsa_raw',
+  'services',
+  'service_scope',
+  'coverage_counties',
+  'last_updated',
+  'publication_state',
+  'indexable',
+  'data_hash',
+].join(', ');
+
+async function loadProfileSitemapCompanies(): Promise<Company[]> {
+  const url = getSupabaseUrl();
+  const anonKey = getSupabaseAnonKey();
+  // No database configured: list no profiles only in explicit seed mode (local development,
+  // tests). Anywhere else a missing configuration fails the request, never a 200 without them.
+  if (!url || !anonKey) {
+    if (seedDataEnabled()) return [];
+    throw new Error('profile sitemap: no database configured');
+  }
+  const supabase = createClient(url, anonKey, {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+  const rows = await readProfileSitemapRows(
+    (from, to) =>
+      supabase
+        .from('companies')
+        .select(PROFILE_SITEMAP_COLUMNS)
+        .order('id', { ascending: true })
+        .range(from, to) as unknown as PromiseLike<ProfileSitemapPage>,
+    COMPANIES_LIST_PAGE_SIZE
+  );
+  return rows.map((row) => projectCompanyAssociation(mapCompanyRow(row)));
+}
+
+async function profileSitemap(): Promise<MetadataRoute.Sitemap> {
+  const { profileSitemapCompanies } = await import('@/lib/seo/profile-index-policy');
+  // A failed read fails the request (HTTP 500). A 200 sitemap with no profiles would tell
+  // search engines the profile URLs are gone; after a 500 they keep the last good copy.
+  const companies = await loadProfileSitemapCompanies();
+  return profileSitemapCompanies(
+    companies.filter(
+      (company) => !isSitemapExcludedHoldProfile(company.slug) && !isIdentityHeldCompany(company)
+    ),
+  ).map((company) => {
+    const lastModified = company.lastUpdated ? new Date(company.lastUpdated) : null;
+    const page = {
+      url: `${SITE}/companies/${company.slug}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    };
+    if (!lastModified || Number.isNaN(lastModified.getTime())) return page;
+    return { ...page, lastModified };
+  });
+}
+
+async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
   const extendedRouteSlugs = new Set(getExtendedRouteSlugs());
   // Never fail the whole sitemap (or CI prerender) on a bad local Supabase URL.
-  let companySitemap: Awaited<ReturnType<typeof getIndexableCompanySitemapEntries>> = [];
   let autoTransportCompanies: Awaited<ReturnType<typeof getAllAutoTransportCompanies>> = [];
-  try {
-    companySitemap = await getIndexableCompanySitemapEntries();
-  } catch {
-    companySitemap = [];
-  }
   try {
     autoTransportCompanies = await getAllAutoTransportCompanies();
   } catch {
@@ -96,28 +179,30 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/moving-calculator',
     '/tools/move-quote-check',
     '/tools/move-quote-check/compare',
+    // Quote Check results stay in the browser. Do not add a dynamic report path here.
     '/verify-dot',
     '/review',
     '/compare',
     '/about',
+    '/about/methodology',
+    '/for-movers',
     '/contact',
     '/privacy-policy',
     '/terms-of-service',
     ...resourceRoutes,
   ];
 
-  const staticPages = coreStaticRoutes.map((route) => {
-    const isCluster = route.startsWith('/moving-to/') && route !== '/moving-to';
-    const isResource =
-      route.startsWith('/resources') || route === '/moving-calculator';
+  // Only the two Quote Check tools are indexable. A pasted report is not a URL.
+  // One entry per URL: the guide list and the explicit list both carry /resources/routes.
+  const indexableCoreRoutes = [...new Set(coreStaticRoutes)].filter((route) => {
+    if (!route.startsWith('/tools/move-quote-check')) return true;
+    return route === '/tools/move-quote-check' || route === '/tools/move-quote-check/compare';
+  });
 
-    return {
+  const staticPages = indexableCoreRoutes.map((route) => {
+    const lastModified = consumerSitemapLastModified(route);
+    const page = {
       url: `${SITE}${route}`,
-      lastModified: isCluster
-        ? DESTINATION_CLUSTERS_CONTENT_UPDATED
-        : isResource
-          ? RESOURCES_CONTENT_UPDATED
-          : new Date(),
       changeFrequency: 'weekly' as const,
       priority:
         route === ''
@@ -140,25 +225,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
                   ? 0.9
                   : route === '/moving-calculator'
                     ? 0.87
-                  : isCluster
+                  : route.startsWith('/moving-to/') && route !== '/moving-to'
                     ? 0.88
                     : 0.8,
     };
+    if (!lastModified) return page;
+    return { ...page, lastModified };
   });
-
-  const companyPages = companySitemap
-    .filter((company) => !isSitemapExcludedHoldProfile(company.slug))
-    .map((company) => ({
-    url: `${SITE}/companies/${company.slug}`,
-    lastModified: new Date(company.lastUpdated),
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
 
   const destinationPages = getPublishedCityHubSlugs()
     .map((slug) => getMarketBySlug(slug))
     .filter((market): market is NonNullable<typeof market> => Boolean(market))
     .filter((market) => market.isClusterParent || evaluateCityHubIndexability(market).tier === 'index')
+    // Index Desk noindex URLs are not listed (MOVE-GOOGLE-SEO-RECOVERY-001 item 6).
+    .filter((market) => !isIndexDeskNoindexCityHub(market))
     .map((market) => ({
       url: `${SITE}${getMarketPath(market)}`,
       lastModified: CITY_HUBS_CONTENT_UPDATED,
@@ -166,8 +246,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: getCityHubSitemapPriority(market.priority, market.slug),
     }));
 
+  // Redirected duplicates and deferred unresolved pages (MOVE-GOOGLE-SEO-RECOVERY-001) are not
+  // listed: a sitemap URL must resolve.
   const autoTransportPages = autoTransportCompanies
-    .filter((company) => isSeoIndexableCompany(company))
+    .filter(
+      (company) =>
+        isSeoIndexableCompany(company) &&
+        !isRedirectedAutoTransportSlug(company.slug) &&
+        !isUnresolvedAutoTransportSlug(company.slug)
+    )
     .map((company) => ({
     url: `${SITE}/auto-transport/${company.slug}`,
     lastModified: new Date(company.lastUpdated),
@@ -175,18 +262,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  const reviewCompanyPages = (await getMovingCompanySlugsForSitemap()).map((row) => ({
-    url: `${SITE}/company/${row.slug}`,
-    lastModified: row.updated_at,
-    changeFrequency: 'weekly' as const,
-    priority: 0.75,
-  }));
-
   return [
     ...staticPages,
     ...destinationPages,
-    ...companyPages,
-    ...reviewCompanyPages,
     ...autoTransportPages,
   ];
 }

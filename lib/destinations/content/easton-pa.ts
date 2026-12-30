@@ -7,7 +7,7 @@ export const eastonPaContent: CityHubContent = {
     title:
       'Moving to Easton, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Easton in the Lehigh Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Culinary scene, historic charm, NJ proximity, Delaware River. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Easton in the Lehigh Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Culinary scene, historic charm, NJ proximity, Delaware River. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to easton pa',
       'easton pa movers',
@@ -109,7 +109,7 @@ export const eastonPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Easton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-78 and Route 22 corridors into Northampton County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and NJ spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Lehigh Valley and Northampton County logistics. Historic Centre Square and Third Street properties may require shuttle trucks on narrower colonial-era streets. Delaware River bridge congestion from New Jersey origins affects scheduling during peak commuter and summer tourism windows. Palmer Township new-build streets may prohibit 53-foot trailers until subdivision completion. I-78 peak congestion May–September compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments.',
@@ -118,7 +118,7 @@ export const eastonPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Easton corridor',
       paragraphs: [
-        'Northampton County is the primary jurisdiction for Easton (ZIP 18042), Palmer Township, Forks Township, and the greater Delaware River Lehigh Valley corridor. Our Northampton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NJ-origin bridge-corridor deliveries, historic-district shuttle protocols, and suburban staging requirements.',
+        'Northampton County is the primary jurisdiction for Easton (ZIP 18042), Palmer Township, Forks Township, and the greater Delaware River Lehigh Valley corridor. Our Northampton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with NJ-origin bridge-corridor deliveries, historic-district shuttle protocols, and suburban staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, New York, Maryland, and Pennsylvania into the Lehigh Valley corridor. Pair a reputable interstate linehaul carrier with a Northampton County local crew for final-mile shuttle service when your historic downtown property, riverfront home, or tight suburban street requires it. Households still weighing Lehigh Valley corridors should cross-link to our Bethlehem guide for arts-district comparison, our Allentown guide for employment-scale alternatives, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18042.',
         'Easton\'s St. Luke\'s University Health Network campus, expanding retail along Route 22, and Northampton County\'s position as the Valley\'s Delaware River gateway shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. New Jersey commuters frequently choose Palmer Township and bridge-adjacent subdivisions for tri-state access. Remote workers and culinary professionals cluster in Centre Square walkable districts and nearby riverfront inventory. Wherever you land in Northampton County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,12 +157,12 @@ export const eastonPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const eastonPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Easton?',
       answer:
-        'From New York, New Jersey, Pennsylvania, Maryland, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Pennsylvania, Maryland, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Easton compare to Bethlehem for moving costs?',

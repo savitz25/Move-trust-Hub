@@ -7,7 +7,7 @@ export const elmiraNyContent: CityHubContent = {
     title:
       'Moving to Elmira, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elmira in Chemung County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Highly affordable Southern Tier living, among New York\'s lowest home prices, four-season value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elmira in Chemung County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Highly affordable Southern Tier living, among New York\'s lowest home prices, four-season value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elmira ny',
       'elmira ny movers',
@@ -109,7 +109,7 @@ export const elmiraNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Elmira delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-86 Southern Tier corridor routes into Chemung County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work downsizers and retiree relocations. Send the same inventory to every carrier you compare.',
         'Ask about Chemung County and Elmira Southern Tier logistics. Westside and Horseheads cul-de-sacs frequently prohibit 53-foot trailers, requiring shuttle trucks staged on arterial roads. Rural Chemung County driveways and hillside properties often need long carries from the nearest paved road. Chemung River corridor blocks may involve flood-plain access coordination. Winter weather on I-86 and Southern Tier approaches (November–March) may extend transit windows — confirm delivery spread clauses in writing. Summer peak when affordability buyers flood Upstate markets compresses carrier schedules May–September — book early.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const elmiraNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elmira corridor',
       paragraphs: [
-        'Chemung County is the primary jurisdiction for Elmira (ZIP 14901), Horseheads, West Elmira, and the greater Southern Tier I-86 corridor. Our Chemung County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with rural driveway shuttle protocols, hillside long carries, and Southern Tier winter-weather scheduling.',
+        'Chemung County is the primary jurisdiction for Elmira (ZIP 14901), Horseheads, West Elmira, and the greater Southern Tier I-86 corridor. Our Chemung County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with rural driveway shuttle protocols, hillside long carries, and Southern Tier winter-weather scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the I-86 Southern Tier corridor. Pair a reputable interstate linehaul carrier with a Chemung County local crew for final-mile shuttle service when your rural driveway, hillside property, or tight suburban cul-de-sac requires it. Households still weighing Upstate corridors should cross-link to our Glens Falls guide for Adirondacks gateway lifestyle comparison, our Tonawanda guide for Buffalo-metro waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14901.',
         'Elmira\'s Chemung River corridor, Corning employment spillover, and among New York\'s lowest home prices shape neighborhood demand across Chemung County. Downstate downsizers often target Westside and West Elmira school corridors. Pennsylvania spillover buyers cluster in Horseheads and border-adjacent subdivisions. Retirees frequently choose Chemung River corridor bungalows and ranch inventory for trail access at minimal cost. Wherever you land in Chemung County, equal cubic-footage quotes and written rural driveway and winter-weather accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const elmiraNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const elmiraNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Elmira?',
       answer:
-        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural driveway accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural driveway accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Elmira compare to Glens Falls for moving costs?',

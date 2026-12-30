@@ -13,12 +13,20 @@ export type CountyCredentialRow = {
   credential_number: string;
   normalized_status?: string | null;
   source_status?: string | null;
+  /** Recorded end of the credential's term. Decides display with resolveCredentialCurrency. */
+  expiration_date?: string | null;
   regulator?: string | null;
   source?: string | null;
   retrieved_at?: string | null;
   fdacs_im?: string | null;
   evidence_publication_state?: string | null;
 };
+
+export function storedCountyStatus(
+  row: Pick<CountyCredentialRow, 'normalized_status' | 'source_status'>
+): string {
+  return String(row.normalized_status || row.source_status || 'UNKNOWN');
+}
 
 /**
  * Filter credential rows for public presentation.

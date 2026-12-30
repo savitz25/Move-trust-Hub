@@ -31,7 +31,7 @@ export const vermontClusterContent: VermontClusterContent = {
     title:
       'Moving to Vermont (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Vermont inbound moving guides for South Burlington, Burlington, Essex, Colchester, Williston, Montpelier, Rutland, St. Johnsbury, Middlebury, and Brattleboro. Strong quality of life, excellent schools, Lake Champlain and Green Mountains beauty, safe communities. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Vermont inbound moving guides for South Burlington, Burlington, Essex, Colchester, Williston, Montpelier, Rutland, St. Johnsbury, Middlebury, and Brattleboro. Strong quality of life, excellent schools, Lake Champlain and Green Mountains beauty, safe communities. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to vermont',
       'vermont movers',
@@ -47,7 +47,7 @@ export const vermontClusterContent: VermontClusterContent = {
     canonicalPath: '/moving-to/vermont',
   },
   heroSubheadline:
-    'Vermont ranks among the Northeast\'s premier quality-of-life inbound relocation markets for 2026 — a state where excellent public schools in many towns, stunning natural beauty along Lake Champlain and the Green Mountains, safe communities, and small-town charm coexist with access to Burlington\'s UVM-powered job market and Montpelier\'s state-government employment. South Burlington delivers top-ranked schools and Lake Champlain access with modern suburban convenience. Burlington anchors a vibrant college-town cultural hub. Essex and Colchester capture family-friendly Champlain Valley growth. Williston offers upscale suburban schools and retail corridors. Montpelier provides historic capital-city arts living. Rutland and St. Johnsbury deliver affordable central-and-kingdom mountain access. Middlebury charms with college-town farmland culture. Brattleboro serves as an artsy southern gateway on the Connecticut River. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Vermont ranks among the Northeast\'s premier quality-of-life inbound relocation markets for 2026 — a state where excellent public schools in many towns, stunning natural beauty along Lake Champlain and the Green Mountains, safe communities, and small-town charm coexist with access to Burlington\'s UVM-powered job market and Montpelier\'s state-government employment. South Burlington delivers top-ranked schools and Lake Champlain access with modern suburban convenience. Burlington anchors a vibrant college-town cultural hub. Essex and Colchester capture family-friendly Champlain Valley growth. Williston offers upscale suburban schools and retail corridors. Montpelier provides historic capital-city arts living. Rutland and St. Johnsbury deliver affordable central-and-kingdom mountain access. Middlebury charms with college-town farmland culture. Brattleboro serves as an artsy southern gateway on the Connecticut River. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are enrolling children in South Burlington\'s nationally ranked school district with Lake Champlain waterfront minutes away, joining Burlington\'s Church Street Marketplace walkable downtown near UVM, settling Essex\'s family-friendly employment corridor, enjoying Colchester\'s lakeside suburban outdoor recreation, targeting Williston\'s upscale school-and-retail growth, accepting a state-government role in historic Montpelier, downsizing to Rutland\'s affordable central Vermont mountain hub, seeking St. Johnsbury\'s Northeast Kingdom scenic gateway value, relocating to Middlebury\'s charming college-town farmland surroundings, or moving into Brattleboro\'s progressive arts-and-river southern corridor, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Vermont moves involve Green Mountain State logistics that generic New England guides overlook: narrow Church Street and Burlington hill-section shuttle protocols, Lake Champlain lakeshore driveway accessorials in Colchester and South Burlington, winter-weather delivery scheduling across I-89 and Route 7 corridors, UVM and Middlebury College semester closing clusters, and Northeast Kingdom rural turnaround limits near St. Johnsbury — factors our city guides surface so you can plan with confidence.',
@@ -134,7 +134,7 @@ export const vermontClusterContent: VermontClusterContent = {
     {
       heading: 'How to choose an interstate mover for a Vermont delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-89, I-91, and Route 7 corridors into Vermont. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Vermont-specific accessorials. Burlington narrow downtown blocks and hill-section properties frequently require shuttle trucks. Lakeshore driveways in Colchester and South Burlington may need long carries. Northeast Kingdom rural roads near St. Johnsbury often cannot accommodate 53-foot trailers. Winter delivery windows and college semester peaks (August) compress schedules — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -153,12 +153,12 @@ export const vermontClusterContent: VermontClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

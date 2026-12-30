@@ -105,9 +105,6 @@ async function fetchCanaryMoversForCounty(
       usdot_number: null,
       mc_number: null,
       fmcsa_safety_rating: 'Not Rated',
-      bbb_rating: null,
-      overall_rating: 0,
-      review_count: 0,
       services: ['Local Mover'],
       specialties: [],
       service_scope: 'intrastate',
@@ -123,6 +120,6 @@ async function fetchCanaryMoversForCounty(
 export const getCanaryMoversForCounty = unstable_cache(
   async (stateSlug: string, countySlug: string) =>
     fetchCanaryMoversForCounty(stateSlug, countySlug),
-  ['local-canary-county-movers-v2'],
+  ['local-canary-county-movers-v3'],
   { revalidate: 300, tags: ['local-hhg-canary'] }
 );

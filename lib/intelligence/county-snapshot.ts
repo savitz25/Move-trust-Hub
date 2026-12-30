@@ -6,7 +6,9 @@ import 'server-only';
 import { unstable_cache } from 'next/cache';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
+import { floridaDate } from '@/lib/credentials/credential-currency';
 import { catalogEntryForCounty } from './county-catalog';
+import { countPublishedCountyCredentials } from './county-credential-counts';
 import {
   buildCountyMoveIntelligencePayload,
   MTH_FL_COUNTY_INTEL_VERSION,
@@ -64,21 +66,20 @@ async function loadLive(countySlug: string): Promise<CountyMoveIntelligencePaylo
       countySlug,
       generatedAt,
       timedOut: false,
-      counts: { published: null, internalOnly: null, total: null, program: null },
+      counts: { published: null, publishedCounts: null, internalOnly: null, total: null, program: null },
     });
   }
 
   const db = createAdminClient() as unknown as CountClient;
   const sourceKey = catalog.sourceKey;
 
-  const [published, internalOnly, total, programRes] = await Promise.all([
-    exactCount(() =>
-      db
-        .from('provider_county_credential')
-        .select('id', { count: 'exact', head: true })
-        .eq('source', sourceKey)
-        .eq('evidence_publication_state', 'PUBLISHED')
-    ),
+  const [publishedRows, internalOnly, total, programRes] = await Promise.all([
+    db
+      .from('provider_county_credential')
+      .select('id, normalized_status, source_status, expiration_date, retrieved_at', { count: 'exact' })
+      .eq('source', sourceKey)
+      .eq('evidence_publication_state', 'PUBLISHED')
+      .limit(1000),
     exactCount(() =>
       db
         .from('provider_county_credential')
@@ -101,13 +102,19 @@ async function loadLive(countySlug: string): Promise<CountyMoveIntelligencePaylo
       .maybeSingle(),
   ]);
 
+  // Null unless every published row was returned. A partial read is not a count.
+  const rows =
+    !publishedRows.error && publishedRows.data?.length === publishedRows.count
+      ? publishedRows.data
+      : null;
   const program = (programRes?.data ?? null) as CountyProgramRow | null;
   if (program?.retrieved_at) {
     program.retrieved_at = iso(program.retrieved_at);
   }
 
   const counts: CountyLiveCounts = {
-    published,
+    published: rows?.length ?? null,
+    publishedCounts: rows ? countPublishedCountyCredentials(sourceKey, rows) : null,
     internalOnly,
     total,
     program,
@@ -150,7 +157,7 @@ export async function getFloridaCountyIntelligenceSnapshot(
   }
   return unstable_cache(
     () => loadWithTimeout(countySlug),
-    ['mth-fl-county-intel-v1', countySlug],
+    ['mth-fl-county-intel-v2', countySlug, floridaDate(new Date())],
     {
       revalidate: REVALIDATE_SEC,
       tags: ['florida-county-intelligence', `florida-county-intelligence-${countySlug}`],

@@ -41,7 +41,7 @@ export async function LegacyCompanyUserReviews({
   const reviewHref = buildReviewPageUrl({
     slug: reviewSlug || undefined,
     carrier: carrierDisplay || undefined,
-    sourcePage: primary ? `/company/${primary.slug}` : undefined,
+    sourcePage: primary ? `/companies/${primary.slug}` : undefined,
   });
 
   // Always query approved rows — do not trust denormalized count alone
@@ -84,8 +84,7 @@ export async function LegacyCompanyUserReviews({
           </div>
           <p className="font-medium text-foreground">No community reviews yet for {companyName}</p>
           <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground leading-relaxed">
-            Be the first to share a verified experience. Your review is checked by our team
-            before it appears — so other families can trust what they read.
+            Be the first to share your experience. Our team reads every review before it appears.
           </p>
           <div className="mt-5 flex flex-col items-center justify-center gap-2 sm:flex-row">
             <UserReviewsCta href={reviewHref} />
@@ -115,14 +114,14 @@ export async function LegacyCompanyUserReviews({
               </span>
             </div>
             <p className="mt-1 text-xs text-muted-foreground">
-              Verified by Move Trust Hub · no paid placements
+              Moderated by Move Trust Hub · no paid placements
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
             <UserReviewsCta href={reviewHref} />
             {primary ? (
               <Button variant="ghost" size="sm" asChild>
-                <Link href={`/company/${primary.slug}`} className="gap-1">
+                <Link href={`/companies/${primary.slug}`} className="gap-1">
                   All reviews
                 </Link>
               </Button>

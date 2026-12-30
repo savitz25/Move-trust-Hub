@@ -7,7 +7,7 @@ export const evansvilleInContent: CityHubContent = {
     title:
       'Moving to Evansville, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Evansville in Vanderburgh County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tri-state Ohio River city, manufacturing and healthcare jobs, low cost of living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Evansville in Vanderburgh County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tri-state Ohio River city, manufacturing and healthcare jobs, low cost of living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to evansville in',
       'evansville indiana movers',
@@ -109,7 +109,7 @@ export const evansvilleInContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Evansville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-64 corridors into Vanderburgh County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Kentucky and Illinois spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Evansville and Vanderburgh County logistics. Riverfront properties frequently require shuttle trucks and careful staging on narrow downtown streets. Newburgh suburban cul-de-sacs may need long carries from street parking. Kentucky and Illinois cross-border closing clusters (May–September) compress carrier availability on I-64 and US-41 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Indiana-bound shipments from Kentucky, Illinois, Tennessee, and beyond.',
@@ -118,7 +118,7 @@ export const evansvilleInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Evansville corridor',
       paragraphs: [
-        'Vanderburgh County is the primary jurisdiction for Evansville city (ZIP 47708) and surrounding tri-state communities. Our Vanderburgh County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with riverfront shuttle deliveries, Newburgh suburban accessorial protocols, and cross-border closing coordination from Kentucky and Illinois origins.',
+        'Vanderburgh County is the primary jurisdiction for Evansville city (ZIP 47708) and surrounding tri-state communities. Our Vanderburgh County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with riverfront shuttle deliveries, Newburgh suburban accessorial protocols, and cross-border closing coordination from Kentucky and Illinois origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Kentucky, Illinois, Tennessee, and California into the Evansville tri-state corridor. Pair a reputable interstate linehaul carrier with a Vanderburgh County local crew for final-mile shuttle service when your riverfront property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Muncie guide for affordable East Central comparison, our Bloomington and Columbus IN guides for mid-tier markets, our Ohio statewide hub at /moving-to/ohio — especially our Cincinnati guide for Southwest Ohio river-city comparison — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47708.',
         'Manufacturing hiring, healthcare network expansion, and Newburgh suburban growth shape neighborhood preferences across Evansville. Healthcare professionals often target Newburgh and north-side corridors for suburban school access. Riverfront buyers gravitate toward downtown and Ohio River inventory with walkable amenities. Value-focused households frequently choose West Side bungalows with renovation upside at the affordable tier. Wherever you land in Vanderburgh County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const evansvilleInContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const evansvilleInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Evansville?',
       answer:
-        'From Kentucky, Illinois, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026 — among Indiana\'s more affordable tiers. Final price depends on exact volume, packing services, riverfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Kentucky, Illinois, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026 — among Indiana\'s more affordable tiers. Final price depends on exact volume, packing services, riverfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Evansville compare to Cincinnati for moving costs?',

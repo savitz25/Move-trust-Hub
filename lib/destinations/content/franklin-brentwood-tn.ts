@@ -7,7 +7,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     title:
       'Moving to Franklin / Brentwood, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Franklin or Brentwood? Compare FMCSA-verified movers serving Williamson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Franklin or Brentwood? Compare movers’ FMCSA records for Williamson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to franklin tn',
       'moving to brentwood tn',
@@ -25,7 +25,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
       '2026 interstate moving costs to Franklin and Brentwood TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Franklin and Brentwood — Williamson County\'s premier Nashville suburbs and among Tennessee\'s highest-intent inbound markets in 2026 — combine top-rated public schools, high-end gated communities, and a charming Franklin historic district 20 minutes south of downtown Nashville. Corporate transferees from Illinois, California, New York, and Texas, plus families prioritizing education and safety, drive consistent demand for white-glove and full-service interstate moves into estates, luxury new construction, and walkable Main Street Franklin. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Williamson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Franklin and Brentwood — Williamson County\'s premier Nashville suburbs and among Tennessee\'s highest-intent inbound markets in 2026 — combine top-rated public schools, high-end gated communities, and a charming Franklin historic district 20 minutes south of downtown Nashville. Corporate transferees from Illinois, California, New York, and Texas, plus families prioritizing education and safety, drive consistent demand for white-glove and full-service interstate moves into estates, luxury new construction, and walkable Main Street Franklin. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Williamson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a corporate executive household from New York into a Brentwood gated estate, moving a young family from California into a Cool Springs-area new build with top-rated school zoning, or transferring from Chicago into a historic Franklin Main Street property, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Franklin and Brentwood moves involve premium Middle Tennessee logistics that generic Nashville guides overlook: gated-community access protocols, long driveways that cannot accommodate 53-foot trailers, white-glove handling expectations for high-value furnishings, and I-65 rush-hour traffic through Cool Springs — all legitimate cost drivers that should appear in writing before you book.',
@@ -34,22 +34,22 @@ export const franklinBrentwoodTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Chicago → Franklin',
-      href: '/from-chicago-to-franklin',
+      href: '/moving-to/tennessee/franklin-brentwood-tn',
       miles: '≈470 miles',
     },
     {
       label: 'New York → Brentwood',
-      href: '/from-new-york-to-brentwood',
+      href: '/moving-to/tennessee/franklin-brentwood-tn',
       miles: '≈880 miles',
     },
     {
       label: 'California → Franklin',
-      href: '/from-california-to-franklin',
+      href: '/moving-to/tennessee/franklin-brentwood-tn',
       miles: '≈2,000 miles',
     },
     {
       label: 'Texas → Brentwood',
-      href: '/from-texas-to-brentwood',
+      href: '/moving-to/tennessee/franklin-brentwood-tn',
       miles: '≈670 miles',
     },
   ],
@@ -107,7 +107,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Franklin or Brentwood delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on premium Middle Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include wine collections, gym equipment, outdoor kitchen setups, and designer furnishings common in Williamson County\'s luxury inventory. Send the same inventory to every carrier you compare.',
         'Ask about gated-community and estate logistics. Brentwood estates and Franklin gated communities often require advance COI filings, security gate coordination, and shuttle trucks when 53-foot trailers cannot navigate long curved driveways. Historic Main Street properties may need extra handling for antiques and tight stairwells. Cool Springs high-rises require elevator reservations and loading-dock scheduling. These accessorials are standard in Williamson County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations with employer reimbursement, confirm whether your carrier provides detailed inventory documentation and weight tickets compatible with your relocation policy.',
@@ -116,7 +116,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Franklin / Brentwood metro',
       paragraphs: [
-        'Williamson County is the primary jurisdiction for Franklin, Brentwood, Fairview, Thompson\'s Station, and the Cool Springs commercial corridor. Davidson County to the north serves households commuting into Nashville or requiring staging coordination from a closer urban hub. Our Williamson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated-estate protocols, white-glove handling, and historic-property deliveries.',
+        'Williamson County is the primary jurisdiction for Franklin, Brentwood, Fairview, Thompson\'s Station, and the Cool Springs commercial corridor. Davidson County to the north serves households commuting into Nashville or requiring staging coordination from a closer urban hub. Our Williamson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with gated-estate protocols, white-glove handling, and historic-property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, California, New York, and Texas into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Williamson County local crew for final-mile shuttle service when your estate driveway, gated community, or Main Street historic property requires it.',
       ],
     },
@@ -137,7 +137,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     },
     {
       title: 'Browse Williamson County local movers',
-      description: '10+ vetted companies with estate, gated-community, and historic-property experience.',
+      description: '10+ checked companies with estate, gated-community, and historic-property experience.',
       href: '/local-movers/tennessee/williamson',
     },
     {
@@ -162,12 +162,12 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

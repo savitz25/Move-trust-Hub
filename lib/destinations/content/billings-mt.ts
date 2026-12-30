@@ -7,7 +7,7 @@ export const billingsMtContent: CityHubContent = {
     title:
       'Moving to Billings, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Billings in Yellowstone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Montana\'s largest city, energy-sector economic powerhouse, West End and Rimrock neighborhoods, Yellowstone River corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Billings in Yellowstone County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Montana\'s largest city, energy-sector economic powerhouse, West End and Rimrock neighborhoods, Yellowstone River corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to billings mt',
       'billings montana movers',
@@ -109,7 +109,7 @@ export const billingsMtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Billings delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90, I-94, and eastern Montana corridor routes into Billings. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, outdoor recreation gear, and patio furniture common among energy-sector relocations and Texas spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Yellowstone County and Billings logistics. Rimrock bluff driveways frequently require shuttle trucks and long carries when 53-foot trailers cannot navigate graded approaches or tight bluff-road turns. West End builder subdivisions often need HOA move-day reservations and gate coordination. Energy-sector transfer closing clusters (May–September) and school-district move-in windows compress carrier availability along King Avenue and Shiloh Road — book early and confirm delivery spread windows in writing. I-90 and I-94 winter weather can delay cross-state linehaul from Washington and Colorado — confirm contingency language for November through March deliveries.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Montana-bound shipments from Washington, Idaho, California, Texas, Colorado, New York, and Florida.',
@@ -118,7 +118,7 @@ export const billingsMtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Billings corridor',
       paragraphs: [
-        'Yellowstone County is the primary jurisdiction for Billings (ZIP 59101), West End, Heights, Billings West, Rimrock, and surrounding eastern Montana communities along the Yellowstone River corridor. Our Yellowstone County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Rimrock bluff long-carry deliveries, West End builder-subdivision protocols, and Heights cul-de-sac shuttle requirements.',
+        'Yellowstone County is the primary jurisdiction for Billings (ZIP 59101), West End, Heights, Billings West, Rimrock, and surrounding eastern Montana communities along the Yellowstone River corridor. Our Yellowstone County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Rimrock bluff long-carry deliveries, West End builder-subdivision protocols, and Heights cul-de-sac shuttle requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Plains-and-Mountain lanes from Texas, Colorado, California, and Washington into the Billings Yellowstone corridor. Pair a reputable interstate linehaul carrier with a Yellowstone County local crew for final-mile shuttle service when your Rimrock bluff home, West End cul-de-sac, or Heights narrow street requires it. Households still weighing Montana destinations should cross-link to our Bozeman guide for Gallatin tech-and-outdoor comparison, our Missoula guide for Clark Fork cultural capital, our Livingston guide for Yellowstone River gateway character, our Great Falls guide for Missouri River budget play, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59101.',
         'Energy-sector employment density, healthcare hiring, and Texas-and-Colorado affordable-housing spillover shape neighborhood preferences across Billings. Energy and healthcare professionals often target West End and Billings West for suburban inventory and deliberate commute alignment toward industrial and hospital corridors. Families prioritizing established neighborhoods gravitate toward Heights while preserving Yellowstone County school catchments. Texas and Colorado transferees frequently choose Rimrock bluff homes for views and lower carrying costs than origin metros. California, New York, and Florida remote workers gravitate toward West End new-build inventory for modern floor plans at eastern Montana value. Wherever you land in Billings, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const billingsMtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const billingsMtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Billings?',
       answer:
-        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Rimrock or West End accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Rimrock or West End accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Billings compare to Bozeman for moving costs?',

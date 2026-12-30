@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { notFound, redirect } from 'next/navigation';
-import { getCompanyBySlugAsync, getReviews } from '@/lib/data-server';
+import { notFound, permanentRedirect, redirect } from 'next/navigation';
+import { getCompanyBySlugAsync, getPublishedProfileRecordAsync, getReviews } from '@/lib/data-server';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildCompanyDirectorySchemaGraph } from '@/lib/seo/build-company-directory-schema';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
@@ -13,17 +13,14 @@ import { AttributedReviewsPanel } from '@/components/reviews/attributed-reviews-
 import { CompanyProfileStats } from '@/components/company/company-profile-stats';
 import { ExternalReputationHeader } from '@/components/company/external-reputation-header';
 import { CompanyProfileIdentity } from '@/components/company/company-profile-identity';
-import {
-  ResearchNextSteps,
-  profileResearchLinks,
-} from '@/components/research/research-next-steps';
-import { assessProfileQuality } from '@/lib/directory/profile-quality';
+import { shopperBrandFor } from '@/lib/companies/shopper-brand';
 import { getCompanyAttributableReviewCount } from '@/lib/trust/review-display-policy';
 import { countAttributedReviewsForCompany } from '@/lib/trust/attributed-review-count';
 import { LegacyCompanyUserReviews } from '@/components/reviews/legacy-company-user-reviews';
-import { CoverageAreaCard } from '@/components/map/coverage-area-card';
 import { CompanyLocalCountyLinks } from '@/components/company/company-local-county-links';
-import { InternalLinkHub } from '@/components/seo/internal-link-hub';
+import { CompanyProfilePlaceLinks } from '@/components/company/profile-place-links';
+import { BadgeLegendLink } from '@/components/company/company-facts-answer';
+import { buildProfileFactsModel } from '@/components/company/profile-facts-copy';
 import { getCompanyAssignmentStateSlugs } from '@/lib/map/company-assignment-state-slugs';
 import { CompanyProfileBack } from '@/components/directory/company-profile-back-link';
 import {
@@ -32,34 +29,31 @@ import {
 } from '@/lib/directory/profile-back-link';
 import { MetricLabel } from '@/components/trust/metric-label';
 import { withheldRatingLabel } from '@/lib/verification/rating-provenance';
-import { FmcsaLastVerified } from '@/components/fmcsa/fmcsa-last-verified';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
+
 import {
   authorityFieldsForDisplay,
   companyForRoleDisplay,
 } from '@/lib/fmcsa/authority-display';
-import { bbbProfileMatchesCompany } from '@/lib/fmcsa/bbb-entity-match';
-import { normalizeBbbPublicDisplay } from '@/lib/verification/bbb-public-display';
-
-import { directoryVerifiedLabel } from '@/lib/trust/company-display-policy';
 import { getCompanyVerificationStatus } from '@/lib/trust/verification-status';
 import { CompanyContactCard } from '@/components/company/company-contact-card';
 import { FmcsaDotCompliance } from '@/components/trust/fmcsa-dot-compliance';
 
 import { companyProfileReviewMeta } from '@/lib/trust/review-display-policy';
 
-import { BbbPublicDetail } from '@/components/verification/bbb-public-detail';
+import { BbbSearchLink } from '@/components/verification/outbound-review-links';
 import { GoogleReviewsSection } from '@/components/verification/google-reviews-section';
 import { PublicScrapeBadges } from '@/components/verification/public-scrape-badges';
+import {
+  CONTACT_SOURCE_NOTE,
+  SHOW_STORED_GOOGLE_PLACES_CONTENT,
+  contactCompanyFromHeldRecords,
+} from '@/lib/verification/third-party-content';
 import { AdminRefreshVerificationShell } from '@/components/verification/admin-refresh-verification-shell';
 
-import { VerificationBadgeLegend } from '@/components/trust/verification-badge-legend';
-import { ProfileDataFreshness } from '@/components/trust/profile-data-freshness';
 import { CompanyResearchHero } from '@/components/company/company-research-hero';
 import { profileSeoDescription, profileSeoTitle } from '@/lib/company/research-profile';
 import { countExactPublicDisplayName } from '@/lib/search/query';
-import { SeeHowWeVetLink } from '@/components/trust/see-how-we-vet-link';
-import { regulatoryCopyForProvider } from '@/lib/provider/copy';
-import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { isAnonymousCompanyNotFound } from '@/lib/provider/anonymous-company-route';
 import { FloridaFdacsEvidenceBlock } from '@/components/company/florida-fdacs-evidence-block';
 import { NjPmwEvidenceBlock } from '@/components/company/nj-pmw-evidence-block';
@@ -67,6 +61,7 @@ import { PalmBeachCountyPermitBlock } from '@/components/company/palm-beach-coun
 import { MiamiDadeRegistrationBlock } from '@/components/company/miami-dade-registration-block';
 import { getPublishedPalmBeachCountyPermitsForPublicProfile } from '@/lib/county-regulatory/pbc/public-read';
 import { getPublishedMiamiDadeRegistrationsForPublicProfile } from '@/lib/county-regulatory/mdc/public-read';
+import { getFloridaRegistrationForPublicProfile } from '@/lib/state-hhg/fl/public-registration';
 import {
   FL_FDACS_ADDRESS_SOURCE_LABEL,
   FL_FDACS_EMAIL_SOURCE_LABEL,
@@ -79,28 +74,34 @@ import {
   shouldRenderFloridaStateWaveChrome,
 } from '@/lib/state-hhg/fl/wave-1';
 import {
-  isVanLineNetworkCompany,
-  loadCapabilityEvidenceState,
-} from '@/lib/provider/capability-evidence';
-import {
   formatCompanyTenureLine,
   isValidFoundedYear,
 } from '@/lib/directory/normalize-company';
 import { BeforeYouReachOut } from '@/components/research/before-you-reach-out';
+import { MOVE_CALL_QUESTIONS } from '@/lib/research/soft-next-steps';
 import { ProfileCustomerLayer } from '@/components/customer-integration/profile-customer-layer';
 import { ProfileViewed } from '@/components/analytics/posthog-beacons';
 import { claimCtaEnabledFor, moveClaimProfile } from '@/lib/customer-integration/eligibility';
 import { fetchBusinessProfile, fetchBusinessReplies } from '@/lib/customer-integration/public';
 import { SITE_URL } from '@/lib/seo/site-metadata';
-import {
-  resolveConfirmedPublicScrapeForCompany,
-  resolveGooglePlacesForCompany,
-} from '@/lib/verification/display-enrichment';
+import { resolveGooglePlacesForCompany } from '@/lib/verification/display-enrichment';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
+
 
 
 /** Keep aligned with directory ISR + CDN s-maxage (tag revalidation on publish). */
 export const revalidate = 300;
+
+function formatFmcsaCheckedDate(iso: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return date.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+}
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -109,7 +110,16 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const company = await getCompanyBySlugAsync(slug);
-  if (!company || isAnonymousCompanyNotFound(company)) {
+  if (!company) notFound();
+  if (isIdentityHeldCompany(company)) {
+    return buildMovePageMetadata({
+      title: 'Profile under review',
+      description: 'This listing is under review.',
+      path: `/companies/${company.slug}`,
+      noIndex: true,
+    });
+  }
+  if (isAnonymousCompanyNotFound(company)) {
     notFound();
   }
 
@@ -122,7 +132,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const chrome = buildStateOnlyProfileChrome({
       displayName: company.name,
       fdacsNumber: member?.fdacsIm ?? '',
-      fdacsStatus: 'active',
       hasFederalId: Boolean(company.usdotNumber?.trim()),
     });
     return buildMovePageMetadata({
@@ -140,17 +149,34 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     editorialReviewCount: company.reviewCount,
     editorialRating: company.overallRating,
   });
-  const profileQuality = assessProfileQuality(company);
-  // Absolute self-canonical to clean /companies/{slug} (no query params).
-  // Thin stubs: noindex,follow — still usable if someone lands with a direct URL.
-  return buildMovePageMetadata({
-    title: profileSeoTitle(company),
-    description: profileSeoDescription(companyForRoleDisplay(company)),
+  // Loaded on request so the company page bundle does not include the shortlist ranker.
+  const { profileHouseholdGoodsEvidence, profileIndexDecisionForPublishedRecord } = await import(
+    '@/lib/seo/profile-index-policy'
+  );
+  // Same basis as the profile sitemap: the published record, never seed catalog fields.
+  const indexDecision = profileIndexDecisionForPublishedRecord(
+    await getPublishedProfileRecordAsync(slug)
+  );
+  const roleCompany = companyForRoleDisplay(company);
+  const evidence = profileHouseholdGoodsEvidence(roleCompany);
+  // The title already drops "| Move Trust Hub", then USDOT, then the role
+  // phrase when it is long. Pass it through as an absolute title so the
+  // document-title helper does not add the brand back.
+  const title = profileSeoTitle(roleCompany, evidence, indexDecision.group);
+  const metadata = buildMovePageMetadata({
+    title,
+    description: profileSeoDescription(roleCompany, evidence),
     path: `/companies/${company.slug}`,
-    noIndex: !profileQuality.indexable || !isSeoIndexableCompany(company),
+    noIndex: !indexDecision.index,
     contextualImage: true,
     imageAlt: `${company.name} — moving company research on MoveTrustHub`,
   });
+  return {
+    ...metadata,
+    title: { absolute: title },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, title } : metadata.openGraph,
+    twitter: metadata.twitter ? { ...metadata.twitter, title } : metadata.twitter,
+  };
 }
 
 export default async function CompanyProfilePage({ params }: Props) {
@@ -161,9 +187,21 @@ export default async function CompanyProfilePage({ params }: Props) {
 
   const resolved = await getCompanyBySlugAsync(slug);
 
+  if (!resolved) notFound();
+  if (isIdentityHeldCompany(resolved)) {
+    return (
+      <main className="mx-auto max-w-xl px-4 py-16">
+        <h1 className="text-2xl font-semibold text-[#0A2540]">This profile is under review</h1>
+        <p className="mt-4 text-base text-[#0A2540]/80">
+          This listing is under review. No public record is shown on this page.
+        </p>
+      </main>
+    );
+  }
+
   // True unknown movers → 404. Never soft-redirect valid misses to the directory index.
   // INGESTED / other internal publication states are not anonymously reachable (FL-005).
-  if (!resolved || isAnonymousCompanyNotFound(resolved)) notFound();
+  if (isAnonymousCompanyNotFound(resolved)) notFound();
 
   // Alias slug → canonical slug only when we have a *different* non-empty profile path.
   // Historical bug: buildCompanyProfileHref('') → '/companies', which bounced every
@@ -172,6 +210,8 @@ export default async function CompanyProfilePage({ params }: Props) {
   if (canonical && canonical.toLowerCase() !== slug.toLowerCase()) {
     const target = buildCompanyProfileHref(canonical);
     if (isValidCompanyProfileHref(target)) {
+      // Brand URLs are canonical. Next.js permanentRedirect is HTTP 308.
+      if (shopperBrandFor(resolved)?.slug === canonical) permanentRedirect(target);
       redirect(target);
     }
   }
@@ -198,35 +238,14 @@ export default async function CompanyProfilePage({ params }: Props) {
   );
 
   const displayCompany = finalizeCompanyEnrichmentForDisplay(company);
-  const authority = authorityFieldsForDisplay(company);
-  const roleCompany = companyForRoleDisplay(company);
+  const authority = authorityFieldsForDisplay(displayCompany);
+  const roleCompany = companyForRoleDisplay(displayCompany);
   const verification = getCompanyVerificationStatus(displayCompany);
-  const verifiedLabel = directoryVerifiedLabel(displayCompany);
-  // Single source of truth: Places from googleData / verification_sources; BBB only when confirmed.
   const googlePlaces =
     resolveGooglePlacesForCompany(displayCompany) ?? displayCompany.googleData ?? null;
-  const scrapeBbb = resolveConfirmedPublicScrapeForCompany(displayCompany);
-  const showScrapeBbb = Boolean(scrapeBbb) && verification.bbb === 'verified';
-  const bbbProfileUrl = scrapeBbb ? normalizeBbbPublicDisplay(scrapeBbb).profileUrl : null;
-  const bbbSameEntity = bbbProfileUrl
-    ? bbbProfileMatchesCompany(bbbProfileUrl, [
-        company.name,
-        company.fmcsaLegalName,
-        authority.legalName,
-        authority.dbaName,
-      ])
-    : true;
-  const showMatchedBbb = showScrapeBbb && bbbSameEntity;
-  // BBB trust signal only when the scraped profile names this company.
-  const bbbTrustSignal =
-    showMatchedBbb && scrapeBbb?.bbb_rating
-      ? `BBB ${scrapeBbb.bbb_rating}${scrapeBbb.bbb_accredited ? ' Accredited' : ''} (public)`
-      : null;
 
   const trustSignals = [
-    company.fmcsaSafetyRating === 'Satisfactory' && verifiedLabel && 'FMCSA Satisfactory',
-    bbbTrustSignal,
-    verifiedLabel,
+    company.fmcsaSafetyRating === 'Satisfactory' && 'FMCSA Satisfactory',
   ].filter(Boolean);
 
   const tenureLine = formatCompanyTenureLine({
@@ -234,15 +253,17 @@ export default async function CompanyProfilePage({ params }: Props) {
     foundedYear: company.foundedYear,
     yearsInBusiness: company.yearsInBusiness,
   });
-  const evidenceState = await loadCapabilityEvidenceState(company.id);
-  const displayCompanyForTrust = {
-    ...company,
-    capabilityEvidenceState: evidenceState,
-  };
-  const regulatoryCopy = regulatoryCopyForProvider(roleCompany, {
-    evidenceState,
-    networkKind: isVanLineNetworkCompany(company.id) ? 'van_line' : undefined,
-    historicalAuthority: company.id === 'graebel',
+  const { profileHouseholdGoodsEvidence, profileIndexDecisionForPublishedRecord } = await import(
+    '@/lib/seo/profile-index-policy'
+  );
+  const indexDecision = profileIndexDecisionForPublishedRecord(
+    await getPublishedProfileRecordAsync(slug)
+  );
+  const householdGoodsEvidence = profileHouseholdGoodsEvidence(roleCompany);
+  const facts = buildProfileFactsModel({
+    company: roleCompany,
+    householdGoodsEvidence,
+    group: indexDecision.group,
   });
   const waveChrome = shouldRenderFloridaStateWaveChrome({
     id: company.id,
@@ -255,7 +276,6 @@ export default async function CompanyProfilePage({ params }: Props) {
     ? buildStateOnlyProfileChrome({
         displayName: company.name,
         fdacsNumber: waveMember.fdacsIm,
-        fdacsStatus: 'active',
         hasFederalId: Boolean(company.usdotNumber?.trim()),
       })
     : null;
@@ -271,10 +291,19 @@ export default async function CompanyProfilePage({ params }: Props) {
         fdacsNumber: waveMember?.fdacsIm ?? '',
         usdot: company.usdotNumber ?? null,
       }).graph
-    : buildCompanyDirectorySchemaGraph(roleCompany);
+    : buildCompanyDirectorySchemaGraph(roleCompany, {
+        description: facts.schemaDescription,
+      });
 
   // Fail-closed: only PUBLISHED county credentials for anonymously public companies.
   // Not included in JSON-LD / OG (HOLD_FROM_STRUCTURED_DATA_V1).
+  const floridaRegistration = waveMember
+    ? await getFloridaRegistrationForPublicProfile({
+        companyId: company.id,
+        publicationState: company.publicationState,
+        authorityNumber: waveMember.fdacsIm,
+      })
+    : null;
   const palmBeachPermits = await getPublishedPalmBeachCountyPermitsForPublicProfile({
     companyId: company.id,
     publicationState: company.publicationState,
@@ -300,9 +329,9 @@ export default async function CompanyProfilePage({ params }: Props) {
       <CompanyResearchHero
         company={company}
         duplicateNameCount={await countExactPublicDisplayName(company.name)}
+        facts={facts}
       />
 
-      {/* Vertical detail under shell */}
       <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
         <div>
           {company.publicScrapeData ? (
@@ -313,36 +342,17 @@ export default async function CompanyProfilePage({ params }: Props) {
           {tenureLine ? (
             <div className="text-sm text-muted-foreground">{tenureLine}</div>
           ) : null}
-          <div className="mt-3 space-y-2">
-            <p className="text-xs text-muted-foreground max-w-xl leading-relaxed">
-              <strong className="text-foreground">
-                {waveChromeCopy?.headline ?? authority.roleHeadline ?? regulatoryCopy.headline}
-              </strong>{' '}
-              — {waveChromeCopy?.detail ?? authority.roleDetail ?? regulatoryCopy.detail}
-              {authority.citeSnapshot && authority.snapshotAsOfLabel
-                ? ` This role follows the FMCSA SAFER snapshot as of ${authority.snapshotAsOfLabel}.`
-                : ''}
-            </p>
-            {verification.directoryVerified || verification.fmcsa || verification.bbb === 'verified' ? (
-              <SeeHowWeVetLink className="text-xs" />
-            ) : null}
-            <VerificationBadgeLegend className="mt-2" />
-          </div>
+          <BadgeLegendLink className="mt-3" />
         </div>
       </div>
-
-      <ProfileDataFreshness
-        fmcsaLastChecked={company.fmcsaLastChecked}
-        bbbLastChecked={company.bbbLastChecked}
-        lastUpdated={company.lastUpdated}
-        saferHref={authority.saferUrl}
-        className="mb-6"
-      />
 
       {waveMember && waveChromeCopy ? (
         <FloridaFdacsEvidenceBlock
           authorityNumber={waveMember.fdacsIm}
-          status="active"
+          status={floridaRegistration?.status ?? null}
+          source={floridaRegistration?.source}
+          expirationDate={floridaRegistration?.expirationDate}
+          retrievedAt={floridaRegistration?.retrievedAt}
           federalCopy={waveChromeCopy.federalCopy}
           phone={company.phone}
           email={company.email}
@@ -372,11 +382,16 @@ export default async function CompanyProfilePage({ params }: Props) {
       <div className="mb-8 grid gap-6 lg:grid-cols-3">
         <div className="lg:col-span-1">
           <CompanyContactCard
-            company={company}
+            company={
+              SHOW_STORED_GOOGLE_PLACES_CONTENT
+                ? company
+                : contactCompanyFromHeldRecords(company)
+            }
+            className="scroll-mt-24"
             sourceNote={
               waveChrome
                 ? 'Contact details below are shown as reported in Florida FDACS registration and are not independently confirmed by the company on this page.'
-                : undefined
+                : CONTACT_SOURCE_NOTE
             }
             phoneSourceLabel={waveChrome ? FL_FDACS_PHONE_SOURCE_LABEL : undefined}
             emailSourceLabel={waveChrome ? FL_FDACS_EMAIL_SOURCE_LABEL : undefined}
@@ -385,8 +400,21 @@ export default async function CompanyProfilePage({ params }: Props) {
         </div>
         <div className="lg:col-span-2 flex flex-col justify-center text-sm text-muted-foreground">
           <p className="leading-relaxed">
-            Reach this mover using the contact details on the left. Licensing and safety details are
-            in the section below — always confirm USDOT authority on FMCSA before you book.
+            Use the contact details on this page.{' '}
+            {authority.saferUrl ? (
+              <a
+                href={authority.saferUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary underline underline-offset-2"
+              >
+                Official FMCSA SAFER record
+              </a>
+            ) : (
+              <a href="#company-contact" className="text-primary underline underline-offset-2">
+                Company contact
+              </a>
+            )}
           </p>
         </div>
       </div>
@@ -399,7 +427,7 @@ export default async function CompanyProfilePage({ params }: Props) {
               <CardTitle>Overview</CardTitle>
             </CardHeader>
             <CardContent className="prose prose-sm max-w-none text-foreground">
-              <p>{company.description}</p>
+              {company.description?.trim() ? <p>{company.description}</p> : null}
               <div className="mt-4 flex flex-wrap gap-2">
                 {trustSignals.map((t, i) => (
                   <Badge key={i} variant="success" className="text-xs">{t}</Badge>
@@ -442,6 +470,7 @@ export default async function CompanyProfilePage({ params }: Props) {
             </Card>
           ) : null}
 
+          <CompanyProfilePlaceLinks company={company} />
           <CompanyLocalCountyLinks
             companyName={company.name}
             coverageCounties={company.coverageCounties}
@@ -456,7 +485,7 @@ export default async function CompanyProfilePage({ params }: Props) {
             </CardHeader>
             <CardContent className="grid sm:grid-cols-2 gap-x-8 gap-y-4 text-sm">
               <div className="sm:col-span-2">
-                <FmcsaDotCompliance company={company} />
+                <FmcsaDotCompliance company={company} fmcsaRaw={company.fmcsaRaw ?? null} />
               </div>
               <div className="sm:col-span-2">
                 <MetricLabel
@@ -494,28 +523,21 @@ export default async function CompanyProfilePage({ params }: Props) {
               <div className="sm:col-span-2">
                 {authority.citeSnapshot ? (
                   <p className="text-xs text-muted-foreground">{authority.refreshText}</p>
+                ) : company.fmcsaLastChecked ? (
+                  <p className="text-xs text-muted-foreground">
+                    FMCSA record checked{' '}
+                    <time dateTime={company.fmcsaLastChecked}>
+                      {formatFmcsaCheckedDate(company.fmcsaLastChecked)}
+                    </time>
+                  </p>
                 ) : (
-                  <FmcsaLastVerified checkedAt={company.fmcsaLastChecked} />
+                  <p className="text-xs text-muted-foreground">FMCSA record has no check date on file.</p>
                 )}
               </div>
-              {showScrapeBbb && scrapeBbb && !bbbSameEntity ? (
-                <div className="sm:col-span-2 rounded-md border border-dashed p-3 text-sm text-muted-foreground">
-                  A scraped BBB listing on file names a different business, so it is not shown as
-                  this company&apos;s BBB profile.
-                </div>
-              ) : null}
-              {showMatchedBbb && scrapeBbb ? (
-                <div className="sm:col-span-2 rounded-md border border-dashed p-3">
-                  <div className="text-muted-foreground text-xs mb-2">BBB — Public / scraped</div>
-                  <BbbPublicDetail data={scrapeBbb} />
-                  <p className="text-xs text-muted-foreground mt-2">
-                    Lower confidence than FMCSA or Google API. Confirm on the official BBB profile
-                    before booking.
-                  </p>
-                </div>
-              ) : null}
+              <div className="sm:col-span-2">
+                <BbbSearchLink companyName={company.name} />
+              </div>
               {company.publicScrapeData &&
-              !showScrapeBbb &&
               (company.publicScrapeData.trustpilot_rating != null ||
                 company.publicScrapeData.yelp_rating != null) ? (
                 <div className="sm:col-span-2 rounded-md border border-dashed p-3">
@@ -540,9 +562,10 @@ export default async function CompanyProfilePage({ params }: Props) {
             <CardHeader><CardTitle>Services &amp; Specialties</CardTitle></CardHeader>
             <CardContent>
               <p className="mb-4 text-xs leading-relaxed text-muted-foreground">
-                Service and specialty labels on this profile may be company-supplied directory
-                categories. They are not by themselves interstate authority, packing expertise, or a
-                regulatory claim.
+                Service labels may be company supplied.{' '}
+                <a href="/resources/how-to-choose" className="text-primary underline underline-offset-2">
+                  How to choose a mover
+                </a>
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm">
                 <div>
@@ -576,7 +599,8 @@ export default async function CompanyProfilePage({ params }: Props) {
           {/* C. External Reputation Snapshots — one coherent, clearly-labeled section */}
           <ExternalReputationHeader googleData={googlePlaces} reviews={reviews} provenance={displayCompany.ratingProvenance} />
 
-          {displayCompany.ratingProvenance?.withheldReason ? (
+          {SHOW_STORED_GOOGLE_PLACES_CONTENT &&
+          displayCompany.ratingProvenance?.withheldReason ? (
             <p className="text-sm text-muted-foreground mb-4">
               {withheldRatingLabel(displayCompany.ratingProvenance)}
             </p>
@@ -603,12 +627,6 @@ export default async function CompanyProfilePage({ params }: Props) {
             usdotNumber={company.usdotNumber}
             mcNumber={company.mcNumber}
           />
-
-          <ResearchNextSteps
-            title="Next research steps for this mover"
-            subtitle="Independent tools — no lead fees, no paid placements."
-            links={profileResearchLinks(company.slug)}
-          />
         </div>
 
         {/* Sidebar */}
@@ -622,40 +640,12 @@ export default async function CompanyProfilePage({ params }: Props) {
                   <span className="min-w-0 break-words text-right">{company.headquarters}</span>
                 </div>
               ) : null}
-              <p className="text-[11px] leading-relaxed text-muted-foreground">
-                Headquarters is not service territory.
-              </p>
               {isValidFoundedYear(company.foundedYear) ? (
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Founded</span>
                   <span>{company.foundedYear}</span>
                 </div>
               ) : null}
-              {company.fmcsaLastChecked ? (
-                <div className="pt-2 border-t text-xs text-muted-foreground">
-                  Regulatory data refreshed:{' '}
-                  <time dateTime={company.fmcsaLastChecked}>{company.fmcsaLastChecked}</time>
-                </div>
-              ) : company.lastUpdated ? (
-                <div className="pt-2 border-t text-xs text-muted-foreground">
-                  Profile record updated:{' '}
-                  <time dateTime={company.lastUpdated}>{company.lastUpdated}</time>
-                </div>
-              ) : null}
-            </CardContent>
-          </Card>
-
-          <CoverageAreaCard
-            companyName={company.name}
-            coverage={company.coverage}
-            headquarters={company.headquarters}
-            assignmentStateSlugs={assignmentStateSlugs}
-          />
-
-          <Card className="bg-muted/30">
-            <CardContent className="pt-5 text-xs leading-relaxed text-muted-foreground">
-              This profile is for informational purposes only. Move Trust Hub is not affiliated with {company.name}. 
-              Always obtain multiple in-home or virtual estimates and verify current licensing directly with FMCSA and your state authorities.
             </CardContent>
           </Card>
 
@@ -680,6 +670,7 @@ export default async function CompanyProfilePage({ params }: Props) {
 
       <div className="mt-10 max-w-3xl">
         <BeforeYouReachOut
+          questions={MOVE_CALL_QUESTIONS.slice(0, 3)}
           summaryLines={[
             company.name,
             company.usdotNumber ? `USDOT ${company.usdotNumber}` : undefined,
@@ -689,9 +680,12 @@ export default async function CompanyProfilePage({ params }: Props) {
           ].filter(Boolean) as string[]}
           mailtoSubject={`${company.name} — Move Trust Hub research notes`}
         />
+        <p className="mt-2 text-sm">
+          <a href="/resources/how-to-choose" className="text-primary underline underline-offset-2">
+            More questions to ask a mover
+          </a>
+        </p>
       </div>
-
-      <InternalLinkHub className="mt-12" />
     </div>
     </>
   );

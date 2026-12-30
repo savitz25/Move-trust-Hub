@@ -1,6 +1,7 @@
 import { captureStatementTimeout } from '@/lib/observability/pg-timeout-capture';
 import { associationIntegrity, projectCompanyAssociation } from '@/lib/fmcsa/association-integrity';
 import 'server-only';
+import { saferHhgAuditForRow } from '@/lib/fmcsa/safer-hhg-audit-20261223';
 
 import { cache } from 'react';
 import { unstable_cache } from 'next/cache';
@@ -10,42 +11,47 @@ import type { Database } from '@/types/supabase';
 import { COMPANIES_DIRECTORY_TAG } from '@/lib/directory/revalidate-company';
 import { logger } from '@/lib/logging/logger';
 import { seedCompanies } from '@/data/seed-companies';
+import { CompanyCatalogUnavailableError, seedDataEnabled } from '@/lib/companies/seed-data-mode';
 import { normalizeCompanyForDisplay } from '@/lib/directory/normalize-company';
 import { isCompaniesTableUnavailableError } from '@/lib/suggestions/companies-table-error';
 import { getDirectoryCompanyViaRpc } from '@/lib/suggestions/publish-company-rpc';
-import { buildCompanySlugBase, normalizeCompanyUsdot } from '@/lib/utils/company-slug';
-import { slugifyCompanyName } from '@/lib/utils/slugify';
+import { normalizeCompanyUsdot } from '@/lib/utils/company-slug';
 import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
+import { resolveGoogleDataFromRow } from '@/lib/verification/display-enrichment';
+import { extractContactFromFmcsaRaw, extractFmcsaFieldsFromRow } from '@/lib/fmcsa/company-from-row';
 import {
-  resolveDisplayBbbAccredited,
-  resolveDisplayBbbRating,
-  resolveGoogleDataFromRow,
-  resolvePublicScrapeFromRow,
-} from '@/lib/verification/display-enrichment';
-import { extractFmcsaFieldsFromRow } from '@/lib/fmcsa/company-from-row';
+  applyRegulatoryEvidenceToCompany,
+  decodeSafetyRating,
+} from '@/lib/fmcsa/regulatory-evidence';
+import {
+  householdGoodsCargoListedFromRaw,
+  SAFER_HHG_AUDIT_UNVERIFIED,
+} from '@/lib/fmcsa/household-goods-cargo';
+import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
+import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
   fmcsaRawBelongsToCanonicalUsdot,
   resolvePublicCompanyNameFromSources,
 } from '@/lib/companies/public-display-name';
-import { normalizeCompanyWebsiteUrl } from '@/lib/verification/normalize-website-url';
 import type { Company } from '@/types';
 import { isMissingEnrichmentColumnError } from '@/lib/suggestions/jsonb-payload';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
+import { withoutStoredThirdPartyValues } from '@/lib/verification/stored-third-party-fields';
 import {
   applyRatingProvenance,
   attributeListedCompanies,
   directoryHolderLookupBound,
   googleObservationTimestamp,
   hasSharedLocationEvidence,
-  isRejectedGoogleListing,
   PLACE_HOLDER_READ_LIMIT,
   type HolderEnumeration,
   type PlaceHolder,
 } from '@/lib/verification/rating-provenance';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
+import { isIdentityHeldCompany, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 import type { PublicationState } from '@/lib/provider/types';
 
 function createAnonSupabaseClient() {
@@ -66,9 +72,10 @@ function createAnonSupabaseClient() {
 
 function parseUsdotFromSlugInput(input: string): string | null {
   const dotPrefix = input.match(/^dot-(\d{3,8})$/i);
-  if (dotPrefix) return dotPrefix[1]!;
-  if (/^\d{3,8}$/.test(input)) return input;
-  return null;
+  const digits = dotPrefix?.[1] ?? (/^\d{3,8}$/.test(input) ? input : null);
+  if (!digits) return null;
+  const stripped = digits.replace(/^0+/, '');
+  return stripped.length >= 3 ? stripped : null;
 }
 
 const EMPTY_RATING_BREAKDOWN: Company['ratingBreakdown'] = {
@@ -116,16 +123,7 @@ const COMPANY_LIST_BASE_COLUMNS = [
   'data_hash',
   'entity_type',
   'fmcsa_raw',
-  'bbb_rating',
-  'bbb_accredited',
-  'bbb_last_checked',
   'complaints_last_36m',
-  'bbb_customer_reviews',
-  'bbb_data_hash',
-  'bbb_business_id',
-  'bbb_alert_count',
-  'overall_rating',
-  'review_count',
   'reputation_score',
   'years_in_business',
   'avg_price_per_move',
@@ -133,10 +131,9 @@ const COMPANY_LIST_BASE_COLUMNS = [
   'coverage',
   'services',
   'specialties',
-  'rating_breakdown',
   'is_verified',
   'last_updated',
-  // Google Places + BBB scrape snapshots live here in production.
+  // Holds the Google place ID for the profile's Maps link. No other value is mapped.
   'verification_sources',
 ].join(', ');
 
@@ -151,15 +148,15 @@ const COMPANY_PUBLICATION_COLUMNS = 'publication_state, indexable, legacy_direct
 
 const COMPANY_LIST_PROJECTIONS = [
   `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, email, physical_address, ${COMPANY_PUBLICATION_COLUMNS}`,
-  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, email, physical_address`,
-  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, physical_address`,
-  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone`,
-  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}`,
-  `${COMPANY_LIST_BASE_COLUMNS}, phone, email, physical_address`,
-  `${COMPANY_LIST_BASE_COLUMNS}, phone, physical_address`,
-  `${COMPANY_LIST_BASE_COLUMNS}, phone`,
-  `${COMPANY_LIST_BASE_COLUMNS}, physical_address`,
-  COMPANY_LIST_BASE_COLUMNS,
+  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, email, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, phone, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, ${COMPANY_SCOPE_COLUMNS}, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, phone, email, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, phone, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, phone, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, physical_address, publication_state`,
+  `${COMPANY_LIST_BASE_COLUMNS}, publication_state`,
 ] as const;
 
 const COMPANY_LIST_CORE_COLUMNS = COMPANY_LIST_PROJECTIONS[0];
@@ -231,6 +228,39 @@ function noteProjectionOutcome(columns: string, error: { message?: string; code?
   }
 }
 
+/** Company fields from fmcsa_raw._safer_hhg_audit. An audit for another USDOT is ignored. */
+function saferHhgAuditFields(
+  raw: unknown,
+  usdot: string | null | undefined,
+  rawMatchesCanonical: boolean,
+  listing?: { name?: string | null; fmcsaLegalName?: string | null }
+): Pick<
+  Company,
+  | 'saferHhgAuditCategory'
+  | 'saferHhgAuditOutOfService'
+  | 'saferHhgAuditLookedUpAt'
+  | 'saferHhgAuditUsdotStatus'
+> {
+  // No stored audit: the bundled Dec 23 SAFER audit, for this USDOT's own business only
+  // (MOVE-GOOGLE-SEO-RECOVERY-001).
+  const audit = saferHhgAuditForRow({ usdot, fmcsaRaw: raw, ...listing });
+  // An audit with no USDOT of its own takes the carrier record's. Another carrier's is unverified.
+  if (audit && !audit.usdot && !rawMatchesCanonical) {
+    return {
+      saferHhgAuditCategory: SAFER_HHG_AUDIT_UNVERIFIED,
+      saferHhgAuditOutOfService: false,
+      saferHhgAuditLookedUpAt: null,
+      saferHhgAuditUsdotStatus: null,
+    };
+  }
+  return {
+    saferHhgAuditCategory: audit?.category ?? null,
+    saferHhgAuditOutOfService: audit?.outOfService === true,
+    saferHhgAuditLookedUpAt: audit?.lookedUpAt ?? audit?.saferDataAsOf ?? null,
+    saferHhgAuditUsdotStatus: audit?.usdotStatus ?? null,
+  };
+}
+
 /** Map a public.companies row → Company display model. Shared by list + DB directory engine. */
 export function mapCompanyRow(
   row: Record<string, unknown>,
@@ -254,96 +284,27 @@ export function mapCompanyRow(
     canonicalUsdot: row.usdot_number as string | null | undefined,
   });
 
-  const vs =
-    row.verification_sources && typeof row.verification_sources === 'object'
-      ? (row.verification_sources as Record<string, unknown>)
-      : null;
-  const googleFromSources =
-    vs?.google && typeof vs.google === 'object'
-      ? (vs.google as { website_url?: string | null; phone?: string | null })
-      : null;
+  // companies.phone, website, email, and physical_address have no source column.
+  // The contact backfill copies Google Places into them when an FMCSA value is missing.
+  // Publish the census telephone and street only. Leave the stored columns unchanged.
+  const heldContact = extractContactFromFmcsaRaw(rawMatchesCanonical ? row.fmcsa_raw : null);
+  const phoneResolved = heldContact.phone;
+  const websiteResolved = '';
 
-  const phoneResolved =
-    fmcsaFields.phone ||
-    (typeof row.phone === 'string' ? row.phone.trim() : '') ||
-    googleFromSources?.phone ||
-    null;
-  const websiteRaw =
-    (typeof row.website === 'string' ? row.website.trim() : '') ||
-    googleFromSources?.website_url?.trim() ||
-    '';
-  const websiteResolved = normalizeCompanyWebsiteUrl(websiteRaw) || websiteRaw;
-
-  // Keep the stored Google snapshot intact. Do not copy overall_rating
-  // into a synthetic Places record; card and profile select one observation later.
+  // Read only to confirm that the place ID is this company's. Its values are dropped below.
   const googleData = resolveGoogleDataFromRow(row);
-  const publicScrapeData = resolvePublicScrapeFromRow(row);
-  const dbRating = Number(row.overall_rating) || 0;
-  const dbReviews = Number(row.review_count) || 0;
-  const googleOk =
-    (googleData?.status === 'ok' || googleData?.status == null) &&
-    googleData != null &&
-    ((googleData.rating != null && googleData.rating > 0) ||
-      (googleData.review_count != null && googleData.review_count > 0));
-  // Strict BBB: never surface letter grades from companies.bbb_rating alone
-  // when public scrape did not confirm a real bbb.org profile match.
-  const bbbRating = resolveDisplayBbbRating(
-    publicScrapeData,
-    row.bbb_rating as string | null | undefined
-  );
-  const bbbAccredited = resolveDisplayBbbAccredited(
-    publicScrapeData,
-    row.bbb_accredited as boolean | null | undefined
-  );
 
-  // FMCSA safety: column first, then fmcsa_raw aliases (QCMobile often nests rating)
-  const safetyFromCol = (row.fmcsa_safety_rating as string | null | undefined)?.trim();
-  const raw = row.fmcsa_raw && typeof row.fmcsa_raw === 'object'
-    ? (row.fmcsa_raw as Record<string, unknown>)
-    : null;
-  const nestedCarrier =
-    raw && typeof raw.carrier === 'object'
-      ? (raw.carrier as Record<string, unknown>)
-      : raw && typeof (raw as { content?: { carrier?: unknown } }).content === 'object'
-        ? (((raw as { content?: { carrier?: unknown } }).content?.carrier as Record<string, unknown>) ?? null)
-        : null;
-  const safetyFromRaw = (
-    (raw?.safetyRating as string) ||
-    (raw?.safety_rating as string) ||
-    (nestedCarrier?.safetyRating as string) ||
-    (nestedCarrier?.safety_rating as string) ||
-    ''
-  ).trim();
-  const fmcsaSafetyRating = ((): Company['fmcsaSafetyRating'] => {
-    const cand = safetyFromCol && safetyFromCol !== 'Not Rated' ? safetyFromCol : safetyFromRaw || safetyFromCol || 'Not Rated';
-    if (/satisfactory/i.test(cand)) return 'Satisfactory';
-    if (/conditional/i.test(cand)) return 'Conditional';
-    if (/unsatisfactory/i.test(cand)) return 'Unsatisfactory';
-    return 'Not Rated';
-  })();
+  const matchedRaw =
+    rawMatchesCanonical && row.fmcsa_raw && typeof row.fmcsa_raw === 'object'
+      ? (row.fmcsa_raw as Record<string, unknown>)
+      : null;
+  const fmcsaSafetyRating =
+    decodeSafetyRating(row.fmcsa_safety_rating as string | null | undefined) ?? 'Not Rated';
 
-  // Prefer street-level Places address when FMCSA/physical is empty or city-only.
-  const fmcsaAddr = (fmcsaFields.physicalAddress || '').trim();
-  const googleAddr =
-    googleOk &&
-    googleData?.formatted_address?.trim() &&
-    !isRejectedGoogleListing(googleData, {
-      id: String(row.id ?? ''),
-      name: publicNames.publicName,
-      legalName: publicNames.legalName,
-      usdotNumber: typeof row.usdot_number === 'string' ? row.usdot_number : '',
-      website: websiteResolved,
-      phone: phoneResolved,
-      headquarters: typeof row.headquarters === 'string' ? row.headquarters : '',
-    })
-      ? googleData.formatted_address.trim()
-      : '';
-  const physicalAddressResolved =
-    (fmcsaAddr.length > 12 && /\d/.test(fmcsaAddr) ? fmcsaAddr : '') ||
-    googleAddr ||
-    fmcsaAddr ||
-    null;
+  const physicalAddressResolved = (heldContact.physicalAddress || '').trim() || null;
 
+  const complaintEvidence = directoryComplaintEvidence(matchedRaw);
+  const verifiedComplaints = complaintEvidence?.count ?? null;
   const mapped = normalizeCompanyForDisplay({
     id: row.id as string,
     slug: row.slug as string,
@@ -357,7 +318,7 @@ export function mapCompanyRow(
     website: websiteResolved,
     physicalAddress: physicalAddressResolved,
     phone: phoneResolved || null,
-    email: (typeof row.email === 'string' ? row.email.trim() : null) || null,
+    email: null,
     serviceScope:
       row.service_scope === 'intrastate'
         ? 'intrastate'
@@ -372,23 +333,35 @@ export function mapCompanyRow(
     mcNumber: (row.mc_number as string) || '',
     identifierIntegrity: associationIntegrity({id:String(row.id),usdot:row.usdot_number as string,mc:row.mc_number as string,checkedAt:row.fmcsa_last_checked as string,fingerprint:row.data_hash as string}),
     fmcsaLegalName: publicNames.legalName,
+    fmcsaRaw: matchedRaw,
+    complaintEvidence,
     fmcsaSafetyRating,
-    fmcsaComplaints: (row.fmcsa_complaints as number) || 0,
-    fmcsaShipments: (row.fmcsa_shipments as number) || 0,
+    fmcsaComplaints: verifiedComplaints ?? 0,
+    fmcsaComplaintsRecorded: verifiedComplaints != null,
+    // The column is an internal estimate (floor 1,000), not a count FMCSA reported.
+    fmcsaShipments: null,
     fmcsaLastChecked: (row.fmcsa_last_checked as string) || null,
-    authorityActive: row.authority_active as boolean | null | undefined,
-    outOfService: Boolean(row.out_of_service),
-    complaintsLast12m: (row.complaints_last_12m as number) ?? (row.fmcsa_complaints as number) ?? 0,
+    authorityActive: storedAuthorityActive(row),
+    // False is the column's default, so it means "no order" only after an FMCSA check.
+    outOfService:
+      row.out_of_service === true
+        ? true
+        : row.out_of_service === false && row.fmcsa_last_checked
+          ? false
+          : null,
+    // Only a complaints-API count. The columns default to 0 when FMCSA was never asked.
+    complaintsLast12m: verifiedComplaints ?? undefined,
     revocationDate: (row.revocation_date as string) || null,
     fmcsaDataHash: (row.data_hash as string) || null,
-    bbbRating,
-    bbbAccredited,
-    bbbLastChecked: (row.bbb_last_checked as string) || null,
-    complaintsLast36m: (row.complaints_last_36m as number) ?? 0,
-    bbbCustomerReviews: (row.bbb_customer_reviews as number) ?? 0,
-    bbbDataHash: (row.bbb_data_hash as string) || null,
-    bbbBusinessId: (row.bbb_business_id as string) || null,
-    bbbAlertCount: (row.bbb_alert_count as number) ?? 0,
+    bbbRating: 'NR',
+    bbbAccredited: false,
+    complaintsLast36m:
+      typeof row.complaints_last_36m === 'number' &&
+      Number.isFinite(row.complaints_last_36m) &&
+      row.complaints_last_36m > 0 &&
+      verifiedComplaints != null
+        ? row.complaints_last_36m
+        : undefined,
     overallRating: 0,
     reviewCount: 0,
     reputationScore: (row.reputation_score as number) || 0,
@@ -396,13 +369,25 @@ export function mapCompanyRow(
     avgPricePerMove: (row.avg_price_per_move as number) || 0,
     priceRange: (row.price_range as string) || '',
     coverage: (row.coverage as Company['coverage']) || 'Continental US',
+    coverageListed: typeof row.coverage === 'string' && row.coverage.trim().length > 0,
+    householdGoodsCargoListed: householdGoodsCargoListedFromRaw(rowForFmcsa.fmcsa_raw),
+    // Read from the stored row: rowForFmcsa blanks another carrier's record, and an audit in
+    // it would then look like "no audit on file".
+    ...saferHhgAuditFields(
+      row.fmcsa_raw,
+      row.usdot_number as string | null | undefined,
+      rawMatchesCanonical,
+      {
+        name: typeof row.name === 'string' ? row.name : null,
+        fmcsaLegalName: typeof row.fmcsa_legal_name === 'string' ? row.fmcsa_legal_name : null,
+      }
+    ),
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,
     usdotStatus: fmcsaFields.usdotStatus,
     powerUnits: fmcsaFields.powerUnits,
     specialties: (row.specialties as string[]) || [],
-    ratingBreakdown:
-      (row.rating_breakdown as Company['ratingBreakdown']) ?? EMPTY_RATING_BREAKDOWN,
+    ratingBreakdown: EMPTY_RATING_BREAKDOWN,
     isVerified: Boolean(row.is_verified),
     lastUpdated: (row.last_updated as string)?.slice?.(0, 10) || '',
     publicationState:
@@ -411,7 +396,6 @@ export function mapCompanyRow(
         : null,
     indexable: typeof row.indexable === 'boolean' ? row.indexable : null,
     googleData,
-    publicScrapeData,
   });
   const withHolders =
     options?.samePlaceHolders && options.holderEnumeration
@@ -426,13 +410,16 @@ export function mapCompanyRow(
           },
         }
       : mapped;
-  return applyRatingProvenance(finalizeCompanyEnrichmentForDisplay(withHolders), {
-    storedRating: dbRating,
-    storedReviewCount: dbReviews,
-    realBusiness: true,
-    samePlaceHolders: options?.samePlaceHolders,
-    holderEnumeration: options?.holderEnumeration,
-  });
+  return withoutStoredThirdPartyValues(
+    applyRatingProvenance(
+      finalizeCompanyEnrichmentForDisplay(applyRegulatoryEvidenceToCompany(withHolders)),
+      {
+        realBusiness: true,
+        samePlaceHolders: options?.samePlaceHolders,
+        holderEnumeration: options?.holderEnumeration,
+      }
+    )
+  );
 }
 
 const COMPANIES_FETCH_TIMEOUT_MS = 20_000;
@@ -448,7 +435,7 @@ async function selectCompanyList(
     const page = await supabase
       .from('companies')
       .select(columns)
-      .order('reputation_score', { ascending: false })
+      .order('name', { ascending: true })
       .order('id', { ascending: true })
       .range(from, to);
     if (page.error) {
@@ -518,21 +505,14 @@ export function applyLegacyListSnapshots(
   });
 }
 
+/**
+ * Runs inside unstable_cache, so it throws when the read fails or comes back empty. It never
+ * returns the seed list: a cached seed list is small enough to store, the live list is not,
+ * and the stored copy would then be served until someone purges the tag.
+ */
 async function fetchCompaniesFromDatabase(): Promise<Company[]> {
-  if (!isSupabaseConfigured()) {
-    return [...seedCompanies];
-  }
-
-  const url = getSupabaseUrl();
-  const anonKey = getSupabaseAnonKey();
-  if (!url || !anonKey) {
-    return [...seedCompanies];
-  }
-
   const supabase = createAnonSupabaseClient();
-  if (!supabase) {
-    return [...seedCompanies];
-  }
+  if (!supabase) throw new Error('companies read: no database client');
 
   const projections = companyListProjectionCandidates(false);
 
@@ -548,7 +528,7 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
     );
     if (!result) {
       // Timeout — try next projection only if first timed out under load
-      if (i === 0) return [...seedCompanies];
+      if (i === 0) throw new Error('companies read timed out');
       continue;
     }
     captureStatementTimeout(result.error, 'companies');
@@ -584,14 +564,14 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
     if (isSchemaColumnError(error)) {
       markEnrichmentColumnsMissing();
     }
-    return [...seedCompanies];
+    throw new Error(`companies read failed: ${error.code ?? 'unknown'}`);
   }
 
   if (!data?.length) {
     logger.warn('companies.fetch_empty', {
       hint: 'public.companies has no rows; serving seed fallback until movers are published',
     });
-    return [...seedCompanies];
+    throw new Error('companies read returned no rows');
   }
 
   const records = (data as Record<string, unknown>[]).map((row) => ({ ...row }));
@@ -614,22 +594,172 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
 
 const getCompaniesDataCached = unstable_cache(
   fetchCompaniesFromDatabase,
-  // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns
-  ['companies-directory-v20-wave3'],
+  // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns.
+  // google-compliance suffix misses every entry stored under v23. The next integer
+  // stays free for the database publication-boundary cache change.
+  ['companies-directory-v23-authority-evidence-google-compliance'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 
-/** Cached server-side company fetch — use in Server Components and generateMetadata. */
-export const getCompaniesCached = cache(async (): Promise<Company[]> => {
+/**
+ * The live company list, or a throw when it cannot be read. Never the seed list.
+ * Use it inside another unstable_cache, so a failed read cannot be stored one layer up.
+ */
+export const getCompaniesStrict = cache(async (): Promise<Company[]> => {
   // Re-project cache hits too: a pre-release cached Company must not restore a reviewed MC.
   return (await getCompaniesDataCached()).map(projectCompanyAssociation);
 });
+
+/**
+ * Cached server-side company fetch — use in Server Components and generateMetadata.
+ * Throws CompanyCatalogUnavailableError when the live list cannot be read. The seed list
+ * stands in only when seed data is explicitly enabled (local development and tests).
+ */
+export const getCompaniesCached = cache(async (): Promise<Company[]> => {
+  try {
+    return await getCompaniesStrict();
+  } catch (err) {
+    const message = err instanceof Error ? err.message : String(err);
+    if (seedDataEnabled()) return [...seedCompanies];
+    logger.error('companies.catalog_unavailable', { message });
+    throw new CompanyCatalogUnavailableError(`company catalog unavailable: ${message}`);
+  }
+});
+
+/**
+ * What an A to Z list needs: the id, and the fields that decide the public name.
+ * No whole JSON column, so the scan stays small.
+ */
+const COMPANY_NAME_INDEX_COLUMNS = [
+  'id',
+  'slug',
+  'name',
+  'fmcsa_legal_name',
+  'usdot_number',
+  'raw_dba:fmcsa_raw->>dbaName',
+  'raw_dba_snake:fmcsa_raw->>dba_name',
+  'raw_dba_long:fmcsa_raw->>doingBusinessAsName',
+  'raw_legal:fmcsa_raw->>legalName',
+  'raw_legal_snake:fmcsa_raw->>legal_name',
+  'raw_name:fmcsa_raw->>name',
+  'raw_dot:fmcsa_raw->>dotNumber',
+  'raw_dot_snake:fmcsa_raw->>dot_number',
+  'raw_usdot:fmcsa_raw->>usdot',
+  'raw_carrier_dot:fmcsa_raw->carrier->>dotNumber',
+  'raw_carrier_dot_snake:fmcsa_raw->carrier->>dot_number',
+  'raw_content_carrier_dot:fmcsa_raw->content->carrier->>dotNumber',
+  'raw_content_carrier_dot_snake:fmcsa_raw->content->carrier->>dot_number',
+  'raw_content_dot:fmcsa_raw->content->>dotNumber',
+  'raw_content_dot_snake:fmcsa_raw->content->>dot_number',
+].join(', ');
+
+export type CompanyNameIndexEntry = { id: string; slug: string; name: string };
+
+/** Same public name as mapCompanyRow, from the name index columns only. */
+export function companyNameIndexEntry(row: Record<string, unknown>): CompanyNameIndexEntry {
+  const fmcsaRaw = {
+    dbaName: row.raw_dba,
+    dba_name: row.raw_dba_snake,
+    doingBusinessAsName: row.raw_dba_long,
+    legalName: row.raw_legal,
+    legal_name: row.raw_legal_snake,
+    name: row.raw_name,
+    dotNumber: row.raw_dot,
+    dot_number: row.raw_dot_snake,
+    usdot: row.raw_usdot,
+    carrier: { dotNumber: row.raw_carrier_dot, dot_number: row.raw_carrier_dot_snake },
+    content: {
+      dotNumber: row.raw_content_dot,
+      dot_number: row.raw_content_dot_snake,
+      carrier: {
+        dotNumber: row.raw_content_carrier_dot,
+        dot_number: row.raw_content_carrier_dot_snake,
+      },
+    },
+  };
+  return {
+    id: String(row.id ?? ''),
+    slug: String(row.slug ?? ''),
+    name: resolvePublicCompanyNameFromSources({
+      storedName: row.name as string,
+      fmcsaLegalName: row.fmcsa_legal_name as string | null | undefined,
+      fmcsaRaw,
+      canonicalUsdot: row.usdot_number as string | null | undefined,
+    }).publicName,
+  };
+}
+
+export function compareCompanyNames(
+  a: { name: string; slug: string },
+  b: { name: string; slug: string }
+): number {
+  return a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug);
+}
+
+const COMPANIES_BY_ID_CHUNK = 24;
+const FIRST_COMPANIES_MAX_READS = 10;
+
+/** Full rows for a few ids. Throws, so a caller's cache never stores a partial answer. */
+async function fetchCompanyRowsByIds(
+  supabase: NonNullable<ReturnType<typeof createAnonSupabaseClient>>,
+  ids: string[]
+): Promise<Company[]> {
+  let lastError = 'unknown';
+  for (const columns of companyListProjectionCandidates(false)) {
+    const { data, error } = await supabase.from('companies').select(columns).in('id', ids);
+    if (!error) {
+      return ((data ?? []) as unknown as Record<string, unknown>[])
+        .map((row) => projectCompanyAssociation(mapCompanyRow(row)))
+        .sort(compareCompanyNames);
+    }
+    captureStatementTimeout(error, 'companies');
+    lastError = error.code ?? error.message;
+    if (!isSchemaColumnError(error)) break;
+  }
+  throw new Error(`companies by id read failed: ${lastError}`);
+}
+
+/**
+ * The first `limit` companies A to Z that `keep` accepts. One narrow scan orders the names,
+ * then full rows are read only for the companies near the top. Throws when a read fails or
+ * nothing is found: call it inside unstable_cache and fall back outside.
+ */
+export async function readFirstCompaniesByName(options: {
+  limit: number;
+  keep: (company: Company) => boolean;
+}): Promise<Company[]> {
+  const supabase = createAnonSupabaseClient();
+  if (!supabase) throw new Error('company name index: no database client');
+  const index = await withTimeout(
+    selectCompanyList(supabase, COMPANY_NAME_INDEX_COLUMNS),
+    COMPANIES_FETCH_TIMEOUT_MS,
+    'name-index'
+  );
+  if (!index) throw new Error('company name index timed out');
+  if (index.error) throw new Error(`company name index failed: ${index.error.code ?? 'unknown'}`);
+  const names = ((index.data ?? []) as unknown as Record<string, unknown>[])
+    .map(companyNameIndexEntry)
+    .filter((entry) => entry.id && entry.slug)
+    .sort(compareCompanyNames);
+
+  const found: Company[] = [];
+  for (let read = 0; read < FIRST_COMPANIES_MAX_READS; read += 1) {
+    const from = read * COMPANIES_BY_ID_CHUNK;
+    const ids = names.slice(from, from + COMPANIES_BY_ID_CHUNK).map((entry) => entry.id);
+    if (!ids.length) break;
+    found.push(...(await fetchCompanyRowsByIds(supabase, ids)).filter(options.keep));
+    if (found.length >= options.limit) break;
+  }
+  if (!found.length) throw new Error('company name index returned no companies');
+  return found.slice(0, options.limit);
+}
 
 /** One slug for a directory id. Does not load the catalog or Google JSON. */
 export async function getCompanySlugById(companyId: string): Promise<string | null> {
   const id = companyId.trim();
   if (!id) return null;
-  const fromSeed = () => seedCompanies.find((company) => company.id === id)?.slug ?? null;
+  const fromSeed = () =>
+    seedDataEnabled() ? seedCompanies.find((company) => company.id === id)?.slug ?? null : null;
   if (!isSupabaseConfigured()) return fromSeed();
   const supabase = createAnonSupabaseClient();
   if (!supabase) return fromSeed();
@@ -645,15 +775,21 @@ export type CompanySitemapEntry = {
 };
 
 async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntry[]> {
+  if (!isSupabaseConfigured() && !seedDataEnabled()) {
+    throw new CompanyCatalogUnavailableError('company sitemap entries: no database configured');
+  }
   if (!isSupabaseConfigured()) {
     return seedCompanies
-      .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug))
+      .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug) && !isIdentityHeldCompany(company))
       .map((company) => ({ slug: company.slug, lastUpdated: company.lastUpdated }));
   }
   const supabase = createAnonSupabaseClient();
   if (!supabase) {
+    if (!seedDataEnabled()) {
+      throw new CompanyCatalogUnavailableError('company sitemap entries: no database client');
+    }
     return seedCompanies
-      .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug))
+      .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug) && !isIdentityHeldCompany(company))
       .map((company) => ({ slug: company.slug, lastUpdated: company.lastUpdated }));
   }
   const entries: CompanySitemapEntry[] = [];
@@ -662,16 +798,22 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
     const to = from + COMPANIES_LIST_PAGE_SIZE - 1;
     const page = await supabase
       .from('companies')
-      .select('slug, last_updated, publication_state, indexable')
+      .select('slug, last_updated, publication_state, indexable, usdot_number')
       .order('id', { ascending: true })
       .range(from, to);
     captureStatementTimeout(page.error, 'companies');
-    if (page.error || !page.data) break;
+    // All or nothing: a partial list must not be cached as the sitemap entries.
+    if (page.error || !page.data) {
+      throw new CompanyCatalogUnavailableError(
+        `company sitemap entries read failed: ${page.error?.message ?? 'no data'}`
+      );
+    }
     for (const row of page.data as Array<{
       slug: string;
       last_updated: string | null;
       publication_state: string | null;
       indexable: boolean | null;
+      usdot_number: string | null;
     }>) {
       if (
         !isSeoIndexableCompany({
@@ -682,6 +824,7 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
         continue;
       }
       if (!row.slug?.trim() || isSitemapExcludedHoldProfile(row.slug)) continue;
+      if (isIdentityHeldUsdot(row.usdot_number)) continue;
       entries.push({
         slug: row.slug,
         lastUpdated: row.last_updated?.slice?.(0, 10) || new Date().toISOString().slice(0, 10),
@@ -975,33 +1118,6 @@ async function resolveCompanyBySlugOrUsdotInner(
     if (byUsdot) return mapProfileCompanyRow(supabase, byUsdot);
   }
 
-  const nameFromSlug = input.includes('-') ? input.replace(/-/g, ' ') : input;
-  const byName = await selectOne((cols) =>
-    supabase.from('companies').select(cols).ilike('name', nameFromSlug).limit(1).maybeSingle()
-  );
-  if (byName) return mapProfileCompanyRow(supabase, byName);
-
-  const predictedSlug = buildCompanySlugBase({ name: nameFromSlug, usdot: null });
-  if (predictedSlug && predictedSlug !== input) {
-    const byPredicted = await selectOne((cols) =>
-      supabase.from('companies').select(cols).eq('slug', predictedSlug).maybeSingle()
-    );
-    if (byPredicted) return mapProfileCompanyRow(supabase, byPredicted);
-  }
-
-  const collapsedSlug = slugifyCompanyName(nameFromSlug);
-  if (collapsedSlug && collapsedSlug !== input && collapsedSlug !== predictedSlug) {
-    const byCollapsed = await selectOne((cols) =>
-      supabase.from('companies').select(cols).eq('slug', collapsedSlug).maybeSingle()
-    );
-    if (byCollapsed) return mapProfileCompanyRow(supabase, byCollapsed);
-  }
-
-  const viaRpc = await getDirectoryCompanyViaRpc(supabase, input);
-  if (viaRpc) {
-    return mapProfileCompanyRow(supabase, viaRpc);
-  }
-
   return undefined;
 }
 
@@ -1050,16 +1166,6 @@ function mcStorageVariants(digits: string): string[] {
   return [...new Set([digits, `MC ${digits}`, `MC-${digits}`, `MC${digits}`])];
 }
 
-function carrierLookupKeys(parsed: ParsedCarrierNumber): string[] {
-  const keys = new Set<string>([parsed.value]);
-  if (parsed.type === 'DOT') {
-    keys.add(`dot-${parsed.value}`);
-  } else {
-    keys.add(`mc-${parsed.value}`);
-  }
-  return [...keys];
-}
-
 function companyMatchesCarrier(parsed: ParsedCarrierNumber, company: Company): boolean {
   if (parsed.type === 'DOT') {
     const usdot = normalizeUsdot(company.usdotNumber);
@@ -1090,74 +1196,33 @@ async function queryCompanyByColumnVariants(
 }
 
 /**
- * Resolve a directory company from a USDOT/MC search — same strategies as profile pages.
- * Bypasses the directory list cache for accurate verify-dot duplicate detection.
+ * Resolve a directory company from the identifier column only.
+ * A USDOT is read from usdot_number. An MC is read from mc_number.
+ * A row that does not carry the asked identifier is rejected.
+ * Company name is not a lookup key.
  */
 export async function getCompanyByCarrierFromDb(
   parsed: ParsedCarrierNumber,
   legalNameHint?: string
 ): Promise<Company | undefined> {
+  void legalNameHint;
   if (!isSupabaseConfigured()) return undefined;
 
   const supabase = createAnonSupabaseClient();
   if (!supabase) return undefined;
 
-  for (const key of carrierLookupKeys(parsed)) {
-    const bySlugOrUsdot = await getCompanyBySlugOrUsdotFromDb(key);
-    if (bySlugOrUsdot) return bySlugOrUsdot;
-  }
-
-  if (parsed.type === 'DOT') {
-    const byUsdot = await queryCompanyByColumnVariants(
-      supabase,
-      'usdot_number',
-      usdotStorageVariants(parsed.value)
-    );
-    if (byUsdot) return byUsdot;
-  } else {
-    const byMc = await queryCompanyByColumnVariants(
-      supabase,
-      'mc_number',
-      mcStorageVariants(parsed.value)
-    );
-    if (byMc) return byMc;
-  }
-
-  const hint = legalNameHint?.trim();
-  if (hint) {
-    const slugGuess = slugifyCompanyName(hint);
-    if (slugGuess) {
-      const bySlugGuess = await getCompanyBySlugOrUsdotFromDb(slugGuess);
-      if (bySlugGuess) return bySlugGuess;
-
-      const predictedSlug = buildCompanySlugBase({ name: hint, usdot: parsed.type === 'DOT' ? parsed.value : null });
-      if (predictedSlug && predictedSlug !== slugGuess) {
-        const byPredicted = await getCompanyBySlugOrUsdotFromDb(predictedSlug);
-        if (byPredicted) return byPredicted;
-      }
-    }
-
-    const { data: byNameRows, error: nameError } = await supabase
-      .from('companies')
-      .select('*')
-      .ilike('name', hint)
-      .limit(5);
-
-    captureStatementTimeout(nameError, 'companies');
-    const nameRows = (byNameRows ?? []) as Record<string, unknown>[];
-    if (!nameError && nameRows.length) {
-      const exactName = nameRows.find(
-        (row) => String(row.name ?? '').trim().toLowerCase() === hint.toLowerCase()
-      );
-      if (exactName) return mapCompanyRow(exactName);
-
-      const fuzzy = nameRows.find((row) => {
-        const company = mapCompanyRow(row);
-        return companyMatchesCarrier(parsed, company);
-      });
-      if (fuzzy) return mapCompanyRow(fuzzy);
-    }
-  }
-
-  return undefined;
+  const found =
+    parsed.type === 'DOT'
+      ? await queryCompanyByColumnVariants(
+          supabase,
+          'usdot_number',
+          usdotStorageVariants(parsed.value)
+        )
+      : await queryCompanyByColumnVariants(
+          supabase,
+          'mc_number',
+          mcStorageVariants(parsed.value)
+        );
+  if (!found || !companyMatchesCarrier(parsed, found)) return undefined;
+  return found;
 }

@@ -101,11 +101,11 @@ assert(
   'LA city HQ is local in Los Angeles County'
 );
 
-// OOS / F never recommended
+// OOS never recommended. Stored BBB grades are not an exclusion.
 assert(isOutOfServiceMover(oosCarrier), 'OOS detected');
-assert(isSevereBbbGrade('F'), 'BBB F detected');
+assert(!isSevereBbbGrade('F'), 'stored BBB grades do not gate recommendations');
 assert(!isRecommendationEligible(oosCarrier), 'OOS not recommendation-eligible');
-assert(!isRecommendationEligible(bbbF), 'BBB F not recommendation-eligible');
+assert(isRecommendationEligible(bbbF), 'BBB F remains eligible when FMCSA and review basis pass');
 
 const recs = selectRecommendedMovers(
   [oosCarrier, bbbF, trueLocal, distantSameState],
@@ -113,12 +113,12 @@ const recs = selectRecommendedMovers(
   { limit: 5, requireLocal: true }
 );
 assert(
-  recs.every((m) => m.id === 'test-la-local'),
-  'recommendations only true-local safe movers'
+  recs.every((m) => m.id === 'test-la-local' || m.id === 'test-f'),
+  'recommendations only true-local movers with a review basis'
 );
 assert(
-  !recs.some((m) => m.outOfService || m.bbbRating === 'F'),
-  'no OOS or F-grade in recommendation set'
+  !recs.some((m) => m.outOfService),
+  'no OOS in recommendation set'
 );
 
 assert(LOCAL_HQ_MAX_MILES === 50, 'published 50-mile threshold');

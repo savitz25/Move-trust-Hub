@@ -7,7 +7,7 @@ export const omahaNeContent: CityHubContent = {
     title:
       'Moving to Omaha, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Omaha in Douglas County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Economic powerhouse, Henry Doorly Zoo, College World Series, Old Market, Dundee, Aksarben. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Omaha in Douglas County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Economic powerhouse, Henry Doorly Zoo, College World Series, Old Market, Dundee, Aksarben. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to omaha ne',
       'omaha nebraska movers',
@@ -109,7 +109,7 @@ export const omahaNeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Omaha delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 and Douglas County corridor routes into Omaha. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among corporate relocations and Iowa spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Douglas County and Omaha logistics. Downtown towers frequently require COI documentation, freight elevator reservations, padded hallway protection, and strict four-to-six-hour loading windows. Old Market walk-ups often need narrow-street shuttle coordination and brick-street parking restrictions during summer festival weekends. College World Series June closing clusters and summer corporate transfer season (May–September) compress carrier availability along Dodge Street and Farnam corridors — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nebraska-bound shipments from Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const omahaNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Omaha corridor',
       paragraphs: [
-        'Douglas County is the primary jurisdiction for Omaha (ZIP 68102), Elkhorn, and surrounding metro communities along the Missouri River and I-80 corridors. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown tower COI deliveries, Old Market shuttle staging, and Aksarben corridor suburban accessorial protocols.',
+        'Douglas County is the primary jurisdiction for Omaha (ZIP 68102), Elkhorn, and surrounding metro communities along the Missouri River and I-80 corridors. Our Douglas County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown tower COI deliveries, Old Market shuttle staging, and Aksarben corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Omaha Douglas corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your downtown tower, Old Market walk-up, or Dundee narrow street requires it. Households still weighing Nebraska destinations should cross-link to our Papillion guide for top-ranked Sarpy County suburb comparison, our Elkhorn guide for West Omaha premium school enclave inventory, our Gretna guide for explosive growth gateway corridors, our La Vista guide for City Centre civic innovation, our Lincoln guide for brainy capital UNL culture, our Kearney guide for central I-80 hub stability, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68102.',
         'Fortune 500 employment density, Henry Doorly Zoo cultural appeal, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Omaha. Corporate professionals often target downtown towers and Aksarben for walk-to-employment proximity and corridor retail culture. Families prioritizing historic character gravitate toward Dundee and Benson while preserving Douglas County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Aksarben corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Omaha, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const omahaNeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const omahaNeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Omaha?',
       answer:
-        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Aksarben accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Aksarben accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Omaha compare to Papillion for moving costs?',

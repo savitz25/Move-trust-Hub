@@ -14,13 +14,15 @@ import {
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { ArticleSchema } from '@/components/resources/article-schema';
+import { CarrierCheckForm } from '@/components/resources/carrier-check-form';
 import { GuideFooter } from '@/components/resources/guide-footer';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
+import { hasAnySearchParam } from '@/lib/seo/search-params';
 
-const TITLE = 'Carrier vs Broker vs Carrier-Broker: Key Differences for Interstate Moves';
+const TITLE = 'Moving Broker vs Carrier';
 const DESCRIPTION =
-  'Understand the real differences between moving carriers, brokers, and carrier-brokers before your interstate move. Learn FMCSA requirements, costs, risks, and how to choose with confidence using free tools at MoveTrustHub.com.';
+  'A carrier hauls the shipment. A broker arranges it. Some companies hold both authorities. Free guide to the FMCSA difference on an interstate move. You decide.';
 
 const comparisonRows = [
   {
@@ -33,7 +35,7 @@ const comparisonRows = [
     aspect: 'Performs the Move',
     carrier: 'Directly',
     broker: 'Arranges only',
-    hybrid: 'Directly or via trusted partners',
+    hybrid: 'Directly or by arranged carriers',
   },
   {
     aspect: 'FMCSA Authority',
@@ -177,7 +179,7 @@ const verificationSteps = [
     step: '04',
     title: 'Check reviews and references',
     description:
-      'Prioritize verified customer feedback on multiple platforms — not just the company website.',
+      'Read attributed reviews on more than one site, not only the company website.',
   },
   {
     step: '05',
@@ -247,13 +249,23 @@ const colorMap = {
   },
 };
 
-export const metadata = buildResourceMetadata(
-  '/resources/carrier-vs-broker',
-  TITLE,
-  DESCRIPTION
-);
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const params = searchParams ? await searchParams : {};
+  const base = buildResourceMetadata('/resources/carrier-vs-broker', TITLE, DESCRIPTION);
+  if (!hasAnySearchParam(params)) return base;
+  return { ...base, robots: { index: false, follow: true } };
+}
 
-export default function CarrierVsBrokerPage() {
+export default async function CarrierVsBrokerPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ check?: string }>;
+}) {
+  const check = (await searchParams)?.check;
   return (
     <>
       <ArticleSchema
@@ -297,11 +309,16 @@ export default function CarrierVsBrokerPage() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight leading-[1.15] text-balance">
-              Carrier vs Broker vs Carrier-Broker
+              Moving Broker vs Carrier
             </h1>
             <p className="mt-2 text-lg text-muted-foreground font-medium">
-              Key differences for interstate moves
+              Carrier, broker, and carrier-broker on an interstate move
             </p>
+            {check === 'one' ? (
+              <div className="mt-6">
+                <CarrierCheckForm />
+              </div>
+            ) : null}
 
             <p className="mt-5 text-lg text-muted-foreground leading-relaxed max-w-2xl">
               Planning an interstate move often brings excitement mixed with significant stress —

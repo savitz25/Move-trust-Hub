@@ -169,7 +169,7 @@ export function ReportReadyStep({
           </h2>
           <p className="relative mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
             We emailed your professional move report to{' '}
-            <strong className="text-foreground">{deliveredTo}</strong>.
+            <strong className="ph-no-capture text-foreground" data-ph-mask="">{deliveredTo}</strong>.
           </p>
         </div>
 
@@ -469,7 +469,7 @@ export function ReportReadyStep({
               {signedIn && userEmail ? (
                 <>
                   {' '}
-                  to <strong className="text-foreground">{userEmail}</strong>
+                  to <strong className="ph-no-capture text-foreground" data-ph-mask="">{userEmail}</strong>
                 </>
               ) : (
                 ' to your inbox'
@@ -514,6 +514,17 @@ export function ReportReadyStep({
               <span className="font-normal text-muted-foreground">({n}/3)</span>
             ) : null}
           </div>
+          <p className="text-sm font-normal text-muted-foreground">
+            When estimates arrive,{' '}
+            <Link href="/tools/move-quote-check" className="font-semibold text-primary hover:underline">
+              run Move Quote Check
+            </Link>
+            {' '}or{' '}
+            <Link href="/tools/move-quote-check/compare" className="font-semibold text-primary hover:underline">
+              compare two estimates
+            </Link>
+            . Research only — you decide.
+          </p>
         </div>
 
         {n === 0 ? (

@@ -455,20 +455,16 @@ export function buildMoverSchemaNode(
     url: buildMoverUrl(mover, pageUrl),
   };
 
-  const description = mover.shortDescription?.trim();
-  if (description) node.description = description;
+  // A mover's own marketing blurb is not emitted as structured data
+  // (MOVE-GOOGLE-SEO-RECOVERY-001): it is self-description, not a recorded fact.
 
   if (mover.website) node.sameAs = mover.website;
 
   const address = buildMoverHeadquartersAddress(mover);
   if (address) node.address = address;
 
-  // Never emit AggregateRating from industry-reported volumes (Google/BBB scrape totals).
+  // Never emit AggregateRating from third-party review totals.
   // Hosted/moderated community ratings live only on /company/{slug} JSON-LD.
-
-  if (mover.bbbRating) {
-    node.award = `BBB ${mover.bbbRating}`;
-  }
 
   if (mover.usdotNumber) {
     node.identifier = {
@@ -590,13 +586,6 @@ export function buildReviewSchemaNode(
     },
     itemReviewed,
   };
-
-  if (testimonial.source) {
-    node.publisher = {
-      '@type': 'Organization',
-      name: testimonial.source,
-    };
-  }
 
   return node;
 }

@@ -7,7 +7,7 @@ export const rockvilleMdContent: CityHubContent = {
     title:
       'Moving to Rockville, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Rockville in Montgomery County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse tech/biotech hub, I-270 corridor employment, Rockville Town Square walkability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Rockville in Montgomery County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Diverse tech/biotech hub, I-270 corridor employment, Rockville Town Square walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to rockville md',
       'rockville md movers',
@@ -109,7 +109,7 @@ export const rockvilleMdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Rockville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-270 and I-495 corridor routes into Montgomery County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, lab equipment crating needs, and patio furniture common among biotech relocations and California technology transferees. Send the same inventory to every carrier you compare.',
         'Ask about Montgomery County and Rockville suburban logistics. Rockville Town Square and Twinbrook buildings frequently require COI filings, freight elevator reservations, and HOA move-day gate coordination that can add half a day to delivery scheduling. King Farm and Fallsgrove cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns or new-construction street widths. Summer biotech hiring season (May–September) compresses carrier availability along I-270 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maryland-bound shipments from Virginia, Pennsylvania, New York, California, Texas, and Florida.',
@@ -118,7 +118,7 @@ export const rockvilleMdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rockville corridor',
       paragraphs: [
-        'Montgomery County is the primary jurisdiction for Rockville (ZIP 20850), Bethesda, Silver Spring, and surrounding D.C.-suburb communities on the Maryland side of the Metro corridor. Our Montgomery County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Rockville Town Square tower protocols, King Farm HOA move-day reservations, and Fallsgrove new-subdivision shuttle staging.',
+        'Montgomery County is the primary jurisdiction for Rockville (ZIP 20850), Bethesda, Silver Spring, and surrounding D.C.-suburb communities on the Maryland side of the Metro corridor. Our Montgomery County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Rockville Town Square tower protocols, King Farm HOA move-day reservations, and Fallsgrove new-subdivision shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic and cross-country lanes from Virginia, Pennsylvania, New York, California, Texas, and Florida into Montgomery County. Pair a reputable interstate linehaul carrier with a Montgomery County local crew for final-mile shuttle service when your Rockville Town Square high-rise, King Farm cul-de-sac, or Fallsgrove gated community requires it. Households still weighing Maryland destinations should cross-link to our Bethesda guide for NIH corridor and highest-income comparison, our Silver Spring guide for transit-core diversity, our Columbia guide for Howard County master-planned schools, our Ellicott City guide for historic valley inventory, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 20850.',
         'Biotech hiring volume, I-270 employment density, and Virginia cross-corridor spillover shape neighborhood preferences across Rockville. Technology and healthcare professionals often target Rockville Town Square and Twinbrook for Metro access and I-270 corridor proximity. Families prioritizing master-planned inventory gravitate toward King Farm while preserving Montgomery County school catchments. California and Texas transferees frequently choose Fallsgrove new-build colonials for space at lower per-square-foot costs than coastal metros. Pennsylvania and New York spillover buyers gravitate toward Twinbrook established neighborhoods for walkable amenities without Bethesda premiums. Wherever you land in Rockville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const rockvilleMdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const rockvilleMdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Rockville?',
       answer:
-        'From Virginia, Pennsylvania, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Town Square or Fallsgrove accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Pennsylvania, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Town Square or Fallsgrove accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Rockville compare to Bethesda for moving costs?',

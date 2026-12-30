@@ -7,7 +7,7 @@ export const salemOrContent: CityHubContent = {
     title:
       'Moving to Salem, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Salem or the greater Marion and Polk county corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Salem or the greater Marion and Polk county corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to salem or',
       'salem movers',
@@ -29,7 +29,7 @@ export const salemOrContent: CityHubContent = {
     'Salem continues to attract California, Washington, Colorado, and Texas households drawn to Oregon\'s state capital, stable government and healthcare employment, central Willamette Valley location between Portland and Eugene, and among the most affordable major-city housing in the Pacific Northwest. Our independent directory lets you compare FMCSA-licensed interstate movers serving Salem, Keizer, West Salem, and Marion and Polk counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Salem and the Marion–Polk county corridor rank among the most value-driven inbound markets in Oregon for 2026. Whether you are relocating from California, Washington, Colorado, or Texas for a state-agency role, healthcare employment, manufacturing, or affordable family living within an hour of Portland, Eugene, and the coast, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Salem, Keizer, West Salem across the Willamette River in Polk County, Silverton, Woodburn, and surrounding Marion and Polk communities. Interstate shipments into Salem often involve I-5 corridor scheduling, state-campus and Capitol Mall proximity logistics, rainy-season loading windows, and new-build subdivision shuttle requirements — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -109,7 +109,7 @@ export const salemOrContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Salem delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-5 western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Salem deliveries into downtown apartments near the Capitol, West Salem Polk County homes across the river bridge, and Keizer new-builds each create different accessorial profiles.',
         'Ask about Marion and Polk County logistics. Rainy-season covered loading is standard October through April. West Salem deliveries in Polk County may involve bridge routing and distinct local mover licensing from Marion County providers — confirm county coverage explicitly. New construction in Keizer, South Salem, and West Salem may require shuttle trucks. Downtown move-ins near state buildings can have parking restrictions during legislative session weeks.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oregon-bound shipments.',
@@ -119,7 +119,7 @@ export const salemOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Salem metro',
       paragraphs: [
         'Marion County is the primary jurisdiction for Salem, Keizer, Silverton, Woodburn, and Stayton along the central Willamette Valley. Polk County covers West Salem, Monmouth, Independence, and Dallas west of the Willamette River — many Salem metro households live in Polk County while working Marion County employers, so confirm which county your destination falls under when selecting local movers.',
-        'Our Marion County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. West Salem and broader Polk County addresses may be served by overlapping carrier territories — verify explicit Polk coverage if your delivery is west of the Willamette. For interstate moves, browse our national directory of 25+ major long-distance carriers operating I-5 lanes from California, Washington, Colorado, and Texas.',
+        'Our Marion County directory lists local and regional movers with public registration records where available and cost guides. West Salem and broader Polk County addresses may be served by overlapping carrier territories — verify explicit Polk coverage if your delivery is west of the Willamette. For interstate moves, browse our national directory of 25+ major long-distance carriers operating I-5 lanes from California, Washington, Colorado, and Texas.',
         'Compare Salem against Eugene for university-town culture or Corvallis for OSU research-corridor living, each linked from /moving-to/oregon. Salem\'s affordability and central location make it a frequent choice for households who commute occasionally to Portland or Eugene rather than paying either city\'s housing premium.',
       ],
     },
@@ -145,17 +145,17 @@ export const salemOrContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Marion County local movers',
-      description: 'Salem and Keizer vetted movers with ratings and county cost data.',
+      description: 'Salem and Keizer checked movers with ratings and county cost data.',
       href: '/local-movers/oregon/marion',
     },
     {
@@ -177,7 +177,7 @@ export const salemOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $3,400 comparing four FMCSA-verified carriers on the same inventory. The Keizer new-build shuttle fee was quoted upfront for our California-to-Salem relocation.',
+        'We saved $3,400 comparing four carriers’ FMCSA records on the same inventory. The Keizer new-build shuttle fee was quoted upfront for our California-to-Salem relocation.',
       name: 'Jennifer & Rob T.',
       detail: 'Relocated from San Jose to Keizer · August 2026',
     },
@@ -213,7 +213,7 @@ export const salemOrContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Salem?',
       answer:
-        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,900 to $12,000 for full-service interstate transport in 2026. Salem\'s central I-5 position often yields competitive pricing relative to Portland or Bend. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,900 to $12,000 for full-service interstate transport in 2026. Salem\'s central I-5 position often yields competitive pricing relative to Portland or Bend. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Does West Salem fall under Marion or Polk County for movers?',

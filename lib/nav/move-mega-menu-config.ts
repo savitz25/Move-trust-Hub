@@ -162,7 +162,7 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
     id: 'moving-tools',
     label: 'Moving Tools',
     href: '/verify-dot',
-    panelWidth: 'md',
+    panelWidth: 'lg',
     columns: [
       {
         title: 'Calculators',
@@ -176,6 +176,21 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
             label: 'Auto Transport Calculator',
             href: '/auto-transport',
             description: 'Open or enclosed car shipping estimate by ZIP code.',
+          },
+        ],
+      },
+      {
+        title: 'Estimate Tools',
+        links: [
+          {
+            label: 'Move Quote Check',
+            href: '/tools/move-quote-check',
+            description: 'Review a written estimate (deposits, valuation, packing, etc.)',
+          },
+          {
+            label: 'Compare Two Estimates',
+            href: '/tools/move-quote-check/compare',
+            description: 'Normalize assumptions between two quotes',
           },
         ],
       },

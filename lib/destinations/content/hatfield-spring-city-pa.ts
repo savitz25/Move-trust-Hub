@@ -7,7 +7,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     title:
       'Moving to Hatfield & Spring City, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hatfield or Spring City in the Philadelphia orbit? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Philly-orbit suburban growth in Montgomery and Chester counties. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hatfield or Spring City in the Philadelphia orbit? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Philly-orbit suburban growth in Montgomery and Chester counties. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hatfield pa',
       'moving to spring city pa',
@@ -110,7 +110,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hatfield or Spring City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Philadelphia-orbit corridors into Montgomery and Chester counties. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among remote-work relocations and Philadelphia spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Hatfield Township and Spring City logistics. New-construction streets in Hatfield Township and Upper Providence may prohibit 53-foot trailers, requiring shuttle staging on Route 309 frontage roads. Spring City borough properties on narrow streets may need shuttle trucks. Perkiomen Valley hillside homes frequently involve long carries from level roads. Summer peak season and Philadelphia spillover closing-date clusters (May–September) compress carrier availability on the Northeast Extension — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from Philadelphia, New Jersey, and beyond.',
@@ -119,7 +119,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hatfield–Spring City corridor',
       paragraphs: [
-        'Montgomery County (Hatfield Township, Lansdale corridor, Upper Providence) and Chester County (Spring City, Perkiomen Valley townships) together form the primary jurisdiction footprint for this Philadelphia-orbit corridor. Our Montgomery County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hatfield Township new-subdivision protocols, Spring City borough shuttle staging, and Route 309 corridor deliveries.',
+        'Montgomery County (Hatfield Township, Lansdale corridor, Upper Providence) and Chester County (Spring City, Perkiomen Valley townships) together form the primary jurisdiction footprint for this Philadelphia-orbit corridor. Our Montgomery County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Hatfield Township new-subdivision protocols, Spring City borough shuttle staging, and Route 309 corridor deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Philadelphia, New Jersey, New York, Maryland, and Pennsylvania into the Route 309 and Northeast Extension corridors. Pair a reputable interstate linehaul carrier with a Montgomery or Chester County local crew for final-mile shuttle service when your subdivision, borough property, or hillside home requires it. Households still weighing Pennsylvania corridors should cross-link to our Phoenixville guide for Chester County brewery-town comparison, our Montgomery Main Line guide, our Bucks & Delaware guide, our Lancaster guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 19440.',
         'Lansdale and Collegeville corridor employment, Hatfield Township new-construction volume, and Spring City\'s Schuylkill River revitalization shape neighborhood demand across the corridor. Families frequently target Hatfield Township and North Penn school corridor subdivisions for affordability and newer inventory. Young professionals cluster in townhome communities with Route 309 Center City access. Spring City buyers prioritize borough walkability and river trail recreation. Perkiomen Valley households value trail networks and township quiet. Wherever you land in the Hatfield–Spring City corridor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -203,12 +203,12 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -261,7 +261,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hatfield?',
       answer:
-        'From Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or borough accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or borough accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hatfield compare to King of Prussia for moving costs?',

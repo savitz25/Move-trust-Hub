@@ -7,7 +7,7 @@ export const whitefishBayWiContent: CityHubContent = {
     title:
       'Moving to Whitefish Bay, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Whitefish Bay in Milwaukee County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite lakeside enclave, Lake Michigan North Shore, Klode Park, premium schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Whitefish Bay in Milwaukee County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Elite lakeside enclave, Lake Michigan North Shore, Klode Park, premium schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to whitefish bay wi',
       'whitefish bay wisconsin movers',
@@ -109,7 +109,7 @@ export const whitefishBayWiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Whitefish Bay delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-94 and Milwaukee County North Shore corridor routes into Whitefish Bay. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among Milwaukee corporate relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Milwaukee County and Whitefish Bay North Shore logistics. Lake Drive and Cottage Row narrow streets frequently require shuttle trucks and staging on lower-traffic blocks when 53-foot trailers cannot navigate tree-canopy approaches. Silver Spring Drive village walk-ups often need narrow-street shuttle coordination and village parking restrictions during summer festival weekends. Milwaukee County school-year closing clusters (May and August) compress carrier availability — book early and confirm delivery spread windows in writing. Klode Park cul-de-sac long carries and lakeside driveway restrictions are standard on North Shore deliveries — disclose street width and driveway access before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wisconsin-bound shipments from Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const whitefishBayWiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Whitefish Bay corridor',
       paragraphs: [
-        'Milwaukee County is the primary jurisdiction for Whitefish Bay (ZIP 53217), Shorewood, Fox Point, Glendale, and surrounding Lake Michigan North Shore communities. Our Milwaukee County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lake Drive narrow-street shuttle deliveries, Klode Park cul-de-sac protocols, and Silver Spring Drive village accessorial requirements.',
+        'Milwaukee County is the primary jurisdiction for Whitefish Bay (ZIP 53217), Shorewood, Fox Point, Glendale, and surrounding Lake Michigan North Shore communities. Our Milwaukee County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Lake Drive narrow-street shuttle deliveries, Klode Park cul-de-sac protocols, and Silver Spring Drive village accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Whitefish Bay North Shore corridor. Pair a reputable interstate linehaul carrier with a Milwaukee County local crew for final-mile shuttle service when your Lake Drive colonial, Cottage Row character home, or Klode Park cul-de-sac requires it. Households still weighing Wisconsin destinations should cross-link to our Brookfield guide for premium West suburb comparison, our Oconomowoc guide for Lake Country haven inventory, our Madison guide for UW-Madison isthmus culture, our Green Bay guide for Fox Valley affordability, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53217.',
         'Milwaukee employment density, North Shore school-boundary demand, and Illinois affordable-housing spillover shape neighborhood preferences across Whitefish Bay. Corporate professionals often target Lake Drive and Cottage Row for school-outcome prestige and deliberate Milwaukee commute alignment. Families prioritizing Klode Park recreation gravitate toward lakefront-adjacent inventory while preserving North Shore catchments. California, Texas, New York, and Florida remote workers frequently choose Silver Spring Drive village condos and Klode Park corridor ranches for walkable culture at lower carrying costs than coastal metros — though still at Milwaukee premium pricing versus Fox Valley alternatives. Wherever you land in Whitefish Bay, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const whitefishBayWiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -220,7 +220,7 @@ export const whitefishBayWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Whitefish Bay?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lake Drive or Klode Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lake Drive or Klode Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Whitefish Bay compare to Brookfield for moving costs?',

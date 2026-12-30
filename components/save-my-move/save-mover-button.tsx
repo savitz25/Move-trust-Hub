@@ -14,7 +14,7 @@ import {
   removeLocalSavedMover,
 } from '@/lib/save-my-move/local-shortlist';
 import { directParentSync, planSave, planUnsave, saveControlDisabled, unsaveReachesParent, type SaveBusy } from '@/lib/save-my-move/save-control';
-import { browserDirectPorts, parentSync, resumeDirect, startDirect, type DirectIntent } from '@/lib/my-trusthub/direct-save';
+import { browserDirectPorts, deviceResumeCopy, parentSync, resumeDirect, startDirect, type DirectIntent } from '@/lib/my-trusthub/direct-save';
 import {
   captureMyTrustHubSaveConfirmed,
   captureMyTrustHubSaveFailed,
@@ -73,6 +73,7 @@ export function SaveMoverButton({
   // believes the profile is in My TrustHub.
   const [syncing, setSyncing] = useState<'save' | 'unsave' | null>(null);
   const [parentHeld, setParentHeld] = useState(false);
+  const [accountUnconfirmed, setAccountUnconfirmed] = useState(false);
   const mounted = useRef(true);
   useEffect(() => {
     mounted.current = true;
@@ -115,7 +116,7 @@ export function SaveMoverButton({
   };
   const notConfirmedUnsave = (description: string) => {
     setParentHeld(true);
-    toast.warning(`${companyName} removed from this device`, {
+    toast.warning(`${companyName} is still on this device`, {
       description,
       duration: 15_000,
       action: { label: 'Try again', onClick: retryParentUnsave },
@@ -125,34 +126,64 @@ export function SaveMoverButton({
   // Back from My TrustHub after a one-click Save or Unsave: report what the
   // parent acknowledged. The pending marker is consumed once, so a reload or a
   // later visit never repeats this.
+  const [resume, setResume] = useState<Awaited<ReturnType<typeof resumeDirect>> | undefined>(undefined);
+  const announced = useRef<string | null>(null);
   useEffect(() => {
     if (!direct) return;
     let active = true;
     void resumeDirect(browserDirectPorts(), companySlug).then((result) => {
       if (!active) return;
       setParentHeld(parentSync(localStorage, companySlug) !== null);
-      if (!result) return;
-      if (result.intent === 'unsave') {
-        // Only the parent's own acknowledgement counts as an account Unsave.
-        if (result.outcome === 'confirmed') toast.success(`${companyName} removed from this device and My TrustHub`);
-        else notConfirmedUnsave('My TrustHub did not confirm the removal, so it may still be saved there.');
-      } else if (result.outcome === 'confirmed') {
-        captureMyTrustHubSaveConfirmed();
-        toast.success(`${companyName} saved to My TrustHub`);
-      } else if (result.outcome === 'not_confirmed') {
-        captureMyTrustHubSaveFailed('unable');
-        toast.success('Saved on this device', {
-          description: 'Sign in to My TrustHub to sync across devices.',
-          action: { label: 'Sign in', onClick: signInToSync },
-        });
-      } else {
-        captureMyTrustHubSaveFailed('handoff_unavailable');
-        toast.success(`${companyName} saved on this device`);
-      }
+      setAccountUnconfirmed(false);
+      setResume(result);
     });
     return () => { active = false; };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [direct, companySlug]);
+  useEffect(() => {
+    if (!resume) return;
+    // Auth must be resolved before a signed-in failure is told to sign in.
+    if (resume.intent !== 'unsave' && loading) return;
+    const key = companySlug + ':' + resume.intent + ':' + resume.outcome + ':' + (user ? 'in' : 'out');
+    if (announced.current === key) return;
+    announced.current = key;
+    if (resume.intent === 'unsave') {
+      // The device row stays until the parent acknowledgement is confirmed.
+      if (resume.outcome === 'confirmed') {
+        try {
+          removeLocalSavedMover(companySlug);
+          setLocalSaved(false);
+          markMoverUnsaved(companySlug);
+          toast.success(`${companyName} removed from this device and My TrustHub`);
+        } catch {
+          toast.error(`Could not remove ${companyName} from this device`, {
+            description: 'My TrustHub confirmed the removal. This device copy is still here.',
+          });
+        }
+      } else {
+        notConfirmedUnsave('My TrustHub did not confirm the removal. It is still on this device and may still be saved there.');
+      }
+      return;
+    }
+    const copy = deviceResumeCopy({ intent: resume.intent, outcome: resume.outcome, signedIn: Boolean(user) });
+    if (copy === 'account_saved') {
+      captureMyTrustHubSaveConfirmed();
+      toast.success(`${companyName} saved to My TrustHub`);
+    } else if (copy === 'sign_in') {
+      captureMyTrustHubSaveFailed('unable');
+      toast.success('Saved on this device', {
+        description: 'Sign in to My TrustHub to sync across devices.',
+        action: { label: 'Sign in', onClick: signInToSync },
+      });
+    } else if (copy === 'account_unconfirmed') {
+      captureMyTrustHubSaveFailed(resume.outcome === 'unknown' ? 'handoff_unavailable' : 'unable');
+      setAccountUnconfirmed(true);
+      toast.message(`${companyName} saved on this device`, { description: 'My TrustHub did not confirm this Save.' });
+    } else if (copy === 'device_only') {
+      captureMyTrustHubSaveFailed('handoff_unavailable');
+      toast.success(`${companyName} saved on this device`);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [resume, loading, user, companyName, companySlug]);
 
   const handleSave = async () => {
     const plan = planSave({ saved, busy, auth });
@@ -236,37 +267,41 @@ export function SaveMoverButton({
   };
   // (The blocking notice outlives `busy` on purpose: it stays until the page unloads.)
 
+  const clearDeviceCopy = () => {
+    removeLocalSavedMover(companySlug);
+    setLocalSaved(false);
+    markMoverUnsaved(companySlug);
+    try {
+      sessionStorage.removeItem(`mth-profile-transfer:${companySlug}`);
+    } catch {
+      // storage unavailable — nothing to clear
+    }
+  };
+
   const handleUnsave = async () => {
     const plan = planUnsave({ saved, busy, auth });
     if (plan.kind === 'skip') return;
     setBusy('unsave');
-    let deviceRemoved = false;
     try {
       const reachParent = unsaveReachesParent({ direct, parentSync: direct ? parentSync(localStorage, companySlug) : null });
-      // Device row and Keep ticket are cleared immediately, regardless of auth state.
-      removeLocalSavedMover(companySlug);
-      deviceRemoved = true;
-      setLocalSaved(false);
-      markMoverUnsaved(companySlug);
-      try {
-        sessionStorage.removeItem(`mth-profile-transfer:${companySlug}`);
-      } catch {
-        // storage unavailable — nothing to clear
-      }
-      if (reachParent) setSyncing('unsave');
       if (plan.kind === 'local_then_cloud') {
         const res = await removeSavedMoverBySlugAction(companySlug);
-        if (!res.ok) console.warn('[SaveMoverButton] cloud unsave soft-fail', res);
+        if (!res.ok) {
+          toast.error(`Could not remove ${companyName} from your account`, {
+            description: 'It is still saved on this device.',
+          });
+          return;
+        }
       }
-      // The device removal above is already complete. The parent removes its
-      // owner-scoped Saved row only under a verified My TrustHub session, and
-      // only its acknowledgement (read on return) counts as an account Unsave.
+      // A parent handoff is not an account success until the return is confirmed.
       if (reachParent) {
         setParentHeld(true);
+        setSyncing('unsave');
         if ((await handOff('unsave', new Date().toISOString())) === 'navigating') return;
-        notConfirmedUnsave('My TrustHub could not be reached, so it may still be saved there.');
+        notConfirmedUnsave('My TrustHub could not be reached. It is still saved on this device and may still be saved there.');
         return;
       }
+      clearDeviceCopy();
       toast.success(`${companyName} removed from this device`, keepGuidance
         ? {
             description: 'Saved it to My TrustHub? Manage it there under Saved.',
@@ -279,13 +314,9 @@ export function SaveMoverButton({
     } catch (err) {
       console.error('[SaveMoverButton] unsave', err);
       setSyncing(null);
-      if (!deviceRemoved) {
-        toast.error(`Could not remove ${companyName} from this device`, {
-          description: 'Your shortlist was not updated. Check browser storage and try again.',
-        });
-        return;
-      }
-      toast.success(`${companyName} removed from this device`);
+      toast.error(`Could not remove ${companyName} from your account`, {
+        description: 'It is still saved on this device.',
+      });
     } finally {
       setBusy(null);
     }
@@ -304,6 +335,9 @@ export function SaveMoverButton({
       )
     : null;
   // Device copy is gone but the account removal was never acknowledged.
+  const accountNotice = direct && saved && accountUnconfirmed && !busy && !syncing ? (
+    <span className="text-xs text-muted-foreground" data-mth-account-unconfirmed="true">Kept on this device. My TrustHub did not confirm this Save.</span>
+  ) : null;
   const parentNotice = direct && !saved && parentHeld && !busy && !syncing ? (
     <span className="text-xs text-muted-foreground" data-mth-parent-held="true">
       May still be saved in My TrustHub.{' '}
@@ -334,6 +368,7 @@ export function SaveMoverButton({
           {busy === 'unsave' ? 'Removing…' : label}
         </Button>
         {parentNotice}
+        {accountNotice}
         {progress}
       </span>
     );
@@ -360,6 +395,7 @@ export function SaveMoverButton({
         <Heart className={cn('h-4 w-4', saved && 'fill-current')} aria-hidden="true" />
       </button>
       {parentNotice}
+      {accountNotice}
       {progress}
     </span>
   );

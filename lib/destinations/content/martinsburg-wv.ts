@@ -7,7 +7,7 @@ export const martinsburgWvContent: CityHubContent = {
     title:
       'Moving to Martinsburg, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Martinsburg in Berkeley County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Eastern Panhandle, DC commuter, affordable housing. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Martinsburg in Berkeley County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Eastern Panhandle, DC commuter, affordable housing. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to martinsburg wv',
       'martinsburg wv movers',
@@ -109,7 +109,7 @@ export const martinsburgWvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Martinsburg delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-81 corridors into Berkeley County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and DC spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Eastern Panhandle and Berkeley County logistics. New-construction streets in Inwood and southern Berkeley County subdivisions may prohibit 53-foot trailers, requiring shuttle staging on I-81 frontage roads. Downtown Martinsburg properties on Queen Street may need shuttle trucks on narrower streets. Rural Panhandle acreage frequently involves long carries from the nearest paved road. Summer peak season and DC spillover closing-date clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for West Virginia-bound shipments.',
@@ -118,7 +118,7 @@ export const martinsburgWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Martinsburg corridor',
       paragraphs: [
-        'Berkeley County is the primary jurisdiction for Martinsburg (ZIP 25401), Inwood, Hedgesville, Gerrardstown, and the greater Eastern Panhandle I-81 corridor. Our Berkeley County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-81 corridor deliveries, new-subdivision protocols, and rural Panhandle shuttle staging.',
+        'Berkeley County is the primary jurisdiction for Martinsburg (ZIP 25401), Inwood, Hedgesville, Gerrardstown, and the greater Eastern Panhandle I-81 corridor. Our Berkeley County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with I-81 corridor deliveries, new-subdivision protocols, and rural Panhandle shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Maryland, Virginia, Pennsylvania, and New York into the I-81 Eastern Panhandle corridor. Pair a reputable interstate linehaul carrier with a Berkeley County local crew for final-mile shuttle service when your subdivision, downtown property, or rural acreage requires it. Households still weighing Panhandle corridors should cross-link to our Charles Town & Ranson guide for Jefferson County comparison, our Shepherdstown guide for historic-town alternatives, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25401.',
         'Martinsburg\'s Valley Health campus, expanding retail along US-11, and Berkeley County\'s position as the Eastern Panhandle\'s commercial hub shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. DC commuters frequently choose Inwood and I-81 frontage subdivisions for beltway access. Remote workers cluster in new-build communities with fiber-ready infrastructure. Wherever you land in Berkeley County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,12 +157,12 @@ export const martinsburgWvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const martinsburgWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Martinsburg?',
       answer:
-        'From Maryland, Virginia, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural or subdivision accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Maryland, Virginia, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural or subdivision accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Martinsburg compare to Winchester, VA for moving costs?',

@@ -7,7 +7,7 @@ export const carolinaForestScContent: CityHubContent = {
     title:
       'Moving to Carolina Forest, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Carolina Forest? Compare FMCSA-verified movers serving Horry County\'s fastest-growing suburb, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Carolina Forest? Compare movers’ FMCSA records for Horry County\'s fastest-growing suburb, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to carolina forest sc',
       'carolina forest movers',
@@ -24,7 +24,7 @@ export const carolinaForestScContent: CityHubContent = {
       '2026 interstate moving costs to Carolina Forest SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Carolina Forest is Horry County\'s fastest-growing master-planned suburb — a family-oriented inland community built around golf courses, gated neighborhoods, and new-construction streets minutes from Myrtle Beach without oceanfront premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Carolina Forest for top-rated schools, community amenities, and suburban new-build inventory that inland Grand Strand markets struggle to match. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Carolina Forest is Horry County\'s fastest-growing master-planned suburb — a family-oriented inland community built around golf courses, gated neighborhoods, and new-construction streets minutes from Myrtle Beach without oceanfront premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Carolina Forest for top-rated schools, community amenities, and suburban new-build inventory that inland Grand Strand markets struggle to match. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a four-bedroom suburban home from New York, moving a golf-community household from Pennsylvania, or downsizing from a Midwest colonial into a Carolina Forest townhome, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where gated golf communities, new-build HOA rules, and still-paving streets can make or break your delivery day if a broker prices your move like a generic suburban drop-off.',
@@ -107,7 +107,7 @@ export const carolinaForestScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Carolina Forest delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on master-planned community routes. Use our room-by-room calculator to document cubic feet and estimated weight — include basement storage, garage workshop contents, patio furniture, and kids\' play equipment that suburban Northeast and Midwest households often accumulate. Send the same inventory to every carrier you compare.',
         'Ask about gated-community and golf-course logistics. Carolina Forest Plantation, Waterway Village, and similar developments frequently require shuttle trucks because 53-foot interstate trailers cannot clear entrance gates or navigate tight cul-de-sacs on new-build streets. HOAs may require move certificates, COI filings naming the community, and weekday-only delivery windows. New construction homes may have soft driveways or landscaping that restricts heavy truck placement — confirm staging areas with your builder and carrier before delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how polished your Carolina Forest closing may look.',
@@ -116,7 +116,7 @@ export const carolinaForestScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Carolina Forest corridor',
       paragraphs: [
-        'Horry County is the sole jurisdiction for Carolina Forest (ZIP 29579), with regional carrier networks shared across Myrtle Beach, Conway, and Socastee. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated golf communities, shuttle service, and HOA move protocols.',
+        'Horry County is the sole jurisdiction for Carolina Forest (ZIP 29579), with regional carrier networks shared across Myrtle Beach, Conway, and Socastee. Our Horry County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with gated golf communities, shuttle service, and HOA move protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your gated community requires it — this is standard practice in Carolina Forest, not an optional upgrade.',
         'If your closing involves a new-build home still under builder warranty, coordinate delivery timing with your superintendent. Active construction zones, unpaved secondary roads, and landscaping restrictions can delay or redirect truck access in ways that experienced Grand Strand movers anticipate but out-of-area brokers often miss.',
       ],
@@ -130,7 +130,7 @@ export const carolinaForestScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and master-planned community move experience.',
+      description: '10+ checked companies with ratings, services, and master-planned community move experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {
@@ -145,12 +145,12 @@ export const carolinaForestScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,7 +203,7 @@ export const carolinaForestScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Carolina Forest?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,300 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, gated-community shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,300 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, gated-community shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What HOA rules affect Carolina Forest moves?',

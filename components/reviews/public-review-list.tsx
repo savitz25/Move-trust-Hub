@@ -235,8 +235,8 @@ export function PublicReviewList({
 
       <p className="text-[11px] text-muted-foreground mt-4 leading-relaxed">
         Reviews are submitted with a working email, screened for spam and duplicates, and
-        approved by Move Trust Hub moderators before display. Approved reviews are labeled
-        &ldquo;Verified by Move Trust Hub.&rdquo; Always cross-check FMCSA licensing before booking.
+        approved by moderators before display. Approved reviews are labeled
+        &ldquo;Moderated by Move Trust Hub.&rdquo; Always cross-check FMCSA licensing before booking.
       </p>
     </div>
   );

@@ -31,7 +31,7 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
     title:
       'Moving to New Mexico (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore New Mexico inbound moving guides for Rio Rancho, Albuquerque, Farmington, Santa Fe, Las Cruces, Los Alamos, Alamogordo, Corrales, Taos, and Ruidoso. High-desert living, arts heritage, competitive cost of living. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore New Mexico inbound moving guides for Rio Rancho, Albuquerque, Farmington, Santa Fe, Las Cruces, Los Alamos, Alamogordo, Corrales, Taos, and Ruidoso. High-desert living, arts heritage, competitive cost of living. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to new mexico',
       'new mexico movers',
@@ -47,7 +47,7 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
     canonicalPath: '/moving-to/new-mexico',
   },
   heroSubheadline:
-    'New Mexico ranks among the Southwest\'s most culturally distinctive and competitively affordable inbound relocation markets for 2026 — a Land of Enchantment where high-desert Rio Grande corridor living, Sangre de Cristo mountain enclaves, Pueblo and Spanish colonial heritage, and meaningfully lower housing costs than Colorado or Arizona metros coexist across distinct lifestyle corridors. Rio Rancho leads statewide inbound intent as New Mexico\'s #1 destination with Intel expansion and affordable master-planned communities; Albuquerque anchors the major metro with universities, film production, and diverse neighborhoods; Santa Fe channels world-renowned arts and culture capital prestige; Las Cruces delivers southern college-town affordability with Organ Mountains views; Los Alamos offers high-income mesa community quality near Los Alamos National Laboratory; and Ruidoso captures mountain-resort cabin retirement living. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and trusted mover research tools.',
+    'New Mexico ranks among the Southwest\'s most culturally distinctive and competitively affordable inbound relocation markets for 2026 — a Land of Enchantment where high-desert Rio Grande corridor living, Sangre de Cristo mountain enclaves, Pueblo and Spanish colonial heritage, and meaningfully lower housing costs than Colorado or Arizona metros coexist across distinct lifestyle corridors. Rio Rancho leads statewide inbound intent as New Mexico\'s #1 destination with Intel expansion and affordable master-planned communities; Albuquerque anchors the major metro with universities, film production, and diverse neighborhoods; Santa Fe channels world-renowned arts and culture capital prestige; Las Cruces delivers southern college-town affordability with Organ Mountains views; Los Alamos offers high-income mesa community quality near Los Alamos National Laboratory; and Ruidoso captures mountain-resort cabin retirement living. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Rio Rancho\'s #1-ranked New Mexico livability with Intel corridor expansion and master-planned affordability, Albuquerque\'s major-metro universities and film-production employment, Farmington\'s Four Corners outdoor recreation and energy-sector jobs, Santa Fe\'s world-renowned arts capital historic charm, Las Cruces\' southern college-town Organ Mountains views, Los Alamos\' high-income national-laboratory mesa community, Alamogordo\'s military-family White Sands desert lifestyle, Corrales\' historic Rio Grande Bosque equestrian balance, Taos\' artistic mountain adobe character, or Ruidoso\'s skiing and cabin-style retirement living, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. New Mexico moves involve Southwest high-desert logistics that generic relocation guides overlook: I-25 and I-40 corridor peak scheduling, Sandia foothill driveway grade on Rio Grande deliveries, Santa Fe historic-district narrow adobe street constraints, mountain-resort seasonal access in Taos and Ruidoso, White Sands military relocation windows in Alamogordo, and summer monsoon mud-season considerations on unpaved acreage parcels — factors our city guides surface so you can plan with confidence.',
@@ -134,7 +134,7 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
     {
       heading: 'How to choose an interstate mover for a New Mexico delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-25 and I-40 corridors into New Mexico. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about New Mexico-specific accessorials. High-desert acreage parcels in Rio Rancho, Corrales, and Farmington may involve long driveways and unpaved final-mile access. Santa Fe and Taos historic districts frequently require shuttle trucks on narrow adobe streets. Mountain-resort deliveries in Ruidoso and Taos may need seasonal road-condition planning. Summer monsoon season (July–September) can affect scheduling on dirt-road properties.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -153,12 +153,12 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

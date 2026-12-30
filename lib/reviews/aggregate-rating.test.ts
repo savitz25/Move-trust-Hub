@@ -129,7 +129,7 @@ test('no external rating source can leak into the schema — only local PublicRe
   }
 });
 
-test('valid Organization/LocalBusiness/WebPage entity structured data remains present', () => {
+test('page graph references the shared organization and does not repeat it', () => {
   const reviews = [makeReview({ id: 'r1', rating: 5 })];
   const schema = buildAggregateRatingSchema(baseParams(reviews, 5));
 
@@ -137,13 +137,22 @@ test('valid Organization/LocalBusiness/WebPage entity structured data remains pr
   const types = schema['@graph'].map((n) =>
     Array.isArray(n['@type']) ? n['@type'].join(',') : n['@type']
   );
-  assert.ok(types.includes('Organization'));
+  assert.equal(types.includes('Organization'), false);
   assert.ok(types.includes('WebPage'));
   assert.ok(types.some((t) => String(t).includes('LocalBusiness')));
 
   const business = findBusinessNode(schema['@graph']);
+  // A listed mover is not part of Move Trust Hub (MOVE-GOOGLE-SEO-RECOVERY-001).
+  assert.equal(business!.parentOrganization, undefined);
   assert.equal(business!.name, 'Acme Moving LLC');
   assert.ok((business!.address as Record<string, unknown>)?.addressLocality === 'Boise');
+});
+
+test('canonical URLs use the directory profile path /companies/{slug}', () => {
+  const schema = buildAggregateRatingSchema(baseParams([makeReview()], 5));
+  const serialized = JSON.stringify(schema);
+  assert.match(serialized, /\/companies\/acme-moving-llc/);
+  assert.equal(serialized.includes('/company/acme-moving-llc'), false);
 });
 
 test('no site-level aggregate star score renders — no ratingValue/bestRating/worstRating outside nested Review nodes', () => {

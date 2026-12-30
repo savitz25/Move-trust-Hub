@@ -7,7 +7,7 @@ export const boulderCoContent: CityHubContent = {
     title:
       'Moving to Boulder, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boulder? Compare FMCSA-verified movers serving Boulder County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Flatirons, Pearl Street, tech startups, premium Front Range market. Independent directory.',
+      'Planning a move to Boulder? Compare movers’ FMCSA records for Boulder County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Flatirons, Pearl Street, tech startups, premium Front Range market. Independent directory.',
     keywords: [
       'moving to boulder co',
       'boulder movers',
@@ -107,7 +107,7 @@ export const boulderCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Boulder delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are especially costly on Boulder routes where foothill accessorials and historic-district shuttles can add thousands at delivery. Use our room-by-room calculator to document cubic feet and estimated weight — include garage ski gear, climbing equipment, patio furniture, and home-office setups common in Boulder households. Send the same inventory to every carrier you compare.',
         'Ask about Boulder-specific logistics. West Boulder and Mapleton Hill foothill properties frequently require long carries up graded driveways and careful staging on narrow roads. Pearl Street and downtown condos need elevator reservations and parking permits. Historic districts on the Hill may prohibit 53-foot trailers entirely — shuttle trucks are standard, not exceptional. Premium-market summer demand tightens schedules — book early and confirm written accessorial line items before paying a deposit.',
       ],
@@ -115,7 +115,7 @@ export const boulderCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across Boulder County',
       paragraphs: [
-        'Boulder County is the primary jurisdiction for Boulder city (ZIP 80302), Louisville, Lafayette, Superior, Nederland spillover, and the full Flatirons-foothills corridor. Our Boulder County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, historic-district shuttle logistics, and downtown elevator deliveries.',
+        'Boulder County is the primary jurisdiction for Boulder city (ZIP 80302), Louisville, Lafayette, Superior, Nederland spillover, and the full Flatirons-foothills corridor. Our Boulder County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with foothill long carries, historic-district shuttle logistics, and downtown elevator deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate US-36 and I-25 approach lanes from California, New York, Texas, and Florida into the Boulder corridor. Pair a reputable interstate linehaul carrier with a Boulder County local crew for final-mile shuttle service when your Mapleton Hill street, foothill driveway, or Pearl Street condo requires it.',
         'Households still weighing northern Front Range options should cross-link to our Longmont guide for Boulder-adjacent affordability, our Fort Collins guide for college-town value, and our Denver guide for urban employment diversity 30 miles southeast on US-36. Colorado\'s statewide hub at /moving-to/colorado offers side-by-side comparison before you commit to ZIP 80302.',
       ],
@@ -162,12 +162,12 @@ export const boulderCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

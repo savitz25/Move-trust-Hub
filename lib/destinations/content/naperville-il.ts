@@ -7,7 +7,7 @@ export const napervilleIlContent: CityHubContent = {
     title:
       'Moving to Naperville, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Naperville in DuPage County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #26 nationally ranked, riverwalk, top schools, thriving downtown. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Naperville in DuPage County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. #26 nationally ranked, riverwalk, top schools, thriving downtown. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to naperville il',
       'naperville il movers',
@@ -109,7 +109,7 @@ export const napervilleIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Naperville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Chicagoland corridors into DuPage County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, basement storage, and patio furniture common among nationally ranked suburban relocations. Send the same inventory to every carrier you compare.',
         'Ask about Naperville and DuPage County logistics. Riverwalk downtown condos frequently require shuttle trucks on narrow streets near the DuPage River corridor. Suburban cul-de-sacs may need long carries from street staging. Corporate transfer peaks along I-88 (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const napervilleIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Naperville corridor',
       paragraphs: [
-        'DuPage County is the primary jurisdiction for Naperville city (ZIP 60540), Wheaton, and Lisle. Our DuPage County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with riverwalk downtown shuttle deliveries, suburban cul-de-sac accessorial protocols, and corporate transfer coordination from Wisconsin, Indiana, and California origins.',
+        'DuPage County is the primary jurisdiction for Naperville city (ZIP 60540), Wheaton, and Lisle. Our DuPage County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with riverwalk downtown shuttle deliveries, suburban cul-de-sac accessorial protocols, and corporate transfer coordination from Wisconsin, Indiana, and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Naperville Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a DuPage County local crew for final-mile shuttle service when your riverwalk condo, narrow downtown street, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for #1 Illinois ranking comparison, our Arlington Heights guide for walkable Metra downtown living, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60540.',
         'Riverwalk downtown vitality, top school districts, and I-88 corridor employment shape neighborhood preferences across Naperville. Families often target south Naperville for school reputation and park access. Professionals gravitate toward north Naperville and I-88 adjacency for commute efficiency. Downtown buyers frequently choose riverwalk corridor condos and townhomes with walkable dining access. Wherever you land in Naperville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const napervilleIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -224,7 +224,7 @@ export const napervilleIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Naperville?',
       answer:
-        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,800 to $14,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, riverwalk or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,800 to $14,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, riverwalk or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Naperville compare to Buffalo Grove for moving costs?',

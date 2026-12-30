@@ -6,12 +6,14 @@ import {
   shouldPrioritizeLocalMoversInCoverage,
   extractStateCodeFromHeadquarters,
   extractCityFromHeadquarters,
+  recordedCitiesMatch,
 } from '@/lib/directory/coverage-filter';
 import { applyScopeToCompanies, type DirectorySearchScope } from '@/lib/directory/search-scope';
 import { scoreCompanySearch } from '@/lib/directory/search-scoring';
 import { compareIdentityCompanies, matchCompanyIdentity } from '@/lib/search/match';
 import { companyMatchesServiceFilter } from '@/lib/directory/service-filter';
 import { canShowVerifiedBadge } from '@/lib/trust/company-display-policy';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 import type { Company, DirectoryFilters, ServiceType } from '@/types';
 
 export type DirectoryFilterInput = Partial<DirectoryFilters> & {
@@ -30,8 +32,13 @@ function hasObservedPrice(company: Company): boolean {
   return (company.avgPricePerMove ?? 0) > 0;
 }
 
-function hasObservedShipmentVolume(company: Company): boolean {
-  return (company.fmcsaShipments ?? 0) > 0;
+/**
+ * Sort that actually runs. There is no complaint-ratio order: no source reports shipment
+ * volume, and an unknown complaint count is stored as 0. Old links that ask for it, or for
+ * the retired score, get name order.
+ */
+export function effectiveDirectorySort(sort: DirectoryFilters['sort'] | undefined) {
+  return !sort || sort === 'reputation' || sort === 'complaints' ? 'name' : sort;
 }
 
 function compareObserved(
@@ -44,45 +51,41 @@ function compareObserved(
   return whenBoth();
 }
 
+function compareByNameThenId(a: Company, b: Company): number {
+  return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+}
+
 function compareBySort(
   a: Company,
   b: Company,
   sort: DirectoryFilters['sort'] | undefined
 ): number {
-  const mode = !sort || sort === 'reputation' ? 'name' : sort;
+  const mode = effectiveDirectorySort(sort);
   switch (mode) {
     case 'relevance':
-      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+      return compareByNameThenId(a, b);
     case 'name':
-      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
-    case 'reputation':
-      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+      return compareByNameThenId(a, b);
     case 'rating':
-      return b.overallRating - a.overallRating;
+      return b.overallRating - a.overallRating || compareByNameThenId(a, b);
     case 'reviews':
-      return b.reviewCount - a.reviewCount;
+      return (b.reviewCount ?? 0) - (a.reviewCount ?? 0) || compareByNameThenId(a, b);
     case 'price-low':
-      return compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
-        return a.avgPricePerMove - b.avgPricePerMove;
-      });
-    case 'price-high':
-      return compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
-        return b.avgPricePerMove - a.avgPricePerMove;
-      });
-    case 'years':
-      return b.yearsInBusiness - a.yearsInBusiness;
-    case 'complaints':
-      return compareObserved(
-        hasObservedShipmentVolume(a),
-        hasObservedShipmentVolume(b),
-        () => {
-          const ratioA = a.fmcsaComplaints / a.fmcsaShipments;
-          const ratioB = b.fmcsaComplaints / b.fmcsaShipments;
-          return ratioA - ratioB;
-        }
+      return (
+        compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
+          return a.avgPricePerMove - b.avgPricePerMove;
+        }) || compareByNameThenId(a, b)
       );
+    case 'price-high':
+      return (
+        compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
+          return b.avgPricePerMove - a.avgPricePerMove;
+        }) || compareByNameThenId(a, b)
+      );
+    case 'years':
+      return b.yearsInBusiness - a.yearsInBusiness || compareByNameThenId(a, b);
     default:
-      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+      return compareByNameThenId(a, b);
   }
 }
 
@@ -91,7 +94,10 @@ export function filterCompanies(
   companies: Company[],
   filters: DirectoryFilterInput
 ): Company[] {
-  let result = applyScopeToCompanies([...companies], filters.scope);
+  let result = applyScopeToCompanies(
+    companies.filter((company) => !isIdentityHeldCompany(company)),
+    filters.scope
+  );
   const searchQuery = filters.search?.trim() ?? '';
 
   const searchScores = new Map<string, number>();
@@ -135,8 +141,10 @@ export function filterCompanies(
   }
 
   if (filters.recordedHqCity) {
-    const city = filters.recordedHqCity.trim().toUpperCase();
-    result = result.filter((company) => extractCityFromHeadquarters(company.headquarters) === city);
+    const city = filters.recordedHqCity;
+    result = result.filter((company) =>
+      recordedCitiesMatch(city, extractCityFromHeadquarters(company.headquarters))
+    );
   }
 
   const coverageFilter = normalizeCoverageFilter({

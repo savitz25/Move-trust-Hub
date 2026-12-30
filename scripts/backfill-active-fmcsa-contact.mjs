@@ -13,6 +13,36 @@
 import { createClient } from '@supabase/supabase-js';
 import { readFileSync, existsSync, writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
+import { pathToFileURL } from 'url';
+import { planFmcsaRawWrite, readFmcsaComplaintEvidence } from '../lib/fmcsa/complaint-evidence.ts';
+
+/**
+ * A fresh QCMobile carrier replaces carrier fields and keeps same-USDOT
+ * TrustHub metadata. A dry run or a failed fetch keeps the stored object
+ * and does not drop fields the fetch never returned.
+ * A carrier whose USDOT differs from the company is not written.
+ */
+export function planActiveContactRaw(storedRaw, fetchedCarrier, usdot, fetchedFresh) {
+  if (!fetchedFresh) {
+    return { fmcsa_raw: storedRaw ?? null, replaced: false, rejected: false, setComplaintColumns: false, complaintCount: null };
+  }
+  const plan = planFmcsaRawWrite(storedRaw, fetchedCarrier, readFmcsaComplaintEvidence(fetchedCarrier), {
+    currentUsdot: usdot,
+    resultingUsdot: usdot,
+  });
+  if (!plan.writeRaw) {
+    return { fmcsa_raw: storedRaw ?? null, replaced: false, rejected: true, setComplaintColumns: false, complaintCount: null };
+  }
+  return {
+    fmcsa_raw: plan.raw,
+    replaced: true,
+    rejected: false,
+    setComplaintColumns: plan.setComplaintColumns,
+    complaintCount: plan.complaintCount,
+    droppedStoredCarrier: plan.droppedStoredCarrier,
+  };
+}
 
 function loadEnv(file) {
   const p = resolve(process.cwd(), file);
@@ -30,29 +60,6 @@ function loadEnv(file) {
     if (!process.env[m[1]]) process.env[m[1]] = v;
   }
 }
-loadEnv('.env.local');
-loadEnv('.env.production.local');
-
-const dryRun = process.argv.includes('--dry-run');
-const limitArg = process.argv.find((a) => a.startsWith('--limit='));
-const limit = limitArg ? Number(limitArg.split('=')[1]) : 0;
-const DELAY_MS = Number(process.env.FMCSA_BACKFILL_DELAY_MS || 350);
-
-const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-const webKey = process.env.FMCSA_WEB_KEY?.trim();
-
-if (!url || !key) {
-  console.error('Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY');
-  process.exit(1);
-}
-if (!webKey && !dryRun) {
-  console.error('Missing FMCSA_WEB_KEY (required for live re-pull)');
-  process.exit(1);
-}
-
-const admin = createClient(url, key, { auth: { persistSession: false } });
-
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
@@ -84,22 +91,11 @@ function extractContact(carrier) {
 }
 
 function phoneFromGoogle(google) {
-  if (!google || typeof google !== 'object') return null;
-  const direct = stringOrNull(google.phone);
-  if (direct) return direct;
-  const raw = google.raw_response;
-  if (raw && typeof raw === 'object') {
-    return (
-      stringOrNull(raw.nationalPhoneNumber) ||
-      stringOrNull(raw.internationalPhoneNumber) ||
-      stringOrNull(raw.formattedPhoneNumber) ||
-      stringOrNull(raw.phone)
-    );
-  }
+  void google;
   return null;
 }
 
-async function detectContactColumns() {
+async function detectContactColumns(admin) {
   const { error } = await admin
     .from('companies')
     .select('id, physical_address, phone')
@@ -112,7 +108,7 @@ async function detectContactColumns() {
   return false;
 }
 
-async function fetchFmcsaByDot(dot) {
+async function fetchFmcsaByDot(dot, webKey) {
   const endpoint = `https://mobile.fmcsa.dot.gov/qc/services/carriers/${encodeURIComponent(dot)}?webKey=${encodeURIComponent(webKey)}`;
   const res = await fetch(endpoint, {
     headers: { Accept: 'application/json' },
@@ -133,11 +129,32 @@ async function fetchFmcsaByDot(dot) {
 }
 
 async function main() {
-  const hasContactCols = await detectContactColumns();
+  loadEnv('.env.local');
+  loadEnv('.env.production.local');
+
+  const dryRun = process.argv.includes('--dry-run');
+  const limitArg = process.argv.find((a) => a.startsWith('--limit='));
+  const limit = limitArg ? Number(limitArg.split('=')[1]) : 0;
+  const DELAY_MS = Number(process.env.FMCSA_BACKFILL_DELAY_MS || 350);
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const webKey = process.env.FMCSA_WEB_KEY?.trim();
+
+  if (!url || !key) {
+    console.error('Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY');
+    process.exit(1);
+  }
+  if (!webKey && !dryRun) {
+    console.error('Missing FMCSA_WEB_KEY (required for live re-pull)');
+    process.exit(1);
+  }
+
+  const admin = createClient(url, key, { auth: { persistSession: false } });
+  const hasContactCols = await detectContactColumns(admin);
 
   const selectCols = hasContactCols
-    ? 'id, slug, name, usdot_number, headquarters, physical_address, phone, fmcsa_raw, google_data, out_of_service'
-    : 'id, slug, name, usdot_number, headquarters, fmcsa_raw, google_data, out_of_service';
+    ? 'id, slug, name, usdot_number, headquarters, physical_address, phone, fmcsa_raw, google_data, out_of_service, updated_at'
+    : 'id, slug, name, usdot_number, headquarters, fmcsa_raw, google_data, out_of_service, updated_at';
 
   let query = admin
     .from('companies')
@@ -185,11 +202,12 @@ async function main() {
     }
 
     let carrier = null;
+    let fetchedFresh = false;
     if (dryRun && c.fmcsa_raw && typeof c.fmcsa_raw === 'object') {
       carrier = c.fmcsa_raw;
     } else if (webKey) {
       await sleep(DELAY_MS);
-      const { error: fetchErr, carrier: fetched } = await fetchFmcsaByDot(dot);
+      const { error: fetchErr, carrier: fetched } = await fetchFmcsaByDot(dot, webKey);
       if (fetchErr || !fetched) {
         if (c.fmcsa_raw && typeof c.fmcsa_raw === 'object') {
           carrier = c.fmcsa_raw;
@@ -202,12 +220,21 @@ async function main() {
         }
       } else {
         carrier = fetched;
+        fetchedFresh = true;
       }
     } else if (c.fmcsa_raw && typeof c.fmcsa_raw === 'object') {
       carrier = c.fmcsa_raw;
     } else {
       stats.fetchFailed++;
       results.push({ slug: c.slug, status: 'no_source' });
+      continue;
+    }
+
+    const planned = planActiveContactRaw(c.fmcsa_raw, carrier, dot, fetchedFresh);
+    if (planned.rejected) {
+      stats.fetchFailed++;
+      console.log(`${prefix}: fetched carrier USDOT does not match ${dot}`);
+      results.push({ slug: c.slug, status: 'usdot_conflict' });
       continue;
     }
 
@@ -220,8 +247,8 @@ async function main() {
     if (contact.phone) stats.withPhone++;
     else stats.missingPhone++;
 
+    // fmcsa_raw and the complaint columns are written only through guardedCompanyFmcsaUpdate below.
     const patch = {
-      fmcsa_raw: carrier,
       fmcsa_last_checked: new Date().toISOString(),
       updated_at: new Date().toISOString(),
     };
@@ -240,7 +267,7 @@ async function main() {
     const addrChanged =
       Boolean(contact.physical_address) && contact.physical_address !== prevAddr;
     const phoneChanged = Boolean(contact.phone) && contact.phone !== prevPhone;
-    const rawChanged = JSON.stringify(c.fmcsa_raw) !== JSON.stringify(carrier);
+    const rawChanged = JSON.stringify(c.fmcsa_raw) !== JSON.stringify(planned.fmcsa_raw);
 
     if (!addrChanged && !phoneChanged && !rawChanged && !patch.headquarters) {
       stats.unchanged++;
@@ -272,14 +299,34 @@ async function main() {
       continue;
     }
 
-    const { error: upErr } = await admin.from('companies').update(patch).eq('id', c.id);
+    const writeGuarded = async (body) => {
+      const write = await guardedCompanyFmcsaUpdate({
+        client: admin,
+        companyId: c.id,
+        initialRow: { ...c, fmcsa_raw: c.fmcsa_raw ?? null },
+        buildPatch: (current) => {
+          // Replanned from the row being replaced. Without a fresh fetch, fmcsa_raw is left alone.
+          const plan = planActiveContactRaw(current.fmcsa_raw, carrier, dot, fetchedFresh);
+          if (!plan.replaced) return { patch: body };
+          return {
+            patch: plan.setComplaintColumns
+              ? { ...body, fmcsa_complaints: plan.complaintCount, complaints_last_12m: plan.complaintCount }
+              : body,
+            nextRaw: plan.fmcsa_raw,
+            storedCarrierDropped: plan.droppedStoredCarrier,
+          };
+        },
+      });
+      return write.ok ? null : { message: write.error ?? write.status };
+    };
+    const upErr = await writeGuarded(patch);
 
     if (upErr) {
       // Strip contact cols and retry
       const fallback = { ...patch };
       delete fallback.physical_address;
       delete fallback.phone;
-      const { error: up2 } = await admin.from('companies').update(fallback).eq('id', c.id);
+      const up2 = await writeGuarded(fallback);
       if (up2) {
         stats.errors.push(`${c.slug}: ${up2.message}`);
         console.log(`${prefix}: update failed — ${up2.message}`);
@@ -319,7 +366,12 @@ async function main() {
   console.log('Wrote', outPath);
 }
 
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
+const invokedDirectly =
+  process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href;
+
+if (invokedDirectly) {
+  main().catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });
+}

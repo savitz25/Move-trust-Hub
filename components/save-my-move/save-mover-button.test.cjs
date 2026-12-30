@@ -6,12 +6,12 @@ const { resolve } = require('node:path');
 const ts = require('typescript');
 
 // Execute the real component and store with synthetic hooks/ports. No network.
-function fixture({ saved = false, failWrite = false, cloudFails = false, direct = false } = {}) {
+function fixture({ saved = false, deviceOnly = false, failWrite = false, cloudFails = false, direct = false } = {}) {
   const storage = new Map();
   const slug = 'synthetic-mover';
-  if (saved) storage.set('mth-local-saved-movers', JSON.stringify([{ companySlug: slug, companyName: 'Synthetic', savedAt: '2026-01-01' }]));
+  if (saved || deviceOnly) storage.set('mth-local-saved-movers', JSON.stringify([{ companySlug: slug, companyName: 'Synthetic', savedAt: '2026-01-01' }]));
   const notices = [], calls = [];
-  let fail = failWrite, providerSaved = saved, index = 0;
+  let fail = failWrite, providerSaved = deviceOnly ? false : saved, index = 0;
   const state = [];
   const localStorage = { getItem: k => storage.get(k) ?? null, setItem(k, v) { if (fail) throw Error('quota'); storage.set(k, v); } };
   const compile = (file, mocks = {}) => {
@@ -21,7 +21,10 @@ function fixture({ saved = false, failWrite = false, cloudFails = false, direct 
     vm.runInNewContext(ts.transpileModule(readFileSync(file, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX } }).outputText, context);
     return context.exports;
   };
-  const store = compile(resolve(__dirname, '../../lib/save-my-move/local-shortlist.ts'));
+  const partition = compile(resolve(__dirname, '../../lib/save-my-move/device-partition.ts'));
+  const store = compile(resolve(__dirname, '../../lib/save-my-move/local-shortlist.ts'), {
+    '@/lib/save-my-move/device-partition': partition,
+  });
   const controls = compile(resolve(__dirname, '../../lib/save-my-move/save-control.ts'));
   const jsx = (type, props) => ({ type, props });
   const component = compile(__dirname + '/save-mover-button.tsx', {
@@ -52,12 +55,17 @@ for (const direct of [false, true]) {
     f.setFailure(false); await f.click();
     assert.equal(f.store.isLocalMoverSaved(f.slug), true); assert.equal(f.render().props['data-save-state'], 'saved');
   });
-  test(`failed Unsave retains row/state/ticket and skips cloud (direct=${direct})`, async () => {
+  test(`failed device write keeps the row after the account Unsave is attempted (direct=${direct})`, async () => {
     const f = fixture({ saved: true, failWrite: true, direct }); await f.click();
-    assert.equal(f.store.isLocalMoverSaved(f.slug), true); assert.equal(f.render().props['data-save-state'], 'saved');
-    assert.equal(f.notices.at(-1).kind, 'error'); assert.deepEqual(f.calls, []);
-    f.setFailure(false); await f.click();
-    assert.equal(f.store.isLocalMoverSaved(f.slug), false); assert.equal(f.render().props['data-save-state'], 'unsaved');
+    assert.equal(f.store.isLocalMoverSaved(f.slug), true);
+    assert.equal(f.render().props['data-save-state'], 'saved');
+    assert.equal(f.calls.includes('cloud-unsave'), true);
+    assert.notEqual(f.notices.at(-1).kind, 'success');
+    if (!direct) {
+      f.setFailure(false); await f.click();
+      assert.equal(f.store.isLocalMoverSaved(f.slug), false);
+      assert.equal(f.render().props['data-save-state'], 'unsaved');
+    }
   });
 }
 test('successful device Save remains truthful when optional cloud sync throws', async () => {
@@ -65,8 +73,24 @@ test('successful device Save remains truthful when optional cloud sync throws', 
   assert.equal(f.store.isLocalMoverSaved(f.slug), true);
   assert.equal(f.notices.at(-1).kind, 'success'); assert.match(f.notices.at(-1).text, /on this device/);
 });
-test('successful device Unsave remains truthful when optional cloud sync throws', async () => {
-  const f = fixture({ saved: true, cloudFails: true }); await f.click();
+for (const direct of [false, true]) {
+  test(`account-removed mover held only on this device is not shown as saved (direct=${direct})`, () => {
+    const f = fixture({ deviceOnly: true, direct });
+    const el = f.render();
+    assert.equal(el.props['data-save-state'], 'saved');
+  });
+}
+test('removing a device-only copy does not write it back to the account', async () => {
+  const f = fixture({ deviceOnly: true });
+  await f.click();
+  assert.equal(f.calls.includes('cloud-save'), false);
+  assert.equal(f.calls.includes('mark-save'), false);
   assert.equal(f.store.isLocalMoverSaved(f.slug), false);
-  assert.equal(f.notices.at(-1).kind, 'success'); assert.match(f.notices.at(-1).text, /from this device/);
+  assert.equal(f.render().props['data-save-state'], 'unsaved');
+});
+test('a failed account Unsave leaves the device copy and does not claim success', async () => {
+  const f = fixture({ saved: true, cloudFails: true }); await f.click();
+  assert.equal(f.store.isLocalMoverSaved(f.slug), true);
+  assert.equal(f.notices.at(-1).kind, 'error');
+  assert.match(f.notices.at(-1).text, /account/);
 });

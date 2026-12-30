@@ -7,7 +7,7 @@ export const owensboroKyContent: CityHubContent = {
     title:
       'Moving to Owensboro, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Owensboro in Daviess County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Ohio River jewel, BBQ Capital of the World, Smothers Park riverfront. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Owensboro in Daviess County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Ohio River jewel, BBQ Capital of the World, Smothers Park riverfront. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to owensboro ky',
       'owensboro ky movers',
@@ -109,7 +109,7 @@ export const owensboroKyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Owensboro delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on US-60, I-165, and Ohio River corridor routes into Daviess County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio smokers and outdoor kitchen equipment common among BBQ culture households, and garage workshop contents. Send the same inventory to every carrier you compare.',
         'Ask about Daviess County and Owensboro riverfront logistics. Smothers Park riverfront condos frequently require COI filings, freight elevator reservations, and flood-zone move-day planning that can add scheduling complexity. Downtown Owensboro historic districts often need shuttle trucks when 53-foot trailers cannot navigate narrow streets. Wesleyan Heights cul-de-sacs and summer festival traffic (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kentucky-bound shipments from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const owensboroKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Owensboro corridor',
       paragraphs: [
-        'Daviess County is the primary jurisdiction for Owensboro (ZIP 42301) and surrounding western Kentucky Ohio River communities. Our Daviess County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Smothers Park riverfront condo protocols, downtown Owensboro historic street shuttle staging, and Wesleyan Heights cul-de-sac long carries.',
+        'Daviess County is the primary jurisdiction for Owensboro (ZIP 42301) and surrounding western Kentucky Ohio River communities. Our Daviess County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Smothers Park riverfront condo protocols, downtown Owensboro historic street shuttle staging, and Wesleyan Heights cul-de-sac long carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Daviess County. Pair a reputable interstate linehaul carrier with a Daviess County local crew for final-mile shuttle service when your Smothers Park riverfront condo, downtown Owensboro historic street, or Wesleyan Heights cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Elizabethtown guide for I-65 EV battery corridor comparison, our Bowling Green guide for WKU and Corvette plant alternatives, our Paducah guide for UNESCO Creative City arts culture, our Evansville guide for tri-state Ohio River benchmarking, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 42301.',
         'Healthcare hiring, Ohio River lifestyle demand, and Indiana tri-state spillover shape neighborhood preferences across Owensboro. Clinical and manufacturing professionals often target Wesleyan Heights and established Daviess County subdivisions for employment proximity and family inventory. Indiana and Illinois spillover buyers frequently choose Smothers Park riverfront and downtown Owensboro bungalows for walkable character at lower per-square-foot costs than Evansville suburbs. Families prioritizing suburban tree canopy gravitate toward Wesleyan Heights while preserving Smothers Park trail connectivity. Wherever you land in Owensboro, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const owensboroKyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const owensboroKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Owensboro?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Smothers Park or Wesleyan Heights accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Smothers Park or Wesleyan Heights accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Owensboro compare to Evansville for moving costs?',

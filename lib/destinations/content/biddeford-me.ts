@@ -7,7 +7,7 @@ export const biddefordMeContent: CityHubContent = {
     title:
       'Moving to Biddeford, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Biddeford in York County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Resurgent mill-district comeback, Saco River revival, Pepperell Mill Campus, downtown Main Street energy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Biddeford in York County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Resurgent mill-district comeback, Saco River revival, Pepperell Mill Campus, downtown Main Street energy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to biddeford me',
       'biddeford maine movers',
@@ -109,7 +109,7 @@ export const biddefordMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Biddeford delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into York County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, artist studio materials, patio furniture, and outdoor recreation gear common among mill-district relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about York County and Biddeford mill-district logistics. Pepperell Mill Campus deliveries frequently require freight-elevator scheduling, narrow loading dock windows, and long carries through converted industrial corridors. Downtown Main Street walk-ups often need stairwell equipment constraints and shuttle trucks on historic narrow blocks. Summer beach-season closing clusters (May–September) compress carrier availability on Route 1 and I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New Hampshire, New York, California, Texas, Florida, and beyond.',
@@ -118,7 +118,7 @@ export const biddefordMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Biddeford corridor',
       paragraphs: [
-        'York County is the primary jurisdiction for Biddeford (ZIP 04005) and surrounding Saco-Biddeford metro communities. Our York County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pepperell Mill Campus loft deliveries, downtown walk-up accessorial protocols, and Saco River corridor staging.',
+        'York County is the primary jurisdiction for Biddeford (ZIP 04005) and surrounding Saco-Biddeford metro communities. Our York County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Pepperell Mill Campus loft deliveries, downtown walk-up accessorial protocols, and Saco River corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Biddeford mill-district corridor. Pair a reputable interstate linehaul carrier with a York County local crew for final-mile shuttle service when your mill loft, downtown walk-up, or narrow Saco River block requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our South Portland guide for waterfront commercial corridors, our Brunswick guide for Bowdoin college-town living, our Falmouth guide for affluent-suburban comparison, our Kennebunk guide for historic coastal luxury, our Bangor guide for central Maine value, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our Texas statewide hub, our Florida statewide hub, our California statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04005.',
         'University of New England hiring, Pepperell Mill Campus creative economy growth, and Massachusetts-New York mill-district spillover shape neighborhood preferences across Biddeford. Healthcare and education professionals often target Hillcrest and downtown for UNE proximity. Creative-economy buyers gravitate toward Pepperell Mill Campus loft inventory. Families frequently choose suburban colonials with Saco River trail access. Remote workers from California and Texas target mill conversions for character and beach proximity. Wherever you land in Biddeford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const biddefordMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const biddefordMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Biddeford?',
       answer:
-        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, mill-loft or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, mill-loft or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Biddeford compare to Portland for moving costs?',

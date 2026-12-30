@@ -7,7 +7,7 @@ export const meridianIdContent: CityHubContent = {
     title:
       'Moving to Meridian, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Meridian or the Treasure Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Meridian or the Treasure Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to meridian id',
       'meridian idaho movers',
@@ -106,7 +106,7 @@ export const meridianIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Meridian delivery',
       paragraphs: [
-        'Verify FMCSA licensing and complaint ratios before booking. Use our room-by-room calculator so every carrier prices the same inventory — the single most effective step to prevent moving-day disputes on popular inbound routes.',
+        'Verify FMCSA registration and the complaint record before booking. Use our room-by-room calculator so every carrier prices the same inventory — the single most effective step to prevent moving-day disputes on popular inbound routes.',
         'Confirm subdivision access early. Meridian\'s rapid growth means many destination addresses sit on streets not yet rated for 53-foot trailers. Reputable carriers will note shuttle truck requirements or long carries from a staging point. Ask your builder or HOA for written move-in rules including approved hours, gate codes, and parking.',
         'Plan around school calendars if you have children. Late-summer delivery windows compete with peak inbound volume across Ada County. A binding not-to-exceed estimate after a virtual walkthrough protects your budget when inventory is complete. Read our scam avoidance guide before paying more than a modest booking deposit.',
       ],
@@ -115,7 +115,7 @@ export const meridianIdContent: CityHubContent = {
       heading: 'Ada and Canyon County coverage for Meridian deliveries',
       paragraphs: [
         'Meridian sits in Ada County — the same jurisdiction as Boise and Eagle — so our Ada County local mover directory is your primary resource for last-mile and intrastate jobs. Canyon County, immediately west, covers Nampa and Caldwell where some Meridian commuters work or where dual-location households store overflow goods.',
-        'Interstate carriers serving Meridian typically run lanes from California, Washington, Oregon, and Utah year-round. Summer peaks can extend delivery spreads by several days; build flexibility into your closing timeline. If you are storing goods temporarily between closings, confirm whether your carrier offers warehouse-in-transit options or whether a local Canyon County company handles short-term storage near the I-84 corridor. Browse /local-movers/idaho/ada for vetted local companies and compare national interstate carriers through our /compare tool alongside FMCSA verification at /resources/fmcsa.',
+        'Interstate carriers serving Meridian typically run lanes from California, Washington, Oregon, and Utah year-round. Summer peaks can extend delivery spreads by several days; build flexibility into your closing timeline. If you are storing goods temporarily between closings, confirm whether your carrier offers warehouse-in-transit options or whether a local Canyon County company handles short-term storage near the I-84 corridor. Browse /local-movers/idaho/ada for checked local companies and compare national interstate carriers through our /compare tool alongside FMCSA verification at /resources/fmcsa.',
       ],
     },
   ],
@@ -137,17 +137,17 @@ export const meridianIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Ada County local movers',
-      description: 'Meridian, Boise, and Eagle vetted movers with FMCSA data.',
+      description: 'Meridian, Boise, and Eagle checked movers with FMCSA data.',
       href: '/local-movers/idaho/ada',
     },
     {

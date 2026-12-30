@@ -7,7 +7,7 @@ export const springfieldMoContent: CityHubContent = {
     title:
       'Moving to Springfield, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Springfield in Greene County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Ozark urban value, Bass Pro Shops HQ, Wonders of Wildlife, Missouri State University, Phelps Grove, and Rountree charm. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Springfield in Greene County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Ozark urban value, Bass Pro Shops HQ, Wonders of Wildlife, Missouri State University, Phelps Grove, and Rountree charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to springfield mo',
       'springfield mo movers',
@@ -109,7 +109,7 @@ export const springfieldMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Springfield delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-44, US-65, and I-49 corridor routes into Greene County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, outdoor gear collections, and patio furniture common among Bass Pro corridor relocations and Arkansas spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Greene County and Springfield Ozark urban logistics. Bass Pro corridor and Wonders of Wildlife adjacency frequently involves parking restrictions, tourism traffic, and delivery windows that can add half a day to scheduling. Phelps Grove historic streets and Rountree walk-ups often need shuttle trucks or long carries when 53-foot trailers cannot navigate tight turns or lack driveway access. MSU semester peaks (August and January) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Arkansas, Kansas, Texas, and Illinois.',
@@ -118,7 +118,7 @@ export const springfieldMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Springfield corridor',
       paragraphs: [
-        'Greene County is the primary jurisdiction for Springfield (ZIP 65807), Republic, Nixa, and surrounding southwest Missouri communities. Our Greene County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bass Pro corridor delivery protocols, Phelps Grove historic street shuttle staging, and Rountree walk-up long carries.',
+        'Greene County is the primary jurisdiction for Springfield (ZIP 65807), Republic, Nixa, and surrounding southwest Missouri communities. Our Greene County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Bass Pro corridor delivery protocols, Phelps Grove historic street shuttle staging, and Rountree walk-up long carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ozark and Midwest lanes from Arkansas, Kansas, Texas, and Illinois into Greene County. Pair a reputable interstate linehaul carrier with a Greene County local crew for final-mile shuttle service when your Phelps Grove historic street, Rountree walk-up, or Bass Pro corridor adjacency requires it. Households still weighing Missouri destinations should cross-link to our Republic/Nixa guide for explosive southwest suburban growth comparison, our Columbia guide for Mizzou intellectual culture and central Missouri value, our Kansas City guide for cultural giant and Northland comparison, our Chesterfield guide for St. Louis west-county executive inventory, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 65807.',
         'Bass Pro headquarters volume, Missouri State University academic inbound, and Arkansas spillover shape neighborhood preferences across Springfield. Retail and corporate professionals often target the Bass Pro corridor and Wonders of Wildlife adjacency for walk-to-work proximity. Families prioritizing historic neighborhood character gravitate toward Phelps Grove and Rountree while preserving Greene County school catchments. Arkansas and Kansas spillover buyers frequently choose MSU corridor townhomes for university adjacency at lower carrying costs than Northwest Arkansas growth markets. Texas transferees gravitate toward Rountree craftsman homes for walkable Ozark urban living. Wherever you land in Springfield, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const springfieldMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const springfieldMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Springfield?',
       answer:
-        'From Arkansas, Kansas, Texas, and Illinois origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Phelps Grove or Rountree accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Arkansas, Kansas, Texas, and Illinois origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Phelps Grove or Rountree accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Springfield compare to Republic/Nixa for moving costs?',

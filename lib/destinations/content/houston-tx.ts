@@ -7,7 +7,7 @@ export const houstonTxContent: CityHubContent = {
     title:
       'Moving to Houston, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Houston? Compare FMCSA-verified movers serving Harris County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Houston? Compare movers’ FMCSA records for Harris County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to houston tx',
       'houston movers',
@@ -25,7 +25,7 @@ export const houstonTxContent: CityHubContent = {
       '2026 interstate moving costs to Houston TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Houston — America\'s energy capital and the nation\'s most diverse major metro — combines global port logistics, Texas Medical Center employment, NASA Johnson Space Center proximity, and international communities across the Woodlands, Katy, and Sugar Land corridors with no state income tax in 2026. California, Louisiana, Illinois, and New York consistently rank among the largest origin states for energy-sector transferees, medical professionals, and families seeking Gulf Coast affordability. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Harris County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Houston — America\'s energy capital and the nation\'s most diverse major metro — combines global port logistics, Texas Medical Center employment, NASA Johnson Space Center proximity, and international communities across the Woodlands, Katy, and Sugar Land corridors with no state income tax in 2026. California, Louisiana, Illinois, and New York consistently rank among the largest origin states for energy-sector transferees, medical professionals, and families seeking Gulf Coast affordability. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Harris County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting an energy-sector transfer into Houston\'s corporate corridor, relocating from Los Angeles or Chicago for lower taxes and medical-center employment, or moving an international household from New York into a Katy or Sugar Land suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Houston moves involve Gulf Coast logistics that generic state guides overlook: I-10 and I-45 corridor congestion, hurricane-season contingency planning June through November, flood-zone elevation requirements in certain neighborhoods, and energy-sector relocation season that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const houstonTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Houston delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Houston routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, home-office setups, and specialty items common in internationally diverse Houston households. Send the same inventory to every carrier you compare.',
         'Ask about urban, suburban, and Gulf Coast logistics. Medical Center and downtown towers require COI filings, freight elevator reservations, and loading-dock scheduling. Katy and Woodlands master-planned communities often need shuttle trucks on interior streets. Flood-mitigated properties may require long carries from staging areas. Hurricane season demands flexible delivery windows in your contract. These accessorials are standard in the Houston metro — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For energy-sector relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const houstonTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Houston metro',
       paragraphs: [
-        'Harris County is the primary jurisdiction for Houston, the Medical Center, Montrose, the Heights, and the consolidated city\'s full urban and inner-suburban footprint. Fort Bend County to the southwest serves Sugar Land, Missouri City, and Richmond spillover for families prioritizing top-rated schools and master-planned communities. Montgomery County to the north covers the Woodlands, Conroe, and Spring for households comparing north-metro suburban alternatives with strong corporate corridor access. Our Harris County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Medical Center high-rise protocols and suburban shuttle deliveries.',
+        'Harris County is the primary jurisdiction for Houston, the Medical Center, Montrose, the Heights, and the consolidated city\'s full urban and inner-suburban footprint. Fort Bend County to the southwest serves Sugar Land, Missouri City, and Richmond spillover for families prioritizing top-rated schools and master-planned communities. Montgomery County to the north covers the Woodlands, Conroe, and Spring for households comparing north-metro suburban alternatives with strong corporate corridor access. Our Harris County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Medical Center high-rise protocols and suburban shuttle deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Louisiana, Illinois, and New York into the Gulf Coast. Pair a reputable interstate linehaul carrier with a Harris or Fort Bend County local crew for final-mile shuttle service when your Katy cul-de-sac, gated community, or Medical Center loft requires it. Cross-link to our Dallas–Fort Worth and Austin guides if you are still deciding between Houston energy density and other Texas metros.',
       ],
     },
@@ -137,7 +137,7 @@ export const houstonTxContent: CityHubContent = {
     },
     {
       title: 'Browse Harris County local movers',
-      description: '10+ vetted companies with Medical Center, downtown, and suburban move experience.',
+      description: '10+ checked companies with Medical Center, downtown, and suburban move experience.',
       href: '/local-movers/texas/harris',
     },
     {
@@ -167,12 +167,12 @@ export const houstonTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -53,7 +53,7 @@ export function ReviewSubmissionForm({
         : 'write';
 
   const profileHref = carrier.inDatabase
-    ? `/company/${carrier.slug}`
+    ? `/companies/${carrier.slug}`
     : carrier.legacyProfileSlug
       ? `/companies/${carrier.legacyProfileSlug}`
       : null;
@@ -122,7 +122,7 @@ export function ReviewSubmissionForm({
               <li>
                 After approval, your review appears on the company profile under{' '}
                 <strong className="text-foreground">Customer Reviews</strong> with a{' '}
-                &ldquo;Verified by Move Trust Hub&rdquo; badge
+                &ldquo;Moderated by Move Trust Hub&rdquo; badge
               </li>
               <li>Your email stays private — we never publish it or sell your data</li>
               <li>Independent directory — no paid placements or ranking boosts</li>
@@ -318,8 +318,7 @@ export function ReviewSubmissionForm({
         {rating >= 1 ? (
           <p className="text-xs text-muted-foreground leading-relaxed">
             By submitting, you confirm this review reflects your genuine experience. All reviews
-            enter moderation and only appear after Move Trust Hub approval — clearly labeled
-            separately from attributed Google reviews. See our{' '}
+            enter moderation and only appear after Move Trust Hub approval. See our{' '}
             <Link href="/privacy-policy" className="underline text-primary">
               Privacy Policy
             </Link>

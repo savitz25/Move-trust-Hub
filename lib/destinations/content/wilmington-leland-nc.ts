@@ -7,7 +7,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     title:
       'Moving to Wilmington & Leland, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wilmington or Leland? Compare FMCSA-verified movers serving New Hanover and Brunswick counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wilmington or Leland? Compare movers’ FMCSA records for New Hanover and Brunswick counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wilmington nc',
       'moving to leland nc',
@@ -25,7 +25,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
       '2026 interstate moving costs to Wilmington and Leland NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Wilmington and Leland — coastal North Carolina\'s port-city hub and Brunswick County\'s fastest-growing spillover corridor in 2026 — combine Atlantic beaches, historic downtown riverfront living, UNCW and film-industry employment, and master-planned Leland communities at prices below New Hanover\'s premium waterfront inventory. New York, New Jersey, Virginia, and Ohio consistently rank among the largest origin states for retirees, remote workers, military-adjacent households, and families seeking coastal Carolinas lifestyle without Florida density. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted New Hanover and Brunswick County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Wilmington and Leland — coastal North Carolina\'s port-city hub and Brunswick County\'s fastest-growing spillover corridor in 2026 — combine Atlantic beaches, historic downtown riverfront living, UNCW and film-industry employment, and master-planned Leland communities at prices below New Hanover\'s premium waterfront inventory. New York, New Jersey, Virginia, and Ohio consistently rank among the largest origin states for retirees, remote workers, military-adjacent households, and families seeking coastal Carolinas lifestyle without Florida density. Our independent directory lets you compare FMCSA-licensed interstate movers and checked New Hanover and Brunswick County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from New York into a Wilmington historic-district home, moving a retiree household from Ohio into a Leland master-planned community, or accepting a coastal Carolina transfer while targeting Brunswick County spillover affordability, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Wilmington and Leland moves involve coastal Carolina logistics that generic state guides overlook: hurricane-season delivery contingency planning (June–November), beach-access and riverfront property shuttle trucks, Cape Fear Memorial Bridge corridor congestion, and Leland mega-development HOA scheduling — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Wilmington or Leland delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Carolina routes. Use our room-by-room calculator to document cubic feet and estimated weight — include patio furniture, beach gear, garage workshop equipment, and downsized retiree inventories common in coastal inbound households. Send the same inventory to every carrier you compare.',
         'Ask about coastal and spillover logistics. Wilmington historic-district properties may need shuttle trucks on narrow riverfront streets. Beach-corridor condos require elevator reservations and COI filings. Leland master-planned communities mandate HOA move-day scheduling and restrict trailer access on interior roads. Hurricane season (June–November) requires written contingency clauses for weather delays. These accessorials are standard on Cape Fear deliveries — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For retiree relocations with fixed closing dates, confirm whether your carrier offers flexible rescheduling during named storm advisories.',
@@ -116,7 +116,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Wilmington / Leland corridor',
       paragraphs: [
-        'New Hanover County is the primary jurisdiction for Wilmington, Wrightsville Beach, Carolina Beach, and the Cape Fear riverfront urban footprint. Brunswick County serves Leland, Belville, and the US-17 and US-74 master-planned growth corridor absorbing Wilmington spillover demand. Our New Hanover and Brunswick County directories list vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district deliveries, beach-corridor condos, and Leland subdivision protocols.',
+        'New Hanover County is the primary jurisdiction for Wilmington, Wrightsville Beach, Carolina Beach, and the Cape Fear riverfront urban footprint. Brunswick County serves Leland, Belville, and the US-17 and US-74 master-planned growth corridor absorbing Wilmington spillover demand. Our New Hanover and Brunswick County directories list checked local and regional movers with public registration records where available and county cost guides — including teams experienced with historic-district deliveries, beach-corridor condos, and Leland subdivision protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Virginia, and Ohio into coastal North Carolina. Pair a reputable interstate linehaul carrier with a local Cape Fear crew for final-mile shuttle service when your Wilmington historic street, beach condo, or Leland subdivision entrance requires it. Cross-link to our Myrtle Beach and South Carolina Grand Strand guides if you are comparing coastal Carolinas markets.',
       ],
     },
@@ -162,12 +162,12 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

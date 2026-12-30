@@ -7,7 +7,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     title:
       'Moving to Ventura & Oxnard, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ventura or Oxnard? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal Ventura County, agriculture, aerospace, between LA and Santa Barbara. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ventura or Oxnard? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Coastal Ventura County, agriculture, aerospace, between LA and Santa Barbara. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ventura ca',
       'moving to oxnard ca',
@@ -29,7 +29,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     'Ventura and Oxnard anchor coastal Ventura County — a corridor that blends Pacific shoreline, fertile agricultural flatlands, and aerospace heritage between Los Angeles and Santa Barbara. Households priced out of LA County\'s western suburbs find beach-town character in Ventura\'s downtown and pier district, port-logistics employment in Oxnard, and Camarillo-to-Thousand Oaks suburban balance along the 101 freeway. Naval Base Ventura County, strawberry fields, and Channel Islands views define a market that keeps California coastal living accessible without San Diego or Bay Area price tags. Our independent directory lets you compare FMCSA-licensed interstate movers serving Ventura County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Ventura and Oxnard rank among the most strategic affordable-coastal inbound destinations in Southern California for 2026. Whether you are relocating from Los Angeles for housing relief, from the Bay Area for a slower coastal pace, from Texas on an aerospace or logistics transfer, or from the Central Valley for ocean proximity, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Ventura, Oxnard, Camarillo, Thousand Oaks, and surrounding Ventura County communities along Highway 101 and the Pacific Coast Highway corridor. Interstate shipments into Ventura County often involve agricultural-property long carries, coastal fog-season loading windows, port-adjacent industrial deliveries, and LA spillover demand on shared I-5 and 101 lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -109,7 +109,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Ventura County delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on Highway 101 corridors into Ventura County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Ventura hillside homes, Oxnard agricultural properties, and Camarillo HOA communities each create different accessorial profiles — disclose them early.',
         'Ask about Ventura County logistics and coastal accessorials. New construction in Camarillo, Santa Paula, and Port Hueneme may prohibit 53-foot trailers, requiring shuttle trucks from 101 frontage staging areas. Port-adjacent Oxnard neighborhoods can involve industrial-traffic delivery windows. Coastal properties along PCH may require smaller equipment and tide-aware scheduling. Confirm whether your quote includes direct Ventura County delivery or Los Angeles warehouse consolidation with a final-mile shuttle. Corporate relocations and military transfers often involve tight closing-date windows — get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ventura County-bound shipments.',
@@ -118,7 +118,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ventura County metro',
       paragraphs: [
-        'Ventura County is the primary jurisdiction for Ventura, Oxnard, Camarillo, Thousand Oaks, Simi Valley, Fillmore, and Santa Paula — a county that stretches from the Santa Monica Mountains to the Los Padres National Forest foothills. Many inbound households compare quotes across the coastal cities and Conejo Valley suburbs before choosing a final address. Our Ventura County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Ventura County is the primary jurisdiction for Ventura, Oxnard, Camarillo, Thousand Oaks, Simi Valley, Fillmore, and Santa Paula — a county that stretches from the Santa Monica Mountains to the Los Padres National Forest foothills. Many inbound households compare quotes across the coastal cities and Conejo Valley suburbs before choosing a final address. Our Ventura County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, intrastate California, and the Pacific Northwest into Ventura County via I-5 and Highway 101. Pair a reputable interstate linehaul carrier with a Ventura County local crew for final-mile shuttle service when your Camarillo subdivision, Ventura hillside property, or Oxnard agricultural lot requires it. Compare Ventura/Oxnard against San Diego for biotech-and-beach South County living, Palmdale/Lancaster for high-desert LA County affordability, and Redding for Northern California outdoor gateway lifestyle — all linked from /moving-to/california.',
       ],
     },
@@ -150,12 +150,12 @@ export const venturaOxnardCaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const venturaOxnardCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We left the San Fernando Valley for Ventura and compared four FMCSA-verified carriers on identical inventory. The hillside long-carry fee at our new place was quoted upfront — no delivery-day surprises on the pier-adjacent street.',
+        'We left the San Fernando Valley for Ventura and compared four carriers’ FMCSA records on identical inventory. The hillside long-carry fee at our new place was quoted upfront — no delivery-day surprises on the pier-adjacent street.',
       name: 'Elena & Roberto V.',
       detail: 'Intrastate move from LA to Ventura · June 2026',
     },
@@ -213,7 +213,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Ventura or Oxnard?',
       answer:
-        'From Texas, Arizona, intrastate California, and Pacific Northwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $10,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, intrastate California, and Pacific Northwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $10,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to California?',

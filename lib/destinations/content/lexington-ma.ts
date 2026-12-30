@@ -7,7 +7,7 @@ export const lexingtonMaContent: CityHubContent = {
     title:
       'Moving to Lexington, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lexington in Middlesex County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic town, academic excellence, Revolutionary War heritage. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lexington in Middlesex County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic town, academic excellence, Revolutionary War heritage. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lexington ma',
       'lexington ma movers',
@@ -109,7 +109,7 @@ export const lexingtonMaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lexington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Middlesex County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Route 128 remote-work relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Middlesex County and Lexington village logistics. Lexington Center properties frequently require shuttle trucks on narrow village streets where 53-foot trailers cannot safely access. East Lexington historic homes may need stairwell equipment constraints and long carries. September school-year closing clusters (May–September) compress carrier availability on Route 2 corridor routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Massachusetts-bound shipments from New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const lexingtonMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lexington corridor',
       paragraphs: [
-        'Middlesex County is the primary jurisdiction for Lexington town (ZIP 02420), Cambridge, Newton, Waltham, and Framingham. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with village shuttle staging, historic home deliveries, and Route 2 corridor accessorial protocols.',
+        'Middlesex County is the primary jurisdiction for Lexington town (ZIP 02420), Cambridge, Newton, Waltham, and Framingham. Our Middlesex County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with village shuttle staging, historic home deliveries, and Route 2 corridor accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the Route 128 Lexington corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your village property, historic colonial, or hillside driveway requires it. Households still weighing Greater Boston suburbs should cross-link to our Cambridge guide for Kendall Square comparison, our Newton guide for Garden City schools, our Waltham guide for Watch City tech employment, our Framingham guide for MetroWest access, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02420.',
         'Route 128 biotech hiring, Lexington school-district demand, and New York-New Jersey spillover volume shape neighborhood preferences across Lexington. Families prioritizing top academics often target East Lexington and Lexington Center. Biotech professionals frequently choose Pine Meadows and northern Lexington for Route 128 proximity. New York and New Jersey spillover buyers gravitate toward village walkability near Battle Green. Wherever you land in Lexington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const lexingtonMaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const lexingtonMaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lexington?',
       answer:
-        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, village or historic home accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, village or historic home accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lexington compare to Newton for moving costs?',

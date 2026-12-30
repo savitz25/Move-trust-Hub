@@ -4,6 +4,7 @@ import {
   useCallback,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from 'react';
 import type { User } from '@supabase/supabase-js';
@@ -26,9 +27,19 @@ import {
 } from '@/actions/save-my-move';
 import { getLocalSavedMoverSlugs } from '@/lib/save-my-move/local-shortlist';
 import {
+  applyExternalAuthStorageEvent,
+  applyServerAccountPlanRelease,
+  clearQuoteCheckOnAccountExit,
+  handleMoveAuthIdentity,
+  markIdentityCheckPending,
+} from '@/lib/my-move-plan/account-tab';
+import { ACCOUNT_PLAN_RELEASE_COOKIE } from '@/lib/save-my-move/account-plan-release-cookie';
+import { applySlugRead } from '@/lib/save-my-move/saved-mover-reconciliation';
+import {
   trackSaveMyMoveComparison,
   trackSaveMyMoveInventory,
 } from '@/components/ga-events';
+import { identifyTrustHubUser, resetTrustHubUser } from '@/lib/analytics/posthog/capture';
 import { emailMoverDetailsClient } from '@/lib/save-my-move/email-mover-client';
 import { toast } from 'sonner';
 
@@ -43,12 +54,16 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
   const [redirectPath, setRedirectPath] = useState('/my-move');
   const [modalContext, setModalContext] = useState<SaveMyMoveContext>('dashboard');
   const [showMerge, setShowMerge] = useState(false);
+  const slugEpoch = useRef(0);
+
+  const appliedSlugEpoch = useRef(0);
 
   const markMoverSaved = useCallback((companySlug: string) => {
     setSavedMoverSlugs((prev) => new Set(prev).add(companySlug));
   }, []);
 
   const markMoverUnsaved = useCallback((companySlug: string) => {
+    appliedSlugEpoch.current = ++slugEpoch.current;
     setSavedMoverSlugs((prev) => {
       if (!prev.has(companySlug)) return prev;
       const next = new Set(prev);
@@ -129,27 +144,41 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
 
   useEffect(() => {
     let cancelled = false;
+    const generation = ++slugEpoch.current;
 
-    // Always seed from device local shortlist (guest + cloud soft-fallback)
     const local = getLocalSavedMoverSlugs();
-    if (local.length) {
-      setSavedMoverSlugs((prev) => new Set([...prev, ...local]));
-    }
-
     if (!user) {
+      appliedSlugEpoch.current = generation;
+      setSavedMoverSlugs(new Set(local));
       return () => {
         cancelled = true;
       };
     }
 
     getSavedMoverSlugsAction()
-      .then((slugs) => {
+      .then((result) => {
         if (cancelled) return;
-        const merged = getLocalSavedMoverSlugs();
-        setSavedMoverSlugs(new Set([...slugs, ...merged]));
+        const decision = applySlugRead({
+          generation,
+          appliedGeneration: appliedSlugEpoch.current,
+          accountSlugs: result.ok ? result.slugs : null,
+          deviceSlugs: getLocalSavedMoverSlugs(),
+        });
+        if (decision.ignored) return;
+        appliedSlugEpoch.current = decision.appliedGeneration;
+        setSavedMoverSlugs(new Set(decision.layers.savedControlSlugs));
       })
       .catch(() => {
-        // keep local-only
+        if (cancelled) return;
+        const decision = applySlugRead({
+          generation,
+          appliedGeneration: appliedSlugEpoch.current,
+          accountSlugs: null,
+          deviceSlugs: getLocalSavedMoverSlugs(),
+        });
+        if (decision.ignored) return;
+        appliedSlugEpoch.current = decision.appliedGeneration;
+        setSavedMoverSlugs(new Set(decision.layers.savedControlSlugs));
       });
 
     return () => {
@@ -158,19 +187,65 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
   }, [user?.id]);
 
   useEffect(() => {
+    let cancelled = false;
     const supabase = createBrowserSupabaseClient();
-    if (!supabase) {
-      setLoading(false);
-      return;
-    }
+    const recheckSignedInAccount = () => {
+      markIdentityCheckPending();
+      applyServerAccountPlanRelease(document.cookie, () => {
+        document.cookie = `${ACCOUNT_PLAN_RELEASE_COOKIE}=; Path=/; Max-Age=0`;
+      });
+      if (!supabase) {
+        handleMoveAuthIdentity(null);
+        setLoading(false);
+        return;
+      }
+      void supabase.auth.getUser().then(({ data }) => {
+        if (cancelled) return;
+        handleMoveAuthIdentity(data.user?.id ?? null);
+        setUser(data.user ?? null);
+        setLoading(false);
+      });
+    };
+    const onStorage = (event: StorageEvent) => {
+      if (applyExternalAuthStorageEvent(event.key, event.newValue)) {
+        setUser(null);
+        resetTrustHubUser();
+      }
+    };
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') recheckSignedInAccount();
+    };
+    recheckSignedInAccount();
+    window.addEventListener('storage', onStorage);
+    window.addEventListener('focus', recheckSignedInAccount);
+    window.addEventListener('pageshow', recheckSignedInAccount);
+    document.addEventListener('visibilitychange', onVisible);
 
-    supabase.auth.getUser().then(({ data }) => {
-      setUser(data.user ?? null);
-      setLoading(false);
-    });
+    if (!supabase) {
+      return () => {
+        cancelled = true;
+        window.removeEventListener('storage', onStorage);
+        window.removeEventListener('focus', recheckSignedInAccount);
+        window.removeEventListener('pageshow', recheckSignedInAccount);
+        document.removeEventListener('visibilitychange', onVisible);
+      };
+    }
 
     const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
       const nextUser = session?.user ?? null;
+      if (event === 'SIGNED_OUT') {
+        clearQuoteCheckOnAccountExit();
+        handleMoveAuthIdentity(null);
+        resetTrustHubUser();
+      } else if (
+        nextUser &&
+        (event === 'SIGNED_IN' || event === 'USER_UPDATED' || event === 'TOKEN_REFRESHED')
+      ) {
+        handleMoveAuthIdentity(nextUser.id);
+        identifyTrustHubUser(nextUser.id);
+      } else if (event === 'INITIAL_SESSION') {
+        identifyTrustHubUser(nextUser?.id);
+      }
       setUser(nextUser);
       if (nextUser && (event === 'SIGNED_IN' || event === 'INITIAL_SESSION')) {
         void executePendingSaveAction();
@@ -180,7 +255,14 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
       }
     });
 
-    return () => sub.subscription.unsubscribe();
+    return () => {
+      cancelled = true;
+      sub.subscription.unsubscribe();
+      window.removeEventListener('storage', onStorage);
+      window.removeEventListener('focus', recheckSignedInAccount);
+      window.removeEventListener('pageshow', recheckSignedInAccount);
+      document.removeEventListener('visibilitychange', onVisible);
+    };
   }, [executePendingSaveAction]);
 
   usePostLoginRedirect(user);

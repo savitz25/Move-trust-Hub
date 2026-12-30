@@ -7,7 +7,7 @@ export const hastingsNeContent: CityHubContent = {
     title:
       'Moving to Hastings, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hastings in Adams County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. College-town value, birthplace of Kool-Aid, Hastings College, Brickyard district. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hastings in Adams County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. College-town value, birthplace of Kool-Aid, Hastings College, Brickyard district. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hastings ne',
       'hastings nebraska movers',
@@ -109,7 +109,7 @@ export const hastingsNeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hastings delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 and US-6 corridor routes into Hastings. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, garage contents, and outdoor recreation gear common among college relocations and Iowa spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Adams County and Hastings college-town logistics. Brickyard district townhomes and duplexes frequently need street-parking permits and shuttle trucks when 53-foot trailers cannot access narrow blocks near the redevelopment corridor. Hastings College corridor cul-de-sacs often require shuttle staging on streets with tight turning radii. Downtown heritage blocks may need narrow-block shuttle coordination and parking restrictions during Kool-Aid festival weekends. Hastings College semester closing clusters (August and December) and I-80 summer closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nebraska-bound shipments from Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const hastingsNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hastings corridor',
       paragraphs: [
-        'Adams County is the primary jurisdiction for Hastings (ZIP 68901), the Brickyard district, Hastings College corridors, downtown heritage blocks, and surrounding I-80 hub communities. Our Adams County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Brickyard district shuttle deliveries, Hastings College corridor cul-de-sac protocols, and downtown heritage-block narrow-street accessorials.',
+        'Adams County is the primary jurisdiction for Hastings (ZIP 68901), the Brickyard district, Hastings College corridors, downtown heritage blocks, and surrounding I-80 hub communities. Our Adams County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Brickyard district shuttle deliveries, Hastings College corridor cul-de-sac protocols, and downtown heritage-block narrow-street accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, South Dakota, Colorado, and Texas into the Hastings Adams corridor. Pair a reputable interstate linehaul carrier with an Adams County local crew for final-mile shuttle service when your Brickyard district townhome, Hastings College corridor cul-de-sac, or downtown heritage bungalow requires it. Households still weighing Nebraska destinations should cross-link to our Kearney guide for UNK hub-king comparison, our Columbus guide for industrial agribusiness corridor inventory, our Fremont guide for Fremont Lakes recreation escape, our Omaha guide for economic powerhouse metro scale, our Lincoln guide for brainy capital living, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68901.',
         'Hastings College enrollment pipelines, Kool-Aid heritage tourism, and Iowa commuter demand shape neighborhood preferences across Hastings. Faculty and young professionals often target the Brickyard district and Hastings College corridors for walkable density and campus proximity. Iowa and Kansas spillover buyers frequently choose south-side colonials for space at lower per-square-foot costs than Omaha metro alternatives. Families prioritizing schools gravitate toward Hastings College corridor inventory with established Adams County catchments. California, Texas, Colorado, New York, and Florida remote workers increasingly choose downtown heritage bungalows and west-side subdivisions when employer flexibility allows college-town lifestyle without sacrificing I-80 corridor connectivity. Wherever you land in Hastings, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const hastingsNeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const hastingsNeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hastings?',
       answer:
-        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Brickyard district or Hastings College corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Brickyard district or Hastings College corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hastings compare to Kearney for moving costs?',

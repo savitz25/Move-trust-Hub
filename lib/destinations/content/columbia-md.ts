@@ -7,7 +7,7 @@ export const columbiaMdContent: CityHubContent = {
     title:
       'Moving to Columbia, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbia in Howard County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Master-planned benchmark, nationally ranked Howard County schools, Merriweather Post Pavilion culture. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbia in Howard County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Master-planned benchmark, nationally ranked Howard County schools, Merriweather Post Pavilion culture. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbia md',
       'columbia md movers',
@@ -109,7 +109,7 @@ export const columbiaMdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Columbia delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-95 and Route 29 corridor routes into Howard County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, and garage contents common among Virginia spillover households and New York school-search relocations. Send the same inventory to every carrier you compare.',
         'Ask about Howard County and Columbia master-planned logistics. Wilde Lake village buildings frequently require parking permits, stairwell long carries, and narrow-street shuttle staging that can add half a day to delivery scheduling. Owen Brown, Hickory Ridge, and Kings Contrivance subdivisions often need HOA move-day reservations and gate coordination. Summer school-year closing season (May–September) compresses carrier availability along Route 29 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maryland-bound shipments from Virginia, Pennsylvania, New York, California, Texas, and Florida.',
@@ -118,7 +118,7 @@ export const columbiaMdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Columbia corridor',
       paragraphs: [
-        'Howard County is the primary jurisdiction for Columbia (ZIP 21044), Ellicott City, and surrounding Baltimore-Washington corridor communities. Our Howard County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wilde Lake village protocols, Owen Brown HOA move-day reservations, and Kings Contrivance new-subdivision shuttle staging.',
+        'Howard County is the primary jurisdiction for Columbia (ZIP 21044), Ellicott City, and surrounding Baltimore-Washington corridor communities. Our Howard County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Wilde Lake village protocols, Owen Brown HOA move-day reservations, and Kings Contrivance new-subdivision shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, and Florida into Howard County. Pair a reputable interstate linehaul carrier with a Howard County local crew for final-mile shuttle service when your Wilde Lake townhome, Owen Brown cul-de-sac, or Kings Contrivance gated community requires it. Households still weighing Maryland destinations should cross-link to our Ellicott City guide for historic Old Ellicott City and Patapsco valley comparison, our Bethesda guide for NIH corridor and Metro Red Line premium, our Rockville guide for I-270 biotech employment, our Silver Spring guide for transit-core diversity, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21044.',
         'School-district demand, master-planned lifestyle appeal, and Virginia I-95 spillover shape neighborhood preferences across Columbia. Families prioritizing walkable village culture often target Wilde Lake and Hickory Ridge for town-center proximity and established tree canopy. Buyers seeking newer inventory gravitate toward Kings Contrivance while preserving Howard County school access. Virginia and Pennsylvania spillover households frequently choose Owen Brown colonials for trail connectivity at lower per-square-foot costs than comparable NoVA suburbs. New York and California transferees gravitate toward Hickory Ridge and Wilde Lake for deliberate suburban design without coastal metro pricing. Wherever you land in Columbia, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const columbiaMdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const columbiaMdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Columbia?',
       answer:
-        'From Virginia, Pennsylvania, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Wilde Lake or Kings Contrivance accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Pennsylvania, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Wilde Lake or Kings Contrivance accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Columbia compare to Ellicott City for moving costs?',

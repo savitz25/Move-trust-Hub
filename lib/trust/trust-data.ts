@@ -19,13 +19,12 @@ export type TrustBadgeItem = {
 export type DirectoryTrustStats = {
   verifiedMovers: number;
   attributableReviews: number;
-  averageRating: number;
   fmcsaLicensed: number;
 };
 
 /** Build trust badges from stats — never freeze counts at import time for live UI. */
-export function buildTrustBadges(stats: DirectoryTrustStats): TrustBadgeItem[] {
-  return [
+export function buildTrustBadges(stats: DirectoryTrustStats | null): TrustBadgeItem[] {
+  const badges: TrustBadgeItem[] = [
     {
       id: 'fmcsa',
       label: 'FMCSA DOT/MC Checked',
@@ -35,29 +34,25 @@ export function buildTrustBadges(stats: DirectoryTrustStats): TrustBadgeItem[] {
     },
     {
       id: 'licensed',
-      label: `${stats.verifiedMovers.toLocaleString()} Directory Movers`,
+      label: `${stats?.verifiedMovers.toLocaleString()} Directory Movers`,
       description: 'Interstate carriers with verifiable USDOT records in our curated directory',
       href: '/companies',
     },
     {
-      id: 'rating',
-      label: `${stats.averageRating}★ Directory Avg`,
-      description: 'Across FMCSA-licensed interstate listings we publish',
-      href: methodologyHref('reputationScore'),
-    },
-    {
       id: 'vetting',
-      label: 'How we vet movers',
+      label: 'How we check movers',
       description: 'USDOT, active authority, insurance, and out-of-service checks explained',
       href: HOW_WE_VET_HREF,
     },
     {
       id: 'methodology',
       label: 'No proprietary score',
-      description: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
+      description: 'FMCSA records are shown. Moderated community reviews are separate. There is no TrustHub score and no paid ranking. Third-party review text is not republished.',
       href: methodologyHref('reputationScore'),
     },
   ];
+  // Without live figures the counted badges are left out rather than filled with sample numbers.
+  return stats ? badges : badges.filter((badge) => badge.id !== 'licensed');
 }
 
 const verifiedDirectoryCompanies = getVerifiedDirectoryCompaniesSeed();
@@ -81,33 +76,30 @@ export const reviewHighlights = verifiedDirectoryCompanies
   .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id))
   .slice(0, 3)
   .map((company) => {
-    const sample = homepageReviews.find((r) => r.companySlug === company.slug);
     return {
       companyName: company.name,
       slug: company.slug,
       rating: company.overallRating,
       attributableOnSite: homepageReviews.filter((r) => r.companySlug === company.slug).length,
-      highlight: sample
-        ? `"${sample.quote.slice(0, 120)}${sample.quote.length > 120 ? '…' : ''}" — ${sample.name}, Attributed ${sample.source}`
-        : `FMCSA USDOT ${company.usdotNumber} · ${company.headquarters}`,
-      source: sample ? `Attributed ${sample.source} review` : 'FMCSA directory',
+      highlight: `FMCSA USDOT ${company.usdotNumber} · ${company.headquarters}`,
+      source: 'FMCSA directory',
     };
   });
 
 export const neutralTrustSignals = [
   {
     title: 'Verify FMCSA licensing yourself',
-    body: 'Verified listings include a USDOT number you can look up on the official FMCSA SAFER site before booking. FMCSA licenses movers for interstate (state-to-state) moves.',
+    body: 'Directory listings include a USDOT number you can look up on the official FMCSA SAFER site before booking. FMCSA licenses movers for interstate (state-to-state) moves.',
     href: '/resources/fmcsa',
   },
   {
-    title: 'Attributed customer reviews only',
-    body: 'We publish named Google customer reviews where available — not reviews written by the movers. Pages without sourced reviews use neutral trust signals.',
+    title: 'Moderated community reviews',
+    body: 'Moderated community reviews appear on company profiles. Third-party review text is not republished.',
     href: methodologyHref('reviewAttribution'),
   },
   {
     title: 'Independent research directory',
-    body: 'Move Trust Hub is not affiliated with listed movers. Compare licensing, complaints, and reviews before booking any carrier.',
+    body: 'Move Trust Hub is not affiliated with listed movers. Compare licensing and complaint records before booking any carrier.',
     href: '/about#disclaimer',
   },
 ] as const;

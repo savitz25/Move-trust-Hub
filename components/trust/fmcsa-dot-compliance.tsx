@@ -7,6 +7,10 @@ import {
 } from '@/lib/fmcsa/entity-type-display';
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import {
+  inactiveUsdotRegistrationLabel,
+  resolveRegulatoryEvidence,
+} from '@/lib/fmcsa/regulatory-evidence';
+import {
   buildFmcsaSaferUrl,
   normalizeMc,
   normalizeUsdot,
@@ -76,15 +80,17 @@ function formatUsdotStatus(status: Company['usdotStatus']): string | null {
 }
 
 function formatAuthorityStatus(
-  company: Pick<Company, 'authorityActive' | 'outOfService' | 'usdotStatus'>
+  company: Pick<Company, 'usdotNumber' | 'mcNumber' | 'authorityActive' | 'outOfService' | 'usdotStatus'>
 ): string | null {
   if (company.outOfService) return 'Out of Service';
   if (company.authorityActive === true) return 'Active';
   if (company.authorityActive === false) return 'Inactive';
 
-  const usdotStatus = formatUsdotStatus(company.usdotStatus);
-  if (usdotStatus) return usdotStatus;
-  return null;
+  // An active USDOT registration, or a USDOT or MC number, is not operating authority.
+  if (company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE') {
+    return formatUsdotStatus(company.usdotStatus);
+  }
+  return normalizeUsdot(company.usdotNumber) || normalizeMc(company.mcNumber) ? 'Unknown' : null;
 }
 
 function hasFmcsaComplianceContext(
@@ -104,20 +110,23 @@ function hasFmcsaComplianceContext(
 }
 
 export function FmcsaDotCompliance({ company: source, fmcsaRaw, className = '' }: Props) {
-  const auth = authorityFieldsForDisplay(source);
-  const company = companyForRoleDisplay(source);
+  const sourceWithRaw = { ...source, fmcsaRaw: fmcsaRaw ?? (source as { fmcsaRaw?: Record<string, unknown> | null }).fmcsaRaw ?? null };
+  const auth = authorityFieldsForDisplay(sourceWithRaw);
+  const company = companyForRoleDisplay(sourceWithRaw);
   const usdotLabel = formatUsdot(company.usdotNumber);
   const mcLabel = auth.mcFormatted ?? formatMc(company.mcNumber);
   const hasFmcsaContext = hasFmcsaComplianceContext(company);
 
-  const entityTypeDisplay = resolveEntityTypeLabelForProfile(
-    {
-      entityType: company.entityType,
-      fmcsaRaw,
-      services: company.services,
-    },
-    hasFmcsaContext
-  );
+  const evidence = resolveRegulatoryEvidence(sourceWithRaw);
+  const entityTypeDisplay = evidence.entityType
+    ?? resolveEntityTypeLabelForProfile(
+      {
+        entityType: company.entityType,
+        fmcsaRaw,
+        services: company.services,
+      },
+      hasFmcsaContext
+    );
 
   const physicalAddress =
     company.physicalAddress?.trim() || company.headquarters?.trim() || null;
@@ -150,18 +159,28 @@ export function FmcsaDotCompliance({ company: source, fmcsaRaw, className = '' }
       : []),
     { label: 'US DOT Number', value: usdotLabel, mono: true },
     { label: 'MC Number', value: mcLabel, mono: true },
-    { label: 'US DOT Status', value: formatUsdotStatus(company.usdotStatus) },
+    {
+      label: 'US DOT Status',
+      value:
+        evidence.interstateHhgAuthority === 'inactive'
+          ? inactiveUsdotRegistrationLabel(fmcsaRaw ?? sourceWithRaw.fmcsaRaw) ?? 'Inactive'
+          : formatUsdotStatus(company.usdotStatus),
+    },
     {
       label: 'Authority Status',
-      value: auth.citeSnapshot ? auth.statusText : formatAuthorityStatus(company),
-      wide: auth.citeSnapshot,
+      value: auth.citeSnapshot || evidence.source === 'fmcsa_raw'
+        ? evidence.authorityStatusText
+        : formatAuthorityStatus(company),
+      wide: auth.citeSnapshot || evidence.source === 'fmcsa_raw',
     },
     {
       label: 'Power Units',
       value:
-        company.powerUnits !== null && company.powerUnits !== undefined
-          ? String(company.powerUnits)
-          : null,
+        evidence.powerUnits !== null && evidence.powerUnits !== undefined
+          ? String(evidence.powerUnits)
+          : company.powerUnits !== null && company.powerUnits !== undefined
+            ? String(company.powerUnits)
+            : null,
     },
     {
       label: 'Physical Address',

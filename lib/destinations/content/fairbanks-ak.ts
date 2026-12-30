@@ -7,7 +7,7 @@ export const fairbanksAkContent: CityHubContent = {
     title:
       'Moving to Fairbanks, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fairbanks in Fairbanks North Star Borough? Compare FMCSA-verified movers, estimate Alaska Highway interstate costs with our free calculator, and research carriers in our independent directory. Interior hub, university, Northern Lights, affordability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fairbanks in Fairbanks North Star Borough? Compare movers’ FMCSA records, estimate Alaska Highway interstate costs with our free calculator, and research carriers in our independent directory. Interior hub, university, Northern Lights, affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fairbanks ak',
       'fairbanks ak movers',
@@ -113,7 +113,7 @@ export const fairbanksAkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fairbanks delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Alaska-bound Interior corridors into Fairbanks. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, cold-weather gear storage, and home-office setups common among Washington and Colorado spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Fairbanks and Interior Alaska logistics. Lower 48 shipments transit Canada via the Alaska Highway with extended Interior routing beyond Anchorage — confirm whether your quote includes Canada transit permits, Interior linehaul surcharges, and summer-window delivery commitments. North Pole and rural properties frequently require careful winter staging and driveway grade planning. Fort Wainwright and Eielson PCS peaks (May–August) compress carrier availability — book early and confirm delivery spread windows that account for extended 8–22 day transit timelines.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alaska-bound shipments from Washington, California, Texas, and Colorado.',
@@ -124,7 +124,7 @@ export const fairbanksAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Fairbanks corridor',
       paragraphs: [
-        'Fairbanks North Star Borough is the primary jurisdiction for Fairbanks city (ZIP 99701), College, and North Pole. Our Fairbanks North Star Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Interior Alaska Highway coordination, Fort Wainwright PCS closing alignment, and winter driveway accessorial protocols from Washington and California origins.',
+        'Fairbanks North Star Borough is the primary jurisdiction for Fairbanks city (ZIP 99701), College, and North Pole. Our Fairbanks North Star Borough directory lists local and regional movers with public registration records where available and borough cost guides — including teams experienced with Interior Alaska Highway coordination, Fort Wainwright PCS closing alignment, and winter driveway accessorial protocols from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Fairbanks Interior corridor. Pair a reputable interstate linehaul carrier with a Fairbanks North Star Borough local crew for final-mile shuttle service when your rural property, winter access window, or North Pole driveway constraints require it. Households still weighing Alaska corridors should cross-link to our Anchorage guide for urban hub comparison, our Wasilla guide for Mat-Su Valley family affordability, our Palmer guide for agricultural heritage, our Juneau guide for state-capital island logistics, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99701.',
         'Interior affordability, university culture, and Northern Lights lifestyle shape neighborhood preferences across Fairbanks. Families often target College and North Pole for school access and Fort Wainwright commute flexibility. UAF faculty and researchers gravitate toward College neighborhoods for campus proximity. Outdoor-oriented households frequently choose Chena River and Goldstream corridors for recreation access despite winter accessorial requirements. Wherever you land in Fairbanks, equal cubic-footage quotes and written Interior Alaska Highway transit disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -173,12 +173,12 @@ export const fairbanksAkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const fairbanksAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fairbanks?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $10,500 to $19,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Interior routing surcharges, winter or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $10,500 to $19,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Interior routing surcharges, winter or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Fairbanks compare to Anchorage for moving costs?',

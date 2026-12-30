@@ -5,7 +5,7 @@ import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 
 const TITLE = 'How to Choose a Reliable Interstate Moving Company in 2026';
 const DESCRIPTION =
-  'Learn how to research a long-distance mover. Use FMCSA records, attributed reviews, written estimates, and our moving calculator. Move Trust Hub does not score or rank movers.';
+  'Learn how to research a long-distance mover. Use FMCSA records, attributed reviews, written estimates, Move Quote Check, and our moving calculator. Move Trust Hub does not score or rank movers.';
 
 export const metadata = buildResourceMetadata('/resources/how-to-choose', TITLE, DESCRIPTION);
 
@@ -14,7 +14,7 @@ export default function HowToChoose() {
     <>
     <ArticleSchema
       title="How to Choose a Reliable Interstate Moving Company in 2026"
-      description="Step-by-step guide using FMCSA records, attributed reviews, and written estimates. No proprietary score."
+      description="Step-by-step guide using FMCSA records, attributed reviews, and written estimates. Move Quote Check does not rank a winner. No proprietary score."
       path="/resources/how-to-choose"
     />
     <div className="container mx-auto px-4 py-10 max-w-3xl prose prose-neutral">
@@ -59,11 +59,11 @@ export default function HowToChoose() {
       <ul>
         <li>Active USDOT and MC numbers</li>
         <li>“Satisfactory” or “Conditional” safety rating (avoid “Unsatisfactory”)</li>
-        <li>Low complaint-to-shipment ratio (our directory shows this clearly)</li>
+        <li>The FMCSA complaint count, when a real count exists</li>
         <li>Proof of insurance on file</li>
       </ul>
       <p>
-        Our <Link href="/companies">Mover Directory</Link> already pulls and displays this data so you don’t have to hunt through government websites.
+        Our <Link href="/companies">Mover Directory</Link> shows these records when available and links you back to official sources for your own check.
       </p>
 
       <h2 id="reputation-score">3. Look at the Evidence, Not Just Star Ratings</h2>
@@ -88,7 +88,7 @@ export default function HowToChoose() {
       <p>
         Reputable movers will never give you a final price over the phone without seeing your inventory.
       </p>
-      <p><strong>Best practices in 2026:</strong></p>
+      <p><strong>Practical steps in 2026:</strong></p>
       <ul>
         <li>Request at least 3 in-home or virtual video surveys</li>
         <li>Ask for <strong>binding</strong> or <strong>not-to-exceed</strong> estimates</li>
@@ -109,7 +109,7 @@ export default function HowToChoose() {
       <ul>
         <li><strong>Released Value Protection</strong> (default): Only 60 cents per pound per article. A 50 lb TV is worth $30 if destroyed.</li>
         <li><strong>Full Value Protection</strong>: Mover is liable for the replacement value of your goods.</li>
-        <li><strong>Third-party insurance</strong>: Often the best value for high-value items.</li>
+        <li><strong>Third-party insurance</strong>: One option to compare for high-value items.</li>
       </ul>
       <p>
         Always ask for the valuation options in writing and compare the deductibles.
@@ -131,7 +131,8 @@ export default function HowToChoose() {
       </p>
       <ul>
         <li><Link href="/moving-calculator">Our moving calculator</Link> helps you estimate volume and weight accurately</li>
-        <li>Our <Link href="/companies">directory</Link> lets you filter by evidence such as services, BBB letter when confirmed, and price range. It does not rank by a TrustHub score</li>
+        <li><Link href="/tools/move-quote-check">Move Quote Check</Link> reviews a written estimate for deposits, valuation, packing, and related terms. <Link href="/tools/move-quote-check/compare">Compare Two Estimates</Link> normalizes assumptions. Neither tool ranks a winner or stores an estimate by default.</li>
+        <li>Our <Link href="/companies">directory</Link> lets you filter by evidence such as services and recorded headquarters. It does not rank by a TrustHub score</li>
         <li><Link href="/local-movers">Local mover guides by county</Link> list companies with public records for in-state and short-distance research</li>
         <li>Shortlist 2–3 companies from the directory and request written estimates directly</li>
       </ul>
@@ -139,7 +140,7 @@ export default function HowToChoose() {
       <h2>Final Checklist Before Booking</h2>
       <ol>
         <li>Verify USDOT/MC numbers on fmcsa.dot.gov</li>
-        <li>Compare at least 3 written estimates</li>
+        <li>Compare at least 3 written estimates with <Link href="/tools/move-quote-check/compare">Compare Two Estimates</Link></li>
         <li>Review valuation options and insurance</li>
         <li>Check recent complaint history</li>
         <li>Read the contract carefully before signing</li>

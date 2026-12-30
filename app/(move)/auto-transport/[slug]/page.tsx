@@ -3,7 +3,7 @@ import { getAutoTransportBySlugAsync } from '@/lib/data-server';
 import { directoryVerifiedLabel } from '@/lib/trust/company-display-policy';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import { CompanyVerificationBadges } from '@/components/trust/company-verification-badges';
-import { VerificationBadgeLegend } from '@/components/trust/verification-badge-legend';
+import { BadgeLegendLink } from '@/components/company/company-facts-answer';
 import { FmcsaDotCompliance } from '@/components/trust/fmcsa-dot-compliance';
 import { LicenseMetadataDescription } from '@/components/trust/license-display';
 import { ReviewTransparencyNote } from '@/components/trust/review-transparency-note';
@@ -14,8 +14,12 @@ import { CompanyContactCard } from '@/components/company/company-contact-card';
 import { GoogleRatingBadge } from '@/components/verification/google-rating-badge';
 import { GoogleReviewsSection } from '@/components/verification/google-reviews-section';
 import { hasGoogleReputationSnapshot } from '@/lib/verification/google-reputation-snapshot';
-import { BbbPublicDetail } from '@/components/verification/bbb-public-detail';
-import { hasBbbPublicScrapeData } from '@/lib/verification/bbb-public-display';
+import { BbbSearchLink } from '@/components/verification/outbound-review-links';
+import {
+  CONTACT_SOURCE_NOTE,
+  SHOW_STORED_GOOGLE_PLACES_CONTENT,
+  contactCompanyFromHeldRecords,
+} from '@/lib/verification/third-party-content';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -24,6 +28,7 @@ import { ArrowLeft, ExternalLink, ShieldCheck } from 'lucide-react';
 import { formatCompanyTenureLine } from '@/lib/directory/normalize-company';
 import { regulatoryCopyForProvider } from '@/lib/provider/copy';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
+import { isUnresolvedAutoTransportSlug } from '@/lib/seo/auto-transport-profile-redirects';
 
 
 interface Props {
@@ -32,6 +37,10 @@ interface Props {
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
+  // Deferred unresolved pages: a deliberate 404, noindex, before any data load.
+  if (isUnresolvedAutoTransportSlug(slug)) {
+    return { title: 'Company Not Found', robots: { index: false, follow: true } };
+  }
   const company = await getAutoTransportBySlugAsync(slug);
   if (!company) return { title: 'Company Not Found' };
 
@@ -44,31 +53,24 @@ export async function generateMetadata({ params }: Props) {
   const indexable = isSeoIndexableCompany(company);
   return {
     title: `${company.name} — Reviews, Pricing & Auto Transport Info`,
-    description: `${company.name} auto transport profile. ${reviewMeta.headline}. ${LicenseMetadataDescription(company)} BBB ${company.bbbRating}. Coverage: ${company.coverage}. Open & enclosed vehicle shipping.`,
+    description: `${company.name} auto transport profile. ${reviewMeta.headline}. ${LicenseMetadataDescription(company)} Coverage: ${company.coverage}. Open & enclosed vehicle shipping.`,
     robots: indexable ? undefined : { index: false, follow: true },
   };
 }
 
 export default async function AutoTransportProfilePage({ params }: Props) {
   const { slug } = await params;
+  if (isUnresolvedAutoTransportSlug(slug)) notFound();
   const company = await getAutoTransportBySlugAsync(slug);
 
   if (!company) notFound();
 
   const verifiedLabel = directoryVerifiedLabel(company);
-  const scrapeBbb = company.publicScrapeData;
-  const showScrapeBbb = hasBbbPublicScrapeData(scrapeBbb);
-  const hasGoogleSnapshot = hasGoogleReputationSnapshot(company.googleData);
-  const bbbTrustSignal =
-    showScrapeBbb && scrapeBbb?.bbb_rating
-      ? `BBB ${scrapeBbb.bbb_rating}${scrapeBbb.bbb_accredited ? ' Accredited' : ''} (public)`
-      : company.bbbRating && company.bbbRating !== 'NR'
-        ? `BBB ${company.bbbRating}${company.bbbAccredited ? ' Accredited' : ''}`
-        : null;
+  const hasGoogleSnapshot =
+    SHOW_STORED_GOOGLE_PLACES_CONTENT && hasGoogleReputationSnapshot(company.googleData);
 
   const trustSignals = [
     company.fmcsaSafetyRating === 'Satisfactory' && verifiedLabel && 'FMCSA Satisfactory',
-    bbbTrustSignal,
     verifiedLabel,
   ].filter(Boolean);
 
@@ -99,7 +101,7 @@ export default async function AutoTransportProfilePage({ params }: Props) {
           {tenureLine ? (
             <div className="text-muted-foreground">{tenureLine}</div>
           ) : null}
-          <VerificationBadgeLegend className="mt-4" />
+          <BadgeLegendLink className="mt-4" />
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <a href={company.website} target="_blank" rel="noopener" className="flex items-center gap-1 text-sm text-primary hover:underline">
@@ -155,33 +157,21 @@ export default async function AutoTransportProfilePage({ params }: Props) {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
               <FmcsaDotCompliance company={company} />
-              {showScrapeBbb && scrapeBbb?.bbb_rating ? (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div>
-                    <div className="text-muted-foreground text-xs">BBB Rating</div>
-                    <div className="font-medium mt-0.5">
-                      {scrapeBbb.bbb_rating}{' '}
-                      {scrapeBbb.bbb_accredited ? '(Accredited)' : ''}
-                    </div>
-                  </div>
-                </div>
-              ) : null}
-              {showScrapeBbb && scrapeBbb ? (
-                <div className="rounded-md border border-dashed p-3">
-                  <div className="text-muted-foreground text-xs mb-2">BBB — Public / scraped</div>
-                  <BbbPublicDetail data={scrapeBbb} />
-                  <p className="text-xs text-muted-foreground mt-2">
-                    Third-party reference — confirm on the official BBB profile before booking.
-                  </p>
-                </div>
-              ) : null}
+              <BbbSearchLink companyName={company.name} />
             </CardContent>
           </Card>
         </div>
 
         {/* Sidebar */}
         <div className="space-y-6">
-          <CompanyContactCard company={company} />
+          <CompanyContactCard
+            company={
+              SHOW_STORED_GOOGLE_PLACES_CONTENT
+                ? company
+                : contactCompanyFromHeldRecords(company)
+            }
+            sourceNote={CONTACT_SOURCE_NOTE}
+          />
           <Card>
             <CardHeader>
               <CardTitle className="text-base">Quick Actions</CardTitle>

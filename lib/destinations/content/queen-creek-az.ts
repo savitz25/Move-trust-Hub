@@ -7,7 +7,7 @@ export const queenCreekAzContent: CityHubContent = {
     title:
       'Moving to Queen Creek, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Queen Creek or the fast-growing East Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Queen Creek or the fast-growing East Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to queen creek az',
       'queen creek movers',
@@ -112,7 +112,7 @@ export const queenCreekAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Queen Creek delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Queen Creek deliveries into newer four-bedroom homes with three-car garages, Hastings Farms HOA communities, and San Tan Valley corridor properties each create different accessorial profiles — disclose patio sets, garage contents, and backyard play equipment early.',
         'Ask about Queen Creek and fast-growth East Valley logistics. New-build streets in expanding Queen Creek corridors frequently prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area — this is one of the most common accessorials in the city and should appear in your estimate before booking. Active construction zones near developing subdivisions can delay truck access or require alternate routing. Summer heat from June through August limits loading and unloading to early-morning windows. HOA-governed communities require move-in certificates, COI paperwork, designated weekday windows, and sometimes gate-code coordination. Monsoon-season contingency language protects both parties when July–September storms delay southern-Arizona deliveries.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arizona-bound shipments into Queen Creek\'s fast-growing housing market.',
@@ -121,7 +121,7 @@ export const queenCreekAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Queen Creek corridor',
       paragraphs: [
-        'Queen Creek sits within Maricopa County at the southeastern edge of the East Valley, bordered by Gilbert to the north, Chandler to the west, and expanding development corridors toward San Tan Valley and Pinal County. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the shuttle-truck and HOA logistics common in Queen Creek\'s master-planned communities.',
+        'Queen Creek sits within Maricopa County at the southeastern edge of the East Valley, bordered by Gilbert to the north, Chandler to the west, and expanding development corridors toward San Tan Valley and Pinal County. Our Maricopa County directory lists local and regional movers with public registration records where available and cost guides — many handle the shuttle-truck and HOA logistics common in Queen Creek\'s master-planned communities.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Queen Creek against Gilbert for heritage-district charm and top-ranked schools, Chandler for Silicon Desert tech-employment proximity, and Buckeye or Maricopa for West Valley and Pinal County affordability alternatives — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your new-build subdivision, gated community, or construction-adjacent street requires final-mile shuttle service.',
       ],
     },
@@ -159,17 +159,17 @@ export const queenCreekAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Queen Creek and East Valley vetted companies with ratings, services, and county cost data.',
+      description: 'Queen Creek and East Valley checked companies with ratings, services, and county cost data.',
       href: '/local-movers/arizona/maricopa',
     },
     {
@@ -186,7 +186,7 @@ export const queenCreekAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,100 comparing four FMCSA-verified carriers on the same inventory. The Hastings Farms shuttle truck fee was quoted upfront — our cul-de-sac could not fit a 53-foot trailer and we knew that before booking.',
+        'We saved $2,100 comparing four carriers’ FMCSA records on the same inventory. The Hastings Farms shuttle truck fee was quoted upfront — our cul-de-sac could not fit a 53-foot trailer and we knew that before booking.',
       name: 'Amanda & Derek S.',
       detail: 'Relocated from Los Angeles to Queen Creek · June 2026',
     },
@@ -222,7 +222,7 @@ export const queenCreekAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Queen Creek?',
       answer:
-        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,200 to $11,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle trucks, HOA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,200 to $11,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle trucks, HOA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arizona?',

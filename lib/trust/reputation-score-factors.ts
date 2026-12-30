@@ -11,7 +11,7 @@ export const REPUTATION_SCORE_FACTORS = [
     id: 'fmcsa',
     label: 'FMCSA safety & complaints',
     detail:
-      'USDOT authority status, safety rating, and complaint-to-shipment ratio from public FMCSA records. Presented as source evidence — not a pass/fail grade.',
+      'USDOT authority status, safety rating, and the FMCSA complaint count when a real count exists. Presented as separate source evidence — not a pass/fail grade.',
   },
   {
     id: 'longevity',
@@ -19,19 +19,7 @@ export const REPUTATION_SCORE_FACTORS = [
     detail:
       'Operating history for interstate household goods moves, when on file.',
   },
-  {
-    id: 'bbb',
-    label: 'BBB accreditation',
-    detail:
-      'Accreditation status and letter grade only when a confirmed public BBB listing exists. We do not invent BBB grades or show accreditation for companies that are not listed.',
-  },
-  {
-    id: 'trend',
-    label: 'Customer trend signals',
-    detail:
-      'Recent rating trajectory and consistency across review sources, shown as context — not a score input.',
-  },
 ] as const;
 
 export const REPUTATION_SCORE_SUMMARY =
-  'We do not calculate a TrustHub score, grade, or "safer choice" ranking for movers. What you see here is the underlying evidence itself — FMCSA authority and safety records, attributed reviews, BBB status when confirmed, and business tenure — each labeled with its source. We never fabricate reviews or inflate ratings.';
+  'We do not calculate a TrustHub score, grade, or "safer choice" ranking for movers. What you see here is the underlying evidence itself — FMCSA authority and safety records, moderated community reviews, and business tenure — each labeled with its source. Third-party review text is not republished. We never fabricate reviews or inflate ratings.';

@@ -7,7 +7,7 @@ export const ketchikanAkContent: CityHubContent = {
     title:
       'Moving to Ketchikan, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ketchikan in Southeast Alaska? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rainforest coastal lifestyle, Inside Passage, tourism and maritime economy. Barge logistics. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ketchikan in Southeast Alaska? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Rainforest coastal lifestyle, Inside Passage, tourism and maritime economy. Barge logistics. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ketchikan ak',
       'ketchikan ak movers',
@@ -109,7 +109,7 @@ export const ketchikanAkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Ketchikan delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast Inside Passage corridors into Ketchikan Gateway Borough. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, fishing gear, and home-office setups common among Washington and California spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Ketchikan barge and ferry logistics explicitly. Revillagigedo Island has no road connection to the North American highway network — your shipment typically routes from a Lower 48 origin to a Pacific Northwest port (Seattle or Tacoma), then transfers via barge or Alaska Marine Highway through the Inside Passage to Ketchikan. Confirm whether your quote includes port-to-door service, marine insurance, terminal handling fees, and delivery spread windows. Hillside properties above Tongass Narrows frequently require long carries from street parking. Summer cruise-season and marine shipping peaks (May–September) compress barge availability — book early and confirm schedules in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alaska-bound island shipments from Washington, California, Texas, and Colorado.',
@@ -118,7 +118,7 @@ export const ketchikanAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Ketchikan corridor',
       paragraphs: [
-        'Ketchikan Gateway Borough is the primary jurisdiction for Ketchikan city (ZIP 99901) and surrounding Revillagigedo Island communities. Our Ketchikan Gateway Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with barge final-mile coordination, hillside long carries, and cross-state marine closing coordination from Washington and California origins.',
+        'Ketchikan Gateway Borough is the primary jurisdiction for Ketchikan city (ZIP 99901) and surrounding Revillagigedo Island communities. Our Ketchikan Gateway Borough directory lists local and regional movers with public registration records where available and borough cost guides — including teams experienced with barge final-mile coordination, hillside long carries, and cross-state marine closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate Pacific Northwest lanes into Southeast Alaska with barge partners for Inside Passage final-mile delivery. Pair a reputable interstate linehaul carrier with a Ketchikan Gateway Borough local crew for final-mile shuttle service when your property, steep driveway, or cruise-season harbor traffic window requires it. Households still weighing Alaska corridors should cross-link to our Sitka guide for #1 safest maritime heritage living, our Juneau guide for state-capital government employment, our Anchorage guide for Road System urban hub access, our Homer guide for Kenai Peninsula End-of-the-Road recreation, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99901.',
         'Rainforest coastal lifestyle, Inside Passage harbor culture, and tourism-maritime employment shape neighborhood preferences across Ketchikan. Families often target established South Tongass Highway neighborhoods for school access and community character. Tourism and maritime professionals gravitate toward downtown and harbor-adjacent blocks for commute flexibility. Remote workers frequently choose hillside inventory with trail and Tongass Narrows culture a short drive away. Wherever you land in Ketchikan, equal cubic-footage quotes and written barge final-mile disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const ketchikanAkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const ketchikanAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Ketchikan?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $10,500 to $20,000 for full-service interstate transport with marine final-mile coordination in 2026. Final price depends on exact volume, packing services, barge fees, hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $10,500 to $20,000 for full-service interstate transport with marine final-mile coordination in 2026. Final price depends on exact volume, packing services, barge fees, hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Ketchikan compare to Sitka for moving costs?',

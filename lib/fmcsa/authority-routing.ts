@@ -23,6 +23,8 @@ export type AuthorityRoutingInput = {
   authorityStatus?: string | null;
   /** Snapshot-level boolean when available */
   authorityActive?: boolean | null;
+  supplementalAuthorityStatus?: string | null;
+  supplementalAuthorityType?: 'carrier' | 'broker' | 'unknown' | null;
   /** FMCSA entity type (BROKER, CARRIER, HHG Broker, etc.) */
   entityType?: string | null;
   /** Optional raw carrier for supplemental authority rows + entity extract */
@@ -111,6 +113,15 @@ export function hasActiveInterstateOperatingAuthority(
     return true;
   }
 
+  const supplementalText = norm(input.supplementalAuthorityStatus);
+  if (
+    supplementalText &&
+    !supplementalText.includes('NOT AUTHORIZED') &&
+    (supplementalText.includes('AUTHORIZED') || supplementalText.includes('ACTIVE'))
+  ) {
+    return true;
+  }
+
   // Supplemental authority rows often include "AUTHORIZED" wording
   const supplemental = raw?._supplemental;
   if (supplemental && typeof supplemental === 'object') {
@@ -138,11 +149,20 @@ export function hasActiveInterstateOperatingAuthority(
   return false;
 }
 
-/** USDOT census active / allowed to operate. */
+/** USDOT census active / allowed to operate. Inactive registration wins over allowedToOperate. */
 export function isFmcsaUsdotActive(input: AuthorityRoutingInput): boolean {
   const status = norm(input.usdotStatus);
+  if (
+    status === 'INACTIVE' ||
+    status === 'I' ||
+    status === 'OUT OF SERVICE' ||
+    status === 'NOT AUTHORIZED'
+  ) {
+    return false;
+  }
   if (status === 'ACTIVE') return true;
   const allowed = norm(input.allowedToOperate);
+  if (allowed === 'N' || allowed === 'NO') return false;
   return allowed === 'Y' || allowed === 'YES' || allowed === 'ACTIVE';
 }
 
@@ -158,7 +178,10 @@ export function hasNotAuthorizedAuthoritySignal(input: AuthorityRoutingInput): b
     .map(norm)
     .filter(Boolean);
 
-  if (codes.length > 0 && codes.every((c) => c === 'N' || c === 'NONE' || c === 'I' || c === 'INACTIVE')) {
+  if (
+    codes.length === 3 &&
+    codes.every((c) => c === 'N' || c === 'NONE' || c === 'I' || c === 'INACTIVE')
+  ) {
     return true;
   }
 
@@ -193,8 +216,21 @@ export function hasNotAuthorizedAuthoritySignal(input: AuthorityRoutingInput): b
 /**
  * ACTIVE broker path: interstate directory eligibility regardless of carrier OA.
  */
-export function isActiveBrokerInterstatePath(input: AuthorityRoutingInput): boolean {
-  return isFmcsaBrokerEntity(input.entityType, input.fmcsaRaw) && isFmcsaUsdotActive(input);
+export function isActiveBrokerInterstatePath(
+  input: AuthorityRoutingInput,
+  options?: { requireCurrentAuthority?: boolean }
+): boolean {
+  if (!isFmcsaBrokerEntity(input.entityType, input.fmcsaRaw) || !isFmcsaUsdotActive(input)) {
+    return false;
+  }
+  if (!options?.requireCurrentAuthority) return true;
+  return (
+    isActiveAuthorityCode(input.brokerAuthorityStatus) ||
+    /broker:\s*active/i.test(input.authorityStatus ?? '') ||
+    (input.supplementalAuthorityType === 'broker' &&
+      /authorized|active/i.test(input.supplementalAuthorityStatus ?? '') &&
+      !/not\s+authorized/i.test(input.supplementalAuthorityStatus ?? ''))
+  );
 }
 
 /**

@@ -12,14 +12,6 @@
     {
       "path": "/api/refresh/fmcsa?mode=full",
       "schedule": "0 5 * * 0"
-    },
-    {
-      "path": "/api/refresh/bbb?mode=incremental",
-      "schedule": "30 7 * * *"
-    },
-    {
-      "path": "/api/refresh/bbb?mode=full",
-      "schedule": "0 4 * * 0"
     }
   ],
   "headers": [
@@ -55,6 +47,23 @@
     },
     {
       "source": "/florida",
+      "headers": [
+        {
+          "key": "X-Trust-Hub",
+          "value": "move"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "max-age=60"
+        },
+        {
+          "key": "Vercel-CDN-Cache-Control",
+          "value": "max-age=60"
+        }
+      ]
+    },
+    {
+      "source": "/florida/:path((?!share-og).*)",
       "headers": [
         {
           "key": "X-Trust-Hub",

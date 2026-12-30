@@ -31,7 +31,7 @@ export const georgiaClusterContent: GeorgiaClusterContent = {
     title:
       'Moving to Georgia (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Georgia inbound moving guides for Johns Creek, Alpharetta, Roswell, Atlanta, Decatur, Smyrna, Cumming, Savannah, Warner Robins, and Pooler. Tech expansions, elite suburban schools, booming coastal infrastructure, Metro Atlanta and Savannah growth. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Georgia inbound moving guides for Johns Creek, Alpharetta, Roswell, Atlanta, Decatur, Smyrna, Cumming, Savannah, Warner Robins, and Pooler. Tech expansions, elite suburban schools, booming coastal infrastructure, Metro Atlanta and Savannah growth. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to georgia',
       'georgia movers',
@@ -48,7 +48,7 @@ export const georgiaClusterContent: GeorgiaClusterContent = {
     canonicalPath: '/moving-to/georgia',
   },
   heroSubheadline:
-    'Georgia ranks among the Southeast\'s most strategically attractive inbound relocation markets for 2026 — a Peach State where major tech and corporate expansions, elite suburban school districts, booming coastal port infrastructure, and Metro Atlanta employment density coexist with distinct lifestyle corridors from Johns Creek\'s #1-in-Georgia prestige and Alpharetta\'s Technology City of the South energy to Atlanta\'s BeltLine cultural capital, Decatur\'s progressive MARTA-connected walkability, Smyrna\'s Truist Park convenience, Cumming\'s Lake Lanier exurban growth, Savannah\'s historic coastal jewel character, Pooler\'s Hyundai EV plant boomtown momentum, and Warner Robins\' Robins Air Force Base affordability. Whether you prioritize North Fulton elite schools, capital-city tech employment, coastal port growth, or defense-aerospace heartland value, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Georgia ranks among the Southeast\'s most strategically attractive inbound relocation markets for 2026 — a Peach State where major tech and corporate expansions, elite suburban school districts, booming coastal port infrastructure, and Metro Atlanta employment density coexist with distinct lifestyle corridors from Johns Creek\'s #1-in-Georgia prestige and Alpharetta\'s Technology City of the South energy to Atlanta\'s BeltLine cultural capital, Decatur\'s progressive MARTA-connected walkability, Smyrna\'s Truist Park convenience, Cumming\'s Lake Lanier exurban growth, Savannah\'s historic coastal jewel character, Pooler\'s Hyundai EV plant boomtown momentum, and Warner Robins\' Robins Air Force Base affordability. Whether you prioritize North Fulton elite schools, capital-city tech employment, coastal port growth, or defense-aerospace heartland value, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a tech role along Alpharetta\'s Avalon corridor, settling Johns Creek\'s #1-ranked elite school inventory, joining Roswell\'s Canton Street walkable river community, relocating into Atlanta\'s BeltLine and Midtown cultural density, targeting Decatur\'s progressive MARTA-connected neighborhoods, moving to Smyrna\'s Jonquil City retail growth near Truist Park, choosing Cumming\'s Lake Lanier exurban acreage, enrolling in Savannah\'s historic coastal port economy, settling Pooler\'s rapidly expanding Hyundai EV plant spillover, or downsizing to Warner Robins\' defense-aerospace affordability corridor, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Georgia moves involve Southeast corridor logistics that generic relocation guides overlook: I-285 Perimeter peak scheduling, North Fulton cul-de-sac shuttle staging, Atlanta high-rise COI and elevator reservations, MARTA-adjacent Decatur walk-up constraints, Truist Park event-traffic peaks in Smyrna, Lake Lanier seasonal driveway access in Cumming, Savannah historic-district narrow-street deliveries, Pooler I-95 closing clusters, and Robins AFB relocation windows in Warner Robins — factors our city guides surface so you can plan with confidence.',
@@ -135,7 +135,7 @@ export const georgiaClusterContent: GeorgiaClusterContent = {
     {
       heading: 'How to choose an interstate mover for a Georgia delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-75, I-85, and I-285 corridors into Georgia. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Georgia-specific accessorials. North Fulton cul-de-sacs frequently require shuttle trucks. Atlanta condo towers need elevator reservations and COI filings. Savannah historic districts may need long carries from street parking. Summer school-year closing clusters (May–August) and corporate relocation peaks compress schedules — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -154,12 +154,12 @@ export const georgiaClusterContent: GeorgiaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

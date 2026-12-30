@@ -7,7 +7,7 @@ export const puebloCoContent: CityHubContent = {
     title:
       'Moving to Pueblo, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Pueblo in Pueblo County? Compare FMCSA-verified movers serving the Historic Arkansas Riverwalk, Union Avenue district, and southern Colorado corridors, estimate interstate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Front Range alternative. Independent directory. No affiliation with listed companies.',
+      'Planning a move to Pueblo in Pueblo County? Compare movers’ FMCSA records for the Historic Arkansas Riverwalk, Union Avenue district, and southern Colorado corridors, estimate interstate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Front Range alternative. Independent directory. No affiliation with listed companies.',
     keywords: [
       'moving to pueblo co',
       'pueblo colorado movers',
@@ -108,7 +108,7 @@ export const puebloCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Pueblo delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes even on competitively priced southern Colorado routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage contents, patio furniture, and household goods that retirees downsizing from Florida or Texas often underestimate. Send the same inventory to every carrier you compare.',
         'Ask about Pueblo County and southern Colorado logistics. Union Avenue historic blocks frequently require shuttle trucks when 53-foot trailers cannot stage safely. Arkansas Riverwalk festival weekends — including Chile & Frijoles Festival season — can restrict parking and access near downtown delivery zones. Some national carriers schedule Pueblo with wider delivery spread windows than Denver routes; confirm spread language in writing. Texas and Arizona origins often enjoy shorter transit times than California hauls — verify estimated transit days against your closing date.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Pueblo\'s lower average price ranges do not eliminate scam risk — verify licensing and compare multiple FMCSA-licensed carriers regardless of how affordable the initial quote appears.',
@@ -117,7 +117,7 @@ export const puebloCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Pueblo corridor',
       paragraphs: [
-        'Pueblo County is the primary jurisdiction for Pueblo city (ZIP 81003), Pueblo West, Belmont, the Historic Arkansas Riverwalk, and Union Avenue Historic Commercial District. Our Pueblo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle coordination, retiree downsizing inventory surveys, and southern I-25 corridor delivery scheduling from Texas and Arizona origins.',
+        'Pueblo County is the primary jurisdiction for Pueblo city (ZIP 81003), Pueblo West, Belmont, the Historic Arkansas Riverwalk, and Union Avenue Historic Commercial District. Our Pueblo County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic-district shuttle coordination, retiree downsizing inventory surveys, and southern I-25 corridor delivery scheduling from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate southern Colorado lanes from Texas, Arizona, Florida, and California into the I-25 corridor south of Colorado Springs. Pair a reputable interstate linehaul carrier with a Pueblo County local crew for final-mile shuttle service when your Union Avenue historic block or Riverwalk-adjacent street requires it. Households still weighing Colorado corridors should cross-link to our Colorado Springs guide for military and aerospace alternatives, our Denver guide for Front Range employment density, our statewide hub at /moving-to/colorado for cluster comparison, and our New Mexico guide for households also evaluating Albuquerque or Santa Fe affordability plays.',
         'Budget-conscious and retiree relocation preferences shape delivery logistics across Pueblo. Downsizing households often target Union Avenue and Belmont for walkable historic character. Retirees gravitate toward Pueblo West patio homes and golf-community inventory with simpler driveway access. Young families pursue four-bedroom value near the Riverwalk that Front Range metros stopped offering at comparable budgets. Wherever you land in Pueblo County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes — even when your linehaul estimate looks like a bargain.',
       ],
@@ -169,12 +169,12 @@ export const puebloCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

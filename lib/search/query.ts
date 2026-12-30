@@ -31,6 +31,7 @@ import {
   mapCompanyRow,
 } from '@/lib/supabase/queries/companies';
 import { isConsumerVisibleCompany } from '@/lib/provider/publication';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 import type { Company } from '@/types';
 import type { Database } from '@/types/supabase';
 
@@ -103,7 +104,7 @@ async function fetchByIds(ids: string[]): Promise<Company[]> {
     for (const row of data ?? []) {
       try {
         const company = mapCompanyRow(row as Record<string, unknown>);
-        if (isConsumerVisibleCompany(company)) byId.set(company.id, company);
+        if (isConsumerVisibleCompany(company) && !isIdentityHeldCompany(company)) byId.set(company.id, company);
       } catch {
         /* skip unmappable */
       }
@@ -200,8 +201,8 @@ async function fetchByUsdots(usdots: string[]): Promise<Company[]> {
     const listed: Company[] = [];
     for (const row of data ?? []) {
       try {
-        const company = mapCompanyRow(row as Record<string, unknown>);
-        if (isConsumerVisibleCompany(company)) listed.push(company);
+        const company = mapCompanyRow(row as unknown as Record<string, unknown>);
+        if (isConsumerVisibleCompany(company) && !isIdentityHeldCompany(company)) listed.push(company);
       } catch {
         /* skip unmappable */
       }

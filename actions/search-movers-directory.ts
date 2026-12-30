@@ -1,8 +1,10 @@
 'use server';
 
 import { filterCompanies } from '@/lib/directory/filter-companies';
+import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import type { DirectorySearchScope } from '@/lib/directory/search-scope';
 import { getUnifiedDirectoryCompanies } from '@/lib/directory/unified-directory';
+import { omitUnrecordedPublicComplaints } from '@/lib/provider/public-complaints';
 import type { Company } from '@/types';
 
 export type SearchMoversDirectoryResult = {
@@ -28,12 +30,14 @@ export async function searchMoversDirectory(input: {
   const matched = filterCompanies(all, {
     search: query,
     scope: input.scope,
-    sort: 'reputation',
+    sort: 'name',
   });
 
   return {
     success: true,
-    results: matched.slice(0, limit),
+    results: matched
+      .slice(0, limit)
+      .map((company) => omitUnrecordedPublicComplaints(stripPublicReputationScore(company))),
     totalMatches: matched.length,
     query,
   };

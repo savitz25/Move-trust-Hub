@@ -36,7 +36,8 @@ export type RateLimitResult =
 export async function checkReviewRateLimit(params: {
   ip: string | null;
   email: string;
-  companyId: string;
+  /** When the carrier is not yet in moving_companies, skip email+carrier cooldown. */
+  companyId?: string | null;
 }): Promise<RateLimitResult> {
   if (!isSupabaseAdminConfigured()) {
     return { allowed: true };
@@ -48,37 +49,39 @@ export async function checkReviewRateLimit(params: {
   const emailNorm = params.email.trim().toLowerCase();
 
   // --- 1) Same email + same carrier (duplicate review) ---
-  const companyWindowStart = new Date(
-    Date.now() - REVIEW_RATE_LIMITS.emailCompanyCooldownDays * DAY_MS
-  ).toISOString();
+  if (params.companyId) {
+    const companyWindowStart = new Date(
+      Date.now() - REVIEW_RATE_LIMITS.emailCompanyCooldownDays * DAY_MS
+    ).toISOString();
 
-  const { data: duplicate, error: dupError } = await admin
-    .from('company_reviews')
-    .select('id')
-    .eq('company_id', params.companyId)
-    .eq('email_hash', emailHash)
-    .neq('status', 'rejected')
-    .gte('created_at', companyWindowStart)
-    .limit(1);
+    const { data: duplicate, error: dupError } = await admin
+      .from('company_reviews')
+      .select('id')
+      .eq('company_id', params.companyId)
+      .eq('email_hash', emailHash)
+      .neq('status', 'rejected')
+      .gte('created_at', companyWindowStart)
+      .limit(1);
 
-  if (dupError) {
-    logger.warn('review.rate_limit_query_failed', {
-      check: 'email_company',
-      message: dupError.message,
-    });
-    // Fail open on infra errors so legitimate users are not blocked
-  } else if (duplicate?.length) {
-    logger.info('review.rate_limit_hit', {
-      code: 'email_company_cooldown',
-      companyId: params.companyId,
-      emailHashPrefix: emailHash.slice(0, 8),
-      ipHashPrefix: ipHash?.slice(0, 8) ?? null,
-    });
-    return {
-      allowed: false,
-      code: 'email_company_cooldown',
-      reason: `You already submitted a review for this carrier in the last ${REVIEW_RATE_LIMITS.emailCompanyCooldownDays} days. Contact us if you need to update it.`,
-    };
+    if (dupError) {
+      logger.warn('review.rate_limit_query_failed', {
+        check: 'email_company',
+        message: dupError.message,
+      });
+      // Fail open on infra errors so legitimate users are not blocked
+    } else if (duplicate?.length) {
+      logger.info('review.rate_limit_hit', {
+        code: 'email_company_cooldown',
+        companyId: params.companyId,
+        emailHashPrefix: emailHash.slice(0, 8),
+        ipHashPrefix: ipHash?.slice(0, 8) ?? null,
+      });
+      return {
+        allowed: false,
+        code: 'email_company_cooldown',
+        reason: `You already submitted a review for this carrier in the last ${REVIEW_RATE_LIMITS.emailCompanyCooldownDays} days. Contact us if you need to update it.`,
+      };
+    }
   }
 
   // --- 2) Email global daily (abuse from rotating IPs) ---

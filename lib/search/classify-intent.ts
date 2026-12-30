@@ -58,11 +58,11 @@ function parseIdentifier(raw: string): ClassifiedSearchQuery['identifier'] {
   if (!trimmed) return null;
   const upper = trimmed.toUpperCase();
 
-  const mc = upper.match(/^MC[-\s]?(\d{3,8})$/);
+  const mc = upper.match(/^MC[#:\-\s]*(\d{3,8})$/);
   if (mc) {
     return { namespace: 'MC', digits: mc[1]!, display: `MC-${mc[1]}` };
   }
-  const dot = upper.match(/^(?:USDOT|DOT)[-\s]?(\d{3,8})$/);
+  const dot = upper.match(/^(?:USDOT|DOT)[#:\-\s]*(\d{3,8})$/);
   if (dot) {
     return { namespace: 'DOT', digits: dot[1]!, display: `USDOT ${dot[1]}` };
   }

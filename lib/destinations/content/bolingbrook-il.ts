@@ -7,7 +7,7 @@ export const bolingbrookIlContent: CityHubContent = {
     title:
       'Moving to Bolingbrook, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bolingbrook in Will County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Logistics & retail hub, master-planned communities, park-rich suburbs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bolingbrook in Will County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Logistics & retail hub, master-planned communities, park-rich suburbs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bolingbrook il',
       'bolingbrook il movers',
@@ -109,7 +109,7 @@ export const bolingbrookIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bolingbrook delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Chicagoland corridors into Will County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, basement storage, and patio furniture common among master-planned suburban relocations. Send the same inventory to every carrier you compare.',
         'Ask about Bolingbrook and Will County logistics. Master-planned community deliveries frequently require builder closing coordination and HOA driveway staging rules. Suburban cul-de-sacs may need long carries from street parking. I-55 logistics-corridor peak traffic (May–September) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const bolingbrookIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bolingbrook corridor',
       paragraphs: [
-        'Will County is the primary jurisdiction for Bolingbrook city (ZIP 60440), Joliet, and Romeoville. Our Will County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with master-planned community shuttle deliveries, builder closing coordination, and cross-border relocation protocols from Indiana and Wisconsin origins.',
+        'Will County is the primary jurisdiction for Bolingbrook city (ZIP 60440), Joliet, and Romeoville. Our Will County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with master-planned community shuttle deliveries, builder closing coordination, and cross-border relocation protocols from Indiana and Wisconsin origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Bolingbrook Fox Valley Southwest corridor. Pair a reputable interstate linehaul carrier with a Will County local crew for final-mile shuttle service when your master-planned cul-de-sac, narrow driveway, or new-construction community requires it. Households still weighing Illinois corridors should cross-link to our Naperville guide for nationally ranked riverwalk comparison, our Buffalo Grove guide for #1 Illinois ranking, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60440.',
         'Logistics-and-retail employment, master-planned community design, and I-55/I-355 expressway access shape neighborhood preferences across Bolingbrook. Families often target east and west subdivisions for newer construction and park programming. Professionals gravitate toward Promenade retail adjacency and I-55 corridor commute efficiency. Established-home buyers frequently choose Old Bolingbrook blocks with mature landscaping and logistics-sector proximity. Wherever you land in Bolingbrook, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const bolingbrookIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -224,7 +224,7 @@ export const bolingbrookIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bolingbrook?',
       answer:
-        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, master-planned or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, master-planned or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bolingbrook compare to Naperville for moving costs?',

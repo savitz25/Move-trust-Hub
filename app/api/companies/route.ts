@@ -7,6 +7,13 @@ import {
 } from '@/lib/directory/public-company-payload';
 import { getPerformanceFlags } from '@/lib/edge-config/get-performance-flags';
 import { getAllCompanies } from '@/lib/data-server';
+import { isApiComparePublishable } from '@/lib/provider/api-publication';
+import { omitUnrecordedPublicComplaints } from '@/lib/provider/public-complaints';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
+import {
+  CATALOG_UNAVAILABLE_MESSAGE,
+  isCompanyCatalogUnavailable,
+} from '@/lib/companies/seed-data-mode';
 
 export const revalidate = 3600;
 
@@ -38,22 +45,40 @@ export async function GET(request: Request) {
   const offset = parseNonNegInt(searchParams.get('offset'), 0);
   const fields = searchParams.get('fields') === 'directory' ? 'directory' : 'full';
 
-  const [all, flags] = await Promise.all([getAllCompanies(), getPerformanceFlags()]);
+  let all: Awaited<ReturnType<typeof getAllCompanies>>;
+  let flags: Awaited<ReturnType<typeof getPerformanceFlags>>;
+  try {
+    [all, flags] = await Promise.all([getAllCompanies(), getPerformanceFlags()]);
+  } catch (err) {
+    if (!isCompanyCatalogUnavailable(err)) throw err;
+    // No sample companies stand in for the live list, and the failure is not cached.
+    return NextResponse.json(
+      { error: 'catalog_unavailable', message: CATALOG_UNAVAILABLE_MESSAGE },
+      { status: 503, headers: { 'Cache-Control': 'no-store', 'Retry-After': '60' } }
+    );
+  }
 
-  const ordered = [...all].sort(comparePublicCompaniesByName);
+  // stripPublicReputationScore drops publicationState, so the publishable
+  // check and the identity hold run on the server rows before paging.
+  const publishable = all.filter(
+    (company) => isApiComparePublishable(company) && !isIdentityHeldCompany(company)
+  );
+  const ordered = [...publishable].sort(comparePublicCompaniesByName);
   const page = ordered.slice(offset, offset + limit);
   const prepared = fields === 'directory' ? prepareCompaniesForDirectoryClient(page) : page;
-  const companies = prepared.map(stripPublicReputationScore);
+  const companies = prepared.map((company) =>
+    omitUnrecordedPublicComplaints(stripPublicReputationScore(company))
+  );
 
   return NextResponse.json(
     {
       companies,
       count: companies.length,
-      total: all.length,
+      total: publishable.length,
       limit,
       offset,
       fields,
-      hasMore: offset + companies.length < all.length,
+      hasMore: offset + companies.length < publishable.length,
     },
     {
       headers: {

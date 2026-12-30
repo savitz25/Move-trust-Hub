@@ -7,7 +7,7 @@ export const fortSmithArContent: CityHubContent = {
     title:
       'Moving to Fort Smith, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fort Smith or Sebastian County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Border-city logistics, historic downtown revival, Chaffee Crossing growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fort Smith or Sebastian County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Border-city logistics, historic downtown revival, Chaffee Crossing growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fort smith ar',
       'fort smith arkansas movers',
@@ -29,7 +29,7 @@ export const fortSmithArContent: CityHubContent = {
     'Fort Smith anchors western Arkansas as a border-city logistics and manufacturing hub — with historic downtown revival along Garrison Avenue, Chaffee Crossing redevelopment, and I-40 access to Tulsa, Dallas, and Little Rock — at housing costs well below Northwest Arkansas premiums. Texas, Oklahoma, Missouri, and Tennessee households relocate here for industrial employment, healthcare expansion, and a walkable riverfront core without Oklahoma City or Dallas metro price curves. Our independent directory lets you compare FMCSA-licensed interstate movers serving Sebastian County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fort Smith and the greater Sebastian County corridor remain one of the highest-intent inbound moving markets in western Arkansas for 2026. Whether you are relocating from Dallas, Oklahoma City, Tulsa, Kansas City, Memphis, or Nashville for logistics transfers, manufacturing hiring, healthcare expansion, or border-state affordability, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Fort Smith, Van Buren, Greenwood, Barling, Chaffee Crossing, and surrounding Sebastian County communities along the Arkansas River and I-40 western corridor. Interstate shipments into Fort Smith often involve historic downtown narrow-street access, Chaffee Crossing new-build shuttle requirements, Arkansas River bridge traffic windows, and summer peak-season demand on shared South Central carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -109,7 +109,7 @@ export const fortSmithArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fort Smith delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-40 and US-71 corridors into Sebastian County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Fort Smith deliveries into historic downtown row houses, Chaffee Crossing new-build streets, Fianna Hills hillside properties, and Van Buren riverfront neighborhoods each create different accessorial profiles — disclose them early.',
         'Ask about western Arkansas logistics. Historic downtown Fort Smith blocks along Garrison Avenue may restrict 53-foot trailer parking, requiring shuttle trucks from I-540 staging areas or early-morning delivery windows before retail traffic peaks. Chaffee Crossing HOA communities often require advance move-in scheduling, gate codes, and certificate-of-insurance paperwork. Arkansas River bridge crossings between Fort Smith and Van Buren can affect crew routing during construction or event weekends. Summer humidity limits loading hours for some carriers — confirm scheduling policies in your estimate. Fewer carriers operate dedicated western Arkansas lanes than Dallas or Oklahoma City routes; verify direct Sebastian County delivery versus regional hub consolidation through Tulsa or Little Rock.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -119,7 +119,7 @@ export const fortSmithArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Fort Smith metro',
       paragraphs: [
         'Sebastian County is the primary jurisdiction for Fort Smith, Barling, Greenwood, Hackett, and the Chaffee Crossing corridor, with Crawford County immediately north covering Van Buren and Alma along the I-40 western approach. Many Fort Smith commuters work across the Oklahoma line in the Tulsa metro spillover or along the I-49 corridor toward Northwest Arkansas, making dual-location planning common for households storing goods between closings on opposite sides of the Arkansas River.',
-        'Our Sebastian County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Oklahoma, Missouri, and Tennessee into western Arkansas on I-40 and US-71. Pair a reputable interstate linehaul carrier with a Sebastian County local crew for final-mile shuttle service when your Chaffee Crossing gated community or historic downtown block requires it. Compare Fort Smith against Conway for central Arkansas college-town growth, Rogers for Northwest Arkansas corporate corridors, and Jonesboro for northeast Arkansas university and healthcare employment — all linked from /moving-to/arkansas.',
+        'Our Sebastian County directory lists local and regional movers with public registration records where available and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Oklahoma, Missouri, and Tennessee into western Arkansas on I-40 and US-71. Pair a reputable interstate linehaul carrier with a Sebastian County local crew for final-mile shuttle service when your Chaffee Crossing gated community or historic downtown block requires it. Compare Fort Smith against Conway for central Arkansas college-town growth, Rogers for Northwest Arkansas corporate corridors, and Jonesboro for northeast Arkansas university and healthcare employment — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -150,12 +150,12 @@ export const fortSmithArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const fortSmithArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,500 comparing four FMCSA-verified carriers on the same inventory for our Chaffee Crossing closing. The shuttle truck requirement for our new-build street was quoted upfront — no surprise fees when the crew arrived from Dallas.',
+        'We saved $1,500 comparing four carriers’ FMCSA records on the same inventory for our Chaffee Crossing closing. The shuttle truck requirement for our new-build street was quoted upfront — no surprise fees when the crew arrived from Dallas.',
       name: 'Marcus & Jenna H.',
       detail: 'Relocated from Texas to Fort Smith · June 2026',
     },
@@ -213,7 +213,7 @@ export const fortSmithArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fort Smith?',
       answer:
-        'From Texas, Oklahoma, Missouri, and Tennessee origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,200 to $8,200 for full-service interstate transport in 2026. Oklahoma and north Texas origins often fall toward the lower end due to shorter I-40 distances. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Oklahoma, Missouri, and Tennessee origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,200 to $8,200 for full-service interstate transport in 2026. Oklahoma and north Texas origins often fall toward the lower end due to shorter I-40 distances. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

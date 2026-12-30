@@ -2,6 +2,12 @@ import 'server-only';
 
 import { computeReputationScore } from '@/data/seed-companies';
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
+import {
+  normalizeFmcsaUsdot,
+  planFmcsaRawWrite,
+  readFmcsaComplaintEvidence,
+  usdotOnFmcsaRaw,
+} from '@/lib/fmcsa/complaint-evidence';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { fetchFmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/fetch-carrier';
 import { logger } from '@/lib/logging/logger';
@@ -14,6 +20,7 @@ import {
   resolvePublishFmcsaSnapshot,
 } from '@/lib/suggestions/publish-snapshot';
 import { applyPublishedEnrichment } from '@/lib/suggestions/apply-published-enrichment';
+import { placeIdOnlyGoogleData } from '@/lib/verification/third-party-content';
 import { insertCompanyWithFallback } from '@/lib/suggestions/insert-company';
 import { ensurePublishableCompanySlug } from '@/lib/utils/company-slug';
 import { getDirectoryCompanyViaRpc } from '@/lib/suggestions/publish-company-rpc';
@@ -59,6 +66,37 @@ export type CompanySuggestionRow = {
   selected_counties?: Json | null;
 };
 
+/**
+ * Stops an approval whose FMCSA data names a carrier other than the suggested one. That
+ * carrier's name, phone and address would otherwise be published under this suggestion.
+ * Uses the suggestion's own USDOT in every scope: an intrastate approval drops the USDOT
+ * from the listing but still takes contact details from the stored record.
+ */
+function assertSuggestionUsdotMatchesFmcsa(
+  suggestion: CompanySuggestionRow,
+  liveSnapshot: { dotNumber?: string | null; raw?: unknown } | null
+): void {
+  const expected = normalizeFmcsaUsdot(suggestion.usdot);
+  if (!expected) return;
+  const named = [
+    { source: 'live FMCSA lookup', usdot: normalizeFmcsaUsdot(liveSnapshot?.dotNumber) },
+    { source: 'live FMCSA record', usdot: usdotOnFmcsaRaw(liveSnapshot?.raw) },
+    { source: 'stored FMCSA record', usdot: usdotOnFmcsaRaw(suggestion.fmcsa_raw) },
+  ];
+  const mismatch = named.find(({ usdot }) => usdot !== null && usdot !== expected);
+  if (!mismatch) return;
+  logger.error('approve.blocked_usdot_mismatch', {
+    suggestionId: suggestion.id,
+    usdot: expected,
+    otherUsdot: mismatch.usdot,
+    source: mismatch.source,
+  });
+  throw new Error(
+    `USDOT mismatch: this suggestion is for USDOT ${expected}, but the ${mismatch.source} is for ` +
+      `USDOT ${mismatch.usdot}. Nothing was published. Correct the USDOT or the FMCSA data, then approve again.`
+  );
+}
+
 export async function approveSuggestionToCompany(
   suggestion: CompanySuggestionRow
 ): Promise<{ companyId: string; slug: string } | null> {
@@ -81,6 +119,9 @@ export async function approveSuggestionToCompany(
       });
     }
   }
+
+  // Outside the lookup's try/catch, and before the intrastate reroute clears the USDOT.
+  assertSuggestionUsdotMatchesFmcsa(suggestion, liveSnapshot);
 
   let snapshot =
     serviceScope === 'intrastate'
@@ -208,24 +249,22 @@ export async function approveSuggestionToCompany(
 
   const resolvedEnrichment = await resolveApprovalEnrichment(suggestion);
   const googleData = resolvedEnrichment.google;
-  const publicScrape = resolvedEnrichment.publicScrape;
+  const storedGoogle = placeIdOnlyGoogleData(googleData);
+  // An older suggestion can still hold BBB, Yelp, and Trustpilot scrape.
+  // Approval must not copy that stored scrape onto the new company.
+  const publicScrape = null;
 
   logger.info('approve.enrichment_resolved', {
     suggestionId: suggestion.id,
     slug,
     source: suggestion.google_data || suggestion.public_scrape_data ? 'columns' : 'packed_or_live',
-    hasGoogle: Boolean(googleData?.status === 'ok'),
-    googleRating: googleData?.rating ?? null,
-    googleReviews: googleData?.review_count ?? null,
+    hasGoogle: Boolean(googleData?.place_id),
     hasBbb: Boolean(publicScrape?.bbb_rating),
     bbbRating: publicScrape?.bbb_rating ?? null,
   });
 
-  const overallRating =
-    googleData?.status === 'ok' && googleData.rating && googleData.rating > 0
-      ? googleData.rating
-      : 0;
-  const reviewCount = googleData?.review_count ?? 0;
+  const overallRating = 0;
+  const reviewCount = 0;
   const bbbRating =
     (publicScrape?.bbb_rating as import('@/types').Company['bbbRating']) || 'NR';
 
@@ -261,14 +300,13 @@ export async function approveSuggestionToCompany(
   const resolvedContact = await resolveCompanyContact({
     fmcsaPhone: contactFromSnapshot.phone || suggestion.phone,
     fmcsaAddress: contactFromSnapshot.physicalAddress,
-    googlePhone: googleData?.phone,
-    googleWebsite: googleData?.website_url,
-    googleAddress: googleData?.formatted_address,
+    googlePhone: null,
+    googleWebsite: null,
+    googleAddress: null,
     userPhone: suggestion.phone,
     userEmail: suggestionEmail,
     userWebsite:
       websiteCoverage?.websiteUrl ||
-      googleData?.website_url ||
       null,
     headquarters: headquarters || suggestion.headquarters,
     scrapeWebsite: true,
@@ -314,12 +352,22 @@ export async function approveSuggestionToCompany(
       (suggestion.fmcsa_raw && typeof suggestion.fmcsa_raw === 'object'
         ? (suggestion.fmcsa_raw as Record<string, unknown>)
         : null),
-    google: googleData,
+    google: storedGoogle,
     publicScrape,
   });
 
+  const publishedRawPlan = planFmcsaRawWrite(
+    suggestion.fmcsa_raw,
+    snapshot?.raw ?? null,
+    snapshot?.complaintEvidence ?? readFmcsaComplaintEvidence(snapshot?.raw),
+    { currentUsdot: suggestion.usdot, resultingUsdot: usdot }
+  );
+  const publishedFmcsaRaw = (
+    publishedRawPlan.writeRaw ? publishedRawPlan.raw : null
+  ) as Json | null;
+
   const enrichmentInput = {
-    googleData,
+    googleData: storedGoogle,
     publicScrape,
     verificationSources,
     overallRating,
@@ -328,7 +376,7 @@ export async function approveSuggestionToCompany(
     bbbAccredited: Boolean(publicScrape?.bbb_accredited),
     reputationScore,
     coverage: coverageLabel,
-    fmcsaRaw: (snapshot?.raw ?? suggestion.fmcsa_raw) as Json | null,
+    fmcsaRaw: publishedFmcsaRaw,
     fmcsaLastChecked: snapshot ? new Date().toISOString() : null,
     fmcsaLegalName: snapshot?.legalName ?? legalNameForStorage,
     fmcsaSafetyRating: snapshot?.safetyRating ?? 'Not Rated',
@@ -360,23 +408,32 @@ export async function approveSuggestionToCompany(
     website: websiteUrl,
     usdot_number: usdot ? usdot : null,
     mc_number: suggestion.mc_number || snapshot?.mcNumber || null,
-    fmcsa_safety_rating: snapshot?.safetyRating ?? 'Not Rated',
-    fmcsa_complaints: snapshot?.complaintsLast12m ?? 0,
-    fmcsa_shipments: snapshot?.shipments ?? 1000,
-    authority_active: snapshot?.authorityActive ?? null,
-    out_of_service: snapshot?.outOfService ?? false,
-    complaints_last_12m: snapshot?.complaintsLast12m ?? 0,
+    fmcsa_safety_rating: publishedRawPlan.writeRaw ? snapshot?.safetyRating ?? 'Not Rated' : 'Not Rated',
+    fmcsa_complaints: !publishedRawPlan.writeRaw
+      ? null
+      : publishedRawPlan.setComplaintColumns
+        ? publishedRawPlan.complaintCount
+        : snapshot?.complaintsLast12m ?? 0,
+    fmcsa_shipments: publishedRawPlan.writeRaw ? snapshot?.shipments ?? 1000 : 1000,
+    authority_active: publishedRawPlan.writeRaw ? snapshot?.authorityActive ?? null : null,
+    out_of_service: publishedRawPlan.writeRaw ? snapshot?.outOfService ?? false : false,
+    complaints_last_12m: !publishedRawPlan.writeRaw
+      ? null
+      : publishedRawPlan.setComplaintColumns
+        ? publishedRawPlan.complaintCount
+        : snapshot?.complaintsLast12m ?? 0,
     revocation_date: snapshot?.revocationDate ?? null,
     data_hash: dataHash,
     fmcsa_last_checked: snapshot ? new Date().toISOString() : null,
-    fmcsa_legal_name: snapshot?.legalName ?? legalNameForStorage,
-    fmcsa_raw: snapshot?.raw ?? suggestion.fmcsa_raw,
+    fmcsa_legal_name: publishedRawPlan.writeRaw
+      ? snapshot?.legalName ?? legalNameForStorage
+      : legalNameForStorage,
+    fmcsa_raw: publishedFmcsaRaw,
     bbb_rating: bbbRating,
     bbb_accredited: Boolean(publicScrape?.bbb_accredited),
     // Prefer resolved enrichment objects (not only raw suggestion columns).
-    google_data: (googleData as unknown as Json | null) ?? suggestion.google_data ?? null,
-    public_scrape_data:
-      (publicScrape as unknown as Json | null) ?? suggestion.public_scrape_data ?? null,
+    google_data: (storedGoogle as unknown as Json | null) ?? null,
+    public_scrape_data: null,
     verification_sources: verificationSources,
     verification_last_synced_at: new Date().toISOString(),
     overall_rating: overallRating,

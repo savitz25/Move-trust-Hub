@@ -7,7 +7,7 @@ export const decorahIaContent: CityHubContent = {
     title:
       'Moving to Decorah, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Decorah in Winneshiek County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Driftless Region outdoor living, Luther College corridor, Trout Run Trail, craft beer culture. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Decorah in Winneshiek County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Driftless Region outdoor living, Luther College corridor, Trout Run Trail, craft beer culture. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to decorah ia',
       'decorah ia movers',
@@ -109,7 +109,7 @@ export const decorahIaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Decorah delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Driftless Region routes into Winneshiek County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, outdoor recreation gear, patio furniture, and garage contents common among outdoor-lifestyle relocations and Minnesota spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Winneshiek County and Decorah small-town logistics. Downtown Decorah bungalows frequently need street-parking permits and shuttle trucks when 53-foot trailers cannot access narrow main-street blocks. Trout Run Trail corridor homes may involve long carries from staging points on bluff roads. Luther College area deliveries compress during August turnover — book early and confirm delivery spread windows in writing. Shoulder-season deliveries (April–May, September–October) often offer better carrier availability on rural Iowa routes.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Iowa-bound shipments from Minnesota, Wisconsin, Illinois, and beyond.',
@@ -118,7 +118,7 @@ export const decorahIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Decorah corridor',
       paragraphs: [
-        'Winneshiek County is the primary jurisdiction for Decorah (ZIP 52101) and surrounding Driftless Region communities along the US-52 corridor. Our Winneshiek County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Decorah street-access constraints, Trout Run Trail corridor long carries, and Luther College area shuttle staging.',
+        'Winneshiek County is the primary jurisdiction for Decorah (ZIP 52101) and surrounding Driftless Region communities along the US-52 corridor. Our Winneshiek County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Downtown Decorah street-access constraints, Trout Run Trail corridor long carries, and Luther College area shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated US-52 corridor lanes from Minnesota, Wisconsin, Illinois, California, Texas, New York, and Florida into Winneshiek County. Pair a reputable interstate linehaul carrier with a Winneshiek County local crew for final-mile shuttle service when your Downtown Decorah bungalow, Trout Run Trail-adjacent home, or Luther College corridor driveway requires it. Households still weighing Iowa destinations should cross-link to our Dubuque guide for Mississippi bluff architecture comparison, our Pella guide for Dutch-heritage community living, our Iowa City guide for university-town culture, our Cedar Rapids guide for Five Seasons affordability, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52101.',
         'Outdoor-lifestyle demand, Luther College enrollment pipelines, and Minnesota commuter interest shape neighborhood preferences across Decorah. Faculty and young professionals often target Downtown Decorah and the Luther College corridor for walkable density. Minnesota and Wisconsin spillover buyers frequently choose Trout Run Trail-adjacent inventory for recreation access at lower per-square-foot costs. Families prioritizing schools and outdoor access gravitate toward Luther College corridor neighborhoods. Wherever you land in Decorah, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const decorahIaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const decorahIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Decorah?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown Decorah or Trout Run Trail accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown Decorah or Trout Run Trail accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Decorah compare to Dubuque for moving costs?',

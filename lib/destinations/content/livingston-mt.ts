@@ -7,7 +7,7 @@ export const livingstonMtContent: CityHubContent = {
     title:
       'Moving to Livingston, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Livingston in Park County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Wind-swept creative haven, Yellowstone River gateway, Paradise Valley, downtown Livingston, film-industry heritage. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Livingston in Park County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Wind-swept creative haven, Yellowstone River gateway, Paradise Valley, downtown Livingston, film-industry heritage. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to livingston mt',
       'livingston montana movers',
@@ -109,7 +109,7 @@ export const livingstonMtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Livingston delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 and Yellowstone gateway corridor routes into Park County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, creative studio equipment, patio furniture, fly-fishing and outdoor recreation gear, and equestrian equipment common among creative-rural Livingston relocations. Send the same inventory to every carrier you compare.',
         'Ask about Park County and Livingston logistics. Yellowstone River bluff properties frequently require long carries up graded driveways and careful staging on wind-exposed bluff roads. Downtown Livingston historic streets often need shuttle trucks, gallery-district parking coordination, and narrow-block clearance planning. Paradise Valley gateway ranches may involve gravel-road long carries from paved endpoints. Summer Yellowstone tourism peaks (May–September) compress carrier availability along US-89 and I-90 Bozeman Pass — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Montana-bound shipments from Washington, Idaho, California, Texas, Colorado, New York, and Florida.',
@@ -118,7 +118,7 @@ export const livingstonMtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Livingston corridor',
       paragraphs: [
-        'Park County is the primary jurisdiction for Livingston (ZIP 59047), Paradise Valley gateway communities, Emigrant spillover, and surrounding Yellowstone River corridor neighborhoods. Our Park County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Livingston shuttle staging, Yellowstone River bluff long carries, and Paradise Valley ranch-property accessorial protocols.',
+        'Park County is the primary jurisdiction for Livingston (ZIP 59047), Paradise Valley gateway communities, Emigrant spillover, and surrounding Yellowstone River corridor neighborhoods. Our Park County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown Livingston shuttle staging, Yellowstone River bluff long carries, and Paradise Valley ranch-property accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, Idaho, California, Texas, Colorado, New York, and Florida into the Livingston Yellowstone gateway corridor. Pair a reputable interstate linehaul carrier with a Park County local crew for final-mile shuttle service when your downtown Livingston narrow street, Paradise Valley ranch driveway, or Yellowstone River bluff property requires it. Households still weighing Montana destinations should cross-link to our Bozeman guide for Gallatin Valley tech-and-outdoor comparison, our Billings guide for eastern Montana economic scale, our Hamilton guide for Bitterroot sanctuary pace, our Missoula guide for Clark Fork creative capital culture, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59047.',
         'Film-industry heritage culture, Paradise Valley outdoor recreation, and Washington-California creative spillover shape neighborhood preferences across Livingston. Creative professionals often target downtown Livingston for gallery-district walkability and genuine small-town arts infrastructure. Paradise Valley gateway buyers prioritize Absaroka views, ranch acreage, and Yellowstone access without Big Sky resort premiums. New York and California transferees frequently choose river-bluff inventory for fly-fishing culture and remote-work authenticity. Wherever you land in Park County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const livingstonMtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -230,7 +230,7 @@ export const livingstonMtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Livingston?',
       answer:
-        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,600 for full-service interstate transport in 2026 in the creative-rural market tier. Final price depends on exact volume, packing services, Paradise Valley or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,600 for full-service interstate transport in 2026 in the creative-rural market tier. Final price depends on exact volume, packing services, Paradise Valley or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Livingston compare to Bozeman for moving costs?',

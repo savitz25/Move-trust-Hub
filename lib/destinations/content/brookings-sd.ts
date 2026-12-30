@@ -7,7 +7,7 @@ export const brookingsSdContent: CityHubContent = {
     title:
       'Moving to Brookings, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Brookings in Brookings County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Brainy SDSU college town, research culture, downtown Brookings, university district. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Brookings in Brookings County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Brainy SDSU college town, research culture, downtown Brookings, university district. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to brookings sd',
       'brookings south dakota movers',
@@ -109,7 +109,7 @@ export const brookingsSdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Brookings delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-29 and Brookings County corridor routes into Brookings. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, lab equipment, and outdoor recreation gear common among SDSU relocations and Minnesota spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Brookings County and SDSU logistics. University-district cul-de-sacs frequently require shuttle trucks and staging on narrow blocks when 53-foot trailers cannot navigate campus-adjacent approaches. Downtown Brookings walk-ups often need narrow-street shuttle coordination and Main Avenue parking restrictions during Jackrabbit football weekends. August university move-in and move-out scheduling windows (mid-August through early September) compress carrier availability — book early and confirm delivery spread windows in writing. SDSU faculty hiring windows and semester-aligned closing dates are legitimate cost drivers that should appear in writing before you book.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for South Dakota-bound shipments from Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const brookingsSdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brookings corridor',
       paragraphs: [
-        'Brookings County is the primary jurisdiction for Brookings (ZIP 57006) and surrounding eastern South Dakota communities. Our Brookings County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university-district cul-de-sac shuttle deliveries, downtown Main Avenue narrow-street protocols, and SDSU campus-adjacent accessorial requirements.',
+        'Brookings County is the primary jurisdiction for Brookings (ZIP 57006) and surrounding eastern South Dakota communities. Our Brookings County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with university-district cul-de-sac shuttle deliveries, downtown Main Avenue narrow-street protocols, and SDSU campus-adjacent accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Minnesota, Iowa, Nebraska, and Colorado into the Brookings eastern corridor. Pair a reputable interstate linehaul carrier with a Brookings County local crew for final-mile shuttle service when your university-district cul-de-sac, downtown walk-up, or research-corridor new-build requires it. Households still weighing South Dakota destinations should cross-link to our Vermillion guide for USD riverfront academic hub comparison, our Watertown guide for Lake Kampeska recreation inventory, our Sioux Falls guide for economic powerhouse and Big Sioux River comparison, our Harrisburg guide for explosive master-planned suburban growth, our Rapid City guide for Black Hills gateway living, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57006.',
         'SDSU employment density, agricultural-technology hiring, and Minnesota-Iowa college-town spillover shape neighborhood preferences across Brookings. Faculty and research staff often target university-district and downtown inventory for campus proximity and deliberate employment-corridor alignment. Families prioritizing established inventory gravitate toward east-side corridors while preserving Brookings County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose research-corridor and university-district ranches for academic-community inventory at lower carrying costs than coastal metros — though still at college-town premiums versus rural eastern South Dakota alternatives. Wherever you land in Brookings, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const brookingsSdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const brookingsSdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Brookings?',
       answer:
-        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, university-district or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, university-district or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Brookings compare to Sioux Falls for moving costs?',

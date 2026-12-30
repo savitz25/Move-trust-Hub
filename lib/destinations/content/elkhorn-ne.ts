@@ -7,7 +7,7 @@ export const elkhornNeContent: CityHubContent = {
     title:
       'Moving to Elkhorn, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elkhorn in Douglas County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. West Omaha premium school enclave, Elkhorn Ridge, Fire Ridge, The Ridge at Elkhorn. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elkhorn in Douglas County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. West Omaha premium school enclave, Elkhorn Ridge, Fire Ridge, The Ridge at Elkhorn. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elkhorn ne',
       'elkhorn nebraska movers',
@@ -109,7 +109,7 @@ export const elkhornNeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Elkhorn delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 and cross-country corridors into Elkhorn. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and basement storage common among California and Colorado spillover households with larger estate inventories. Send the same inventory to every carrier you compare.',
         'Ask about Douglas County and Elkhorn logistics. Elkhorn Ridge estate driveways frequently require shuttle trucks, winch-assisted staging, and long carries when 53-foot trailers cannot navigate curved approaches or low tree canopy. Fire Ridge cul-de-sacs often need shuttle coordination on streets with limited turnaround radius. The Ridge at Elkhorn master-planned communities require HOA move-day reservations and gate coordination. Elite-school closing clusters (May–September) and August enrollment peaks compress carrier availability on West Dodge corridor routes — book early and confirm delivery spread windows in writing. California and Colorado cross-country moves involve longer transit windows — confirm contingency language for multi-day linehaul schedules.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nebraska-bound shipments from Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const elkhornNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elkhorn corridor',
       paragraphs: [
-        'Douglas County is the primary jurisdiction for Elkhorn (ZIP 68022), Elkhorn Ridge, Fire Ridge, The Ridge at Elkhorn, Omaha, and surrounding West Omaha communities. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Elkhorn Ridge estate driveway shuttle deliveries, Fire Ridge cul-de-sac protocols, and The Ridge at Elkhorn HOA move-day coordination.',
+        'Douglas County is the primary jurisdiction for Elkhorn (ZIP 68022), Elkhorn Ridge, Fire Ridge, The Ridge at Elkhorn, Omaha, and surrounding West Omaha communities. Our Douglas County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Elkhorn Ridge estate driveway shuttle deliveries, Fire Ridge cul-de-sac protocols, and The Ridge at Elkhorn HOA move-day coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains and cross-country lanes from Iowa, Kansas, Colorado, California, and Texas into the Elkhorn West Omaha corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your Elkhorn Ridge estate, Fire Ridge cul-de-sac, or The Ridge at Elkhorn gated community requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse employment comparison, our Papillion guide for top-ranked Sarpy County suburb living, our Gretna guide for Omaha–Lincoln corridor growth, our La Vista guide for City Centre civic innovation, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68022.',
         'Fortune 500 employment, elite school district reputation, and West Omaha estate inventory shape neighborhood preferences across Elkhorn. Corporate executives and technology professionals often target Elkhorn Ridge for estate-scale lots and premium school catchments. Established families gravitate toward Fire Ridge for mature suburban character and cul-de-sac inventory within elite district boundaries. California and Colorado remote workers frequently choose The Ridge at Elkhorn for newer-build inventory with West Dodge corridor employment reach. Iowa and Kansas spillover households anchor in established West Omaha blocks when estate premiums exceed budget but school outcomes remain non-negotiable. Wherever you land in Elkhorn, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const elkhornNeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const elkhornNeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Elkhorn?',
       answer:
-        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Elkhorn Ridge or Fire Ridge accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Elkhorn Ridge or Fire Ridge accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Elkhorn compare to Papillion for moving costs?',

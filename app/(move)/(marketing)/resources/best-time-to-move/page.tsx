@@ -25,7 +25,7 @@ import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 
 const TITLE = 'Best Time to Move Interstate in 2026: Seasonal Pricing & Tips';
 const DESCRIPTION =
-  'Discover the best time to move interstate in 2026. Compare peak vs off-peak pricing, weather risks, and booking windows. Use our free calculator and browse verified movers on MoveTrustHub.com.';
+  'Discover the best time to move interstate in 2026. Compare peak vs off-peak pricing, weather risks, and booking windows. Use our free calculator and browse the mover directory on MoveTrustHub.com.';
 
 const quickReference = [
   {
@@ -119,7 +119,7 @@ const seasons = [
       'Spring break and college move-out weeks create localized spikes',
       'Rates climb quickly after Memorial Day weekend',
     ],
-    tip: 'March and April balance mild weather with near-off-peak pricing — a top choice for families.',
+    tip: 'March and April balance mild weather with near-off-peak pricing — a common choice for families.',
   },
 ];
 
@@ -171,7 +171,7 @@ const planningSteps = [
   },
   {
     step: '03',
-    title: 'Compare at least 3 verified movers',
+    title: 'Compare at least 3 movers',
     items: [
       'Never trust a phone estimate without a virtual or in-person survey',
       'Compare binding vs non-binding estimates side by side',
@@ -184,7 +184,7 @@ const planningSteps = [
     items: [
       'Confirm active USDOT and MC numbers on FMCSA.gov',
       'Check that authority includes Household Goods',
-      'Review complaint history relative to shipment volume',
+      'Review the FMCSA complaint history',
     ],
   },
 ];
@@ -193,7 +193,7 @@ const fmcsaSteps = [
   'Get the company\'s USDOT and MC numbers before signing anything',
   'Visit the FMCSA Company Snapshot at fmcsa.dot.gov (or protectyourmove.gov)',
   'Verify operating authority status shows "Authorized" for Household Goods',
-  'Review complaint ratios, safety ratings, and fleet size',
+  'Review complaint history, safety rating, and fleet size',
   'Cross-reference the same USDOT on Move Trust Hub and read attributed reviews. There is no TrustHub score',
 ];
 
@@ -314,7 +314,7 @@ export default function BestTimeToMovePage() {
               companies focus heavily on maximizing margins during peak windows. Industry operational
               reports indicate peak moving season can command a{' '}
               <strong className="text-foreground font-medium">15% to 30% pricing premium</strong>{' '}
-              over winter off-peak months. Understanding these seasonal dynamics is your best weapon
+              over winter off-peak months. Understanding these seasonal dynamics is a useful tool
               against overcharging.
             </p>
 
@@ -573,7 +573,7 @@ export default function BestTimeToMovePage() {
                             >
                               comparison tool
                             </Link>{' '}
-                            to review FMCSA licensing, complaint ratios, and reviews
+                            to review FMCSA licensing, complaint counts, and reviews
                           </>
                         ) : (
                           item
@@ -593,8 +593,8 @@ export default function BestTimeToMovePage() {
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Move Trust Hub is a completely independent directory — we do not accept paid
-              placements from moving carriers. Compare interstate movers using attributable reviews,
-              reported shipment volume, and FMCSA complaint records. We do not publish a score.
+              placements from moving carriers. Compare interstate movers using attributable reviews
+              and FMCSA complaint records. We do not publish a score.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" className="shadow-sm">
@@ -709,11 +709,11 @@ export default function BestTimeToMovePage() {
             <p className="text-muted-foreground leading-relaxed mb-1">
               Timing your move strategically is the easiest way to keep your hard-earned money in your
               bank account. By choosing a mid-month, mid-week date during the off-peak season, you
-              eliminate arbitrary surcharges and secure the industry&apos;s best crews.
+              eliminate arbitrary surcharges and secure experienced crews.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Let Move Trust Hub strip the stress out of your upcoming relocation. We do the heavy
-              lifting of vetting carriers so you don&apos;t have to — with no paid placements and no
+              work of checking carrier records — with no paid placements and no
               affiliations.
             </p>
 

@@ -7,7 +7,7 @@ export const fremontNeContent: CityHubContent = {
     title:
       'Moving to Fremont, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fremont in Dodge County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Antique & recreation escape, Fremont Lakes, downtown antique district, John C. Fremont legacy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fremont in Dodge County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Antique & recreation escape, Fremont Lakes, downtown antique district, John C. Fremont legacy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fremont ne',
       'fremont nebraska movers',
@@ -109,7 +109,7 @@ export const fremontNeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fremont delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on US-30 and I-80 corridor routes into Fremont. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, outdoor recreation gear, dock equipment, and garage contents common among lake-country relocations and Iowa spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Dodge County and Fremont lake-country logistics. Fremont Lakes properties frequently require bluff long carries, dock-adjacent shuttle staging, and winch-assisted approaches when 53-foot trailers cannot navigate graded lake roads or low tree canopy. Downtown antique district bungalows often need narrow-block shuttle coordination and main-street parking restrictions during summer festival weekends. US-30 and I-80 summer closing clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Winter Platte River valley weather can delay cross-state linehaul — confirm contingency language for November through March deliveries.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nebraska-bound shipments from Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const fremontNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Fremont corridor',
       paragraphs: [
-        'Dodge County is the primary jurisdiction for Fremont (ZIP 68025), Fremont Lakes neighborhoods, the downtown antique district, bluff-view corridors, and surrounding eastern Nebraska communities within Omaha commute reach. Our Dodge County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Fremont Lakes bluff deliveries, downtown antique district narrow-street protocols, and bluff-view graded-driveway accessorial requirements.',
+        'Dodge County is the primary jurisdiction for Fremont (ZIP 68025), Fremont Lakes neighborhoods, the downtown antique district, bluff-view corridors, and surrounding eastern Nebraska communities within Omaha commute reach. Our Dodge County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Fremont Lakes bluff deliveries, downtown antique district narrow-street protocols, and bluff-view graded-driveway accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, South Dakota, Colorado, and Texas into the Fremont Dodge corridor. Pair a reputable interstate linehaul carrier with a Dodge County local crew for final-mile shuttle service when your Fremont Lakes lake home, downtown antique bungalow, or bluff-view cul-de-sac requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse metro comparison, our Lincoln guide for brainy capital living, our Kearney guide for UNK hub-king central placement, our Columbus guide for industrial agribusiness corridor inventory, our Hastings guide for college-town Kool-Aid heritage value, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68025.',
         'Fremont Lakes recreation demand, downtown antique district appeal, and Iowa commuter spillover shape neighborhood preferences across Fremont. Lake-country enthusiasts often target Fremont Lakes waterfront inventory and bluff-view corridors for recreation access and patio-lifestyle density. Iowa and Kansas spillover buyers frequently choose downtown antique-row bungalows for walkable main-street proximity at lower carrying costs than Omaha metro alternatives. Families prioritizing schools gravitate toward north-side colonials with established Dodge County catchments. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Fremont Lakes patio homes and bluff-view subdivisions when employer flexibility allows lake-country lifestyle within Omaha employment reach. Wherever you land in Fremont, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const fremontNeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const fremontNeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fremont?',
       answer:
-        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Fremont Lakes or downtown antique district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Fremont Lakes or downtown antique district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Fremont compare to Omaha for moving costs?',

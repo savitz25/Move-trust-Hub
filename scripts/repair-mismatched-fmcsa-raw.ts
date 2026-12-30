@@ -11,6 +11,7 @@ import pg from 'pg';
 import { extractUsdotFromFmcsaRaw } from '../lib/companies/public-display-name';
 import { TASK_002_PROTECTED_IDENTITIES } from '../lib/federal-hhg/protected-identities';
 import { normalizeUsdot } from '../lib/federal-hhg/normalize';
+import { guardedSqlFmcsaRawUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 function loadEnv() {
   for (const file of ['.env.local', '.env.production.local']) {
@@ -69,13 +70,28 @@ async function main() {
     });
   }
 
+  const writeFailures: Array<{ id: string; status: string }> = [];
   if (!dry && mismatched.length) {
-    await client.query(
-      `UPDATE public.companies
-          SET fmcsa_raw = NULL
-        WHERE id = ANY($1::text[])`,
-      [mismatched.map((row) => row.id)]
+    const byId = new Map(
+      (rows.rows as Array<{ id: string; usdot_number: string | null; fmcsa_raw: unknown }>).map((row) => [row.id, row])
     );
+    for (const target of mismatched) {
+      const read = byId.get(target.id);
+      if (!read) continue;
+      // Guarded per-row write: clears the census payload only if fmcsa_raw and the USDOT
+      // are still what was read; a value that no longer mismatches is kept as it is.
+      const write = await guardedSqlFmcsaRawUpdate({
+        client,
+        companyId: target.id,
+        initialRow: { usdot_number: read.usdot_number, fmcsa_raw: read.fmcsa_raw },
+        nextRawFor: (current) => {
+          const dot = extractUsdotFromFmcsaRaw(current.fmcsa_raw);
+          const canonical = normalizeUsdot(String(current.usdot_number ?? ''));
+          return dot && canonical && dot !== canonical ? null : current.fmcsa_raw;
+        },
+      });
+      if (!write.ok) writeFailures.push({ id: target.id, status: write.status });
+    }
   }
 
   const protectedHits = mismatched.filter((row) =>
@@ -87,7 +103,8 @@ async function main() {
     dry,
     scanned: rows.rowCount,
     mismatched: mismatched.length,
-    cleared: dry ? 0 : mismatched.length,
+    cleared: dry ? 0 : mismatched.length - writeFailures.length,
+    write_failures: writeFailures,
     protected: protectedHits,
     sample: mismatched.slice(0, 20),
   };

@@ -14,6 +14,9 @@ function company(partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name
     bbbAccredited: false, overallRating: 0, reviewCount: 0, reputationScore: 0, yearsInBusiness: 1,
     avgPricePerMove: 0, priceRange: '', coverage: 'Northeast', services: [], specialties: [],
     ratingBreakdown: { fiveStar: 0, fourStar: 0, threeStar: 0, twoStar: 0, oneStar: 0 },
+    householdGoodsCargoListed: true,
+    // Operating authority on file too: these tests are about place and order.
+    authorityActive: true,
     ...partial,
   } as Company;
 }
@@ -62,7 +65,7 @@ test('an interstate state-only shortlist is non-empty and keeps interstate autho
   ];
   const ranked = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: true });
   assert.deepEqual(ranked.map((m) => m.slug), ['nj-interstate', 'national']);
-  assert.deepEqual(ranked.map((m) => m.coverageTier), ['state', 'national']);
+  assert.deepEqual(ranked.map((m) => m.coverageTier), ['state', 'outside']);
 
   // In-state move keeps the intrastate mover.
   const inState = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: false });
@@ -104,5 +107,5 @@ test('a state-only shortlist stays in name order and omits non-movers', () => {
   ];
   const ranked = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: true, order: 'name' });
   assert.deepEqual(ranked.map((mover) => mover.slug), ['one-movers', 'b-movers', 'national']);
-  assert.deepEqual(ranked.map((mover) => mover.coverageTier), ['state', 'state', 'national']);
+  assert.deepEqual(ranked.map((mover) => mover.coverageTier), ['state', 'state', 'outside']);
 });

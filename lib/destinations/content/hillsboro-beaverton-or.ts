@@ -7,7 +7,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     title:
       'Moving to Hillsboro & Beaverton, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hillsboro, Beaverton, or Washington County\'s Silicon Forest? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hillsboro, Beaverton, or Washington County\'s Silicon Forest? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hillsboro or',
       'moving to beaverton or',
@@ -28,7 +28,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     'Hillsboro and Beaverton anchor Oregon\'s Silicon Forest — attracting California, Washington, Colorado, and Texas households with Intel and Nike corridor employment, top-rated Washington County schools, suburban family neighborhoods, and MAX light-rail access to Portland. Our independent directory lets you compare FMCSA-licensed interstate movers serving Washington and Clackamas counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Hillsboro, Beaverton, and the greater Washington County corridor remain one of the highest-intent inbound moving markets in the Portland metro for 2026. Whether you are relocating for a Silicon Forest tech transfer, a Nike campus role, or family suburban living with MAX commute access, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Hillsboro, Beaverton, Tigard, Aloha, and surrounding Washington County communities, with corridor context for Clackamas County spillover. Interstate shipments into the Silicon Forest often involve new-build subdivision shuttle trucks, HOA move-day scheduling, rainy-season loading windows, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -107,7 +107,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hillsboro or Beaverton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Silicon Forest deliveries into Orenco Station condos, master-planned subdivisions with narrow streets, and multi-story townhomes each create different accessorial profiles — disclose them early.',
         'Ask about Washington County logistics. New construction streets in Hillsboro\'s expanding west-side communities may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. HOA-governed neighborhoods frequently limit move days to weekdays and require advance scheduling. Rainy-season moves need covered loading plans. These are legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oregon-bound shipments.',
@@ -117,7 +117,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Silicon Forest',
       paragraphs: [
         'Washington County is the primary jurisdiction for Hillsboro, Beaverton, Tigard, Aloha, and Lake Oswego spillover. Clackamas County to the southeast covers Happy Valley, Oregon City, and Milwaukie for families comparing south-metro suburban alternatives with I-205 and MAX commute access to Washington County employers. Multnomah County to the east serves Portland urban alternatives for households still deciding between city and suburban living.',
-        'Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — including teams experienced with Intel corridor transfers and Nike campus proximity deliveries. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Hillsboro–Beaverton against Portland for urban creative culture and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
+        'Our Washington County directory lists local and regional movers with public registration records where available and cost guides — including teams experienced with Intel corridor transfers and Nike campus proximity deliveries. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Hillsboro–Beaverton against Portland for urban creative culture and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
       ],
     },
   ],
@@ -142,17 +142,17 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Washington County local movers',
-      description: '10 vetted Hillsboro and Beaverton companies with ratings and county cost data.',
+      description: '10 checked Hillsboro and Beaverton companies with ratings and county cost data.',
       href: '/local-movers/oregon/washington',
     },
     {
@@ -169,7 +169,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,600 comparing four FMCSA-verified carriers on the same inventory. The Orenco Station shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,600 comparing four carriers’ FMCSA records on the same inventory. The Orenco Station shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Priya & Daniel K.',
       detail: 'Relocated from San Jose to Hillsboro · August 2026',
     },
@@ -205,7 +205,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hillsboro or Beaverton?',
       answer:
-        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,600 to $13,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,600 to $13,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Oregon?',

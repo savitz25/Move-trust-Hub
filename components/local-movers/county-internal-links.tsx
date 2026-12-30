@@ -9,7 +9,7 @@ import {
   ShieldCheck,
   Scale,
 } from 'lucide-react';
-import { getCountyPath, getStatePath } from '@/lib/local-movers/index';
+import { getCountyPath, getStatePath } from '@/lib/local-movers/paths';
 import type { NearbyCountyLink } from '@/lib/local-movers/nearby-types';
 import { getDestinationHubLinkForCounty } from '@/lib/destinations/county-destination-links';
 import { getRouteLinksForDestinationState } from '@/lib/destinations/hub-route-linking';
@@ -49,7 +49,7 @@ export function CountyInternalLinks({
     {
       href: '/compare',
       label: 'Compare Movers',
-      description: 'Side-by-side licensing, complaints, and attributed reviews',
+      description: 'Side-by-side licensing and complaint records. Third-party review text is not republished',
       icon: Scale,
     },
     {

@@ -4,6 +4,8 @@ import path from 'node:path';
 import { describe, it } from 'node:test';
 import { pathToFileURL } from 'node:url';
 import { seedReviews } from '@/data/seed-reviews';
+import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
+import { STORED_THIRD_PARTY_KEYS } from '@/lib/verification/stored-third-party-fields';
 import { mergeDirectoryCompanies, mergeEnrichmentOntoProfile } from '@/lib/directory/merge-directory';
 import { buildCompanyDirectorySchemaGraph } from '@/lib/seo/build-company-directory-schema';
 import { mapCompanyRow } from '@/lib/supabase/queries/companies';
@@ -179,7 +181,8 @@ describe('rating provenance fixtures', () => {
     assert.equal(merged.ratingProvenance?.source, 'google_places_api');
     assert.equal(merged.ratingProvenance?.sourceLabel, 'Google Places');
     assert.equal(merged.ratingProvenance?.scope, 'location');
-    assert.match(merged.ratingProvenance?.scopeLabel ?? '', /400 River Road, Boise, ID 83702/);
+    assert.match(merged.ratingProvenance?.scopeLabel ?? '', /Location listing · Cedar Bin Storage/);
+    assert.doesNotMatch(merged.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
     assert.equal(merged.ratingProvenance?.observedAt, '2026-07-15T12:00:00.000Z');
     assert.equal(merged.ratingProvenance?.applicable, true);
     assert.equal(merged.googleData?.rating, 3.4);
@@ -239,7 +242,7 @@ describe('rating provenance fixtures', () => {
     assert.equal(selected.displayGoogle?.place_id, 'place-legacy');
   });
 
-  it('keeps a nameless legacy rating on the card without calling it a verified location', () => {
+  it('leaves a nameless legacy rating off the card and does not call it a verified location', () => {
     const companyRow = mapCompanyRow({
       id: 'legacy-1',
       slug: 'legacy-mover',
@@ -257,12 +260,11 @@ describe('rating provenance fixtures', () => {
         review_count: 8,
       },
     });
-    assert.equal(companyRow.overallRating, 4.2);
-    assert.equal(companyRow.reviewCount, 8);
-    assert.equal(companyRow.googleData?.rating, 4.2);
+    assert.equal(companyRow.overallRating, 0);
+    assert.equal(companyRow.reviewCount, null);
+    assert.equal(companyRow.googleData ?? null, null);
     assert.equal(companyRow.ratingProvenance?.sourceLabel, 'Google Places');
     assert.equal(companyRow.ratingProvenance?.scope, 'unverified');
-    assert.match(companyRow.ratingProvenance?.scopeLabel ?? '', /not on this snapshot/);
     assert.equal(companyRow.ratingProvenance?.applicable, false);
   });
 
@@ -736,12 +738,53 @@ describe('identity boundaries', () => {
       editorialReviewCount: revived.reviewCount,
       editorialRating: revived.overallRating,
     });
-    assert.equal(meta.headline, 'Not reported');
+    assert.equal(meta.headline, 'No reviews yet');
     assert.equal(`${meta.headline} ${meta.detail}`.includes('4.9'), false);
     assert.equal(`${meta.headline} ${meta.detail}`.includes('verified Google'), false);
   });
 
-  it('keeps brand, location, missing dates, and nameless legacy data aligned on the card and profile', () => {
+  it('does not repopulate a withheld rating on the public directory DTO', () => {
+    const withheld = applyRatingProvenance(
+      company({
+        overallRating: 4.9,
+        reviewCount: 80,
+        googleData: google({
+          place_id: 'place-cedar-boise',
+          name: 'Harbor Gate Movers',
+          formatted_address: '400 River Road, Boise, ID 83702',
+          rating: 4.9,
+          review_count: 80,
+        }),
+      }),
+      { storedRating: 4.9, storedReviewCount: 80, realBusiness: true }
+    );
+    assert.equal(withheld.ratingProvenance?.withheldReason, OWNERSHIP_UNPROVEN_REASON);
+    assert.equal(withheld.overallRating, 0);
+    assert.equal(withheld.reviewCount, 0);
+    assert.equal(withheld.ratingProvenance?.rating ?? null, null);
+    assert.equal(withheld.ratingProvenance?.reviewCount ?? null, null);
+    assert.doesNotMatch(withheld.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
+    const again = applyRatingProvenance(
+      { ...withheld, overallRating: 4.9, reviewCount: 80 },
+      { storedRating: 4.9, storedReviewCount: 80, realBusiness: true }
+    );
+    assert.equal(again.overallRating, 0);
+    assert.equal(again.reviewCount, 0);
+    assert.equal(again.ratingProvenance?.rating ?? null, null);
+    const [card] = prepareCompaniesForDirectoryClient([
+      {
+        ...withheld,
+        overallRating: withheld.googleData?.rating ?? 4.9,
+        reviewCount: withheld.googleData?.review_count ?? 80,
+      },
+    ]);
+    assert.ok(card);
+    for (const key of STORED_THIRD_PARTY_KEYS) assert.equal(key in card, false, key);
+    assert.equal(JSON.stringify(card).includes('4.9'), false);
+    assert.equal(JSON.stringify(card).includes('400 River Road'), false);
+  });
+
+  it('keeps only a confirmed place ID on the card and profile, never a rating', () => {
     const locationGoogle = {
       source: 'google_places_api',
       status: 'ok',
@@ -783,7 +826,8 @@ describe('identity boundaries', () => {
     assert.equal(isVerifiedGoogleEvidence(bareProfile.ratingProvenance), false);
     assert.equal(displayedRatingValue(bareCard), null);
     assert.equal(displayedRatingValue(bareProfile), null);
-    assert.equal(bareCard.googleData?.name, 'Cedar Bin Storage');
+    assert.equal(bareCard.googleData ?? null, null);
+    assert.equal(bareProfile.googleData ?? null, null);
     const card = mapCompanyRow(cedarRow, {
       samePlaceHolders: [
         holder({
@@ -810,11 +854,17 @@ describe('identity boundaries', () => {
       }),
       card
     );
-    assert.equal(card.overallRating, 3.4);
-    assert.equal(profile.overallRating, 3.4);
-    assert.equal(card.ratingProvenance?.scope, 'location');
-    assert.equal(profile.ratingProvenance?.scope, 'location');
-    assert.match(card.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
+    for (const shown of [card, profile]) {
+      assert.equal(shown.overallRating, 0);
+      assert.equal(shown.reviewCount ?? 0, 0);
+      assert.equal(shown.googleData?.place_id, 'place-cedar-boise');
+      assert.equal(shown.googleData?.rating, null);
+      assert.equal(shown.googleData?.review_count, null);
+      assert.equal(isVerifiedGoogleEvidence(shown.ratingProvenance), true);
+      assert.equal(shown.ratingProvenance?.scope, 'location');
+      assert.doesNotMatch(shown.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
+      assert.equal(JSON.stringify(shown).includes('400 River Road'), false);
+    }
     assert.equal(card.ratingProvenance?.observedAt, profile.ratingProvenance?.observedAt);
     assert.equal(card.ratingProvenance?.source, profile.ratingProvenance?.source);
 
@@ -864,8 +914,10 @@ describe('identity boundaries', () => {
     assert.equal(undatedCard.ratingProvenance?.observedAt ?? null, null);
     assert.equal(undatedProfile.ratingProvenance?.observedAt ?? null, null);
     assert.equal(undatedCard.ratingProvenance?.applicable, false);
-    assert.equal(undatedCard.overallRating, undatedProfile.overallRating);
-    assert.equal(undatedCard.overallRating, 3.4);
+    assert.equal(undatedCard.googleData ?? null, null);
+    assert.equal(undatedProfile.googleData ?? null, null);
+    assert.equal(undatedCard.overallRating, 0);
+    assert.equal(undatedProfile.overallRating, 0);
 
     const namelessCard = mapCompanyRow({
       id: 'legacy-1',
@@ -895,13 +947,8 @@ describe('identity boundaries', () => {
       }),
       namelessCard
     );
-    assert.equal(namelessCard.overallRating, 4.2);
-    assert.equal(namelessProfile.overallRating, 4.2);
-    assert.equal(namelessCard.ratingProvenance?.scope, 'unverified');
-    assert.equal(namelessProfile.ratingProvenance?.scope, 'unverified');
-    assert.equal(namelessCard.ratingProvenance?.sourceLabel, 'Google Places');
-    assert.equal(namelessCard.ratingProvenance?.sourceLabel, namelessProfile.ratingProvenance?.sourceLabel);
-    assert.match(namelessCard.ratingProvenance?.scopeLabel ?? '', /not on this snapshot/);
+    assert.equal(namelessCard.overallRating, 0);
+    assert.equal(namelessProfile.overallRating, 0);
     assert.equal(isVerifiedGoogleEvidence(namelessCard.ratingProvenance), false);
     assert.equal(isVerifiedGoogleEvidence(namelessProfile.ratingProvenance), false);
   });
@@ -1235,6 +1282,43 @@ describe('write safety', () => {
     assert.equal(ambiguousWrite.applied, false);
     assert.match(ambiguousWrite.review?.reason ?? '', /enumeration is ambiguous/);
     assert.equal(ambiguousAdmin.updates.length, 0);
+  });
+
+  it('does not write or return a merged snapshot when identity would attach', async () => {
+    const incoming = google({
+      place_id: 'place-shared',
+      name: 'Harbor Gate Movers',
+      rating: 4.1,
+      review_count: 12,
+    });
+    const { admin, updates } = holderAdmin({ data: [], error: null });
+    const blocked = await persistGoogleSnapshot(admin as never, 'co-harbor', incoming, {
+      holders: [],
+      holderEnumeration: 'complete',
+      existingRow: {
+        id: 'co-harbor',
+        name: 'Harbor Gate Movers',
+        headquarters: 'Savannah, GA',
+        usdot_number: '1002003',
+        website: 'https://harborgate.example',
+        verification_sources: {
+          google: {
+            source: 'google_places_api',
+            status: 'ok',
+            place_id: 'place-shared',
+            name: 'Harbor Gate Movers',
+            rating: 4.1,
+            review_count: 12,
+          },
+        },
+        google_data: null,
+      },
+    });
+    assert.equal(blocked.applied, false);
+    assert.equal(blocked.merged, null);
+    assert.match(blocked.error ?? '', /ingestion is disabled/);
+    assert.equal(blocked.review ?? null, null);
+    assert.equal(updates.length, 0);
   });
 
   it('refreshes an association this company already holds and does not clear it on an incomplete read', () => {
@@ -1863,8 +1947,8 @@ describe('live rating identity correction', () => {
     });
     assert.equal(isVerifiedGoogleEvidence(card.ratingProvenance), false);
     assert.equal(displayedRatingValue(card), null);
-    assert.equal(card.googleData?.rating, 4.6);
-    const [attributed] = attributeListedCompanies([card], {
+    assert.equal(card.googleData ?? null, null);
+    const [attributed] = attributeListedCompanies([{ ...card, googleData: listing }], {
       holders: [storage, movers],
       enumeration: 'complete',
     });
@@ -2311,9 +2395,10 @@ describe('live rating identity correction', () => {
     const card = mapCompanyRow(row);
     assert.equal(isVerifiedGoogleEvidence(card.ratingProvenance), false);
     assert.equal(displayedRatingValue(card), null);
-    assert.equal(card.googleData?.rating, 4.8);
+    assert.equal(card.googleData ?? null, null);
     assert.equal(card.reputationScore, 44);
-    const [upgraded] = attributeListedCompanies([card], {
+    const listed = { ...card, googleData: savannahGoogle };
+    const [upgraded] = attributeListedCompanies([listed], {
       holders: [savannahHolder, dallasHolder],
       enumeration: 'complete',
     });
@@ -2347,7 +2432,7 @@ describe('live rating identity correction', () => {
       usdot_number: '3004005',
       headquarters: 'Dallas, TX',
     });
-    const [dallasAttributed] = attributeListedCompanies([dallasCard], {
+    const [dallasAttributed] = attributeListedCompanies([{ ...dallasCard, googleData: savannahGoogle }], {
       holders: [savannahHolder, dallasHolder],
       enumeration: 'complete',
     });
@@ -2366,7 +2451,7 @@ describe('live rating identity correction', () => {
     assert.equal(isVerifiedGoogleEvidence(dallasAttributed?.ratingProvenance), false);
     assert.equal(isVerifiedGoogleEvidence(dallasProfile.provenance), false);
     assert.equal(displayedRatingValue(dallasAttributed!), null);
-    const blocked = attributeListedCompanies([card], { holders: [], enumeration: 'incomplete' });
+    const blocked = attributeListedCompanies([listed], { holders: [], enumeration: 'incomplete' });
     assert.equal(isVerifiedGoogleEvidence(blocked[0]?.ratingProvenance), false);
     assert.equal(blocked[0]?.googleData?.rating, 4.8);
   });
@@ -3263,36 +3348,26 @@ describe('live rating identity correction', () => {
 });
 
 describe('rating provenance surfaces', () => {
-  it('labels source and scope on the card, table, and profile panel', () => {
+  it('shows no stored rating on the card, table, or compare, and labels the profile panel', () => {
     const card = readFileSync('components/directory/company-card.tsx', 'utf8');
     const table = readFileSync('components/directory/directory-client.tsx', 'utf8');
     const panel = readFileSync('components/verification/google-reviews-section.tsx', 'utf8');
     const backfill = readFileSync('lib/verification/run-production-backfill.ts', 'utf8');
     const persist = readFileSync('lib/verification/persist-google-snapshot.ts', 'utf8');
-    for (const source of [card, table]) {
-      assert.match(source, /ratingProvenance/);
-      assert.match(source, /sourceLabel/);
-      assert.match(source, /scopeLabel/);
-    }
     assert.match(panel, /sourceLabel/);
     assert.match(panel, /scopeLabel/);
     assert.match(panel, /provenance/);
-    assert.match(card, /withheldReason/);
-    assert.match(card, /withheldRatingLabel/);
-    assert.match(card, /googleFetchLabel/);
-    assert.doesNotMatch(card, /observed \$\{/);
     assert.match(panel, /googleFetchLabel/);
     assert.match(panel, /Google listing fetched/);
     assert.doesNotMatch(panel, /Snapshot checked/);
     assert.doesNotMatch(panel, /observed \$\{/);
-    assert.match(table, /withheldReason/);
-    assert.match(table, /withheldRatingLabel/);
     const compare = readFileSync('components/compare/compare-client.tsx', 'utf8');
-    const profilePage = readFileSync('app/(move)/companies/[slug]/page.tsx', 'utf8');
     const autoTransport = readFileSync('components/directory/auto-transport-directory-client.tsx', 'utf8');
-    assert.match(compare, /withheldRatingLabel/);
+    const profilePage = readFileSync('app/(move)/companies/[slug]/page.tsx', 'utf8');
+    for (const source of [card, table, compare, autoTransport]) {
+      assert.doesNotMatch(source, /ratingProvenance|overallRating|reviewCount|googleData|bbbRating|StarRating/);
+    }
     assert.match(profilePage, /withheldRatingLabel/);
-    assert.match(autoTransport, /withheldRatingLabel/);
     assert.match(backfill, /rating_reviews/);
     assert.match(persist, /decidePlaceAttachment/);
     assert.doesNotMatch(persist, /\.delete\(/);
@@ -3305,7 +3380,8 @@ describe('rating provenance surfaces', () => {
     assert.doesNotMatch(companies, /evidenceObservedAt/);
     assert.match(provenance, /does not mean a later/);
     assert.equal(provenance.includes('sameNormalizedName'), false);
-    assert.match(companies, /companies-directory-v20-wave3/);
+    assert.match(companies, /companies-directory-v23-authority-evidence-google-compliance/);
+    assert.equal(companies.includes("'companies-directory-v23-authority-evidence'"), false);
     assert.match(companies, /revalidate: 300/);
     assert.match(directoryPage, /attributeDirectoryPageCompanies\(hydrateListingPage/);
     assert.equal(rank.includes('attributeListedCompanies'), false);

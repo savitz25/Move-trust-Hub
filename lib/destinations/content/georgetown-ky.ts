@@ -7,7 +7,7 @@ export const georgetownKyContent: CityHubContent = {
     title:
       'Moving to Georgetown, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Georgetown in Scott County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Stable family choice, Toyota manufacturing, Scott County value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Georgetown in Scott County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Stable family choice, Toyota manufacturing, Scott County value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to georgetown ky',
       'georgetown ky movers',
@@ -109,7 +109,7 @@ export const georgetownKyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Georgetown delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-75 corridor routes into Scott County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, and garage storage common among Illinois spillover households and Toyota plant relocations. Send the same inventory to every carrier you compare.',
         'Ask about Scott County and Georgetown suburban logistics. Toyota corridor and newer Scott County subdivisions frequently require HOA move-day reservations, gate codes, and driveway weight restrictions that can add half a day to delivery coordination. Downtown Georgetown historic homes may need narrow-street shuttle staging. Established Scott County cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns or fresh sod. Summer builder closing season (May–September) compresses carrier availability along I-75 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kentucky-bound shipments from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const georgetownKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Georgetown corridor',
       paragraphs: [
-        'Scott County is the primary jurisdiction for Georgetown (ZIP 40324), Sadieville, Stamping Ground, and surrounding Bluegrass communities north of Lexington. Our Scott County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Toyota corridor HOA protocols, Scott County new-build accessorials, and downtown Georgetown historic-district scheduling.',
+        'Scott County is the primary jurisdiction for Georgetown (ZIP 40324), Sadieville, Stamping Ground, and surrounding Bluegrass communities north of Lexington. Our Scott County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Toyota corridor HOA protocols, Scott County new-build accessorials, and downtown Georgetown historic-district scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ohio Valley and Midwest lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Scott County. Pair a reputable interstate linehaul carrier with a Scott County local crew for final-mile shuttle service when your Toyota corridor townhome, downtown Georgetown historic home, or Scott County cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Lexington guide for UK intellectual culture and horse-farm inventory, our Louisville guide for Jefferson County cultural depth, our Richmond guide for EKU commuter pricing, our Bowling Green guide for WKU and Corvette plant growth, our Covington guide for Cincinnati riverfront alternatives, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40324.',
         'Toyota manufacturing employment, Scott County school demand, and Lexington spillover volume shape neighborhood preferences across Georgetown. Manufacturing and supply-chain professionals often target the Toyota plant corridor for commute alignment and new-build inventory. Families prioritizing small-town character gravitate toward downtown Georgetown while preserving Scott County school access. Illinois and Ohio spillover buyers frequently choose Scott County subdivisions for large-lot value at lower per-square-foot costs than origin-state suburbs. Wherever you land in Georgetown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const georgetownKyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const georgetownKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Georgetown?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Scott County or Toyota corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Scott County or Toyota corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Georgetown compare to Lexington for moving costs?',

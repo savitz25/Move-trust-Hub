@@ -132,7 +132,10 @@ export function journeyHref(
 }
 
 /** Structural consumer tasks precede the ordinary name fallback, never labelled IDs. */
-export function parseJourney(raw: string): Journey | null {
+export function parseJourney(
+  raw: string,
+  options: { retainKnownLocality?: boolean } = {},
+): Journey | null {
   const text = tidy(raw);
   // Route words inside an explicitly quoted source name are identity content.
   // A real route or booking outside that name still uses the journey boundary.
@@ -190,7 +193,7 @@ export function parseJourney(raw: string): Journey | null {
   // though executeMoveSpecialist's recordedHqCity filter (PR #142) genuinely answers the
   // city-scoped query directly. Deliberately narrower than "any EXACT-resolved city" --
   // resolveMovePlace resolves EXACT for literally any "<city>, <state>" text via generic
-  // state-suffix stripping (e.g. "Austin, Texas"), and an arbitrary unvetted city must keep going
+  // state-suffix stripping (e.g. "Austin, Texas"), and an arbitrary unchecked city must keep going
   // through the cautious journey/broadening flow exactly as before; only a city checked into
   // KNOWN_CITY_STATE is confirmed to have this real capability. "serving/serve/near/within"
   // phrasing still implies a real service-territory ambiguity and correctly stays in the journey
@@ -204,7 +207,8 @@ export function parseJourney(raw: string): Journey | null {
     locality?.state &&
     locality.resolution === "EXACT" &&
     (!locality.city || knownLocalityCity) &&
-    !/serving|serve|near|within/i.test(text)
+    !/serving|serve|near|within/i.test(text) &&
+    !options.retainKnownLocality
   )
     return null;
   const moveType =

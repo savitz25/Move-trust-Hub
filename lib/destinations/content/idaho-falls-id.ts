@@ -7,7 +7,7 @@ export const idahoFallsIdContent: CityHubContent = {
     title:
       'Moving to Idaho Falls, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Idaho Falls or the greater Bonneville County corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Idaho Falls or the greater Bonneville County corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to idaho falls id',
       'idaho falls movers',
@@ -28,7 +28,7 @@ export const idahoFallsIdContent: CityHubContent = {
     'Idaho Falls continues to attract professionals, families, and outdoor enthusiasts drawn by Idaho National Laboratory employment, strong wage growth, affordable housing, and gateway access to Yellowstone and Grand Teton national parks. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bonneville, Jefferson, and Madison counties across eastern Idaho. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Idaho Falls and the surrounding eastern Idaho corridor rank among the fastest-growing inbound markets outside the Treasure Valley for 2026. Whether you are relocating from California, Washington, Utah, or Texas for an INL transfer, healthcare role, or outdoor lifestyle upgrade, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Idaho Falls, Ammon, Shelley, Rigby, Rexburg, and communities across Bonneville, Jefferson, and Madison counties. Interstate shipments into eastern Idaho often involve I-15 corridor scheduling, summer national-park tourism volume, and INL-area security coordination — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const idahoFallsIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Idaho Falls delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-15 and US-20 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about eastern Idaho-specific logistics. INL-area and restricted-facility relocations may involve security clearance timing or delivery window constraints. Rural Jefferson and Madison County addresses can require long carries from paved road endpoints. Summer Yellowstone tourism tightens regional crew availability — confirm delivery spread dates in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates protect you when your inventory is accurate and complete.',
@@ -118,7 +118,7 @@ export const idahoFallsIdContent: CityHubContent = {
       heading: 'County-level mover coverage across eastern Idaho',
       paragraphs: [
         'Bonneville County is the primary jurisdiction for Idaho Falls, Ammon, Shelley, and Iona. Jefferson County covers Rigby, Roberts, and upper-valley agricultural-residential communities between Idaho Falls and Rexburg. Madison County includes Rexburg, Sugar City, and the BYU-Idaho university corridor with distinct academic-year turnover patterns.',
-        'Our county directories list 5–10 vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, Utah, and Texas into eastern Idaho via I-15 and US-20.',
+        'Our county directories list 5–10 checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, Utah, and Texas into eastern Idaho via I-15 and US-20.',
         'If your relocation is employer-sponsored through INL or a regional hospital system, confirm whether your carrier coordinates with corporate relocation timelines and whether temporary storage near Idaho Falls is available if closing dates shift. Eastern Idaho specialists understand upper-valley logistics — generic national brokers sometimes underestimate rural accessorial costs.',
       ],
     },
@@ -127,22 +127,22 @@ export const idahoFallsIdContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Idaho Falls',
       description:
-        'Neighborhoods, INL timing, Yellowstone corridor prep, and a printable mover-vetting checklist.',
-      href: '/insurance/resources/guides/moving-to-idaho-falls-2026',
+        'Neighborhoods, INL timing, Yellowstone corridor prep, and a printable checklist for checking movers.',
+      href: 'https://www.insurancetrusthub.com/resources/guides/moving-to-idaho-falls-2026',
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Bonneville County local movers',
-      description: '10 vetted companies with ratings, services, and Idaho Falls cost data.',
+      description: '10 checked companies with ratings, services, and Idaho Falls cost data.',
       href: '/local-movers/idaho/bonneville',
     },
     {
@@ -169,7 +169,7 @@ export const idahoFallsIdContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our INL relocation timeline was tight, but comparing three FMCSA-verified carriers on identical inventory saved us $1,800 and got us a binding not-to-exceed quote.',
+        'Our INL relocation timeline was tight, but comparing three carriers’ FMCSA records on identical inventory saved us $1,800 and got us a binding not-to-exceed quote.',
       name: 'Andrew & Lisa P.',
       detail: 'Relocated from California to Idaho Falls · March 2026',
     },
@@ -205,7 +205,7 @@ export const idahoFallsIdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Idaho Falls?',
       answer:
-        'From California, Washington, Utah, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,500 to $12,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Utah, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,500 to $12,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Idaho?',

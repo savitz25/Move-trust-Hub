@@ -7,7 +7,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
     title:
       'Moving to Alpine & Star Valley, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Alpine or Star Valley in Lincoln County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth Palisades Reservoir escape, Alpine, Afton, Star Valley, Idaho-border spillover. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Alpine or Star Valley in Lincoln County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-growth Palisades Reservoir escape, Alpine, Afton, Star Valley, Idaho-border spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to alpine wy',
       'star valley wyoming movers',
@@ -109,7 +109,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Alpine & Star Valley delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Snake River Canyon routes into Alpine and Star Valley. Use our room-by-room calculator to document cubic feet and estimated weight — include boats, ATVs, patio furniture, gun safes, and home-office setups common among reservoir relocations and Idaho spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Lincoln County and Star Valley logistics. Alpine village and Afton downtown areas frequently require shuttle trucks and staging on narrow valley blocks when 53-foot trailers cannot navigate mountain approaches. Star Valley ranch properties often need long-driveway shuttle coordination and seasonal pass restrictions. Lincoln County school-year closing clusters (May and August) and Palisades Reservoir summer peaks compress carrier availability — book early and confirm delivery spread windows in writing. Snake River Canyon winter weather between November and March requires flexible delivery scheduling — disclose your closing date constraints before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wyoming-bound shipments from Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Alpine & Star Valley corridor',
       paragraphs: [
-        'Lincoln County is the primary jurisdiction for Alpine (ZIP 83128), Afton, Star Valley subdivisions, and surrounding Palisades Reservoir communities. Our Lincoln County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Alpine village shuttle deliveries, Afton builder-subdivision protocols, and Star Valley mountain-pass accessorial requirements.',
+        'Lincoln County is the primary jurisdiction for Alpine (ZIP 83128), Afton, Star Valley subdivisions, and surrounding Palisades Reservoir communities. Our Lincoln County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Alpine village shuttle deliveries, Afton builder-subdivision protocols, and Star Valley mountain-pass accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Idaho, Utah, Colorado, and Montana into the Alpine-Star Valley Lincoln corridor. Pair a reputable interstate linehaul carrier with a Lincoln County local crew for final-mile shuttle service when your Alpine village ranch, Afton new-build, or Star Valley subdivision requires it. Households still weighing Wyoming destinations should cross-link to our Jackson guide for Jackson Hole alpine premium comparison, our Cody guide for Yellowstone gateway culture, our Lander guide for Wind River climber sanctuary inventory, our Casper guide for practical central-basin affordability, our Sheridan guide for refined Bighorn foothills value, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 83128.',
         'Palisades Reservoir recreation culture, Lincoln County school-boundary demand, and Idaho-Utah border spillover shape neighborhood preferences across Alpine and Star Valley. Remote workers often target Alpine village and Star Valley subdivisions for reservoir proximity and deliberate Jackson value arbitrage. Families prioritizing Afton gateway culture gravitate toward established corridor inventory while preserving Lincoln County catchments. California, Texas, Colorado, New York, and Florida households frequently choose Star Valley corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Lincoln premiums versus rural Wyoming alternatives. Wherever you land in Alpine and Star Valley, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const alpineStarValleyWyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Alpine & Star Valley?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Alpine village or Star Valley accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Alpine village or Star Valley accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Star Valley compare to Jackson for moving costs?',

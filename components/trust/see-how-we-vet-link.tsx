@@ -10,7 +10,7 @@ type Props = {
   label?: string;
 };
 
-/** Canonical CTA into the public vetting methodology section. */
+/** Canonical CTA into the public checking methodology section. */
 export function SeeHowWeVetLink({
   className,
   variant = 'link',

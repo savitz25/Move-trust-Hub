@@ -4,9 +4,9 @@ import { buildCalculatorSchemaGraph } from '@/lib/seo/schemas';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
 
 export const metadata: Metadata = buildMovePageMetadata({
-  title: 'Free Moving Calculator | Estimate Cubic Feet, Weight & Truck Size',
+  title: 'Moving Truck Size & Cost Calculator',
   description:
-    'Build a room-by-room moving inventory and instantly calculate total cubic feet, estimated weight, and recommended truck size. Free interstate move estimator from Move Trust Hub.',
+    'Estimate cubic feet, weight, a truck size, and an interstate cost range from a room-by-room inventory. Free. This is an estimate, not a quote. You decide.',
   path: '/moving-calculator',
 });
 

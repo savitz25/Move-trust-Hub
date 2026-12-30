@@ -7,7 +7,7 @@ export const chicagoIlContent: CityHubContent = {
     title:
       'Moving to Chicago, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Chicago? Compare FMCSA-verified movers serving Cook County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Loop, Lincoln Park, Lakeview & South Side guides. Independent directory.',
+      'Planning a move to Chicago? Compare movers’ FMCSA records for Cook County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Loop, Lincoln Park, Lakeview & South Side guides. Independent directory.',
     keywords: [
       'moving to chicago il',
       'chicago movers',
@@ -116,7 +116,7 @@ export const chicagoIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Chicago delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on Midwest corridors into Chicago. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Chicago deliveries into downtown high-rises, vintage walk-ups, and lakefront condos each create different accessorial profiles — disclose them early.',
         'Ask about Cook County urban logistics. High-rise COI filings and elevator reservations are standard in the Loop, River North, and South Loop — they should be line items on your estimate. Winter lake-effect snow on I-90 and I-294 can widen delivery spreads from November through March. Street parking permits and shuttle trucks on narrow North Side blocks are legitimate cost drivers, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments.',
@@ -125,7 +125,7 @@ export const chicagoIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Chicago metro',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Chicago, Evanston-adjacent North Shore spillover, and inner-ring suburbs served by CTA and Metra. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise, brownstone, and urban move protocols.',
+        'Cook County is the primary jurisdiction for Chicago, Evanston-adjacent North Shore spillover, and inner-ring suburbs served by CTA and Metra. Our Cook County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with high-rise, brownstone, and urban move protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Northeast, and the Upper Midwest into Chicago on I-80, I-90, and I-94. Compare Chicago against Naperville for nationally ranked suburban schools, Arlington Heights for Metra walkability, or Schaumburg for corporate-campus proximity — all linked from /moving-to/illinois. Pair a reputable interstate linehaul carrier with a Cook County local crew when your high-rise, walk-up, or permit-restricted block requires final-mile shuttle service.',
       ],
     },
@@ -163,17 +163,17 @@ export const chicagoIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Cook County local movers',
-      description: 'Chicago and Cook County vetted companies with urban and high-rise move experience.',
+      description: 'Chicago and Cook County checked companies with urban and high-rise move experience.',
       href: '/local-movers/illinois/cook',
     },
     {
@@ -196,7 +196,7 @@ export const chicagoIlContent: CityHubContent = {
     },
     {
       quote:
-        'We saved $1,800 comparing four FMCSA-verified carriers on the same inventory. The Lincoln Park brownstone stair carry was documented before booking — no surprise long-carry charges when the crew arrived.',
+        'We saved $1,800 comparing four carriers’ FMCSA records on the same inventory. The Lincoln Park brownstone stair carry was documented before booking — no surprise long-carry charges when the crew arrived.',
       name: 'James T.',
       detail: 'Moved from California to Lincoln Park Chicago · June 2026',
     },
@@ -226,7 +226,7 @@ export const chicagoIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Chicago?',
       answer:
-        'From California, New York, Wisconsin, and Michigan origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $15,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise accessorials, season, and origin distance. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, New York, Wisconsin, and Michigan origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $15,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise accessorials, season, and origin distance. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect Chicago high-rise moves?',

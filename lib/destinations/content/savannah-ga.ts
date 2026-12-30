@@ -7,7 +7,7 @@ export const savannahGaContent: CityHubContent = {
     title:
       'Moving to Savannah, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Savannah in Chatham County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic coastal jewel, port growth, tourism economy, Forsyth Park walkability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Savannah in Chatham County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic coastal jewel, port growth, tourism economy, Forsyth Park walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to savannah ga',
       'savannah ga movers',
@@ -110,7 +110,7 @@ export const savannahGaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Savannah delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast coastal corridors into Chatham County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Florida and Northeast spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Savannah and Chatham County logistics. Historic District properties frequently require shuttle trucks and careful staging on narrow brick streets under oak canopy. Island communities may need bridge-scheduling coordination and long carries from street parking. Florida and Northeast corporate transfer clusters (May–September) tighten carrier availability on I-95 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Georgia-bound shipments from Florida, New York, California, and beyond.',
@@ -119,7 +119,7 @@ export const savannahGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Savannah corridor',
       paragraphs: [
-        'Chatham County is the primary jurisdiction for Savannah city (ZIP 31401), Pooler spillover, Garden City port logistics communities, and the islands corridor. Our Chatham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic District shuttle deliveries, island-bridge accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
+        'Chatham County is the primary jurisdiction for Savannah city (ZIP 31401), Pooler spillover, Garden City port logistics communities, and the islands corridor. Our Chatham County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Historic District shuttle deliveries, island-bridge accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and the Carolinas into the Savannah coastal corridor. Pair a reputable interstate linehaul carrier with a Chatham County local crew for final-mile shuttle service when your Historic District property, narrow street, or island community requires it. Households still weighing Georgia corridors should cross-link to our Pooler guide for Hyundai EV boomtown comparison, our Atlanta guide for capital-city employment, our Hilton Head guide for Lowcountry lifestyle comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31401.',
         'Historic coastal character, port-economy growth, and tourism employment shape neighborhood preferences across Savannah. Culture-and-walkability buyers gravitate toward the Historic District and Ardsley Park for Forsyth Park access and restaurant density. Port-and-logistics professionals often target Garden City and west Chatham for employment proximity. Island lifestyle households frequently choose Skidaway and Wilmington corridors for marsh views and coastal recreation. Wherever you land in Savannah, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -168,12 +168,12 @@ export const savannahGaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const savannahGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Savannah?',
       answer:
-        'From Florida, New York, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic District or island accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Florida, New York, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic District or island accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Savannah compare to Pooler for moving costs?',

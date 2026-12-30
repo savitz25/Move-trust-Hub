@@ -7,7 +7,7 @@ export const northLasVegasNvContent: CityHubContent = {
     title:
       'Moving to North Las Vegas, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to North Las Vegas in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. First-time buyer value, Aliante, Centennial Hills spillover, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to North Las Vegas in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. First-time buyer value, Aliante, Centennial Hills spillover, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to north las vegas nv',
       'north las vegas movers',
@@ -109,7 +109,7 @@ export const northLasVegasNvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a North Las Vegas delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 and Clark County corridor routes into North Las Vegas. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among California spillover households and Arizona regional relocations. Send the same inventory to every carrier you compare.',
         'Ask about Clark County and North Las Vegas logistics. Aliante gated communities frequently require shuttle trucks and staging on interior streets when 53-foot trailers cannot navigate HOA-governed approaches. Centennial Hills cul-de-sacs often need narrow-block shuttle coordination and tree-canopy staging during summer heat windows. Clark County school-year closing clusters (May and August) and North Las Vegas builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Master-planned HOA move-day reservations and gate coordination are standard in Aliante, Skye Canyon adjacency, and Craig Road subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nevada-bound shipments from California, Arizona, Texas, Utah, New York, and Florida.',
@@ -118,7 +118,7 @@ export const northLasVegasNvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the North Las Vegas corridor',
       paragraphs: [
-        'Clark County is the primary jurisdiction for North Las Vegas (ZIP 89030), Henderson, Summerlin, Boulder City, Mesquite, and surrounding Las Vegas metro communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Aliante gated-community shuttle deliveries, Centennial Hills cul-de-sac protocols, and master-planned builder-subdivision accessorial requirements.',
+        'Clark County is the primary jurisdiction for North Las Vegas (ZIP 89030), Henderson, Summerlin, Boulder City, Mesquite, and surrounding Las Vegas metro communities. Our Clark County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Aliante gated-community shuttle deliveries, Centennial Hills cul-de-sac protocols, and master-planned builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western Sun Belt lanes from California, Arizona, Texas, and Utah into the North Las Vegas Clark corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your Aliante gated home, Centennial Hills cul-de-sac, or Craig Road HOA-gated subdivision requires it. Households still weighing Nevada destinations should cross-link to our Henderson guide for Green Valley family gold standard comparison, our Summerlin guide for Red Rock Canyon luxury master-plan inventory, our Boulder City guide for casino-free Hoover Dam sanctuary living, our Mesquite guide for sun-drenched retirement golf corridors, our Reno guide for Biggest Little City tech-hub reinvention, our Carson City guide for Eagle Valley capital stability, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89030.',
         'Las Vegas employment density, Clark County first-time buyer demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across North Las Vegas. Young families and first-time buyers often target Aliante and Centennial Hills spillover for master-planned amenity density and deliberate Las Vegas commute alignment. California, Texas, Utah, New York, and Florida remote workers frequently choose Craig Road and Skye Canyon adjacency corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at premiums versus rural Nevada alternatives. Wherever you land in North Las Vegas, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const northLasVegasNvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const northLasVegasNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to North Las Vegas?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Aliante or Centennial Hills accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Aliante or Centennial Hills accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does North Las Vegas compare to Henderson or Summerlin for moving costs?',

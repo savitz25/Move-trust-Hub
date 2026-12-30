@@ -1,8 +1,10 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { MovingCalculatorLoader } from '@/components/moving-calculator/moving-calculator-loader';
 import { CalculatorPageFooter } from '@/components/moving-calculator/calculator-page-footer';
 import { CalculatorPageShell } from '@/components/calculators/calculator-page-shell';
 import { calculatorFaqItems } from '@/lib/seo/schemas';
+import { hasAnySearchParam } from '@/lib/seo/search-params';
 
 // Allow searchParams soft-nav / prefill from homepage (?fromZip&preset=…).
 // force-static + client query strings caused production ChunkLoadError on SPA transitions.
@@ -17,6 +19,19 @@ const METHODOLOGY = [
   'The optional cost range multiplies cubic feet by a per-cubic-foot rate for the straight-line distance between the pickup and delivery ZIP areas, then shows a range from 1.5 to 2.4 times that figure. Moves between the mainland and Hawaii, Alaska, or a U.S. territory use a separate island rate. It is an independent research estimate, not a quote.',
   'Move Trust Hub is an independent directory — calculator results are estimates only, not binding quotes or paid lead offers.',
 ];
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}): Promise<Metadata> {
+  const params = await searchParams;
+  return {
+    robots: hasAnySearchParam(params)
+      ? { index: false, follow: true }
+      : { index: true, follow: true },
+  };
+}
 
 function safeRouteGuide(guide: string | undefined): string | null {
   if (!guide) return null;
@@ -35,8 +50,8 @@ export default async function MovingCalculatorPage({
   return (
     <CalculatorPageShell
       wide
-      title="Free Moving Calculator — Cubic Feet, Weight & Truck Size"
-      description="Build a room-by-room moving inventory and instantly estimate total cubic footage, household-goods weight, and recommended truck size before you compare FMCSA-licensed interstate movers."
+      title="Moving Truck Size & Cost Calculator"
+      description="Estimate cubic feet, weight, a truck size, and an optional interstate cost range from a room-by-room inventory. Free. This is an estimate, not a quote."
       methodology={METHODOLOGY}
       faq={calculatorFaqItems}
       breadcrumbs={[

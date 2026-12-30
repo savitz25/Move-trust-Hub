@@ -7,7 +7,7 @@ export const palatineIlContent: CityHubContent = {
     title:
       'Moving to Palatine, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Palatine in Cook County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Balanced suburban living, green space, reliable Chicago access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Palatine in Cook County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Balanced suburban living, green space, reliable Chicago access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to palatine il',
       'palatine il movers',
@@ -109,7 +109,7 @@ export const palatineIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Palatine delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Chicagoland corridors into Cook County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, basement storage, and patio furniture common among balanced suburban relocations. Send the same inventory to every carrier you compare.',
         'Ask about Palatine and Cook County logistics. Suburban cul-de-sacs frequently require shuttle trucks and long carries from street staging. Deer Grove corridor properties may have narrow driveway access near forest preserve boundaries. Wisconsin cross-border closing clusters (May–September) compress carrier availability on I-90 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments from Wisconsin, Indiana, Michigan, California, and Florida.',
@@ -118,7 +118,7 @@ export const palatineIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Palatine corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Palatine city (ZIP 60067), Arlington Heights, and Rolling Meadows. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban cul-de-sac shuttle deliveries, Deer Grove corridor accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
+        'Cook County is the primary jurisdiction for Palatine city (ZIP 60067), Arlington Heights, and Rolling Meadows. Our Cook County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with suburban cul-de-sac shuttle deliveries, Deer Grove corridor accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Palatine Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your cul-de-sac, narrow driveway, or townhome stairwell requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for #1 Illinois ranking comparison, our Naperville guide for nationally ranked riverwalk living, our Arlington Heights guide for walkable Metra downtown, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60067.',
         'Green-space suburban living, park-district amenities, and reliable Chicago corridor access shape neighborhood preferences across Palatine. Families often target north neighborhood blocks for Deer Grove trail access and school reputation. Professionals gravitate toward downtown-adjacent townhomes for Metra and expressway commute efficiency. South subdivision buyers frequently choose newer inventory with park programming and cul-de-sac character. Wherever you land in Palatine, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const palatineIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -224,7 +224,7 @@ export const palatineIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Palatine?',
       answer:
-        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,300 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,300 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Palatine compare to Arlington Heights for moving costs?',

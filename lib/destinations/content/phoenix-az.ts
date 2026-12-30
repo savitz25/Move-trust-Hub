@@ -7,7 +7,7 @@ export const phoenixAzContent: CityHubContent = {
     title:
       'Moving to Phoenix, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Phoenix or the greater Valley of the Sun? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Roosevelt Row, Arcadia, and Scottsdale district neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Phoenix or the greater Valley of the Sun? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Roosevelt Row, Arcadia, and Scottsdale district neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to phoenix az',
       'phoenix movers',
@@ -27,7 +27,7 @@ export const phoenixAzContent: CityHubContent = {
     'Phoenix — the fifth-largest city in the United States and anchor of the Valley of the Sun — continues to attract California, Illinois, Washington, and Texas households drawn to downtown and midtown revitalization, a diversified tech-aerospace-healthcare economy, and urban amenities at price points well below coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Phoenix and the greater Valley of the Sun remain one of the highest-intent inbound moving markets in the Sunbelt for 2026. Whether you are relocating from Los Angeles, Chicago, Seattle, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Phoenix, Roosevelt Row, Arcadia, Biltmore, and surrounding Maricopa County communities, with corridor context for Scottsdale, Tempe, and East Valley suburbs. Interstate shipments into the Valley often involve summer heat scheduling, HOA move-day windows, new-build subdivision shuttle requirements, and monsoon-season delivery contingency — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -110,7 +110,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Phoenix delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Phoenix deliveries into downtown high-rises, historic neighborhoods with narrow access, and master-planned HOA communities each create different accessorial profiles — disclose them early.',
         'Ask about Valley of the Sun logistics. Summer heat from June through August routinely limits loading and unloading to early-morning windows when pavement and truck interiors exceed safe working temperatures — this is a legitimate scheduling constraint, not an excuse for poor service, but it should appear in your estimate. HOA-governed subdivisions across Maricopa County require move-in certificates, certificate-of-insurance paperwork naming the community, designated move-day time slots, and sometimes shuttle trucks when streets prohibit 53-foot trailers. Downtown Phoenix condos need elevator reservations and building COI requirements. Monsoon-season contingency language protects both parties when July–September storms delay delivery.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arizona-bound shipments.',
@@ -119,7 +119,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Phoenix metro',
       paragraphs: [
-        'Maricopa County is the primary jurisdiction for Phoenix, Scottsdale, Tempe, Mesa, Glendale, and the full Valley of the Sun urban footprint. Pinal County to the south — including Maricopa and Casa Grande — serves commuters seeking lower housing costs with I-10 access to Phoenix employers. Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides.',
+        'Maricopa County is the primary jurisdiction for Phoenix, Scottsdale, Tempe, Mesa, Glendale, and the full Valley of the Sun urban footprint. Pinal County to the south — including Maricopa and Casa Grande — serves commuters seeking lower housing costs with I-10 access to Phoenix employers. Our county directories list checked local and regional movers per county with public registration records where available and cost guides.',
         'For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Midwest, Pacific Northwest, and Texas into Arizona on I-10 and I-17. Compare Phoenix against Scottsdale for luxury and golf-community deliveries, Tempe for ASU campus-area logistics, and Gilbert or Chandler for East Valley family suburban demand — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your gated community, downtown high-rise, or new-build subdivision requires final-mile shuttle service.',
       ],
     },
@@ -173,17 +173,17 @@ export const phoenixAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Phoenix metro vetted companies with ratings, services, and county cost data.',
+      description: 'Phoenix metro checked companies with ratings, services, and county cost data.',
       href: '/local-movers/arizona/maricopa',
     },
     {
@@ -210,7 +210,7 @@ export const phoenixAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,400 comparing four FMCSA-verified carriers on the same inventory. The HOA shuttle fee for our North Phoenix subdivision was quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,400 comparing four carriers’ FMCSA records on the same inventory. The HOA shuttle fee for our North Phoenix subdivision was quoted upfront instead of surprising us on delivery day.',
       name: 'Jennifer & Mark T.',
       detail: 'Relocated from Chicago to Arcadia Phoenix · June 2026',
     },
@@ -246,7 +246,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Phoenix?',
       answer:
-        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, summer heat scheduling, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, summer heat scheduling, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arizona?',

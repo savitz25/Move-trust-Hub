@@ -7,7 +7,7 @@ export const hattiesburgMsContent: CityHubContent = {
     title:
       'Moving to Hattiesburg, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hattiesburg in Forrest County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Hub City, University of Southern Mississippi, diverse manufacturing and healthcare economy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hattiesburg in Forrest County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Hub City, University of Southern Mississippi, diverse manufacturing and healthcare economy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hattiesburg ms',
       'hattiesburg ms movers',
@@ -112,7 +112,7 @@ export const hattiesburgMsContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hattiesburg delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-59 corridors into Forrest County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Louisiana and Alabama spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Hattiesburg and Hub City logistics. Historic downtown properties frequently require long carries and careful stairwell navigation. University-adjacent rentals may need tight delivery windows aligned with lease turnover. Louisiana and Alabama spillover clusters (May–September) compress carrier availability on I-59 routes — book early and confirm delivery spread windows in writing. August semester turnover near Southern Miss adds legitimate scheduling pressure — confirm whether your carrier accounts for campus-area traffic and parking constraints.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Mississippi-bound shipments from Louisiana, Alabama, Texas, and beyond.',
@@ -123,7 +123,7 @@ export const hattiesburgMsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hattiesburg corridor',
       paragraphs: [
-        'Forrest County is the primary jurisdiction for Hattiesburg city (ZIP 39401), Oak Grove, and the greater Hub City central Mississippi corridor. Our Forrest County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university-area deliveries, historic-district long carries, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
+        'Forrest County is the primary jurisdiction for Hattiesburg city (ZIP 39401), Oak Grove, and the greater Hub City central Mississippi corridor. Our Forrest County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with university-area deliveries, historic-district long carries, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Alabama, Texas, and Florida into the Hattiesburg Forrest County corridor on I-59 and connecting routes. Pair a reputable interstate linehaul carrier with a Forrest County local crew for final-mile shuttle service when your historic downtown property, narrow subdivision street, or university-adjacent rental requires it. Households still weighing Mississippi corridors should cross-link to our Oxford guide for Lafayette County Ole Miss comparison, our Madison guide for Jackson Metro A+ school suburbs, our Gulfport guide for Gulf Coast port-economy context, our Olive Branch guide for Memphis-border growth value, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 39401.',
         'Hub City employment diversity, university culture, and central Mississippi affordability shape neighborhood preferences across Hattiesburg. Families often target Oak Grove and Petal spillover for Forrest County Schools access and suburban inventory. Healthcare professionals gravitate toward Turtle Creek and Hardy Street corridors for Forrest General Hospital proximity. University faculty and researchers frequently choose campus-adjacent and downtown historic districts for Southern Miss walkability. Manufacturing and logistics workers join Hattiesburg for I-59 connectivity and competitive housing between Jackson and the Gulf Coast. Wherever you land in Hattiesburg, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes — especially during August semester turnover and May–September peak family relocation windows.',
         'Forrest County local movers frequently handle the final mile when interstate carriers discover Hardy Street corridor congestion or downtown historic access restrictions mid-route — planning that handoff in advance prevents the two-day delivery delays that plague Hub City relocations booked through national call centers unfamiliar with Mississippi\'s central corridor. Browse our Forrest County directory for teams documenting university-area experience, hospital-corridor scheduling, and Petal spillover subdivision protocols. Hattiesburg\'s mid-tier cost table reflects genuinely lower accessorial exposure than Madison or Gulfport premium markets, but historic-district long carries can still add $400–$1,200 when carriers quote suburban assumptions for downtown cottages — disclose your exact address type when requesting every comparison quote.',
@@ -180,12 +180,12 @@ export const hattiesburgMsContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -232,7 +232,7 @@ export const hattiesburgMsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hattiesburg?',
       answer:
-        'From Louisiana, Alabama, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Hub City accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Louisiana, Alabama, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Hub City accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hattiesburg compare to Oxford for moving costs?',

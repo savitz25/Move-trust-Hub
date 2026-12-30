@@ -7,7 +7,7 @@ export const philadelphiaPaContent: CityHubContent = {
     title:
       'Moving to Philadelphia, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Philadelphia? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Major East Coast city, walkable neighborhoods, cheaper than NY/Boston, young professional growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Philadelphia? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Major East Coast city, walkable neighborhoods, cheaper than NY/Boston, young professional growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to philadelphia pa',
       'philadelphia pa movers',
@@ -109,7 +109,7 @@ export const philadelphiaPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Philadelphia delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast Corridor routes into Philadelphia. Use our room-by-room calculator to document cubic feet and estimated weight — include basement storage, rooftop deck furniture, and home-office setups common among remote-work households and young professionals. Send the same inventory to every carrier you compare.',
         'Ask about Philadelphia urban and metro logistics. Center City high-rises require COI filings, freight elevator reservations, and loading-dock scheduling with building management. Historic rowhomes in Rittenhouse, Fitler Square, and South Philadelphia frequently need shuttle trucks on narrow streets and parking permits from the Philadelphia Parking Authority. Fishtown and Northern Liberties conversions may have tight stairwells and limited truck staging. I-76 Schuylkill Expressway and I-95 congestion routinely delays delivery windows during rush hour — confirm arrival clauses in writing. Month-end lease turnover (especially August and May) compresses carrier availability — book early.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments.',
@@ -118,7 +118,7 @@ export const philadelphiaPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Philadelphia metro',
       paragraphs: [
-        'Philadelphia County is coterminous with the City of Philadelphia and serves ZIP 19103, Center City, Rittenhouse Square, Fishtown, Northern Liberties, University City, Manayunk, South Philadelphia, and the full urban footprint. Montgomery, Bucks, Delaware, and Chester counties capture Main Line suburbs, King of Prussia corporate corridors, and family-friendly inventory for households who want metro access without city density. Our Philadelphia County directory lists local and regional movers with FMCSA licensing, Google ratings, and urban cost guides — including teams experienced with rowhome stairwell protocols, parking permit coordination, and Center City high-rise deliveries.',
+        'Philadelphia County is coterminous with the City of Philadelphia and serves ZIP 19103, Center City, Rittenhouse Square, Fishtown, Northern Liberties, University City, Manayunk, South Philadelphia, and the full urban footprint. Montgomery, Bucks, Delaware, and Chester counties capture Main Line suburbs, King of Prussia corporate corridors, and family-friendly inventory for households who want metro access without city density. Our Philadelphia County directory lists local and regional movers with public registration records where available and urban cost guides — including teams experienced with rowhome stairwell protocols, parking permit coordination, and Center City high-rise deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Boston, California, and Florida into the I-95 Northeast Corridor. Pair a reputable interstate linehaul carrier with a Philadelphia-area local crew for final-mile shuttle service when your rowhome street, Center City building, or Main Line gated community requires it. Households still weighing Pennsylvania corridors should cross-link to our Pittsburgh guide for tech-and-healthcare affordability, our Harrisburg guide for state-government employment, our Allentown guide for Lehigh Valley comparison, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 19103.',
         'Philadelphia\'s Penn Medicine and Jefferson Health campuses, Center City finance employment, and Fishtown-Northern Liberties revitalization shape neighborhood demand across the metro. Young professionals cluster in Fishtown, Northern Liberties, and Graduate Hospital. Healthcare workers target University City and Center City hospital proximity. Families frequently choose Main Line suburbs in Montgomery and Delaware counties for school quality while maintaining SEPTA commute access. Wherever you land in the Philadelphia metro, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const philadelphiaPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const philadelphiaPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Philadelphia?',
       answer:
-        'From New York, New Jersey, Boston, California, Maryland, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,800 for full-service interstate transport in 2026 — reflecting Philadelphia premium pricing relative to other Pennsylvania destinations. Final price depends on exact volume, packing services, rowhome or high-rise accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Boston, California, Maryland, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,800 for full-service interstate transport in 2026 — reflecting Philadelphia premium pricing relative to other Pennsylvania destinations. Final price depends on exact volume, packing services, rowhome or high-rise accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Philadelphia compare to New York for moving costs?',

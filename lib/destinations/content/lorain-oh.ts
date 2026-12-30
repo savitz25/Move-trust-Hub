@@ -7,7 +7,7 @@ export const lorainOhContent: CityHubContent = {
     title:
       'Moving to Lorain, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lorain in Lorain County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Lake Erie port city, waterfront parks, short Cleveland commutes, Ohio Silicon Heartland affordability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lorain in Lorain County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Lake Erie port city, waterfront parks, short Cleveland commutes, Ohio Silicon Heartland affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lorain oh',
       'lorain oh movers',
@@ -110,7 +110,7 @@ export const lorainOhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lorain delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Great Lakes corridors into Lorain County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among Michigan and Pennsylvania spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Lorain County and Lake Erie logistics. Lakefront properties frequently require shuttle trucks and careful routing around Lakeview Park summer traffic. Historic downtown walk-ups may need narrow-street staging. Lake-effect snow windows on I-90 affect winter delivery scheduling November–March — book early during peak season and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ohio-bound shipments from Illinois, Michigan, Pennsylvania, Florida, and California.',
@@ -119,7 +119,7 @@ export const lorainOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lorain corridor',
       paragraphs: [
-        'Lorain County is the primary jurisdiction for Lorain city (ZIP 44052), Elyria, Avon, Sheffield Lake, and the greater I-90 Cleveland-corridor market. Our Lorain County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lorain lakefront shuttle deliveries, South Lorain bungalow accessorial protocols, and Cleveland-corridor closing coordination.',
+        'Lorain County is the primary jurisdiction for Lorain city (ZIP 44052), Elyria, Avon, Sheffield Lake, and the greater I-90 Cleveland-corridor market. Our Lorain County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Lorain lakefront shuttle deliveries, South Lorain bungalow accessorial protocols, and Cleveland-corridor closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Lorain I-90 corridor. Pair a reputable interstate linehaul carrier with a Lorain County local crew for final-mile shuttle service when your lakefront property, walk-up, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Sandusky guide for Erie County maritime tourism comparison, our Hamilton guide for Butler County creative-river living, our Springfield guide for Clark County affordability, our Lima guide for Allen County budget positioning, our Pennsylvania Erie guide for cross-state Great Lakes comparison, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 44052.',
         'Cleveland-corridor commuting, Lake Erie waterfront recreation, and Ohio Silicon Heartland manufacturing spillover shape neighborhood preferences across Lorain. Cleveland-commuter households often target Lakeview Park and South Lorain inventory for I-90 access. Lakefront buyers gravitate toward Sheffield Lake and waterfront-adjacent corridors. Families frequently choose established suburban blocks in Elyria and Avon spillover zones. Wherever you land in Lorain County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -183,12 +183,12 @@ export const lorainOhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -235,7 +235,7 @@ export const lorainOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lorain?',
       answer:
-        'From Illinois, Michigan, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakefront or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Michigan, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakefront or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lorain compare to Cleveland for moving costs?',

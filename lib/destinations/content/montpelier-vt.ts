@@ -7,7 +7,7 @@ export const montpelierVtContent: CityHubContent = {
     title:
       'Moving to Montpelier, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Montpelier in Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic state capital, government jobs, arts scene. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Montpelier in Washington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic state capital, government jobs, arts scene. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to montpelier vt',
       'montpelier vt movers',
@@ -109,7 +109,7 @@ export const montpelierVtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Montpelier delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Washington County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, studio equipment, and patio furniture common among government and arts relocations. Send the same inventory to every carrier you compare.',
         'Ask about Washington County and Montpelier capital-city logistics. College Hill walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks. Legislative session closing clusters (January–May and summer transitions) compress carrier availability on Route 2 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Vermont-bound shipments from Massachusetts, New York, Rhode Island, and beyond.',
@@ -118,7 +118,7 @@ export const montpelierVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Montpelier corridor',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Montpelier city (ZIP 05602), Barre, Waterbury, and surrounding capital-region communities. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian walk-up deliveries, State Street shuttle accessorial protocols, and capital-corridor staging.',
+        'Washington County is the primary jurisdiction for Montpelier city (ZIP 05602), Barre, Waterbury, and surrounding capital-region communities. Our Washington County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Victorian walk-up deliveries, State Street shuttle accessorial protocols, and capital-corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Montpelier capital corridor. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow historic street requires it. Households still weighing Vermont corridors should cross-link to our Burlington guide for Champlain Valley comparison, our Middlebury guide for college-town charm, our Brattleboro guide for southern gateway living, our Rutland guide for affordable mountain access, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05602.',
         'State government hiring, nonprofit sector demand, and Massachusetts-New York arts spillover shape neighborhood preferences across Montpelier. Government professionals often target State Street and Berlin Street corridors for civic proximity. Arts-community buyers frequently choose College Hill and downtown walkable inventory. Families gravitate toward Northfield Street residential streets. Wherever you land in Montpelier, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const montpelierVtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const montpelierVtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Montpelier?',
       answer:
-        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or Victorian accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or Victorian accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Montpelier compare to Burlington for moving costs?',

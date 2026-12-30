@@ -7,7 +7,7 @@ export const wasillaAkContent: CityHubContent = {
     title:
       'Moving to Wasilla, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wasilla in Matanuska-Susitna Borough? Compare FMCSA-verified movers, estimate Alaska Highway interstate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Mat-Su Valley, affordable land, family-focused. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wasilla in Matanuska-Susitna Borough? Compare movers’ FMCSA records, estimate Alaska Highway interstate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Mat-Su Valley, affordable land, family-focused. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wasilla ak',
       'wasilla ak movers',
@@ -113,7 +113,7 @@ export const wasillaAkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Wasilla delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Alaska-bound corridors into the Mat-Su Valley. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, shop tools, outdoor gear, and acreage-living setups common among Washington and Texas spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Wasilla and Mat-Su Valley logistics. Lower 48 shipments transit Canada via the Alaska Highway — confirm whether your quote includes Canada transit permits and summer-window delivery commitments. Acreage properties frequently require shuttle trucks on gravel driveways with limited trailer turnaround. New-build subdivisions may have unfinished access roads that affect delivery scheduling. Book early during May–September peak season and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alaska-bound shipments from Washington, California, Texas, and Colorado.',
@@ -124,7 +124,7 @@ export const wasillaAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Wasilla corridor',
       paragraphs: [
-        'Matanuska-Susitna Borough is the primary jurisdiction for Wasilla city (ZIP 99654) and Palmer. Our Mat-Su Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with acreage shuttle deliveries, gravel-driveway accessorial protocols, and cross-state corporate closing coordination from Washington and California origins.',
+        'Matanuska-Susitna Borough is the primary jurisdiction for Wasilla city (ZIP 99654) and Palmer. Our Mat-Su Borough directory lists local and regional movers with public registration records where available and borough cost guides — including teams experienced with acreage shuttle deliveries, gravel-driveway accessorial protocols, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Mat-Su Valley Road System corridor. Pair a reputable interstate linehaul carrier with a Mat-Su Borough local crew for final-mile shuttle service when your acreage property, gravel driveway, or new-build access road requires it. Households still weighing Alaska corridors should cross-link to our Anchorage guide for urban hub comparison, our Palmer guide for agricultural heritage, our Fairbanks guide for Interior university culture, our Juneau guide for state-capital employment, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99654.',
         'Family-focused living, acreage affordability, and Anchorage employment reach shape neighborhood preferences across Wasilla. Families often target Meadow Lakes and Parks Highway subdivisions for land access and school community culture. Remote workers gravitate toward acreage parcels with shop space and mountain views. Anchorage commuters frequently choose Wasilla over Anchorage proper for housing value while keeping medical and defense employment within daily reach. Wherever you land in Wasilla, equal cubic-footage quotes and written gravel-driveway access disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -173,12 +173,12 @@ export const wasillaAkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const wasillaAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Wasilla?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, acreage or suburban accessorials, Alaska Highway routing, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, acreage or suburban accessorials, Alaska Highway routing, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Wasilla compare to Palmer for moving costs?',

@@ -192,7 +192,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cowlitz: {
@@ -209,7 +209,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   grant: {
@@ -226,7 +226,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   franklin: {
@@ -243,7 +243,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lewis: {
@@ -260,7 +260,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   island: {
@@ -278,7 +278,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Naval base and military moves near NAS Whidbey require coordination — confirm credentials.',
       'Confirm insurance for high-value island homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   chelan: {
@@ -295,7 +295,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak tourist seasons (June–August) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   clallam: {
@@ -312,7 +312,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Ferry and regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak tourist seasons (June–August) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'grays-harbor': {
@@ -329,7 +329,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mason: {
@@ -346,7 +346,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural roads and waterfront access impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value waterfront and rural homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'walla-walla': {
@@ -363,7 +363,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   stevens: {
@@ -380,7 +380,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural and mountain-road traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural homes.',
       'Book early for peak seasons (May–September) and winter-weather changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kittitas: {
@@ -397,7 +397,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'I-90 corridor traffic impacts scheduling — confirm crew arrival windows.',
       'University term changeover creates seasonal demand spikes — book early around semester start and end.',
       'Confirm insurance for high-value homes.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   whitman: {
@@ -414,7 +414,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'University term changeover creates seasonal demand spikes — book early around semester start and end.',
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   douglas: {
@@ -431,7 +431,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   okanogan: {
@@ -448,7 +448,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural and mountain-road traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   jefferson: {
@@ -465,7 +465,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Ferry and regional traffic significantly impacts scheduling — confirm crew arrival windows and peninsula access.',
       'Confirm insurance for high-value waterfront and historic homes.',
       'Book early for peak tourist seasons (June–August) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   klickitat: {
@@ -482,7 +482,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Gorge and regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural and river-view homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pacific: {
@@ -499,7 +499,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Coastal and regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value coastal homes.',
       'Book early for peak tourist seasons (June–August) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   asotin: {
@@ -516,7 +516,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   adams: {
@@ -533,7 +533,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'san-juan': {
@@ -550,7 +550,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Ferry schedules significantly impact scheduling — confirm crew arrival windows and inter-island logistics.',
       'Confirm insurance for high-value waterfront and island homes.',
       'Book early for peak tourist seasons (June–August) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'pend-oreille': {
@@ -567,7 +567,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural and lake-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural and lakefront homes.',
       'Book early for peak seasons (May–September) and winter-weather changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   skamania: {
@@ -584,7 +584,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Gorge and bridge-crossing traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural and river-view homes.',
       'Book early for peak tourist seasons (June–August) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lincoln: {
@@ -601,7 +601,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural-road traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   ferry: {
@@ -618,7 +618,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Remote mountain-road access impacts scheduling — confirm crew arrival windows and route feasibility.',
       'Confirm insurance for high-value rural homes.',
       'Book early for peak seasons (May–September) and winter-weather changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wahkiakum: {
@@ -635,7 +635,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural and river-road traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural and waterfront homes.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   columbia: {
@@ -652,7 +652,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   garfield: {
@@ -669,7 +669,7 @@ export const washingtonCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural-road traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value rural homes.',
       'Book early for peak seasons (May–September) and harvest-season changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

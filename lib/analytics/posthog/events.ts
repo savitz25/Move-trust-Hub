@@ -3,6 +3,7 @@ export const TRUSTHUB_HUB = 'move' as const;
 export const TRUSTHUB_EVENTS = {
   SEARCH_SUBMITTED: 'search_submitted',
   SEARCH_RESULTS_RETURNED: 'search_results_returned',
+  SEARCH_NEEDS_CLARIFICATION: 'search_needs_clarification',
   PROFILE_VIEWED: 'profile_viewed',
   // Canonical My TrustHub Save contract, mirrored from Ask's contract. A
   // profile_saved event is emitted only after the parent acknowledges the save.
@@ -14,6 +15,11 @@ export const TRUSTHUB_EVENTS = {
 } as const;
 
 export type TrustHubEventName = (typeof TRUSTHUB_EVENTS)[keyof typeof TRUSTHUB_EVENTS];
+
+/** Quote-check and compare events already sent to GA. Mirror those names into PostHog. */
+export function isMirroredProductEvent(name: string): boolean {
+  return name === 'compare_session_multi' || name.startsWith('move_quote_check_');
+}
 
 export type TrustHubEventProperties = {
   hub: typeof TRUSTHUB_HUB;

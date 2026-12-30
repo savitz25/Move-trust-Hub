@@ -7,7 +7,7 @@ export const columbiaMoContent: CityHubContent = {
     title:
       'Moving to Columbia, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbia in Boone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-value consensus king, Mizzou intellectual culture, Farmers Market downtown energy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbia in Boone County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-value consensus king, Mizzou intellectual culture, Farmers Market downtown energy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbia mo',
       'columbia missouri movers',
@@ -109,7 +109,7 @@ export const columbiaMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Columbia delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-70 and central Missouri corridor routes into Boone County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among Mizzou relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Boone County and Columbia logistics. East Campus walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks near Mizzou. Old Southwest historic streets often need HOA move-day coordination and tree-canopy clearance planning. Mizzou semester closing clusters (August and December) and summer family relocations (May–September) compress carrier availability along Broadway and Providence corridors — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Illinois, Kansas, Arkansas, Texas, California, and Florida.',
@@ -118,7 +118,7 @@ export const columbiaMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Columbia corridor',
       paragraphs: [
-        'Boone County is the primary jurisdiction for Columbia (ZIP 65201) and surrounding central Missouri communities along the Mizzou and I-70 corridors. Our Boone County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with East Campus walk-up deliveries, Old Southwest shuttle staging, and Scott Boulevard corridor suburban accessorial protocols.',
+        'Boone County is the primary jurisdiction for Columbia (ZIP 65201) and surrounding central Missouri communities along the Mizzou and I-70 corridors. Our Boone County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with East Campus walk-up deliveries, Old Southwest shuttle staging, and Scott Boulevard corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Midwest lanes from Illinois, Kansas, Arkansas, and Texas into the Columbia central Missouri corridor. Pair a reputable interstate linehaul carrier with a Boone County local crew for final-mile shuttle service when your East Campus walk-up, Old Southwest narrow street, or Scott Boulevard cul-de-sac requires it. Households still weighing Missouri destinations should cross-link to our Lee\'s Summit guide for premier Kansas City suburb comparison, our Kansas City guide for riverfront-and-Northland cultural scale, our O\'Fallon guide for St. Louis master-planned family corridors, our Springfield guide for Ozark urban affordability, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 65201.',
         'Mizzou employment density, Veterans United and Boone Hospital hiring, and Illinois-Kansas affordable-housing spillover shape neighborhood preferences across Columbia. University professionals often target East Campus and Old Southwest for walk-to-campus proximity and Farmers Market downtown access. Families prioritizing suburban inventory gravitate toward the Scott Boulevard corridor and Stephens Lake Park neighborhoods while preserving Boone County school catchments. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Columbia, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const columbiaMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const columbiaMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Columbia?',
       answer:
-        'From Illinois, Kansas, Arkansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Campus or Scott Boulevard accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Arkansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Campus or Scott Boulevard accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Columbia compare to Lee\'s Summit for moving costs?',

@@ -7,7 +7,7 @@ export const vancouverWaContent: CityHubContent = {
     title:
       'Moving to Vancouver, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Vancouver in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tax-straddling sanctuary, Columbia River, Fisher\'s Landing, downtown Vancouver WA. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Vancouver in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tax-straddling sanctuary, Columbia River, Fisher\'s Landing, downtown Vancouver WA. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to vancouver wa',
       'vancouver washington movers',
@@ -109,7 +109,7 @@ export const vancouverWaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Vancouver delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-5 and Clark County corridor routes into Vancouver. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among Portland spillover relocations and California inbound households. Send the same inventory to every carrier you compare.',
         'Ask about Clark County and Vancouver Southwest Washington logistics. Fisher\'s Landing cul-de-sacs frequently require shuttle trucks and staging on narrow blocks when 53-foot trailers cannot navigate tree-canopy approaches. Downtown Vancouver WA deliveries often need narrow-street shuttle coordination and Main Street parking restrictions during summer event weekends. Clark County school-year closing clusters (May and August) and Fisher\'s Landing builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Columbia River hillside properties frequently need driveway-grade disclosure and shuttle staging on arterial roads — share property requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Washington-bound shipments from California, Oregon, Idaho, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const vancouverWaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Vancouver Clark County corridor',
       paragraphs: [
-        'Clark County is the primary jurisdiction for Vancouver (ZIP 98660), Camas, Washougal, and surrounding Southwest Washington communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Fisher\'s Landing cul-de-sac shuttle deliveries, downtown Vancouver WA narrow-street protocols, and Columbia River hillside accessorial requirements.',
+        'Clark County is the primary jurisdiction for Vancouver (ZIP 98660), Camas, Washougal, and surrounding Southwest Washington communities. Our Clark County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Fisher\'s Landing cul-de-sac shuttle deliveries, downtown Vancouver WA narrow-street protocols, and Columbia River hillside accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Vancouver Clark County corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your Fisher\'s Landing cul-de-sac, downtown Vancouver WA townhome, or Columbia River hillside property requires it. Households still weighing Washington destinations should cross-link to our Seattle guide for urban Puget Sound comparison, our Bellevue guide for tech-and-luxury Eastside inventory, our Redmond guide for Microsoft campus corridors, our Tacoma guide for gritty-chic maritime affordability, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98660.',
         'Portland employment spillover, Clark County school-boundary demand, and Oregon-California affordable-housing migration shape neighborhood preferences across Vancouver. Corporate professionals often target Fisher\'s Landing and downtown Vancouver WA for school-outcome prestige and deliberate I-5 bridge commute alignment toward Portland employers. Families prioritizing Columbia River recreation gravitate toward waterfront corridors while preserving Clark County catchments. California, Texas, New York, and Florida remote workers frequently choose Clark County ranches for newer-build inventory at lower carrying costs than Seattle-Bellevue metros — Vancouver\'s tax-straddling sanctuary positioning is a deliberate financial trade households model alongside moving costs. Wherever you land in Vancouver, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const vancouverWaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const vancouverWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Vancouver?',
       answer:
-        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Fisher\'s Landing or downtown Vancouver WA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Fisher\'s Landing or downtown Vancouver WA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Vancouver compare to Portland for moving costs?',

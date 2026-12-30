@@ -12,6 +12,7 @@ import { buildSaferLookupUrl, resolveCarrierPreview, type FmcsaPreview } from '@
 import { findCompanyByCarrierNumber } from '@/lib/verify-dot/directory-lookup';
 import { lookupFmcsaForSuggestion } from '@/lib/suggestions/fmcsa-lookup';
 import { logDotVerification } from '@/lib/verify-dot/log';
+import { describeAuthorityLoad, type StoredAuthorityRecord } from '@/lib/verify-dot/authority-load';
 import { logger } from '@/lib/logging/logger';
 
 export type VerifyDotNameCandidate = {
@@ -36,6 +37,11 @@ export type VerifyDotResult = {
   directorySlug?: string;
   directoryName?: string;
   logged?: boolean;
+  authorityLookup?: {
+    status: 'live' | 'missing' | 'not_authorized';
+    reason?: string;
+  };
+  storedAuthority?: StoredAuthorityRecord | null;
 };
 
 export type NameStateSearchResult = {
@@ -52,6 +58,58 @@ function clientIpFromHeaders(headerStore: Headers): string | null {
     headerStore.get('x-real-ip') ||
     null
   );
+}
+
+function hasText(value: unknown): boolean {
+  return typeof value === 'string' && value.trim().length > 0;
+}
+
+function fallbackAuthorityStatus(data: {
+  authorityStatus?: string | null;
+  fmcsaPreview?: (FmcsaPreview & {
+    commonAuthorityStatus?: string | null;
+    contractAuthorityStatus?: string | null;
+    brokerAuthorityStatus?: string | null;
+  }) | null;
+  fmcsaRaw?: Record<string, unknown> | null;
+}): string | undefined {
+  const preview = data.fmcsaPreview;
+  const raw = data.fmcsaRaw;
+  const status = data.authorityStatus ?? preview?.authorityStatus;
+  if (typeof status !== 'string' || !status.trim()) return undefined;
+
+  const explicitCodes = [
+    preview?.commonAuthorityStatus,
+    preview?.contractAuthorityStatus,
+    preview?.brokerAuthorityStatus,
+    raw?.commonAuthorityStatus,
+    raw?.contractAuthorityStatus,
+    raw?.brokerAuthorityStatus,
+  ].some(hasText);
+  const supplemental = raw?._supplemental;
+  const explicitRows =
+    supplemental && typeof supplemental === 'object'
+      ? Array.isArray((supplemental as { authority?: unknown }).authority) &&
+        (supplemental as { authority: unknown[] }).authority.length > 0
+      : false;
+  const normalized = status.trim().toLowerCase();
+
+  // fmcsaPreviewFromSnapshot derives these census labels when no OA fields exist.
+  if (!explicitCodes && !explicitRows && /^(active|inactive|registered)$/i.test(normalized)) {
+    return undefined;
+  }
+
+  // Labeled authority text is explicit even when the source did not expose raw codes.
+  if (
+    explicitCodes ||
+    explicitRows ||
+    /(?:common|contract|broker)\s*:/i.test(status) ||
+    /not authorized|no authority|authorized|none/i.test(status)
+  ) {
+    return status.trim();
+  }
+
+  return undefined;
 }
 
 export async function searchCarriersByNameState(
@@ -141,18 +199,27 @@ export async function verifyCarrierNumber(
     const integrity=directory.preview.identifierIntegrity;
     return {success:true,displayNumber:carrier.display,numberType:carrier.type,preview:{legalName:directory.name,usdot:integrity.corroboratedUsdot??undefined,source:'directory',identifierIntegrity:integrity},directorySlug:directory.slug,directoryName:directory.name,identifierIntegrity:integrity,saferUrl:integrity.officialUrl??undefined,submittedIdentifierUrl:buildSaferLookupUrl(carrier),logged};
   }
-  const { saferUrl, preview: basePreview } = await resolveCarrierPreview(
+  const { saferUrl, preview: basePreview, lookup } = await resolveCarrierPreview(
     carrier,
     directory.preview
   );
+  let effectiveLookupReason = lookup.reason;
 
   let preview: FmcsaPreview | null = basePreview;
+  const preservedOutOfService = basePreview?.outOfService;
 
   if (!directory.slug) {
     const fmcsa = await lookupFmcsaForSuggestion(parsedInput.data.query);
     if (fmcsa?.fmcsaPreview?.legalName) {
-      preview = fmcsa.fmcsaPreview;
+      const authorityStatus = fallbackAuthorityStatus(fmcsa);
+      preview = {
+        ...fmcsa.fmcsaPreview,
+        authorityStatus,
+        outOfService: fmcsa.fmcsaPreview.outOfService ?? preservedOutOfService,
+      };
+      if (authorityStatus) effectiveLookupReason = 'ok';
     } else if (fmcsa?.legalName) {
+      const authorityStatus = fallbackAuthorityStatus(fmcsa);
       preview = {
         legalName: fmcsa.legalName,
         dbaName: fmcsa.dbaName ?? undefined,
@@ -160,11 +227,13 @@ export async function verifyCarrierNumber(
         phone: fmcsa.phone ?? undefined,
         usdot: fmcsa.usdot ?? (carrier.type === 'DOT' ? carrier.value : undefined),
         mcNumber: fmcsa.mcNumber ?? (carrier.type === 'MC' ? carrier.value : undefined),
-        authorityStatus: fmcsa.authorityStatus ?? undefined,
+        authorityStatus,
         allowedToOperate: fmcsa.allowedToOperate ?? undefined,
         safetyRating: fmcsa.safetyRating ?? undefined,
+        outOfService: preservedOutOfService,
         source: 'fmcsa_api',
       };
+      if (authorityStatus) effectiveLookupReason = 'ok';
     } else if (!preview?.legalName && basePreview?.legalName) {
       preview = basePreview;
     }
@@ -184,11 +253,84 @@ export async function verifyCarrierNumber(
 
   const integrity=directory.preview?.identifierIntegrity;
   if(integrity && preview) preview={...preview,mcNumber:undefined,identifierIntegrity:integrity};
+  if (directory.preview && preview && !integrity) {
+    const liveEvidence =
+      effectiveLookupReason === 'ok' || effectiveLookupReason === 'no_authority_fields';
+    preview = {
+      ...preview,
+      legalName: directory.preview.legalName ?? preview.legalName,
+      dbaName: directory.preview.dbaName ?? preview.dbaName,
+      usdot: directory.preview.usdot ?? preview.usdot,
+      mcNumber: directory.preview.mcNumber ?? preview.mcNumber,
+      entityType: directory.preview.entityType ?? preview.entityType,
+      authorityStatus: liveEvidence ? preview.authorityStatus : undefined,
+      commonAuthorityStatus: liveEvidence ? preview.commonAuthorityStatus : undefined,
+      contractAuthorityStatus: liveEvidence ? preview.contractAuthorityStatus : undefined,
+      brokerAuthorityStatus: liveEvidence ? preview.brokerAuthorityStatus : undefined,
+      supplementalAuthorityStatus: liveEvidence ? preview.supplementalAuthorityStatus : undefined,
+      supplementalAuthorityType: liveEvidence ? preview.supplementalAuthorityType : undefined,
+      storedAuthorityStatus: liveEvidence
+        ? preview.storedAuthorityStatus
+        : directory.preview.authorityStatus ?? preview.authorityStatus,
+      storedAuthorityAsOf: liveEvidence
+        ? preview.storedAuthorityAsOf
+        : directory.preview.storedAuthorityAsOf,
+      safetyRating: directory.preview.safetyRating ?? preview.safetyRating,
+      powerUnits: directory.preview.powerUnits ?? preview.powerUnits,
+      usdotStatus: liveEvidence ? preview.usdotStatus : undefined,
+      statusCode: liveEvidence ? preview.statusCode : undefined,
+      storedUsdotStatus: liveEvidence
+        ? preview.storedUsdotStatus
+        : directory.preview.usdotStatus ?? preview.usdotStatus,
+      allowedToOperate: liveEvidence ? preview.allowedToOperate : undefined,
+      storedAllowedToOperate: liveEvidence
+        ? preview.storedAllowedToOperate
+        : directory.preview.allowedToOperate ?? preview.allowedToOperate,
+      outOfService: liveEvidence ? preview.outOfService : undefined,
+      storedOutOfService: liveEvidence
+        ? preview.storedOutOfService
+        : directory.preview.outOfService ?? preview.outOfService,
+    };
+  }
+
+  const authority = describeAuthorityLoad({
+    usdot: carrier.type === 'DOT' ? carrier.value : preview?.usdot ?? directory.preview?.usdot ?? null,
+    preview,
+    safetyRating: preview?.safetyRating ?? null,
+    lookupReason:
+      effectiveLookupReason === 'ok' ? 'no_authority_fields' : effectiveLookupReason,
+    storedAuthority:
+      preview?.storedAuthorityStatus
+        ? {
+            text: preview.storedAuthorityStatus,
+            asOfLabel: preview.storedAuthorityAsOf
+              ? new Date(preview.storedAuthorityAsOf).toLocaleDateString('en-US', {
+                  month: 'short',
+                  day: 'numeric',
+                  year: 'numeric',
+                  timeZone: 'UTC',
+                })
+              : 'date unavailable',
+          }
+        : null,
+  });
+  const apiLookupFailed =
+    effectiveLookupReason !== 'ok' && effectiveLookupReason !== 'no_authority_fields';
+  if (authority.status === 'missing' || apiLookupFailed) {
+    logger.warn('dot.fmcsa_authority_lookup_failed', {
+      numberType: carrier.type,
+      reason:
+        authority.status === 'missing' ? authority.reason ?? effectiveLookupReason : effectiveLookupReason,
+      httpStatus: lookup.httpStatus,
+    });
+  }
+
   logger.info('dot.verification_completed', {
     numberType: carrier.type,
     logged,
     hasPreview: Boolean(preview),
     inDirectory: Boolean(directory.slug),
+    authorityStatus: authority.status,
   });
 
   return {
@@ -202,5 +344,10 @@ export async function verifyCarrierNumber(
     directorySlug: directory.slug,
     directoryName: directory.name,
     logged,
+    authorityLookup: {
+      status: authority.status,
+      reason: authority.reason,
+    },
+    storedAuthority: authority.storedAuthority,
   };
 }

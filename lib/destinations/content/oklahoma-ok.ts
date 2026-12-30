@@ -30,7 +30,7 @@ export const oklahomaClusterContent: OklahomaClusterContent = {
     title:
       'Moving to Oklahoma (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Oklahoma inbound moving guides for Oklahoma City, Tulsa, Edmond, Norman, Broken Arrow, Jenks, and Stillwater. Affordable living, energy & aerospace jobs, FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Oklahoma inbound moving guides for Oklahoma City, Tulsa, Edmond, Norman, Broken Arrow, Jenks, and Stillwater. Affordable living, energy & aerospace jobs, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to oklahoma',
       'oklahoma movers',
@@ -44,7 +44,7 @@ export const oklahomaClusterContent: OklahomaClusterContent = {
     canonicalPath: '/moving-to/oklahoma',
   },
   heroSubheadline:
-    'Oklahoma ranks among the most affordable high-growth inbound destinations in the South Central and Midwest corridors for 2026 — drawing Texas, California, Colorado, and Missouri households with low cost of living, energy and aerospace employment, MAPS-funded urban revitalization in OKC, Tulsa\'s arts-and-culture renaissance, and top-ranked suburban school districts. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Oklahoma ranks among the most affordable high-growth inbound destinations in the South Central and Midwest corridors for 2026 — drawing Texas, California, Colorado, and Missouri households with low cost of living, energy and aerospace employment, MAPS-funded urban revitalization in OKC, Tulsa\'s arts-and-culture renaissance, and top-ranked suburban school districts. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Oklahoma City\'s booming metro with Bricktown and Scissortail Park, Tulsa\'s Gathering Place and Art Deco skyline, Edmond\'s top-ranked schools, Norman\'s University of Oklahoma campus energy, Broken Arrow\'s Rose District affordability, Jenks\' upscale Riverwalk lifestyle, or Stillwater\'s practical OSU college-town stability, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Oklahoma moves involve South Central logistics that generic guides overlook: tornado-season contingency planning, summer heat loading windows, new-build subdivision shuttle requirements in fast-growing suburbs, and I-35 / I-44 corridor scheduling between OKC and Tulsa — factors our city guides surface so you can plan with confidence.',
@@ -110,7 +110,7 @@ export const oklahomaClusterContent: OklahomaClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Oklahoma delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 and I-44 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Oklahoma-specific accessorials. New construction streets in Edmond, Broken Arrow, and Jenks may require shuttle trucks. Downtown OKC and Tulsa condos need elevator COI paperwork. Tornado-season contingency clauses and summer heat scheduling are legitimate cost drivers — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -128,17 +128,17 @@ export const oklahomaClusterContent: OklahomaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Oklahoma County local movers',
-      description: 'Oklahoma City metro vetted movers with FMCSA data.',
+      description: 'Oklahoma City metro checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/oklahoma',
     },
     {

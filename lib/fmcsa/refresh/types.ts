@@ -11,11 +11,13 @@ export type FmcsaCarrierSnapshot = {
   mcNumber?: string;
   legalName?: string;
   dbaName?: string;
-  allowedToOperate: boolean;
+  allowedToOperate: boolean | null;
   authorityActive: boolean;
   outOfService: boolean;
   safetyRating: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';
-  complaintsLast12m: number;
+  /** Verified complaints-API count. Null when the lookup failed or was not run. */
+  complaintsLast12m: number | null;
+  complaintEvidence?: import('@/lib/fmcsa/complaint-evidence').FmcsaComplaintEvidence;
   shipments: number;
   revocationDate?: string | null;
   commonAuthorityStatus?: string;
@@ -40,6 +42,8 @@ export type CompanyRefreshRow = {
   data_hash: string | null;
   fmcsa_last_checked: string | null;
   fmcsa_raw?: Record<string, unknown> | null;
+  /** Row version for the guarded fmcsa_raw write (lib/fmcsa/fmcsa-raw-write.mjs). */
+  updated_at?: string | null;
   services?: string[] | null;
   reputation_score: number;
   overall_rating: number | null;

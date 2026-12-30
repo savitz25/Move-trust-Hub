@@ -7,7 +7,7 @@ export const minotNdContent: CityHubContent = {
     title:
       'Moving to Minot, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Minot in Ward County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Magic City, Minot Air Force Base, Roosevelt Park Zoo, North Hill, South Hill. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Minot in Ward County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Magic City, Minot Air Force Base, Roosevelt Park Zoo, North Hill, South Hill. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to minot nd',
       'minot north dakota movers',
@@ -109,7 +109,7 @@ export const minotNdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Minot delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-29 and US-2 corridor routes into Minot. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, snow blowers, hunting gear, and outdoor recreation equipment common among Minot AFB relocations and Montana spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Ward County and Minot logistics. North Hill bluff properties frequently require long carries up graded driveways and careful staging on narrow hilltop roads. South Hill cul-de-sacs often need shuttle trucks and tree-canopy clearance planning. Minot AFB PCS closing clusters (May–September and winter holiday windows) and summer family relocations compress carrier availability along Broadway and base corridor routes — book early and confirm delivery spread windows in writing. Base housing office coordination and Souris River flood-season awareness (March–May) are standard on Minot deliveries — disclose military housing status and property grade before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for North Dakota-bound shipments from Minnesota, South Dakota, Montana, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const minotNdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Minot corridor',
       paragraphs: [
-        'Ward County is the primary jurisdiction for Minot (ZIP 58701) and surrounding north-central plains communities along the I-29, US-2, and US-83 corridors. Our Ward County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with North Hill bluff long carries, South Hill shuttle staging, Minot AFB corridor suburban accessorial protocols, and Magic City downtown narrow-street deliveries.',
+        'Ward County is the primary jurisdiction for Minot (ZIP 58701) and surrounding north-central plains communities along the I-29, US-2, and US-83 corridors. Our Ward County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with North Hill bluff long carries, South Hill shuttle staging, Minot AFB corridor suburban accessorial protocols, and Magic City downtown narrow-street deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from Minnesota, South Dakota, Montana, California, Texas, New York, and Florida into the Minot Magic City corridor. Pair a reputable interstate linehaul carrier with a Ward County local crew for final-mile shuttle service when your North Hill bluff home, South Hill cul-de-sac, or Minot AFB corridor ranch requires it. Households still weighing North Dakota destinations should cross-link to our Fargo guide for Silicon Prairie economic powerhouse comparison, our West Fargo guide for family-suburb builder inventory, our Grand Forks guide for UND academic culture, our Wahpeton guide for affordable tech-ed capital value, our Bismarck guide for Missouri River capital stability, our Mandan guide for historic western alternative corridors, our Williston guide for Bakken energy employment comparison, our Dickinson guide for Badlands gateway lifestyle, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58701.',
         'Minot AFB employment density, Trinity Health and regional healthcare hiring, and Montana-South Dakota affordable-housing spillover shape neighborhood preferences across the Magic City. Military families often target the AFB corridor and South Hill for base-proximate access and established school catchments. North Hill households prioritize hilltop views, Souris River valley recreation, and Roosevelt Park Zoo walkable culture. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though at energy-western tier pricing that reflects north-central plains inbound demand. Wherever you land in Minot, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -187,12 +187,12 @@ export const minotNdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -235,7 +235,7 @@ export const minotNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Minot?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, North Hill or Minot AFB accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, North Hill or Minot AFB accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Minot compare to Williston for moving costs?',

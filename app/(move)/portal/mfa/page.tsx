@@ -35,7 +35,7 @@ export default async function PortalMfaPage({
       </p>
       <h1 className="mt-2 text-2xl font-semibold tracking-tight self-start">Verify it&apos;s you</h1>
       <p className="mt-2 text-sm text-muted-foreground self-start mb-8">
-        Signed in as <strong className="text-foreground">{user.email}</strong>. Complete 2FA to open
+        Signed in as <strong className="ph-no-capture text-foreground" data-ph-mask="">{user.email}</strong>. Complete 2FA to open
         the Verified Mover Portal.
       </p>
       <PortalMfaChallenge nextPath={safeNext} factorId={status.factorId} />

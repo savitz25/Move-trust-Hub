@@ -7,7 +7,7 @@ export const stateCollegePaContent: CityHubContent = {
     title:
       'Moving to State College, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to State College in Centre County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Penn State University hub, educated population, robust college-town economy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to State College in Centre County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Penn State University hub, educated population, robust college-town economy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to state college pa',
       'state college pa movers',
@@ -109,7 +109,7 @@ export const stateCollegePaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a State College delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Central PA corridors into Centre County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Penn State faculty relocations and Philadelphia spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Centre County and Penn State calendar logistics. Late-August move-in week (typically the week before fall classes) compresses carrier availability on Atherton Street, College Avenue, and campus-adjacent neighborhoods — avoid this window unless unavoidable, and book months ahead if you must. New-construction streets in Ferguson and Patton townships may prohibit 53-foot trailers. Downtown walk-up apartments frequently require stairwell equipment and long carries. Confirm delivery spread windows in writing and disclose academic-calendar constraints to your carrier.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from Philadelphia, New York, and beyond.',
@@ -118,7 +118,7 @@ export const stateCollegePaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the State College corridor',
       paragraphs: [
-        'Centre County is the primary jurisdiction for State College borough (ZIP 16801), Bellefonte, Boalsburg, Ferguson Township, Patton Township, and the greater Penn State and Route 322 corridor. Our Centre County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university move-in week scheduling, new-subdivision protocols, and Bellefonte historic-district deliveries.',
+        'Centre County is the primary jurisdiction for State College borough (ZIP 16801), Bellefonte, Boalsburg, Ferguson Township, Patton Township, and the greater Penn State and Route 322 corridor. Our Centre County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with university move-in week scheduling, new-subdivision protocols, and Bellefonte historic-district deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Philadelphia, Pittsburgh, New York, Maryland, and Pennsylvania into the I-99 and Route 322 Central PA corridor. Pair a reputable interstate linehaul carrier with a Centre County local crew for final-mile shuttle service when your subdivision, downtown walk-up, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Harrisburg Capital Region guide, our Lancaster guide, our Carlisle & Mechanicsburg guide, our Pittsburgh guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 16801.',
         'Penn State faculty hiring, Mount Nittany Medical Center recruitment, and State College Area School District demand shape neighborhood preferences across Centre County. University employees often target College Heights, Park Forest, and campus-adjacent neighborhoods. Healthcare professionals frequently choose inventory near the hospital corridor. Families with school-age children cluster in Ferguson and Patton township subdivisions. Bellefonte attracts buyers wanting historic architecture with State College amenities minutes away. Wherever you land in Centre County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const stateCollegePaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const stateCollegePaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to State College?',
       answer:
-        'From Philadelphia, Pittsburgh, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Philadelphia, Pittsburgh, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does State College compare to Harrisburg for moving costs?',

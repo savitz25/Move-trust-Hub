@@ -7,7 +7,7 @@ export const sanAntonioTxContent: CityHubContent = {
     title:
       'Moving to San Antonio, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to San Antonio? Compare FMCSA-verified movers serving Bexar County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to San Antonio? Compare movers’ FMCSA records for Bexar County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to san antonio tx',
       'san antonio movers',
@@ -25,7 +25,7 @@ export const sanAntonioTxContent: CityHubContent = {
       '2026 interstate moving costs to San Antonio TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'San Antonio — home of the Alamo, the River Walk, and Joint Base San Antonio — combines military PCS volume, family-friendly affordability, and historic charm south of the Austin–DFW price curve with no state income tax in 2026. California, Illinois, Florida, and Colorado consistently rank among the largest origin states for military families, retirees, and households seeking Texas lifestyle at lower housing costs than coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Bexar County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'San Antonio — home of the Alamo, the River Walk, and Joint Base San Antonio — combines military PCS volume, family-friendly affordability, and historic charm south of the Austin–DFW price curve with no state income tax in 2026. California, Illinois, Florida, and Colorado consistently rank among the largest origin states for military families, retirees, and households seeking Texas lifestyle at lower housing costs than coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Bexar County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are reporting for a Joint Base San Antonio PCS assignment, relocating from Los Angeles or Chicago for lower taxes and family-friendly neighborhoods, or moving a multigenerational household from Florida into a Stone Oak or Alamo Heights suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. San Antonio moves involve South Texas logistics that generic state guides overlook: I-35 and I-10 corridor congestion, military PCS season peaks May through August, historic-district access constraints near the River Walk and King William, and summer family relocation volume — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const sanAntonioTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a San Antonio delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on San Antonio routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage storage, patio furniture, home-office setups, and military household goods when applicable. Send the same inventory to every carrier you compare.',
         'Ask about historic, military, and suburban logistics. River Walk and King William properties may need shuttle trucks on narrow historic streets. Joint Base San Antonio deliveries require coordination with housing office timelines and base access protocols. Stone Oak and suburban master-planned communities often need HOA move-in scheduling. These accessorials are standard in the San Antonio metro — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For military PCS moves, confirm whether your carrier understands government bill of lading requirements and weight allowance documentation.',
@@ -116,7 +116,7 @@ export const sanAntonioTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the San Antonio metro',
       paragraphs: [
-        'Bexar County is the primary jurisdiction for San Antonio, the River Walk, Alamo Heights, Stone Oak, and the consolidated city\'s full urban and suburban footprint. Comal County to the northeast serves New Braunfels and Canyon Lake spillover for families prioritizing Hill Country access and growing suburban inventory along I-35. Guadalupe County to the east covers Schertz, Cibolo, and Seguin for households comparing affordable suburban alternatives east of the metro core. Our Bexar County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS deliveries and historic-district protocols.',
+        'Bexar County is the primary jurisdiction for San Antonio, the River Walk, Alamo Heights, Stone Oak, and the consolidated city\'s full urban and suburban footprint. Comal County to the northeast serves New Braunfels and Canyon Lake spillover for families prioritizing Hill Country access and growing suburban inventory along I-35. Guadalupe County to the east covers Schertz, Cibolo, and Seguin for households comparing affordable suburban alternatives east of the metro core. Our Bexar County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with military PCS deliveries and historic-district protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, Florida, and Colorado into South Texas. Pair a reputable interstate linehaul carrier with a Bexar County local crew for final-mile shuttle service when your River Walk property, base housing area, or Stone Oak gated community requires it. Cross-link to our Austin and Houston guides if you are still deciding between San Antonio affordability and other Texas metros.',
       ],
     },
@@ -137,7 +137,7 @@ export const sanAntonioTxContent: CityHubContent = {
     },
     {
       title: 'Browse Bexar County local movers',
-      description: '10+ vetted companies with River Walk, military PCS, and suburban move experience.',
+      description: '10+ checked companies with River Walk, military PCS, and suburban move experience.',
       href: '/local-movers/texas/bexar',
     },
     {
@@ -167,12 +167,12 @@ export const sanAntonioTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

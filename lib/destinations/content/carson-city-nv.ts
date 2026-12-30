@@ -7,7 +7,7 @@ export const carsonCityNvContent: CityHubContent = {
     title:
       'Moving to Carson City, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Carson City in the capital corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic capital, Eagle Valley, state government, Kit Carson Trail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Carson City in the capital corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic capital, Eagle Valley, state government, Kit Carson Trail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to carson city nv',
       'carson city movers',
@@ -109,7 +109,7 @@ export const carsonCityNvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Carson City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on US-50, I-580, and capital-corridor routes into Carson City. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, ski and outdoor recreation gear common among California spillover households and Eagle Valley mountain-lifestyle relocations. Send the same inventory to every carrier you compare.',
         'Ask about capital-corridor and Carson City logistics. Eagle Valley foothill properties frequently require shuttle trucks and staging on graded driveways when 53-foot trailers cannot navigate mountain approaches. Historic downtown walk-ups often need narrow-street shuttle coordination and Kit Carson Trail pedestrian-zone parking restrictions during legislative session peaks. Capital-corridor school-year closing clusters (May and August) and Eagle Valley builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Winter US-50 and I-580 mountain-pass closures can delay deliveries November through March — confirm contingency language before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nevada-bound shipments from California, Arizona, Texas, Utah, New York, and Florida.',
@@ -118,7 +118,7 @@ export const carsonCityNvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Carson City corridor',
       paragraphs: [
-        'Carson City is an independent consolidated municipality and county — the primary jurisdiction for Carson City (ZIP 89701) and surrounding Eagle Valley capital-region communities. Our Carson City directory lists local and regional movers with FMCSA licensing, Google ratings, and capital-corridor cost guides — including teams experienced with historic downtown narrow-street shuttle deliveries, Eagle Valley foothill protocols, and Kit Carson Trail adjacency accessorial requirements.',
+        'Carson City is an independent consolidated municipality and county — the primary jurisdiction for Carson City (ZIP 89701) and surrounding Eagle Valley capital-region communities. Our Carson City directory lists local and regional movers with public registration records where available and capital-corridor cost guides — including teams experienced with historic downtown narrow-street shuttle deliveries, Eagle Valley foothill protocols, and Kit Carson Trail adjacency accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western lanes from California, Arizona, Texas, and Utah into the Carson City capital corridor. Pair a reputable interstate linehaul carrier with a Carson City local crew for final-mile shuttle service when your Eagle Valley foothill home, historic downtown walk-up, or Kit Carson Trail adjacency property requires it. Households still weighing Nevada destinations should cross-link to our Reno guide for Biggest Little City tech-hub reinvention comparison, our Sparks guide for East-Reno Sparks Marina accessibility, our Incline Village guide for Lake Tahoe alpine luxury inventory, our Henderson guide for Clark County family gold standard, our Summerlin guide for Red Rock Canyon luxury master-plan living, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89701.',
         'State government employment density, Eagle Valley lifestyle demand, and California affordable-housing spillover shape neighborhood preferences across Carson City. Government professionals and contractors often target historic downtown and Kit Carson Trail corridors for walkable capital-city culture and deliberate state employment alignment. Families prioritizing mountain views gravitate toward Eagle Valley subdivisions while preserving capital-corridor school catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Johnson Lane spillover and Eagle Valley ranches for larger-lot inventory at lower carrying costs than coastal metros — though still at capital-corridor premiums versus rural eastern Nevada alternatives. Wherever you land in Carson City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const carsonCityNvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const carsonCityNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Carson City?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Eagle Valley or historic downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Eagle Valley or historic downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Carson City compare to Reno for moving costs?',

@@ -7,7 +7,7 @@ export const slidellLaContent: CityHubContent = {
     title:
       'Moving to Slidell, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Slidell in St. Tammany Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful Northshore nature community, Lake Pontchartrain access, New Orleans commute option. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Slidell in St. Tammany Parish? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful Northshore nature community, Lake Pontchartrain access, New Orleans commute option. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to slidell la',
       'slidell la movers',
@@ -109,7 +109,7 @@ export const slidellLaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Slidell delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Gulf Coast corridors into St. Tammany Parish. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, outdoor recreation gear, and patio furniture common among Texas and Mississippi spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Slidell and Northshore logistics. Causeway bridge traffic can affect delivery windows when carriers route from Jefferson Parish or eastern origins. Bayou-adjacent and Eden Isles properties frequently require long driveway carries and careful staging. Hurricane-season scheduling (June–November) may compress carrier availability. Texas and Florida transfer clusters (May–September) increase I-10 demand — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Louisiana-bound shipments from Texas, Florida, California, and Mississippi.',
@@ -118,7 +118,7 @@ export const slidellLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Slidell corridor',
       paragraphs: [
-        'St. Tammany Parish is the primary jurisdiction for Slidell city (ZIP 70458) and Mandeville. Our St. Tammany Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with Causeway corridor deliveries, bayou-adjacent long carries, and cross-state closing coordination from Texas and Mississippi origins.',
+        'St. Tammany Parish is the primary jurisdiction for Slidell city (ZIP 70458) and Mandeville. Our St. Tammany Parish directory lists local and regional movers with public registration records where available and parish cost guides — including teams experienced with Causeway corridor deliveries, bayou-adjacent long carries, and cross-state closing coordination from Texas and Mississippi origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Slidell Northshore corridor. Pair a reputable interstate linehaul carrier with a St. Tammany local crew for final-mile shuttle service when your waterfront property, long driveway, or Causeway traffic window requires it. Households still weighing Louisiana corridors should cross-link to our Mandeville guide for affluent waterfront schools, our Metairie guide for #1-ranked Jefferson Parish value, our Kenner guide for airport-accessible affordability, our Lafayette guide for Cajun Country cultural capital, our Baton Rouge guide for capital-region employment, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70458.',
         'Peaceful nature-community living, Lake Pontchartrain access, and St. Tammany school reputation shape neighborhood preferences across Slidell. Families often target Gause Boulevard corridor subdivisions for school access and commute flexibility. Outdoor enthusiasts gravitate toward Eden Isles and bayou-adjacent inventory for recreation proximity. Professionals keeping optional New Orleans employment frequently choose Olde Towne or I-10 corridor homes with Causeway reach. Wherever you land in Slidell, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const slidellLaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const slidellLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Slidell?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or bayou accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or bayou accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Slidell compare to Mandeville for moving costs?',

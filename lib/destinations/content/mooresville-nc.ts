@@ -7,7 +7,7 @@ export const mooresvilleNcContent: CityHubContent = {
     title:
       'Moving to Mooresville, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Mooresville? Compare FMCSA-verified movers serving Iredell County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Mooresville? Compare movers’ FMCSA records for Iredell County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to mooresville nc',
       'mooresville movers',
@@ -25,7 +25,7 @@ export const mooresvilleNcContent: CityHubContent = {
       '2026 interstate moving costs to Mooresville NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Mooresville — the gateway to Lake Norman and one of Charlotte metro\'s fastest-growing lakefront corridors — combines waterfront lifestyle, family-friendly Iredell County schools, and a manageable Charlotte commute along I-77. New York, New Jersey, Florida, and Ohio consistently rank among the largest origin states for families, remote workers, and retirees seeking lake access without Uptown Charlotte density. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Iredell County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Mooresville — the gateway to Lake Norman and one of Charlotte metro\'s fastest-growing lakefront corridors — combines waterfront lifestyle, family-friendly Iredell County schools, and a manageable Charlotte commute along I-77. New York, New Jersey, Florida, and Ohio consistently rank among the largest origin states for families, remote workers, and retirees seeking lake access without Uptown Charlotte density. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Iredell County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Ohio for Lake Norman waterfront living, moving a young family from New Jersey into a Brawley School Road corridor subdivision, or accepting a Charlotte-area corporate transfer while targeting lakefront Iredell County inventory, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Mooresville moves involve Lake Norman logistics that generic Charlotte guides overlook: I-77 rush-hour congestion between Mooresville and Uptown, peninsula and lakefront shuttle-truck requirements, narrow waterfront driveways, and summer lake-season inbound peaks (May–August) that compress delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const mooresvilleNcContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Mooresville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Lake Norman routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, dock furniture, patio sets, and boating accessories common in lakefront households. Send the same inventory to every carrier you compare.',
         'Ask about lakefront and suburban logistics. Peninsula homes often require shuttle trucks because 53-foot trailers cannot navigate narrow lake roads or steep driveways. Gated lake communities may require HOA move-day scheduling and prohibit large trailers on interior streets. New-build subdivisions along Brawley School Road may have construction-zone access constraints. These accessorials are standard in Mooresville — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For waterfront closings, confirm whether your carrier coordinates delivery timing with your closing attorney and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const mooresvilleNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage on Lake Norman',
       paragraphs: [
-        'Iredell County is the primary jurisdiction for Mooresville, Lake Norman\'s eastern and central shores, and the region\'s highest-volume lakefront delivery corridor. Mecklenburg County spillover to the south covers Davidson and the Lake Norman southern shore for households comparing Charlotte metro lakefront against Iredell County inventory. Our Iredell County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with peninsula shuttle protocols and waterfront driveway constraints.',
+        'Iredell County is the primary jurisdiction for Mooresville, Lake Norman\'s eastern and central shores, and the region\'s highest-volume lakefront delivery corridor. Mecklenburg County spillover to the south covers Davidson and the Lake Norman southern shore for households comparing Charlotte metro lakefront against Iredell County inventory. Our Iredell County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with peninsula shuttle protocols and waterfront driveway constraints.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and Ohio into the Piedmont. Pair a reputable interstate linehaul carrier with an Iredell County local crew for final-mile shuttle service when your peninsula road, gated lake community, or narrow waterfront driveway requires it. Cross-link to our Charlotte and Raleigh–Durham guides if you are still deciding between Uptown Charlotte, Lake Norman lakefront, and Research Triangle employment.',
       ],
     },
@@ -162,12 +162,12 @@ export const mooresvilleNcContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

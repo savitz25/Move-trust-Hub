@@ -7,7 +7,7 @@ export const fishersInContent: CityHubContent = {
     title:
       'Moving to Fishers, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fishers in Hamilton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #2 ranked U.S. city, tech and entrepreneurial hub, Geist Reservoir, family-friendly corridors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fishers in Hamilton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. #2 ranked U.S. city, tech and entrepreneurial hub, Geist Reservoir, family-friendly corridors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fishers in',
       'fishers in movers',
@@ -109,7 +109,7 @@ export const fishersInContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fishers delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Indianapolis-metro corridors into Hamilton County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Illinois and California spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Fishers and Geist Reservoir logistics. Waterfront properties frequently require shuttle trucks and careful driveway staging near retaining walls and limited access points. New-construction cul-de-sacs may need long carries from street parking. Illinois and California corporate transfer clusters (May–September) compress carrier availability on I-69 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Indiana-bound shipments from Illinois, California, Ohio, and beyond.',
@@ -118,7 +118,7 @@ export const fishersInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Fishers corridor',
       paragraphs: [
-        'Hamilton County is the primary jurisdiction for Fishers city (ZIP 46038), Carmel, and Noblesville. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Geist Reservoir shuttle deliveries, new-construction cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and California origins.',
+        'Hamilton County is the primary jurisdiction for Fishers city (ZIP 46038), Carmel, and Noblesville. Our Hamilton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Geist Reservoir shuttle deliveries, new-construction cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, California, Ohio, and Florida into the Fishers Indianapolis-metro corridor. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your Geist waterfront property, narrow street, or new-build cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Carmel guide for #1-ranked master-planned comparison, our Indianapolis guide for capital-city living, our Noblesville guide for historic county-seat character, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46038.',
         'Tech-and-entrepreneurial employment, Geist Reservoir lifestyle, and family-friendly suburban growth shape neighborhood preferences across Fishers. Families often target Fall Creek Township and I-69 corridor subdivisions for Hamilton Southeastern school access and trail connectivity. Waterfront buyers gravitate toward Geist-adjacent inventory with marina proximity. Professionals frequently choose Nickel Plate District blocks near revitalized downtown walkability. Wherever you land in Fishers, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const fishersInContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const fishersInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fishers?',
       answer:
-        'From Illinois, California, Ohio, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Geist waterfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, California, Ohio, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Geist waterfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Fishers compare to Carmel for moving costs?',

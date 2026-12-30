@@ -7,7 +7,7 @@ export const greenwichCtContent: CityHubContent = {
     title:
       'Moving to Greenwich, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Greenwich in Fairfield County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-exclusive Gold Coast estates, private beaches, backcountry acreage, highest CT moving costs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Greenwich in Fairfield County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-exclusive Gold Coast estates, private beaches, backcountry acreage, highest CT moving costs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to greenwich ct',
       'greenwich ct movers',
@@ -109,7 +109,7 @@ export const greenwichCtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Greenwich estate delivery',
       paragraphs: [
-        'Start with FMCSA verification — then go further. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. For Greenwich estate moves, also confirm experience with high-value inventory, antique handling, and gated-property protocols. Move Trust Hub surfaces FMCSA data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification — then go further. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. For Greenwich estate moves, also confirm experience with high-value inventory, antique handling, and gated-property protocols. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes with specialty item disclosure. Lowball phone estimates are especially dangerous on Greenwich routes where wine cellars, art collections, and estate-scale garages inflate cubic footage beyond typical suburban assumptions. Use our room-by-room calculator to document cubic feet and estimated weight — include every outbuilding, pool house, and basement wine storage. Send the same inventory to every carrier you compare.',
         'Ask about Greenwich-specific estate logistics. Backcountry gated driveways frequently require shuttle trucks staged at property entrances with long carries exceeding a quarter mile. Belle Haven waterfront compounds may involve association access rules and narrow coastal roads. Historic Old Greenwich colonials often need antique handling and stairwell equipment constraints. Merritt Parkway commercial vehicle restrictions can force alternate routing that extends transit spreads. Gold Coast closing season (May–September) compresses specialty crew availability — book 8–12 weeks ahead and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate in-home survey — strongly recommended for Greenwich estates — offer the strongest price protection for Connecticut-bound shipments from New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const greenwichCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Greenwich Gold Coast corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Greenwich (ZIP 06830), Stamford, Westport, Darien, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with estate driveway shuttles, Belle Haven waterfront access, and backcountry long-carry staging.',
+        'Fairfield County is the primary jurisdiction for Greenwich (ZIP 06830), Stamford, Westport, Darien, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with estate driveway shuttles, Belle Haven waterfront access, and backcountry long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Gold Coast lanes from New York, New Jersey, Florida, and California into Fairfield County. Pair a reputable interstate linehaul carrier with a Fairfield County local crew experienced in estate final-mile logistics when your backcountry gate, Belle Haven compound, or Old Greenwich village street requires specialty shuttle service. Households still weighing Gold Coast destinations should cross-link to our Stamford guide for corporate tower comparison, our Westport guide for coastal chic inventory, our Fairfield guide for university-town value, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06830.',
         'Hedge-fund corridor wealth, private-school enrollment cycles, and Manhattan spillover buying shape neighborhood preferences across Greenwich. Finance professionals often target backcountry for privacy and acreage. Manhattan spillover buyers frequently choose Old Greenwich and Riverside for village walkability with Metro-North access. Waterfront seekers gravitate toward Belle Haven association inventory at the town\'s price apex. Wherever you land in Greenwich, equal cubic-footage quotes, specialty packing disclosure, and written accessorial line items remain the best defense against delivery-day disputes on Connecticut\'s most expensive moving market.',
       ],
@@ -170,12 +170,12 @@ export const greenwichCtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,7 +228,7 @@ export const greenwichCtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Greenwich?',
       answer:
-        'From New York, New Jersey, Massachusetts, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $15,500 for full-service interstate transport in 2026 — Connecticut\'s highest band. Estate accessorials, specialty packing, and backcountry shuttle fees push many Greenwich deliveries above this range. Use our calculator for your specific inventory, then compare trusted movers in our directory with in-home survey follow-up.',
+        'From New York, New Jersey, Massachusetts, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $15,500 for full-service interstate transport in 2026 — Connecticut\'s highest band. Estate accessorials, specialty packing, and backcountry shuttle fees push many Greenwich deliveries above this range. Use our calculator for your specific inventory, then compare listed movers in our directory with in-home survey follow-up.',
     },
     {
       question: 'Why are Greenwich moving costs the highest in Connecticut?',

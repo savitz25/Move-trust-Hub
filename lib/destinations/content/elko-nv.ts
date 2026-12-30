@@ -7,7 +7,7 @@ export const elkoNvContent: CityHubContent = {
     title:
       'Moving to Elko, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elko in Northeastern Nevada? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mountainous rural workhorse, gold mining corridor, Jarbidge wilderness proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elko in Northeastern Nevada? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Mountainous rural workhorse, gold mining corridor, Jarbidge wilderness proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elko nv',
       'elko nevada movers',
@@ -109,7 +109,7 @@ export const elkoNvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Elko delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 and northeastern Nevada corridor routes into Elko. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, ranch tools, outdoor recreation gear, and home-office setups common among mining-industry transfers and Utah border-state households. Send the same inventory to every carrier you compare.',
         'Ask about Elko County and northeastern Nevada logistics. Ranch-country addresses frequently require shuttle trucks, rural long carries, and staging when 53-foot trailers cannot navigate steep or unpaved driveway approaches. Mining-transfer closings often need tight employment-aligned delivery windows during May–September peak clusters. Elko County school-year closing dates (May and August) and Utah spillover volume compress carrier availability on I-80 routes — book early and confirm delivery spread windows in writing. Jarbidge wilderness corridor properties may need winter mountain-pass contingency language — disclose rural access constraints before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nevada-bound shipments from California, Arizona, Texas, Utah, New York, and Florida.',
@@ -118,7 +118,7 @@ export const elkoNvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elko corridor',
       paragraphs: [
-        'Elko County is the primary jurisdiction for Elko (ZIP 89801) and surrounding northeastern Nevada communities. Our Elko County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with ranch-country long carries, mining-transfer closing-date coordination, and downtown Elko neighborhood delivery protocols.',
+        'Elko County is the primary jurisdiction for Elko (ZIP 89801) and surrounding northeastern Nevada communities. Our Elko County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with ranch-country long carries, mining-transfer closing-date coordination, and downtown Elko neighborhood delivery protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-80 lanes from California, Utah, and Texas into the Elko northeastern Nevada corridor. Pair a reputable interstate linehaul carrier with an Elko County local crew for final-mile shuttle service when your ranch-country acreage, mining-transfer home, or rural driveway requires it. Households still weighing Nevada destinations should cross-link to our Reno guide for Biggest Little City tech-hub comparison, our Carson City guide for Eagle Valley capital stability, our Mesquite guide for Clark County retirement corridors, our Henderson guide for Las Vegas metro family inventory, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89801.',
         'Gold-mining employment demand, Utah border-state spillover, and ranch-country lifestyle preferences shape neighborhood choices across Elko. Mining professionals often target downtown Elko and mining-transfer subdivisions for employment-aligned closing dates and I-80 corridor access. Ranch-country households gravitate toward acreage parcels with Jarbidge wilderness recreation proximity. California, Texas, Utah, New York, and Florida remote workers frequently choose Elko subdivisions for rural inventory at lower carrying costs than coastal metros — at genuine Northeastern Nevada affordability versus Reno or Las Vegas alternatives. Wherever you land in Elko, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const elkoNvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -220,7 +220,7 @@ export const elkoNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Elko?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, ranch-country or mining-transfer accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, ranch-country or mining-transfer accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Elko compare to Reno for moving costs?',

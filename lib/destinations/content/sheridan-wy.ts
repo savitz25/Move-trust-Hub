@@ -7,7 +7,7 @@ export const sheridanWyContent: CityHubContent = {
     title:
       'Moving to Sheridan, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sheridan in Sheridan County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Refined Western oasis, Bighorn Mountains, Downtown Sheridan, Coffeen Avenue, Big Horn Avenue, Kendrick Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sheridan in Sheridan County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Refined Western oasis, Bighorn Mountains, Downtown Sheridan, Coffeen Avenue, Big Horn Avenue, Kendrick Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sheridan wy',
       'sheridan wyoming movers',
@@ -109,7 +109,7 @@ export const sheridanWyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Sheridan delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 routes into Sheridan. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, horse tack, patio furniture, and outdoor recreation gear common among mountain-lifestyle relocations and Montana spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Sheridan County and Sheridan logistics. Coffeen Avenue cul-de-sacs frequently require shuttle trucks and staging on narrow blocks when 53-foot trailers cannot navigate tree-canopy approaches. Downtown Sheridan walk-ups often need narrow-street shuttle coordination and WYO Rodeo festival-weekend parking restrictions. Sheridan County school-year closing clusters (May and August) compress carrier availability — book early and confirm delivery spread windows in writing. Bighorn Mountains pass weather closures between November and March require flexible delivery scheduling — disclose your closing date constraints before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wyoming-bound shipments from Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const sheridanWyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Sheridan corridor',
       paragraphs: [
-        'Sheridan County is the primary jurisdiction for Sheridan (ZIP 82801) and surrounding Bighorn foothills Wyoming communities. Our Sheridan County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Coffeen Avenue cul-de-sac shuttle deliveries, Downtown Sheridan narrow-street protocols, and Big Horn Avenue tree-canopy accessorial requirements.',
+        'Sheridan County is the primary jurisdiction for Sheridan (ZIP 82801) and surrounding Bighorn foothills Wyoming communities. Our Sheridan County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Coffeen Avenue cul-de-sac shuttle deliveries, Downtown Sheridan narrow-street protocols, and Big Horn Avenue tree-canopy accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-90 lanes from Montana, Colorado, Utah, and Idaho into the Sheridan Bighorn corridor. Pair a reputable interstate linehaul carrier with a Sheridan County local crew for final-mile shuttle service when your Coffeen Avenue cul-de-sac, Downtown Sheridan walk-up, or Big Horn Avenue ranch requires it. Households still weighing Wyoming destinations should cross-link to our Cody guide for Yellowstone gateway comparison, our Buffalo guide for base-of-the-Bighorns value play, our Casper guide for North Platte practical hub inventory, our Cheyenne guide for capital-region Front Range adjacency, our Jackson guide for Jackson Hole alpine premium comparison, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82801.',
         'Bighorn Mountains recreation demand, Sheridan County school-boundary stability, and Montana-Colorado affordable-housing spillover shape neighborhood preferences across Sheridan. Healthcare professionals often target Coffeen Avenue and Big Horn Avenue for established inventory and deliberate downtown commute alignment. Families prioritizing Kendrick Park recreation gravitate toward park-adjacent corridors while preserving Sheridan County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Downtown Sheridan and Coffeen Avenue inventory for refined mountain-town character at lower carrying costs than coastal metros — though still at Sheridan County premiums versus central-basin alternatives. Wherever you land in Sheridan, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const sheridanWyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -230,7 +230,7 @@ export const sheridanWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sheridan?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Coffeen Avenue or Downtown Sheridan accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Coffeen Avenue or Downtown Sheridan accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Sheridan compare to Cody for moving costs?',

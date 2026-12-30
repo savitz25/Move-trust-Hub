@@ -7,7 +7,7 @@ export const boxElderSdContent: CityHubContent = {
     title:
       'Moving to Box Elder, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Box Elder in Pennington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Booming military corridor, Ellsworth Air Force Base, B-1 bomber community. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Box Elder in Pennington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Booming military corridor, Ellsworth Air Force Base, B-1 bomber community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to box elder sd',
       'box elder south dakota movers',
@@ -109,7 +109,7 @@ export const boxElderSdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Box Elder delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 corridor routes into Box Elder. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and military household goods common among Ellsworth AFB PCS relocations and Wyoming spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Pennington County and Box Elder military-corridor logistics. B-1 bomber community cul-de-sacs frequently require shuttle trucks and staging on narrow blocks when 53-foot trailers cannot navigate tree-canopy approaches. Ellsworth AFB housing deliveries often need base housing office coordination and restricted gate-access scheduling. Pennington County PCS peak seasons (May through September) and Liberty Boulevard builder closings compress carrier availability — book early and confirm delivery spread windows in writing. Master-planned HOA move-day reservations and gate coordination are standard in Liberty Boulevard and B-1 bomber community subdivisions — disclose HOA requirements and PCS orders before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for South Dakota-bound shipments from Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const boxElderSdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Box Elder corridor',
       paragraphs: [
-        'Pennington County is the primary jurisdiction for Box Elder (ZIP 57719), Rapid City, and surrounding Black Hills gateway communities along the I-90 corridor. Our Pennington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Ellsworth AFB housing office coordination, B-1 bomber community cul-de-sac shuttle deliveries, and Liberty Boulevard builder-subdivision accessorial requirements.',
+        'Pennington County is the primary jurisdiction for Box Elder (ZIP 57719), Rapid City, and surrounding Black Hills gateway communities along the I-90 corridor. Our Pennington County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Ellsworth AFB housing office coordination, B-1 bomber community cul-de-sac shuttle deliveries, and Liberty Boulevard builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled western lanes from Wyoming, Colorado, Nebraska, and Texas into the Box Elder Pennington corridor. Pair a reputable interstate linehaul carrier with a Pennington County local crew for final-mile shuttle service when your B-1 bomber community cul-de-sac, Ellsworth AFB housing unit, or Liberty Boulevard HOA-gated home requires it. Households still weighing South Dakota destinations should cross-link to our Rapid City guide for Black Hills gateway and Mount Rushmore corridor comparison, our Spearfish guide for northern Black Hills alpine sanctuary inventory, our Sioux Falls guide for Minnehaha County economic powerhouse alternatives, our Watertown guide for eastern Glacial Lakes recreation corridors, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57719.',
         'Ellsworth AFB employment density, B-1 bomber community housing demand, and Wyoming-Colorado affordable-housing spillover shape neighborhood preferences across Box Elder. Military families often target base-adjacent housing and B-1 bomber community subdivisions for squadron proximity and deliberate school-boundary alignment. Wyoming and Colorado spillover buyers frequently choose Liberty Boulevard colonials for newer-build inventory at meaningful value versus Front Range alternatives. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Rapid City-adjacent townhomes for Black Hills recreation access at lower carrying costs than coastal metros — though still at growth-and-military premiums versus rural eastern-SD alternatives. Wherever you land in Box Elder, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const boxElderSdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -220,7 +220,7 @@ export const boxElderSdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Box Elder?',
       answer:
-        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, B-1 bomber community or Ellsworth AFB accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, B-1 bomber community or Ellsworth AFB accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Box Elder compare to Rapid City for moving costs?',

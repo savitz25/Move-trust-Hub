@@ -54,7 +54,8 @@ export function DataRefreshButtons({ companyId, onRefreshed, onListItemUpdated }
     <div className="space-y-4">
       <p className="text-sm text-muted-foreground">
         Pull fresh data from external sources. Each action is idempotent and updates only
-        verification fields — FMCSA licensing data is never overwritten by Google or BBB pulls.
+        verification fields — FMCSA licensing data is never overwritten by Google pulls.
+        BBB API ingestion is disabled; stored BBB rows stay as they are.
       </p>
 
       <div className="grid gap-3 sm:grid-cols-2">
@@ -109,7 +110,7 @@ export function DataRefreshButtons({ companyId, onRefreshed, onListItemUpdated }
           variant="outline"
           className="h-auto justify-start gap-3 border-[#0A2540]/15 py-3 text-left"
           disabled={disabled}
-          title="Scrape BBB public profile for rating and accreditation"
+          title="BBB API ingestion is disabled. Historical BBB records are not changed."
           onClick={() => run('bbb', () => refreshCompanyBbbAction(companyId))}
         >
           {active === 'bbb' ? (
@@ -118,9 +119,9 @@ export function DataRefreshButtons({ companyId, onRefreshed, onListItemUpdated }
             <Shield className="h-5 w-5 shrink-0 text-[#0A2540]" />
           )}
           <span>
-            <span className="block font-semibold text-[#0A2540]">Scrape Fresh BBB Data</span>
+            <span className="block font-semibold text-[#0A2540]">BBB ingestion disabled</span>
             <span className="block text-xs font-normal text-muted-foreground">
-              Letter grade, accreditation, profile URL
+              Historical BBB records are not changed
             </span>
           </span>
         </Button>
@@ -129,7 +130,7 @@ export function DataRefreshButtons({ companyId, onRefreshed, onListItemUpdated }
           type="button"
           className="h-auto justify-start gap-3 bg-[#0A2540] py-3 text-left hover:bg-[#0A2540]/90"
           disabled={disabled}
-          title="Run FMCSA, Google, and BBB refresh sequentially"
+          title="Run FMCSA and Google refresh sequentially. BBB ingestion stays disabled."
           onClick={() =>
             run('all', () => refreshCompanyAllDataAction(companyId, { forceFmcsa: true }))
           }
@@ -142,7 +143,7 @@ export function DataRefreshButtons({ companyId, onRefreshed, onListItemUpdated }
           <span>
             <span className="block font-semibold">Refresh All Data Sources</span>
             <span className="block text-xs font-normal text-white/80">
-              DOT + Google + BBB in one pass
+              DOT + Google in one pass
             </span>
           </span>
         </Button>

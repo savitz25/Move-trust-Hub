@@ -7,7 +7,7 @@ export const noblesvilleInContent: CityHubContent = {
     title:
       'Moving to Noblesville, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Noblesville in Hamilton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic county seat, Ruoff Music Center, suburban acreage, family-friendly corridors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Noblesville in Hamilton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic county seat, Ruoff Music Center, suburban acreage, family-friendly corridors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to noblesville in',
       'noblesville in movers',
@@ -109,7 +109,7 @@ export const noblesvilleInContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Noblesville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Indianapolis-metro corridors into Hamilton County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Illinois and Ohio spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Noblesville and Hamilton County logistics. Acreage properties frequently require shuttle trucks and careful staging on long driveways with limited turnaround space. Downtown square bungalows may need long carries from street parking during event-season traffic near Ruoff Music Center. Illinois and Ohio corporate transfer clusters (May–September) compress carrier availability on I-69 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Indiana-bound shipments from Illinois, Ohio, California, and beyond.',
@@ -118,7 +118,7 @@ export const noblesvilleInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Noblesville corridor',
       paragraphs: [
-        'Hamilton County is the primary jurisdiction for Noblesville city (ZIP 46060), Carmel, and Fishers. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage shuttle deliveries, downtown narrow-street accessorial protocols, and cross-state corporate closing coordination from Illinois and Ohio origins.',
+        'Hamilton County is the primary jurisdiction for Noblesville city (ZIP 46060), Carmel, and Fishers. Our Hamilton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with acreage shuttle deliveries, downtown narrow-street accessorial protocols, and cross-state corporate closing coordination from Illinois and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Ohio, California, and Florida into the Noblesville Indianapolis-metro corridor. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your acreage property, narrow downtown street, or long driveway requires it. Households still weighing Indiana corridors should cross-link to our Carmel guide for #1-ranked master-planned comparison, our Fishers guide for tech-entrepreneurial suburban living, our Indianapolis guide for capital-city momentum, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46060.',
         'Historic county-seat charm, Ruoff Music Center culture, and suburban acreage inventory shape neighborhood preferences across Noblesville. Families often target Hazel Dell and northern corridor subdivisions for Noblesville Schools access and larger-lot living. Downtown buyers gravitate toward courthouse square blocks for walkable historic character. Professionals frequently choose White River corridor colonials near park access and I-69 employment routes. Wherever you land in Noblesville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const noblesvilleInContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const noblesvilleInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Noblesville?',
       answer:
-        'From Illinois, Ohio, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, acreage or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Ohio, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, acreage or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Noblesville compare to Carmel for moving costs?',

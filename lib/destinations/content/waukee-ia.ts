@@ -7,7 +7,7 @@ export const waukeeIaContent: CityHubContent = {
     title:
       'Moving to Waukee, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Waukee in Dallas County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Safety-first suburb, Raccoon River trail network, Kettlestone growth, Dallas County value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Waukee in Dallas County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Safety-first suburb, Raccoon River trail network, Kettlestone growth, Dallas County value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to waukee ia',
       'waukee ia movers',
@@ -109,7 +109,7 @@ export const waukeeIaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Waukee delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 corridor routes into Dallas County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, bikes and outdoor gear, and garage storage common among trail-forward households and Illinois spillover buyers. Send the same inventory to every carrier you compare.',
         'Ask about Dallas County and Waukee suburban logistics. Kettlestone and newer Centennial Park corridor subdivisions frequently require HOA move-day reservations, gate codes, and driveway weight restrictions that can add half a day to delivery coordination. Waukee Triangle mixed-use buildings may need elevator scheduling. Established cul-de-sacs along Hickman Road often need shuttle trucks when 53-foot trailers cannot navigate tight turns. Summer builder closing season (May–September) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Iowa-bound shipments from Illinois, Minnesota, Wisconsin, and beyond.',
@@ -118,7 +118,7 @@ export const waukeeIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Waukee corridor',
       paragraphs: [
-        'Dallas County is the primary jurisdiction for Waukee (ZIP 50263) and western Des Moines metro communities bordering Polk County. Our Dallas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kettlestone HOA protocols, Waukee Triangle mixed-use accessorials, and Centennial Park corridor shuttle staging.',
+        'Dallas County is the primary jurisdiction for Waukee (ZIP 50263) and western Des Moines metro communities bordering Polk County. Our Dallas County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Kettlestone HOA protocols, Waukee Triangle mixed-use accessorials, and Centennial Park corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Dallas County. Pair a reputable interstate linehaul carrier with a Dallas County local crew for final-mile shuttle service when your Kettlestone townhome, Centennial Park cul-de-sac, or Waukee Triangle building requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Ankeny guide for Polk County school-suburb growth, our Des Moines guide for capital-city riverwalk culture, our Iowa City guide for university-town alternatives, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50263.',
         'Trail-network lifestyle demand, Kettlestone development momentum, and Illinois buyer volume shape neighborhood preferences across Waukee. Active families often target Kettlestone and Centennial Park corridor inventory for trail access and school catchments. Young professionals frequently choose the Waukee Triangle for restaurant density with short commutes to West Des Moines corporate campuses. Minnesota and Wisconsin spillover buyers gravitate toward new-build inventory along the Raccoon River growth corridor. Wherever you land in Waukee, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const waukeeIaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const waukeeIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Waukee?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Kettlestone or Centennial Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Kettlestone or Centennial Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Waukee compare to West Des Moines for moving costs?',

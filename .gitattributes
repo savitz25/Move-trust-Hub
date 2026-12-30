@@ -70,3 +70,6 @@ next-env.d.ts text eol=lf
 
 # MA-MOVE-001: keep the official Massachusetts DPU CSV byte-for-byte (its SHA-256 is asserted).
 data/massachusetts/ma-move-001/*.csv -text
+# SAFER HHG backfill drafts: byte-stable SHA-256 on every checkout.
+supabase/drafts/*safer-hhg-backfill-20261223-NOT-APPLIED.sql text eol=lf
+supabase/drafts/READONLY-COUNT-mth-safer-hhg-backfill-20261223.sql text eol=lf

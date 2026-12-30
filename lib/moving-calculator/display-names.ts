@@ -101,28 +101,28 @@ export const ITEM_GROUPS: Record<string, { label: string; match: (name: string) 
 
 /** Transform raw catalog names into natural language */
 export function formatItemDisplayName(rawName: string): string {
-  let name = rawName.trim();
+  let name = rawName.trim().replace(/`+/g, "'").replace(/'S\b/g, "'s").replace(/\s{2,}/g, ' ');
 
   // Beds: "Bed, King (Mattress And Box Spring)" → "King Bed with Mattress & Box Spring"
   const bedMatch = name.match(/^Bed,\s*(.+?)(?:\s*\((.+)\))?$/i);
   if (bedMatch) {
     const size = bedMatch[1].replace(/\(.*\)/, '').trim();
-    const detail = bedMatch[2]?.replace(/And/gi, '&').trim();
-    return detail ? `${size} Bed with ${detail}` : `${size} Bed`;
+    const detail = bedMatch[2]?.replace(/\band\b/gi, '&').trim();
+    return tidyItemName(detail ? `${size} Bed with ${detail}` : `${size} Bed`);
   }
 
   // Mattresses: "Mattress Only, Queen" → "Queen Mattress"
   const mattressMatch = name.match(/^Mattress(?:\s+Only)?,\s*(.+)$/i);
-  if (mattressMatch) return `${mattressMatch[1]} Mattress`;
+  if (mattressMatch) return tidyItemName(`${mattressMatch[1]} Mattress`);
 
-  // Sofas: "Sofa, 3 Cushion" → "3-Seat Sofa"
-  const sofaMatch = name.match(/^Sofa,\s*(\d+)\s+Cushion(?:\s+(.+))?$/i);
+  // Sofas: "Sofa, 3 Cushion (Recliner's Built In)" → "3-Seat Sofa (recliners built in)"
+  const sofaMatch = name.match(/^Sofa,\s*(\d+)\s+Cushion(?:\s+Loveseat)?(?:\s*\((.+)\))?$/i);
   if (sofaMatch) {
-    const extra = sofaMatch[2] ? ` (${sofaMatch[2].replace(/'/g, '')})` : '';
-    return `${sofaMatch[1]}-Seat Sofa${extra}`;
+    const seats = sofaMatch[1];
+    const kind = /loveseat/i.test(name) ? 'Loveseat Sofa' : 'Sofa';
+    const detail = sofaDetail(sofaMatch[2]);
+    return tidyItemName(detail ? `${seats}-Seat ${kind} (${detail})` : `${seats}-Seat ${kind}`);
   }
-  const loveseatMatch = name.match(/^Sofa,\s*2 Cushion Loveseat/i);
-  if (loveseatMatch) return '2-Seat Loveseat Sofa';
 
   // Boxes: "Box, Med (3.0 Cf) 18X18X16" → "Medium Moving Box (3 cu ft)"
   const boxMatch = name.match(/^Box,\s*(.+)$/i);
@@ -137,32 +137,52 @@ export function formatItemDisplayName(rawName: string): string {
       .trim();
     const volMatch = rawName.match(/(\d+\.?\d*)\s*Cf/i);
     const vol = volMatch ? ` (${volMatch[1]} cu ft)` : '';
-    return `${label} Moving Box${vol}`;
+    return tidyItemName(`${label} Moving Box${vol}`);
   }
 
   // Pianos
   const pianoMatch = name.match(/^Piano,\s*(.+)$/i);
-  if (pianoMatch) return `${pianoMatch[1]} Piano`;
+  if (pianoMatch) return tidyItemName(`${pianoMatch[1]} Piano`);
 
   // Safes
   const safeMatch = name.match(/^Safe,\s*(.+)$/i);
-  if (safeMatch) return `${safeMatch[1]} Safe`;
+  if (safeMatch) return tidyItemName(`${safeMatch[1]} Safe`);
 
   // Generic "Type, Detail" → "Detail Type"
   const commaMatch = name.match(/^([^,]+),\s*(.+)$/);
   if (commaMatch) {
     const type = commaMatch[1].trim();
     const detail = commaMatch[2].trim();
-    if (detail.length < type.length) return `${detail} ${type}`;
-    return `${type} — ${detail}`;
+    if (detail.length < type.length) return tidyItemName(`${detail} ${type}`);
+    return tidyItemName(`${type} — ${detail}`);
   }
 
   // Title case cleanup
-  return name
-    .replace(/\bCf\b/g, 'cu ft')
-    .replace(/\bLg\b/g, 'Large')
-    .replace(/\bMed\b/g, 'Medium')
-    .replace(/\bSm\b/g, 'Small');
+  return tidyItemName(
+    name
+      .replace(/\bCf\b/g, 'cu ft')
+      .replace(/\bLg\b/g, 'Large')
+      .replace(/\bMed\b/g, 'Medium')
+      .replace(/\bSm\b/g, 'Small')
+  );
+}
+
+function sofaDetail(raw: string | undefined): string {
+  if (!raw) return '';
+  const text = raw.replace(/recliners?\s*'s?\s*built\s*in/i, 'recliners built in');
+  if (/recliners built in/i.test(text)) return 'recliners built in';
+  return text.replace(/^\(|\)$/g, '').trim();
+}
+
+/** Drop doubled parentheses, backticks, odd apostrophe capitals, and doubled spaces. */
+export function tidyItemName(value: string): string {
+  let name = value.replace(/`+/g, "'").replace(/'S\b/g, "'s");
+  let previous = '';
+  while (name !== previous) {
+    previous = name;
+    name = name.replace(/\(\(([^()]*)\)\)/g, '($1)');
+  }
+  return name.replace(/\s{2,}/g, ' ').trim();
 }
 
 export function getItemPopularity(name: string): number {

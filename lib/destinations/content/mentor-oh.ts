@@ -7,7 +7,7 @@ export const mentorOhContent: CityHubContent = {
     title:
       'Moving to Mentor, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Mentor in Lake County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked OH city, Lake Erie shoreline, excellent value, job stability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Mentor in Lake County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked OH city, Lake Erie shoreline, excellent value, job stability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to mentor oh',
       'mentor oh movers',
@@ -109,7 +109,7 @@ export const mentorOhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Mentor delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Great Lakes corridors into Lake County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Michigan and Pennsylvania spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Mentor and Lake Erie logistics. Lakefront properties frequently require shuttle trucks and careful driveway staging near seawalls and retaining walls. Suburban cul-de-sacs may need long carries from street parking. Michigan and Pennsylvania cross-border closing clusters (May–September) compress carrier availability on I-90 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ohio-bound shipments from Michigan, Pennsylvania, New York, and beyond.',
@@ -118,7 +118,7 @@ export const mentorOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Mentor corridor',
       paragraphs: [
-        'Lake County is the primary jurisdiction for Mentor city (ZIP 44060), Willoughby, and Painesville. Our Lake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Michigan and Pennsylvania origins.',
+        'Lake County is the primary jurisdiction for Mentor city (ZIP 44060), Willoughby, and Painesville. Our Lake County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with lakefront shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Michigan and Pennsylvania origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Michigan, Pennsylvania, New York, and California into the Mentor Lake Erie corridor. Pair a reputable interstate linehaul carrier with a Lake County local crew for final-mile shuttle service when your lakefront property, narrow street, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Parma guide for Cleveland-suburb comparison, our Cleveland guide for urban healthcare-hub living, our Columbus guide for Silicon Heartland growth, our Pennsylvania statewide hub, our Michigan statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 44060.',
         'Lake Erie shoreline living, healthcare and manufacturing hiring, and ranked suburban stability shape neighborhood preferences across Mentor. Families often target Headlands and Mentor Heights for school reputation and park access. Lakefront buyers gravitate toward Mentor-on-the-Lake inventory with marina proximity. Professionals frequently choose established suburban blocks near I-90 corridor employment. Wherever you land in Mentor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const mentorOhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const mentorOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Mentor?',
       answer:
-        'From Michigan, Pennsylvania, New York, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakefront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Michigan, Pennsylvania, New York, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakefront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Mentor compare to Cleveland for moving costs?',

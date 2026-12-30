@@ -7,7 +7,7 @@ export const sunPrairieWiContent: CityHubContent = {
     title:
       'Moving to Sun Prairie, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sun Prairie in Dane County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing commuter magnet northeast of Madison, builder growth, Madison metro schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sun Prairie in Dane County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing commuter magnet northeast of Madison, builder growth, Madison metro schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sun prairie wi',
       'sun prairie wisconsin movers',
@@ -109,7 +109,7 @@ export const sunPrairieWiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Sun Prairie delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-94 and US-151 corridor routes into Dane County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, snow blowers, and garage workshop equipment common among Madison corporate relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Dane County and Sun Prairie logistics. Prairie Lakes and newer northeast Madison subdivisions frequently require HOA move-day reservations, gate codes, and driveway weight restrictions that can add half a day to delivery coordination. Westside cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns. UW semester closing clusters (May and August) and Sun Prairie builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Madison metro school-year move-in windows are standard across Sun Prairie subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wisconsin-bound shipments from Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const sunPrairieWiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Sun Prairie corridor',
       paragraphs: [
-        'Dane County is the primary jurisdiction for Sun Prairie (ZIP 53590), Madison, Verona, and surrounding northeast Madison metro communities. Our Dane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Prairie Lakes HOA protocols, Westside cul-de-sac shuttle deliveries, and Sun Prairie builder-subdivision accessorial requirements.',
+        'Dane County is the primary jurisdiction for Sun Prairie (ZIP 53590), Madison, Verona, and surrounding northeast Madison metro communities. Our Dane County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Prairie Lakes HOA protocols, Westside cul-de-sac shuttle deliveries, and Sun Prairie builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-94 and US-151 lanes from Illinois, Minnesota, Michigan, and Iowa into the Sun Prairie Dane County corridor. Pair a reputable interstate linehaul carrier with a Dane County local crew for final-mile shuttle service when your Prairie Lakes new-build, Westside cul-de-sac, or northeast Madison subdivision requires it. Households still weighing Wisconsin destinations should cross-link to our Madison guide for isthmus lake culture comparison, our Verona guide for Epic Systems campus employment, our Oconomowoc guide for Milwaukee Lake Country inventory, our Green Bay guide for Titletown affordability, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53590.',
         'Madison employment density, Dane County school-boundary demand, and Illinois affordable-housing spillover shape neighborhood preferences across Sun Prairie. Corporate professionals and Epic Systems commuters often target Prairie Lakes and northeast Madison corridors for builder inventory and deliberate Madison commute alignment. Families prioritizing established school catchments gravitate toward Westside cul-de-sac corridors. California, Texas, New York, and Florida remote workers frequently choose Sun Prairie new-build inventory for lower carrying costs than coastal metros — though still at Madison metro tier pricing versus western Wisconsin alternatives. Wherever you land in Sun Prairie, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const sunPrairieWiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -220,7 +220,7 @@ export const sunPrairieWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sun Prairie?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Prairie Lakes or Westside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Prairie Lakes or Westside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Sun Prairie compare to Madison for moving costs?',

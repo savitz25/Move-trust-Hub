@@ -7,7 +7,7 @@ export const eaganMnContent: CityHubContent = {
     title:
       'Moving to Eagan, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Eagan in Dakota County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. South-metro hub, MSP airport access, premium outlets, Lebanon Hills recreation. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Eagan in Dakota County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. South-metro hub, MSP airport access, premium outlets, Lebanon Hills recreation. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to eagan mn',
       'eagan mn movers',
@@ -109,7 +109,7 @@ export const eaganMnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Eagan delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-35 and I-90 corridor routes into Dakota County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, basement storage, and patio furniture common among corporate relocations and Texas spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Dakota County and Eagan south-metro logistics. Eagan Town Centre and newer mixed-use buildings frequently require COI filings, elevator reservations, and HOA move-day gate coordination that can add half a day to delivery scheduling. Lebanon Hills and Cedar Grove cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns or low tree canopy. Summer builder closing season (May–September) compresses carrier availability along I-35E — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Minnesota-bound shipments from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const eaganMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Eagan corridor',
       paragraphs: [
-        'Dakota County is the primary jurisdiction for Eagan (ZIP 55122) and surrounding south-metro communities along the MSP airport and I-35E corridors. Our Dakota County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lebanon Hills estate shuttle staging, Pilot Knob new-build deliveries, and Eagan Town Centre parking-restricted access.',
+        'Dakota County is the primary jurisdiction for Eagan (ZIP 55122) and surrounding south-metro communities along the MSP airport and I-35E corridors. Our Dakota County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Lebanon Hills estate shuttle staging, Pilot Knob new-build deliveries, and Eagan Town Centre parking-restricted access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Dakota County. Pair a reputable interstate linehaul carrier with a Dakota County local crew for final-mile shuttle service when your Lebanon Hills cul-de-sac, Pilot Knob new-build, or Eagan Town Centre mixed-use property requires it. Households still weighing Minnesota destinations should cross-link to our Woodbury guide for east-metro master-planned comparison, our Edina guide for Galleria prestige, our Stillwater guide for St. Croix River bluff inventory, our Plymouth guide for Medicine Lake west-metro balance, our Eden Prairie guide for corporate-campus polish, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55122.',
         'Corporate transfer volume, Texas spillover demand, and MSP airport corridor employment density shape neighborhood preferences across Eagan. Blue Cross Blue Shield and Thomson Reuters professionals often target Lebanon Hills and Eagan Town Centre for commute proximity and trail access. Texas spillover buyers frequently choose Pilot Knob and Cedar Grove new-builds for space at lower per-square-foot costs than comparable Dallas executive suburbs. Illinois and Wisconsin households gravitate toward established Lebanon Hills colonials with nationally ranked school catchments. Wherever you land in Eagan, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const eaganMnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const eaganMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Eagan?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lebanon Hills or Pilot Knob accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lebanon Hills or Pilot Knob accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Eagan compare to Woodbury for moving costs?',

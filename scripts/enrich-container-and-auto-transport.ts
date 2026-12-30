@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Upsert + enrich portable-container and auto-transport brands.
  *
@@ -19,6 +20,11 @@ import { portableContainerCompanies } from '../data/portable-container-companies
 import { seedAutoTransportCompanies } from '../data/seed-auto-transport';
 import type { Company } from '../types';
 import { extractContactFromFmcsaRaw } from '../lib/fmcsa/company-from-row';
+import {
+  planSnapshotRaw,
+  recordCarrierLookupFailure,
+  type FmcsaRawWritePlan,
+} from '../lib/fmcsa/complaint-evidence';
 import { fetchFmcsaCarrierForCompany } from '../lib/fmcsa/refresh/fetch-company';
 import { computeFmcsaDataHash } from '../lib/fmcsa/refresh/hash';
 import {
@@ -33,9 +39,9 @@ import {
   isUsableGoogleSnapshot,
   mergeGoogleSnapshots,
 } from '../lib/verification/google-places';
-import { fetchBbbPublicScrape } from '../lib/verification/bbb-public-scrape';
 import type { PublicScrapeData } from '../lib/verification/types';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -137,7 +143,7 @@ async function main() {
   console.log(`Targets: ${targets.length}`);
   console.log(`Google Places: ${isGooglePlacesConfigured() ? 'configured' : 'MISSING KEY'}`);
   console.log(`FMCSA: ${process.env.FMCSA_WEB_KEY?.trim() ? 'configured' : 'MISSING KEY'}`);
-  console.log(`BBB API: ${process.env.BBB_API_KEY?.trim() ? 'configured' : 'scrape fallback only'}`);
+  console.log('BBB API: disabled (historical records unchanged)');
   console.log('');
 
   if (!targets.length) {
@@ -196,7 +202,7 @@ async function main() {
         const res = await admin
           .from('companies')
           .select(
-            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address'
+            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address, updated_at'
           )
           .eq('slug', company.slug)
           .maybeSingle();
@@ -246,7 +252,7 @@ async function main() {
         const res = await admin
           .from('companies')
           .select(
-            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address'
+            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address, updated_at'
           )
           .eq('slug', company.slug)
           .maybeSingle();
@@ -260,6 +266,8 @@ async function main() {
       }
 
       const patch: Record<string, unknown> = {};
+      /** Plans fmcsa_raw from the stored row. Written only through guardedCompanyFmcsaUpdate. */
+      let planRaw: ((storedRaw: unknown) => FmcsaRawWritePlan) | undefined;
       const sourcesNow = parseVerificationSources(current?.verification_sources);
       let googleExisting =
         mergeGoogleSnapshots(
@@ -295,17 +303,36 @@ async function main() {
             batchMode: !force,
           });
           if (fetchResult.lookupMethod === 'skipped_existing') {
-            row.fmcsa = 'skipped_fresh';
-            console.log('  fmcsa: skipped (fresh)');
+            const checkedAt = new Date().toISOString();
+            planRaw = (storedRaw) => ({
+              ...recordCarrierLookupFailure(storedRaw, checkedAt, {
+                currentUsdot: usdot,
+                resultingUsdot: usdot,
+              }),
+              droppedStoredCarrier: false,
+              setComplaintColumns: false,
+              complaintCount: null,
+            });
+            patch.fmcsa_last_checked = checkedAt;
+            row.fmcsa = 'lookup_failed';
+            console.log('  fmcsa: lookup failed, previous record kept');
           } else if (fetchResult.snapshot) {
             const snap = fetchResult.snapshot;
-            patch.fmcsa_raw = snap.raw;
+            const planSnapshot = (storedRaw: unknown) =>
+              planSnapshotRaw(storedRaw, snap, {
+                currentUsdot: usdot,
+                resultingUsdot: snap.dotNumber || usdot,
+              });
+            const rawPlan = planSnapshot(current?.fmcsa_raw);
+            if (!rawPlan.writeRaw) {
+              row.fmcsa = 'usdot_conflict';
+              console.log('  fmcsa: record USDOT does not match company');
+            } else {
+            planRaw = planSnapshot;
             patch.fmcsa_last_checked = new Date().toISOString();
             patch.fmcsa_legal_name = snap.legalName ?? company.fmcsaLegalName;
             patch.fmcsa_safety_rating = snap.safetyRating;
-            patch.fmcsa_complaints = snap.complaintsLast12m;
             patch.fmcsa_shipments = snap.shipments;
-            patch.complaints_last_12m = snap.complaintsLast12m;
             patch.authority_active = snap.authorityActive;
             patch.out_of_service = snap.outOfService;
             patch.revocation_date = snap.revocationDate;
@@ -326,7 +353,19 @@ async function main() {
             console.log(
               `  fmcsa: ok legal=${snap.legalName ?? '—'} dba=${snap.dbaName ?? '—'} safety=${snap.safetyRating}`
             );
+            }
           } else {
+            const checkedAt = new Date().toISOString();
+            planRaw = (storedRaw) => ({
+              ...recordCarrierLookupFailure(storedRaw, checkedAt, {
+                currentUsdot: usdot,
+                resultingUsdot: usdot,
+              }),
+              droppedStoredCarrier: false,
+              setComplaintColumns: false,
+              complaintCount: null,
+            });
+            patch.fmcsa_last_checked = checkedAt;
             row.fmcsa = fetchResult.error ?? 'no_snapshot';
             console.log(`  fmcsa: ${row.fmcsa}`);
           }
@@ -342,7 +381,9 @@ async function main() {
         console.log('  fmcsa: skip (FMCSA_WEB_KEY missing)');
       }
 
-      const fmcsaContact = extractContactFromFmcsaRaw(patch.fmcsa_raw ?? current?.fmcsa_raw);
+      const fmcsaContact = extractContactFromFmcsaRaw(
+        planRaw ? planRaw(current?.fmcsa_raw).raw : current?.fmcsa_raw
+      );
 
       // ── Google ──
       await sleep(delayMs);
@@ -419,68 +460,8 @@ async function main() {
         console.log(`  google: ${row.google}`);
       }
 
-      // ── BBB public scrape (API optional; do not fail hard if BBB API key missing) ──
-      await sleep(delayMs);
-      try {
-        const geoParts = headquarters.split(',').map((s) => s.trim());
-        const city = geoParts[0] || undefined;
-        const state =
-          geoParts.length > 1
-            ? geoParts[geoParts.length - 1]?.replace(/\d+/g, '').trim()
-            : undefined;
-        const bbbHit = await fetchBbbPublicScrape({
-          companyName: name,
-          city,
-          state,
-          headquarters,
-          usdotNumber: usdot || undefined,
-        });
-        const scrape: PublicScrapeData | null =
-          bbbHit.listed && bbbHit.meta.status === 'ok'
-            ? {
-                bbb_rating: bbbHit.bbb_rating,
-                bbb_review_count: bbbHit.bbb_review_count,
-                bbb_accredited: bbbHit.bbb_accredited,
-                bbb_details: bbbHit.bbb_details,
-                bbb_accreditation_status: bbbHit.bbb_accreditation_status,
-                bbb_file_opened: bbbHit.bbb_file_opened,
-                bbb_accredited_since: bbbHit.bbb_accredited_since,
-                bbb_profile_url: bbbHit.bbb_profile_url,
-                bbb_recent_reviews: bbbHit.bbb_recent_reviews,
-                trustpilot_rating: null,
-                trustpilot_review_count: null,
-                yelp_rating: null,
-                yelp_review_count: null,
-                last_scraped_at: new Date().toISOString(),
-                sources: { bbb: bbbHit.meta },
-              }
-            : null;
-        const bbbOk = Boolean(
-          scrape && (scrape.bbb_rating || scrape.bbb_profile_url)
-        );
-        if (bbbOk && scrape) {
-          row.bbb = `ok grade=${scrape.bbb_rating ?? '—'} accredited=${scrape.bbb_accredited ?? '—'}`;
-          console.log(`  bbb: ${row.bbb}`);
-          const nextSources: VerificationSources = {
-            ...((patch.verification_sources as VerificationSources | undefined) ??
-              sourcesNow),
-            google: googleExisting ?? undefined,
-            public_scrape: scrape,
-          };
-          patch.verification_sources = nextSources;
-          patch.public_scrape_data = scrape;
-          if (scrape.bbb_rating) patch.bbb_rating = scrape.bbb_rating;
-          if (scrape.bbb_accredited != null) patch.bbb_accredited = scrape.bbb_accredited;
-        } else {
-          row.bbb = `${bbbHit.meta.status}${
-            bbbHit.meta.error ? `: ${String(bbbHit.meta.error).slice(0, 50)}` : ''
-          }`;
-          console.log(`  bbb: ${row.bbb}`);
-        }
-      } catch (err) {
-        row.bbb = `error: ${err instanceof Error ? err.message : String(err)}`;
-        console.log(`  bbb: ${row.bbb}`);
-      }
+      row.bbb = 'skipped: ingestion disabled';
+      console.log('  bbb: skipped (ingestion disabled; historical records unchanged)');
 
       // Track seed-side enrichment snapshot (always)
       seedEnrichment[company.slug] = {
@@ -510,15 +491,39 @@ async function main() {
       };
 
       // ── Persist ──
-      if (!dryRun && admin && Object.keys(patch).length) {
+      if (!dryRun && admin && (Object.keys(patch).length || planRaw)) {
         patch.verification_last_synced_at = new Date().toISOString();
         patch.last_updated = new Date().toISOString().slice(0, 10);
-        const { error: updateErr } = await admin
-          .from('companies')
-          .update(patch)
-          .eq('slug', company.slug);
-        if (updateErr) {
-          throw new Error(`update failed: ${updateErr.message}`);
+        if (planRaw && current?.id) {
+          const write = await guardedCompanyFmcsaUpdate({
+            client: admin,
+            companyId: String(current.id),
+            initialRow: {
+              ...(current as Record<string, unknown>),
+              usdot_number: (current.usdot_number as string | null | undefined) ?? null,
+              fmcsa_raw: current.fmcsa_raw ?? null,
+            },
+            buildPatch: (stored) => {
+              const plan = planRaw?.(stored.fmcsa_raw);
+              if (!plan?.writeRaw) return { patch };
+              return {
+                patch: plan.setComplaintColumns
+                  ? { ...patch, fmcsa_complaints: plan.complaintCount, complaints_last_12m: plan.complaintCount }
+                  : patch,
+                nextRaw: plan.raw,
+                storedCarrierDropped: plan.droppedStoredCarrier,
+              };
+            },
+          });
+          if (!write.ok) throw new Error(`update failed: ${write.error ?? write.status}`);
+        } else {
+          const { error: updateErr } = await admin
+            .from('companies')
+            .update(patch)
+            .eq('slug', company.slug);
+          if (updateErr) {
+            throw new Error(`update failed: ${updateErr.message}`);
+          }
         }
         console.log(`  saved: ${Object.keys(patch).join(', ')}`);
       } else if (dryRun || !admin) {

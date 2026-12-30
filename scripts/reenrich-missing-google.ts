@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Safe re-enrichment for companies missing usable Google Places snapshots.
  * Writes verification_sources.google (+ google_data when column exists).

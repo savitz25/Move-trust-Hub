@@ -7,7 +7,7 @@ export const stCharlesMoContent: CityHubContent = {
     title:
       'Moving to St. Charles, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. Charles on the Missouri River? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Main Street, Katy Trail access, French colonial heritage, First Missouri State Capitol. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. Charles on the Missouri River? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic Main Street, Katy Trail access, French colonial heritage, First Missouri State Capitol. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st charles mo',
       'st charles mo movers',
@@ -109,7 +109,7 @@ export const stCharlesMoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a St. Charles delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-70 and I-55 corridor routes into St. Charles County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture along Katy Trail properties, and garage contents common among Illinois spillover and Texas transferee households. Send the same inventory to every carrier you compare.',
         'Ask about St. Charles County and river-city logistics. Historic Main Street buildings frequently require stairwell equipment, limited street parking, and festival-season access restrictions that can add half a day to delivery scheduling. Katy Trail bluff neighborhoods often need shuttle trucks when 53-foot trailers cannot navigate steep grades or tight tree-lined turns. New Town at St. Charles and surrounding subdivisions may require HOA move-day gate coordination. Summer St. Louis metro closing season (May–September) compresses carrier availability along Highway 370 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Missouri-bound shipments from Illinois, Kansas, Texas, California, and Florida.',
@@ -118,7 +118,7 @@ export const stCharlesMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the St. Charles corridor',
       paragraphs: [
-        'St. Charles County is the primary jurisdiction for St. Charles (ZIP 63301), O\'Fallon, and surrounding St. Louis metro river communities. Our St. Charles County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic Main Street walk-up protocols, Katy Trail bluff shuttle staging, and New Town at St. Charles HOA-gated deliveries.',
+        'St. Charles County is the primary jurisdiction for St. Charles (ZIP 63301), O\'Fallon, and surrounding St. Louis metro river communities. Our St. Charles County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Historic Main Street walk-up protocols, Katy Trail bluff shuttle staging, and New Town at St. Charles HOA-gated deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and Florida into St. Charles County. Pair a reputable interstate linehaul carrier with a St. Charles County local crew for final-mile shuttle service when your Historic Main Street walk-up, Katy Trail bluff home, or New Town cul-de-sac requires it. Households still weighing Missouri destinations should cross-link to our O\'Fallon guide for master-planned family comparison, our Chesterfield guide for west-county corporate corridor inventory, our St. Louis guide for Central West End urban value, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 63301.',
         'Illinois cross-river volume, Katy Trail lifestyle appeal, and Chesterfield corporate spillover shape neighborhood preferences across St. Charles. Young professionals and empty nesters often target Historic Main Street for walk-to-dining proximity and festival-season community energy. Families prioritizing planned-community amenities gravitate toward New Town at St. Charles while preserving St. Charles County school catchments. Illinois spillover buyers frequently choose Katy Trail corridor homes for trail recreation and bluff views at lower carrying costs than Metro East alternatives. Texas and California transferees gravitate toward Lindenwood University corridor inventory for I-70 commute convenience. Wherever you land in St. Charles, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const stCharlesMoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const stCharlesMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to St. Charles?',
       answer:
-        'From Illinois, Kansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic Main Street or Katy Trail accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic Main Street or Katy Trail accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does St. Charles compare to O\'Fallon for moving costs?',

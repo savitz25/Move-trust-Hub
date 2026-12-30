@@ -7,7 +7,7 @@ export const bentonvilleArContent: CityHubContent = {
     title:
       'Moving to Bentonville, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bentonville or Northwest Arkansas? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Walmart HQ corridor, Crystal Bridges, Oz Trails. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bentonville or Northwest Arkansas? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Walmart HQ corridor, Crystal Bridges, Oz Trails. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bentonville ar',
       'bentonville movers',
@@ -28,7 +28,7 @@ export const bentonvilleArContent: CityHubContent = {
     'Bentonville anchors Northwest Arkansas\'s explosive growth — home to Walmart headquarters, Crystal Bridges Museum of American Art, and the Oz Trails network that earned the region Mountain Biking Capital of the World status. An affluent corporate hub draws Texas, California, Tennessee, and Missouri households seeking culture, outdoor recreation, and high-paying jobs without coastal price tags. Spillover demand pushes buyers into Centerton where affordable new construction expands daily. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bentonville and Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bentonville and its NWA suburbs rank among the fastest-growing inbound moving destinations in the South Central United States for 2026. Whether you are relocating on a Walmart or vendor corporate transfer from Dallas, Austin, Nashville, Kansas City, or Southern California, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Bentonville, Centerton, Pea Ridge, Bella Vista, and surrounding Benton County communities, with corridor context for Rogers and Springdale deliveries on shared I-49 lanes. Interstate shipments into NWA often involve new-build subdivision shuttle requirements, Ozark foothill driveway access, and summer peak-season demand on fewer dedicated Arkansas carrier routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const bentonvilleArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bentonville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-49 corridors into Northwest Arkansas. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Bentonville deliveries into downtown lofts near the square, Crystal Bridges-adjacent townhomes, and Centerton new-builds with unfinished streets each create different accessorial profiles — disclose them early.',
         'Ask about NWA logistics and Ozark accessorials. New construction streets in Bentonville, Centerton, and Pea Ridge may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area on Highway 102 or I-49 frontage roads. Ozark foothill properties can limit trailer turnaround on steep gravel driveways. Fewer carriers operate dedicated Arkansas lanes than Texas or Florida routes — confirm whether your quote includes direct Benton County delivery or warehouse consolidation. Corporate relocations may involve tight closing-date windows; get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -117,7 +117,7 @@ export const bentonvilleArContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bentonville metro',
       paragraphs: [
-        'Benton County is the primary jurisdiction for Bentonville, Centerton, Pea Ridge, Bella Vista, and portions of the western NWA corridor. Washington County, immediately south and east, covers Fayetteville and Springdale — many Bentonville commuters and corporate transferees compare quotes across both counties when choosing a final address. Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Benton County is the primary jurisdiction for Bentonville, Centerton, Pea Ridge, Bella Vista, and portions of the western NWA corridor. Washington County, immediately south and east, covers Fayetteville and Springdale — many Bentonville commuters and corporate transferees compare quotes across both counties when choosing a final address. Our Benton County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Centerton subdivision or Pea Ridge foothill property requires it. Compare Bentonville against Rogers for family suburban demand, Fayetteville for college-town culture, and Springdale for affordable NWA entry — all linked from /moving-to/arkansas.',
       ],
     },
@@ -149,12 +149,12 @@ export const bentonvilleArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const bentonvilleArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our Walmart vendor relocation from Dallas required a tight closing window. Comparing four FMCSA-verified carriers on identical inventory saved us $1,800 — and the Centerton shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'Our Walmart vendor relocation from Dallas required a tight closing window. Comparing four carriers’ FMCSA records on identical inventory saved us $1,800 — and the Centerton shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Rachel & David M.',
       detail: 'Corporate relocation from Texas to Bentonville · June 2026',
     },
@@ -212,7 +212,7 @@ export const bentonvilleArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bentonville?',
       answer:
-        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

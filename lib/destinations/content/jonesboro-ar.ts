@@ -7,7 +7,7 @@ export const jonesboroArContent: CityHubContent = {
     title:
       'Moving to Jonesboro, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jonesboro or Craighead County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. NE Arkansas hub, Arkansas State University, agriculture and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jonesboro or Craighead County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. NE Arkansas hub, Arkansas State University, agriculture and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jonesboro ar',
       'jonesboro arkansas movers',
@@ -29,7 +29,7 @@ export const jonesboroArContent: CityHubContent = {
     'Jonesboro anchors northeast Arkansas as a regional hub — with Arkansas State University, NEA Baptist and St. Bernards healthcare expansion, agriculture-adjacent employment, and spillover affordability from Memphis and Missouri corridors — without Nashville or Dallas metro price curves. Texas, Tennessee, Missouri, and Oklahoma households relocate here for university-town culture, medical careers, and family-friendly suburban growth in Brookland, Valley View, and west Jonesboro. Our independent directory lets you compare FMCSA-licensed interstate movers serving Craighead County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Jonesboro and the greater Craighead County corridor remain one of the highest-intent inbound moving markets in northeast Arkansas for 2026. Whether you are relocating from Memphis, Dallas, Nashville, Kansas City, Tulsa, or Little Rock for healthcare hiring, Arkansas State University transfers, agriculture and food-processing employment, or remote-work affordability, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Jonesboro, Brookland, Valley View, Bono, Lake City, and surrounding Craighead County communities along the I-555 and US-63 northeast Arkansas corridor. Interstate shipments into Jonesboro often involve ASU student lease turnover peaks, new-build subdivision shuttle requirements, fewer direct carrier lanes than Dallas or Memphis routes, and summer peak-season demand on regional consolidation hubs — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -109,7 +109,7 @@ export const jonesboroArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Jonesboro delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-555 and US-63 corridors into Craighead County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Jonesboro deliveries into ASU-area apartments, Brookland new-build streets, established east-side neighborhoods, and rural Craighead County acreage properties each create different accessorial profiles — disclose them early.',
         'Ask about northeast Arkansas logistics. Fewer interstate carriers operate dedicated Jonesboro lanes than Memphis, Dallas, or Little Rock routes — confirm whether your quote includes direct Craighead County delivery or linehaul to a regional hub with a local shuttle crew. West Jonesboro and Brookland subdivisions may prohibit 53-foot trailers during construction phases, requiring shuttle trucks from US-63 or Race Street staging areas. ASU campus-area apartments and multi-family complexes often have limited elevator windows and strict late-summer move-in scheduling. Summer humidity in the Delta-adjacent climate can limit loading hours — confirm whether your carrier schedules early-morning crews. Memphis-origin moves should verify Arkansas entry routing and whether the carrier holds Arkansas intrastate authority for final-mile segments brokered to local partners.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -119,7 +119,7 @@ export const jonesboroArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Jonesboro metro',
       paragraphs: [
         'Craighead County is the primary jurisdiction for Jonesboro, Brookland, Bono, Valley View, Lake City, and Bay deliveries, with Greene County immediately northeast covering Paragould — a secondary employment center that shares carrier lanes and local mover directories with Jonesboro. Many Jonesboro commuters work in healthcare, education, or agriculture across county lines and should confirm whether their carrier prices final delivery in Craighead or Greene County. Cross-county crews from Memphis and Little Rock providers frequently serve northeast Arkansas markets where dedicated local inventory is thinner than Northwest Arkansas.',
-        'Our Craighead County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and Oklahoma into northeast Arkansas via I-55, US-63, and I-40 connectors. Pair a reputable interstate linehaul carrier with a Craighead County local crew for final-mile shuttle service when your Brookland gated community or ASU-area apartment complex requires it. Compare Jonesboro against Conway for central Arkansas college-town growth, Fort Smith for western border logistics employment, and Rogers for Northwest Arkansas corporate corridors — all linked from /moving-to/arkansas.',
+        'Our Craighead County directory lists local and regional movers with public registration records where available and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and Oklahoma into northeast Arkansas via I-55, US-63, and I-40 connectors. Pair a reputable interstate linehaul carrier with a Craighead County local crew for final-mile shuttle service when your Brookland gated community or ASU-area apartment complex requires it. Compare Jonesboro against Conway for central Arkansas college-town growth, Fort Smith for western border logistics employment, and Rogers for Northwest Arkansas corporate corridors — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -150,12 +150,12 @@ export const jonesboroArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const jonesboroArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,700 comparing four FMCSA-verified carriers on the same inventory for our Brookland closing. The west Jonesboro shuttle truck requirement was quoted upfront instead of surprising us on delivery day.',
+        'We saved $1,700 comparing four carriers’ FMCSA records on the same inventory for our Brookland closing. The west Jonesboro shuttle truck requirement was quoted upfront instead of surprising us on delivery day.',
       name: 'Sarah & Michael T.',
       detail: 'Relocated from Texas to Jonesboro · July 2026',
     },
@@ -213,7 +213,7 @@ export const jonesboroArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Jonesboro?',
       answer:
-        'From Texas, Tennessee, Missouri, and Oklahoma origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $8,600 for full-service interstate transport in 2026. Tennessee and Memphis-area origins often fall toward the lower end due to shorter distances. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Tennessee, Missouri, and Oklahoma origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $8,600 for full-service interstate transport in 2026. Tennessee and Memphis-area origins often fall toward the lower end due to shorter distances. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

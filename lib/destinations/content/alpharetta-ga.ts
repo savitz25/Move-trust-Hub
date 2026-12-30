@@ -7,7 +7,7 @@ export const alpharettaGaContent: CityHubContent = {
     title:
       'Moving to Alpharetta, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Alpharetta in Fulton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Technology City of the South, Avalon development, tech jobs, North Fulton schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Alpharetta in Fulton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Technology City of the South, Avalon development, tech jobs, North Fulton schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to alpharetta ga',
       'alpharetta ga movers',
@@ -109,7 +109,7 @@ export const alpharettaGaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Alpharetta delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast corridors into North Fulton. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among California and Florida tech spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Alpharetta and North Fulton logistics. Avalon properties frequently require elevator reservations, COI filings, and loading-dock scheduling. GA-400 corridor subdivisions may need shuttle trucks on cul-de-sac streets. California and Florida tech transfer clusters (May–September) compress carrier availability on I-75 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Georgia-bound shipments from California, Florida, New York, and beyond.',
@@ -118,7 +118,7 @@ export const alpharettaGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Alpharetta corridor',
       paragraphs: [
-        'Fulton County is the primary jurisdiction for Alpharetta city (ZIP 30009), Johns Creek, Roswell, and Atlanta. Our Fulton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Avalon elevator deliveries, GA-400 corridor shuttle protocols, and cross-state tech-corporate closing coordination from California and Florida origins.',
+        'Fulton County is the primary jurisdiction for Alpharetta city (ZIP 30009), Johns Creek, Roswell, and Atlanta. Our Fulton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Avalon elevator deliveries, GA-400 corridor shuttle protocols, and cross-state tech-corporate closing coordination from California and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Florida, New York, and Texas into the Alpharetta North Fulton corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your Avalon property, mixed-use building, or cul-de-sac requires it. Households still weighing Georgia corridors should cross-link to our Johns Creek guide for #1-in-Georgia elite comparison, our Roswell guide for Canton Street river-community living, our Atlanta guide for BeltLine capital-city density, our Charlotte guide for Carolinas tech-corridor comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30009.',
         'Tech-corridor employment, Avalon lifestyle density, and North Fulton school reputation shape neighborhood preferences across Alpharetta. Families often target Windward and GA-400 corridor subdivisions for Fulton County Schools access and corporate campus proximity. Young professionals gravitate toward Avalon and Downtown Alpharetta for walkable restaurant and retail density. Corporate transferees frequently choose established blocks near Microsoft, ADP, and Technology Park employment corridors. Wherever you land in Alpharetta, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const alpharettaGaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const alpharettaGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Alpharetta?',
       answer:
-        'From California, Florida, New York, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Avalon or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Florida, New York, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Avalon or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Alpharetta compare to Johns Creek for moving costs?',

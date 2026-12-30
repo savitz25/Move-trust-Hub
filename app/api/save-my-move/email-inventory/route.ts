@@ -15,13 +15,11 @@ import {
   buildInventoryReportSubject,
 } from '@/lib/emails/inventory-report';
 import { logMyMoveActivity } from '@/lib/save-my-move/activity-log';
-import { getCompanyBySlugAsync } from '@/lib/data-server';
 import {
-  emptyShortlistMoverCard,
-  type ShortlistMoverCard,
-} from '@/lib/my-move-plan/shortlist-mover-card';
-import { SITE_URL } from '@/lib/seo/site-metadata';
-import type { Company } from '@/types';
+  resolveShortlistMovers,
+  verifiedShortlistNames,
+} from '@/lib/save-my-move/verified-shortlist';
+import { type ShortlistMoverCard } from '@/lib/my-move-plan/shortlist-mover-card';
 
 export const runtime = 'nodejs';
 
@@ -46,170 +44,6 @@ function resolveRecipientName(user: {
   const email = user.email?.trim();
   if (!email) return null;
   return email.split('@')[0] ?? null;
-}
-
-function authorityLabel(company: Company): string | null {
-  if (company.outOfService) return 'Out of service';
-  if (company.authorityActive === true) return 'Active authority';
-  if (company.authorityActive === false) return 'Inactive authority';
-  if (company.usdotStatus) return company.usdotStatus;
-  return null;
-}
-
-function nonEmptyString(value: unknown): string | null {
-  if (typeof value !== 'string') return null;
-  const t = value.trim();
-  return t.length > 0 ? t : null;
-}
-
-/** Pull phone from Google enrichment (typed or legacy/raw shapes). */
-function phoneFromGoogleData(google: Company['googleData']): string | null {
-  if (!google) return null;
-  const g = google as Record<string, unknown>;
-  const direct = nonEmptyString(g.phone);
-  if (direct) return direct;
-  const raw = g.raw_response;
-  if (raw && typeof raw === 'object') {
-    const r = raw as Record<string, unknown>;
-    return (
-      nonEmptyString(r.nationalPhoneNumber) ||
-      nonEmptyString(r.internationalPhoneNumber) ||
-      nonEmptyString(r.formattedPhoneNumber) ||
-      nonEmptyString(r.phone) ||
-      null
-    );
-  }
-  return null;
-}
-
-function telephoneFromFmcsaRaw(raw: unknown): string | null {
-  if (!raw || typeof raw !== 'object') return null;
-  const carrier = raw as Record<string, unknown>;
-  return nonEmptyString(carrier.telephone) || nonEmptyString(carrier.phone);
-}
-
-function emailFromUnknown(value: unknown): string | null {
-  const s = nonEmptyString(value);
-  if (!s || !s.includes('@')) return null;
-  return s;
-}
-
-function companyToShortlistCard(
-  company: Company,
-  fmcsaExtras?: { phone?: string | null }
-): ShortlistMoverCard {
-  const google = company.googleData;
-  // Prefer persisted company columns (filled by onboarding cascade), then enrichment.
-  const phone =
-    nonEmptyString(company.phone) ||
-    phoneFromGoogleData(google) ||
-    nonEmptyString(fmcsaExtras?.phone) ||
-    null;
-  const address =
-    nonEmptyString(company.physicalAddress) ||
-    nonEmptyString(google?.formatted_address) ||
-    nonEmptyString(company.headquarters) ||
-    null;
-  const website =
-    nonEmptyString(company.website) || nonEmptyString(google?.website_url) || null;
-
-  const googleRec = google as Record<string, unknown> | null | undefined;
-  const email =
-    emailFromUnknown(company.email) ||
-    emailFromUnknown(googleRec?.email) ||
-    emailFromUnknown(
-      googleRec?.raw_response && typeof googleRec.raw_response === 'object'
-        ? (googleRec.raw_response as Record<string, unknown>).email
-        : null
-    );
-
-  return {
-    name: company.name,
-    slug: company.slug,
-    profileUrl: `${SITE_URL}/companies/${company.slug}`,
-    overallRating: company.overallRating || null,
-    reviewCount: company.reviewCount || null,
-    reputationScore: company.reputationScore || null,
-    googleRating: google?.rating ?? null,
-    googleReviewCount: google?.review_count ?? null,
-    fmcsaSafetyRating: company.fmcsaSafetyRating || null,
-    entityType: company.entityType ?? null,
-    usdotNumber: company.usdotNumber || null,
-    mcNumber: company.mcNumber || null,
-    powerUnits: company.powerUnits ?? null,
-    authorityLabel: authorityLabel(company),
-    address,
-    phone,
-    email,
-    website,
-  };
-}
-
-/** Batch-load FMCSA telephone from fmcsa_raw for shortlisted slugs. */
-async function loadFmcsaPhoneBySlug(
-  slugs: string[]
-): Promise<Map<string, string>> {
-  const map = new Map<string, string>();
-  if (!slugs.length) return map;
-  try {
-    const supabase = await createClient();
-    const { data, error } = await supabase
-      .from('companies')
-      .select('slug, fmcsa_raw')
-      .in('slug', slugs);
-    if (error || !data) return map;
-    for (const row of data) {
-      const slug = typeof row.slug === 'string' ? row.slug : '';
-      const phone = telephoneFromFmcsaRaw(row.fmcsa_raw);
-      if (slug && phone) map.set(slug, phone);
-    }
-  } catch {
-    // best-effort enrichment
-  }
-  return map;
-}
-
-async function resolveShortlistMovers(
-  slugs: string[],
-  nameFallback: string[]
-): Promise<ShortlistMoverCard[]> {
-  const unique = [...new Set(slugs.map((s) => s.trim()).filter(Boolean))].slice(0, 3);
-  if (!unique.length && nameFallback.length) {
-    return nameFallback.slice(0, 3).map((name) =>
-      emptyShortlistMoverCard({
-        name,
-        slug: '',
-        profileUrl: `${SITE_URL}/companies`,
-      })
-    );
-  }
-
-  const fmcsaPhones = await loadFmcsaPhoneBySlug(unique);
-  const cards: ShortlistMoverCard[] = [];
-  for (let i = 0; i < unique.length; i++) {
-    const slug = unique[i]!;
-    try {
-      const company = await getCompanyBySlugAsync(slug);
-      if (company) {
-        cards.push(
-          companyToShortlistCard(company, {
-            phone: fmcsaPhones.get(slug) ?? null,
-          })
-        );
-        continue;
-      }
-    } catch {
-      // fall through to name fallback
-    }
-    cards.push(
-      emptyShortlistMoverCard({
-        name: nameFallback[i] || slug.replace(/-/g, ' '),
-        slug,
-        profileUrl: `${SITE_URL}/companies/${slug}`,
-      })
-    );
-  }
-  return cards;
 }
 
 function tryBuildPdfAttachment(
@@ -274,7 +108,6 @@ export async function POST(request: Request) {
       routeFrom?: string | null;
       routeTo?: string | null;
       drivingMiles?: number | null;
-      shortlistNames?: string[];
       shortlistSlugs?: string[];
       isMovePlan?: boolean;
     };
@@ -299,14 +132,12 @@ export async function POST(request: Request) {
     const presetLabel = body.movePreset
       ? MOVE_PRESETS.find((p) => p.id === body.movePreset)?.label ?? null
       : null;
-    const shortlistNames = Array.isArray(body.shortlistNames)
-      ? body.shortlistNames.filter((n): n is string => typeof n === 'string' && n.trim().length > 0)
-      : [];
     const shortlistSlugs = Array.isArray(body.shortlistSlugs)
       ? body.shortlistSlugs.filter((s): s is string => typeof s === 'string' && s.trim().length > 0)
       : [];
 
-    const shortlistMovers = await resolveShortlistMovers(shortlistSlugs, shortlistNames);
+    const shortlistMovers = await resolveShortlistMovers(shortlistSlugs);
+    const shortlistNames = verifiedShortlistNames(shortlistMovers);
 
     const emailData = {
       recipientName: resolveRecipientName(user),

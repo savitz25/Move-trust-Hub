@@ -193,7 +193,7 @@ export const furnitureItems: FurnitureItem[] = [
   { name: "Sofa, U Shaped", volume: 200.0, category: "Living Room" },
   { name: "Sofa, L", volume: 150.0, category: "Living Room" },
   { name: "Piano, Grand", volume: 85.0, category: "Living Room" },
-  { name: "Sofa, 3 Cushion (Recliner`S Built In)", volume: 75.0, category: "Living Room" },
+  { name: "Sofa, 3 Cushion (Recliner's Built In)", volume: 75.0, category: "Living Room" },
   { name: "Tv Flat Screen 61", volume: 75.0, category: "Living Room" },
   { name: "Piano, Babygrand", volume: 70.0, category: "Living Room" },
   { name: "Sofa, 3 Cushion", volume: 68.0, category: "Living Room" },
@@ -201,7 +201,7 @@ export const furnitureItems: FurnitureItem[] = [
   { name: "Tv Flat Screen 49", volume: 60.0, category: "Living Room" },
   { name: "Tv Older Rear Projector Style", volume: 57.0, category: "Living Room" },
   { name: "Piano, Spinet", volume: 50.0, category: "Living Room" },
-  { name: "Sofa, 2 Cushion Loveseat (Recliner`S Built In)", volume: 50.0, category: "Living Room" },
+  { name: "Sofa, 2 Cushion Loveseat (Recliner's Built In)", volume: 50.0, category: "Living Room" },
   { name: "Tv Flat Screen 30", volume: 48.0, category: "Living Room" },
   { name: "Sofa, 2 Cushion Loveseat", volume: 45.0, category: "Living Room" },
   { name: "Entertainment Center, Lg", volume: 40.0, category: "Living Room" },
@@ -495,4 +495,19 @@ export function searchItems(query: string) {
     item.name.toLowerCase().includes(q) ||
     item.category.toLowerCase().includes(q)
   );
+}
+
+/** Saved lists stored the catalog string from before the apostrophe cleanup. */
+const LEGACY_FURNITURE_NAMES: Record<string, string> = {
+  "Sofa, 3 Cushion (Recliner`S Built In)": "Sofa, 3 Cushion (Recliner's Built In)",
+  "Sofa, 2 Cushion Loveseat (Recliner`S Built In)": "Sofa, 2 Cushion Loveseat (Recliner's Built In)",
+};
+
+export function canonicalFurnitureName(name: string): string {
+  return LEGACY_FURNITURE_NAMES[name] ?? name;
+}
+
+export function findFurnitureItem(name: string): FurnitureItem | undefined {
+  const canonical = canonicalFurnitureName(name);
+  return furnitureItems.find((item) => item.name === canonical);
 }

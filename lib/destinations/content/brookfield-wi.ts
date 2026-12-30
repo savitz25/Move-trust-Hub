@@ -7,7 +7,7 @@ export const brookfieldWiContent: CityHubContent = {
     title:
       'Moving to Brookfield, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Brookfield in Waukesha County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium Milwaukee standard, West suburb excellence, Brookfield Hills, Pilgrim Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Brookfield in Waukesha County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Premium Milwaukee standard, West suburb excellence, Brookfield Hills, Pilgrim Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to brookfield wi',
       'brookfield wisconsin movers',
@@ -109,7 +109,7 @@ export const brookfieldWiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Brookfield delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-94 and Waukesha County corridor routes into Brookfield. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among Milwaukee corporate relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Waukesha County and Brookfield logistics. Brookfield Hills cul-de-sacs frequently require shuttle trucks and staging on narrow tree-canopy blocks when 53-foot trailers cannot navigate estate approaches. Pilgrim Park subdivisions often need HOA move-day reservations and gate coordination. Waukesha County school-year closing clusters (May and August) and I-94 Chicagoland spillover peaks compress carrier availability — book early and confirm delivery spread windows in writing. Winter I-94 delivery windows (November through March) require cold-weather handling protocols — confirm carrier experience with Wisconsin winter logistics before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wisconsin-bound shipments from Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const brookfieldWiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brookfield corridor',
       paragraphs: [
-        'Waukesha County is the primary jurisdiction for Brookfield (ZIP 53045), Oconomowoc, and surrounding Milwaukee West suburb and Lake Country communities. Our Waukesha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Brookfield Hills cul-de-sac shuttle deliveries, Pilgrim Park HOA protocols, and I-94 corridor closing coordination from Illinois origins.',
+        'Waukesha County is the primary jurisdiction for Brookfield (ZIP 53045), Oconomowoc, and surrounding Milwaukee West suburb and Lake Country communities. Our Waukesha County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Brookfield Hills cul-de-sac shuttle deliveries, Pilgrim Park HOA protocols, and I-94 corridor closing coordination from Illinois origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-94 lanes from Illinois, Minnesota, Michigan, and Iowa into the Brookfield Waukesha corridor. Pair a reputable interstate linehaul carrier with a Waukesha County local crew for final-mile shuttle service when your Brookfield Hills cul-de-sac, Pilgrim Park HOA-gated home, or West suburb townhome requires it. Households still weighing Wisconsin destinations should cross-link to our Oconomowoc guide for Lac La Belle Lake Country comparison, our Whitefish Bay guide for elite North Shore enclave inventory, our Madison guide for UW-Madison isthmus lake culture, our Verona guide for Epic Systems tech sandbox, our Appleton guide for Fox Valley powerhouse employment, our Green Bay guide for Titletown affordability, our Eau Claire guide for creative western Wisconsin character, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53045.',
         'Milwaukee employment density, I-94 Chicagoland spillover, and Waukesha County school-boundary demand shape neighborhood preferences across Brookfield. Corporate professionals often target Brookfield Hills for school-outcome prestige and deliberate Milwaukee commute alignment. Families prioritizing established suburban inventory gravitate toward Pilgrim Park corridors while preserving Waukesha County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose West suburb townhomes for newer-build inventory at lower carrying costs than coastal metros — though still at Milwaukee premium tier pricing versus Fox Valley alternatives. Wherever you land in Brookfield, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const brookfieldWiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const brookfieldWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Brookfield?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Brookfield Hills or Pilgrim Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Brookfield Hills or Pilgrim Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Brookfield compare to Oconomowoc for moving costs?',

@@ -17,7 +17,9 @@ import {
   setActivePlanId,
   upsertActivePlanFromState,
 } from '@/lib/my-move-plan/plan-library';
+import { holdQuoteCheckUntilIdentity, isIdentityPending, normalizePlanOwner } from '@/lib/my-move-plan/plan-owner';
 import { clearMyMovePlan, loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
   EMPTY_PLAN_STATE,
   type MyMovePlanState,
@@ -44,7 +46,26 @@ function stamp(plan: MyMovePlanState): MyMovePlanState {
 export function ensureActivePlanInSession(): MyMovePlanState | null {
   const session = loadMyMovePlan();
   const activeId = getActivePlanId();
-  const active = activeId ? listLocalPlans({ includeArchived: true }).find((row) => row.id === activeId) : null;
+  const active = activeId ? listLocalPlans({ includeArchived: true }).find((row) => row.id === activeId) ?? null : null;
+  const sessionOwner = normalizePlanOwner(session?.planOwner);
+  const partition = activeAccountPartition();
+  const sessionIsForeign = Boolean(sessionOwner && sessionOwner !== 'guest' && sessionOwner !== partition);
+
+  if (sessionIsForeign) {
+    if (activeId && !active) setActivePlanId(null);
+    if (session) clearMyMovePlan();
+    return null;
+  }
+
+  if (activeId && !active) {
+    setActivePlanId(null);
+    if (!sessionOwner) {
+      if (session) clearMyMovePlan();
+      return null;
+    }
+    return session;
+  }
+
   const sessionWork = planHasSavedWork(session);
   const libraryWork = Boolean(active && planHasSavedWork(active.plan));
 
@@ -52,17 +73,32 @@ export function ensureActivePlanInSession(): MyMovePlanState | null {
     const sessionTime = Date.parse(session?.updatedAt ?? '') || 0;
     const libraryTime = Date.parse(active.updatedAt) || 0;
     if (libraryTime > sessionTime) {
-      saveMyMovePlan(stamp(active.plan));
+      saveMyMovePlan(stamp(active.plan), { owner: active.owner ?? null, placeNewCopy: true });
       return loadMyMovePlan();
     }
     return session;
   }
   if (sessionWork) return session;
   if (libraryWork && active) {
-    saveMyMovePlan(stamp(active.plan));
+    saveMyMovePlan(stamp(active.plan), { owner: active.owner ?? null, placeNewCopy: true });
     return loadMyMovePlan();
   }
   return session;
+}
+
+/**
+ * What to show when the page returns from cache or gains focus.
+ * A plan removed from the tab is cleared. Typing that was never that plan stays.
+ */
+export function planShownOnReturn(
+  screen: MyMovePlanState | null,
+  copyId?: string | null,
+): 'clear' | 'keep' | MyMovePlanState {
+  const saved = ensureActivePlanInSession();
+  const tabHasPlan = Boolean(saved && ((saved.inventory?.length ?? 0) > 0 || saved.step));
+  if (tabHasPlan && saved) return saved;
+  if (copyId) return 'clear';
+  return 'keep';
 }
 
 /** Write the plan to this tab and to the device library. */
@@ -71,11 +107,18 @@ export function saveActiveGuestPlan(
   opts?: { forceNew?: boolean }
 ): MyMovePlanState {
   const plan = stamp(state);
-  saveMyMovePlan(plan);
-  if (planHasSavedWork(plan)) {
-    upsertActivePlanFromState(plan, { forceNew: opts?.forceNew });
+  if (!planHasSavedWork(plan)) {
+    const saved = saveMyMovePlan(plan);
+    if (!saved) return loadMyMovePlan() ?? { ...EMPTY_PLAN_STATE };
+    return loadMyMovePlan() ?? saved;
   }
-  return plan;
+  // The library sees the tab's current label. Writing the tab first would
+  // drop that label while the sign-in check is still running.
+  const record = upsertActivePlanFromState(plan, { forceNew: opts?.forceNew });
+  if (!record) return loadMyMovePlan() ?? { ...EMPTY_PLAN_STATE };
+  const saved = saveMyMovePlan(plan, { owner: record.owner ?? null });
+  if (!saved) return loadMyMovePlan() ?? { ...EMPTY_PLAN_STATE };
+  return loadMyMovePlan() ?? saved;
 }
 
 export function saveInventoryOntoActivePlan(
@@ -87,6 +130,11 @@ export function saveInventoryOntoActivePlan(
 }
 
 export function attachQuoteCheckToActivePlan(input: QuoteCheckAttachInput): MyMovePlanState {
+  // The sign-in check names the owner. Until then the quote check stays in this tab.
+  if (isIdentityPending()) {
+    holdQuoteCheckUntilIdentity(input);
+    return loadMyMovePlan() ?? { ...EMPTY_PLAN_STATE };
+  }
   const existing = ensureActivePlanInSession();
   return saveActiveGuestPlan(mergeQuoteCheckIntoPlan(existing, input));
 }

@@ -7,7 +7,7 @@ export const greenvilleScContent: CityHubContent = {
     title:
       'Moving to Greenville, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Greenville or South Carolina\'s Upstate? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Downtown lofts, Paris Mountain, and Greer suburb neighborhood logistics covered. BMW, Michelin, vibrant downtown, Blue Ridge access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Greenville or South Carolina\'s Upstate? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Downtown lofts, Paris Mountain, and Greer suburb neighborhood logistics covered. BMW, Michelin, vibrant downtown, Blue Ridge access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to greenville sc',
       'greenville sc movers',
@@ -29,7 +29,7 @@ export const greenvilleScContent: CityHubContent = {
     'Greenville anchors South Carolina\'s Upstate as an economic powerhouse — a revitalized downtown centered on Falls Park on the Reedy, BMW and Michelin supplier employment, and a growing tech and advanced-manufacturing sector that draws households from New York, New Jersey, Florida, Ohio, and Charlotte spillover at lower housing costs than the Queen City. Blue Ridge Mountain access, a nationally recognized food scene, and I-85 corridor logistics make Greenville one of the Southeast\'s highest-intent inbound markets for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Greenville County (ZIP 29601 and surrounding Upstate communities). Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Greenville and the greater Upstate corridor continue to attract engineers, manufacturing professionals, remote workers, and young families relocating from the Northeast, Midwest, Florida, and the Charlotte metro. Whether you are accepting a BMW or Michelin supplier role, joining Greenville\'s expanding tech cluster, or downsizing from a Northeast suburb into a walkable downtown loft near Main Street, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Upstate households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Upstate households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Greenville (ZIP 29601), Augusta Road, Paris Mountain, Taylors, Greer, Mauldin, Simpsonville, and Greenville County\'s full suburban footprint — with Anderson County spillover and cross-links to Spartanburg, the Grand Strand, and Hilton Head for households still comparing South Carolina corridors. Interstate deliveries into the Upstate often involve downtown high-rise elevator reservations, historic-district shuttle trucks, and summer corporate relocation season on the I-85 Piedmont lane — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/south-carolina.',
   ],
   routeLinks: [
@@ -112,7 +112,7 @@ export const greenvilleScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Greenville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Upstate routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among BMW supplier relocations and remote-work households. Send the same inventory to every carrier you compare.',
         'Ask about downtown, hillside, and suburban logistics. Downtown Greenville lofts and high-rises require COI filings, freight elevator reservations, and loading-dock scheduling. Historic neighborhoods along Augusta Road and the West End may need shuttle trucks on narrow streets. Paris Mountain hillside homes and gated communities in Simpsonville often prohibit 53-foot trailers on interior cul-de-sacs. These accessorials are standard in the Greenville metro — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations tied to BMW, Michelin, or supplier employers, confirm whether your carrier coordinates with building management and understands binding versus non-binding estimate rules.',
@@ -122,7 +122,7 @@ export const greenvilleScContent: CityHubContent = {
       heading: 'County-level mover coverage across the Greenville Upstate',
       paragraphs: [
         'Greenville County is the primary jurisdiction for downtown Greenville (ZIP 29601), Taylors, Greer, Mauldin, Simpsonville, Travelers Rest, and the city\'s full urban and suburban footprint. Anderson County to the west serves Pendleton and Clemson spillover for households comparing Greenville proper against university-town inventory and lower western Upstate price points. Spartanburg County to the northeast captures BMW corridor employment spillover — browse our Spartanburg guide if your employer location sits closer to the I-85 manufacturing belt than downtown Greenville.',
-        'Our Greenville County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols, historic-district deliveries, and suburban new-construction access. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and Ohio into the I-85 Piedmont corridor. Pair a reputable interstate linehaul carrier with a Greenville County local crew for final-mile shuttle service when your downtown loft, hillside driveway, or gated community requires it.',
+        'Our Greenville County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown high-rise protocols, historic-district deliveries, and suburban new-construction access. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and Ohio into the I-85 Piedmont corridor. Pair a reputable interstate linehaul carrier with a Greenville County local crew for final-mile shuttle service when your downtown loft, hillside driveway, or gated community requires it.',
         'Households still weighing South Carolina corridors should cross-link to our Myrtle Beach and North Myrtle Beach Grand Strand guides for coastal alternatives, our Hilton Head guide for premium Lowcountry island living, and our South Carolina statewide hub at /moving-to/south-carolina for side-by-side corridor comparison before you commit to an Upstate ZIP code. Greenville\'s Prisma Health campus, Clemson University spillover in Anderson County, and Furman University\'s east-side presence also shape neighborhood demand — medical professionals often target Augusta Road and Paris Mountain, while supplier engineers cluster along the Greer and Duncan corridors closest to BMW\'s Upstate footprint.',
       ],
     },
@@ -176,7 +176,7 @@ export const greenvilleScContent: CityHubContent = {
     },
     {
       title: 'Browse Greenville County local movers',
-      description: '10+ vetted companies with downtown, suburban, and historic-district move experience.',
+      description: '10+ checked companies with downtown, suburban, and historic-district move experience.',
       href: '/local-movers/south-carolina/greenville',
     },
     {
@@ -186,12 +186,12 @@ export const greenvilleScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -254,7 +254,7 @@ export const greenvilleScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Greenville?',
       answer:
-        'From New York, New Jersey, Florida, Ohio, and Charlotte-area origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, Ohio, and Charlotte-area origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Greenville compare to Charlotte for moving costs?',

@@ -31,7 +31,7 @@ export const rhodeIslandClusterContent: RhodeIslandClusterContent = {
     title:
       'Moving to Rhode Island (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Rhode Island inbound moving guides for Warwick, Cranston, Barrington, East Greenwich, Providence, Cumberland, North Kingstown, Bristol, Newport, and Lincoln. Smallest state with easy statewide access, coastal lifestyle, excellent schools, Boston and NYC proximity. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Rhode Island inbound moving guides for Warwick, Cranston, Barrington, East Greenwich, Providence, Cumberland, North Kingstown, Bristol, Newport, and Lincoln. Smallest state with easy statewide access, coastal lifestyle, excellent schools, Boston and NYC proximity. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to rhode island',
       'rhode island movers',
@@ -47,7 +47,7 @@ export const rhodeIslandClusterContent: RhodeIslandClusterContent = {
     canonicalPath: '/moving-to/rhode-island',
   },
   heroSubheadline:
-    'Rhode Island ranks among the Northeast\'s most strategically compact inbound relocation markets for 2026 — the nation\'s smallest state where easy statewide access, strong coastal lifestyle, excellent schools in many towns, and proximity to both Boston and New York coexist with diverse options from Providence\'s Brown-and-RISD cultural capital to Barrington\'s prestigious East Bay waterfront, Newport\'s world-famous Gilded Age resort character, Warwick\'s practical airport-and-commuter-rail value, and Cumberland\'s high-growth Massachusetts-border commuter appeal. Whether you prioritize Providence\'s arts-and-food scene, Cranston\'s diverse Pawtuxet Village walkability, East Greenwich\'s upscale Main Street charm, North Kingstown\'s Wickford harbor village, Bristol\'s historic patriotic waterfront, or Lincoln\'s peaceful parks-and-value positioning near the capital, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Rhode Island ranks among the Northeast\'s most strategically compact inbound relocation markets for 2026 — the nation\'s smallest state where easy statewide access, strong coastal lifestyle, excellent schools in many towns, and proximity to both Boston and New York coexist with diverse options from Providence\'s Brown-and-RISD cultural capital to Barrington\'s prestigious East Bay waterfront, Newport\'s world-famous Gilded Age resort character, Warwick\'s practical airport-and-commuter-rail value, and Cumberland\'s high-growth Massachusetts-border commuter appeal. Whether you prioritize Providence\'s arts-and-food scene, Cranston\'s diverse Pawtuxet Village walkability, East Greenwich\'s upscale Main Street charm, North Kingstown\'s Wickford harbor village, Bristol\'s historic patriotic waterfront, or Lincoln\'s peaceful parks-and-value positioning near the capital, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a university role near Brown and RISD in downtown Providence, settling Barrington\'s luxury East Bay waterfront with top-rated schools, joining Warwick\'s T.F. Green airport corridor with MBTA commuter rail to Boston, relocating to Cranston\'s Pawtuxet Village walkable blocks, targeting East Greenwich\'s historic Main Street upscale inventory, commuting from Cumberland\'s Massachusetts-border Blackstone Valley growth, enjoying North Kingstown\'s Wickford scenic harbor, moving into Bristol\'s patriotic waterfront near Roger Williams University, downsizing to Newport\'s yachting-and-mansion coastal prestige, or seeking Lincoln\'s peaceful suburban value minutes from Providence, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Rhode Island moves involve compact-state logistics that generic Northeast guides overlook: Federal Hill and East Side Providence parking permit limits, Newport mansion-district narrow-street shuttle protocols, Wickford Village historic-district accessorials, T.F. Green airport corridor traffic windows in Warwick, summer coastal tourism peaks along Route 138 and Ocean Drive, and Massachusetts-border commuter closing clusters in Cumberland — factors our city guides surface so you can plan with confidence.',
@@ -135,7 +135,7 @@ export const rhodeIslandClusterContent: RhodeIslandClusterContent = {
     {
       heading: 'How to choose an interstate mover for a Rhode Island delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-95, I-195, and Route 146 corridors into Rhode Island. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Rhode Island-specific accessorials. Providence Federal Hill and College Hill properties frequently require parking permits and stairwell long carries. Newport Bellevue Avenue mansion districts need shuttle trucks on narrow estate roads. Wickford Village and Bristol waterfront historic districts may restrict 53-foot trailer access. Warwick airport-corridor and summer coastal peak windows (May–September) compress carrier schedules — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -154,12 +154,12 @@ export const rhodeIslandClusterContent: RhodeIslandClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

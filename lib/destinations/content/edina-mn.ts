@@ -7,7 +7,7 @@ export const edinaMnContent: CityHubContent = {
     title:
       'Moving to Edina, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Edina in Hennepin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic prestige enclave, Galleria, Centennial Lakes, 50th & France. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Edina in Hennepin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic prestige enclave, Galleria, Centennial Lakes, 50th & France. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to edina mn',
       'edina mn movers',
@@ -109,7 +109,7 @@ export const edinaMnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Edina delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-94 and I-90 corridor routes into Hennepin County. Use our room-by-room calculator to document cubic feet and estimated weight — include wine collections, home-office setups, and patio furniture common among finance relocations and coastal spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Hennepin County and Edina suburban logistics. 50th & France and Galleria-adjacent buildings frequently require COI filings, freight elevator reservations, and parking permit coordination that can add half a day to delivery scheduling. Morningside and Country Club cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns or estate driveway width limits. Summer school-district closing season (May–September) compresses carrier availability along France Avenue — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Minnesota-bound shipments from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const edinaMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Edina corridor',
       paragraphs: [
-        'Hennepin County is the primary jurisdiction for Edina (ZIP 55424), Plymouth, Eden Prairie, Maple Grove, Wayzata, and surrounding west-metro and south-metro communities. Our Hennepin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with 50th & France tower protocols, Centennial Lakes HOA move-day coordination, and Country Club estate shuttle staging.',
+        'Hennepin County is the primary jurisdiction for Edina (ZIP 55424), Plymouth, Eden Prairie, Maple Grove, Wayzata, and surrounding west-metro and south-metro communities. Our Hennepin County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with 50th & France tower protocols, Centennial Lakes HOA move-day coordination, and Country Club estate shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Hennepin County. Pair a reputable interstate linehaul carrier with a Hennepin County local crew for final-mile shuttle service when your 50th & France high-rise, Morningside cul-de-sac, or Country Club estate requires it. Households still weighing Minnesota destinations should cross-link to our Wayzata guide for Lake Minnetonka luxury comparison, our Plymouth guide for Medicine Lake balanced standard, our Eden Prairie guide for corporate-campus polish, our Woodbury guide for east-metro master-planned growth, our Eagan guide for MSP airport south-metro convenience, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55424.',
         'School prestige demand, coastal and Chicagoland spillover, and finance-and-healthcare employment density shape neighborhood preferences across Edina. Young professionals and empty-nesters often target 50th & France and Centennial Lakes for walk-to-retail proximity and trail connectivity. New York and California spillover buyers frequently choose Morningside colonials for historic character at lower carrying costs than comparable coastal inventory. Families prioritizing estate living gravitate toward Country Club while preserving Edina Public Schools catchments. Wherever you land in Edina, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const edinaMnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const edinaMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Edina?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, 50th & France or Country Club accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, 50th & France or Country Club accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Edina compare to Wayzata for moving costs?',

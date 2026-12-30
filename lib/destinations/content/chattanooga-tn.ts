@@ -7,7 +7,7 @@ export const chattanoogaTnContent: CityHubContent = {
     title:
       'Moving to Chattanooga, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Chattanooga? Compare FMCSA-verified movers serving Hamilton County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Chattanooga? Compare movers’ FMCSA records for Hamilton County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to chattanooga tn',
       'chattanooga movers',
@@ -25,7 +25,7 @@ export const chattanoogaTnContent: CityHubContent = {
       '2026 interstate moving costs to Chattanooga TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Chattanooga — Tennessee\'s Gig City and a top inbound market for outdoor enthusiasts and remote tech workers in 2026 — pairs fiber-connected downtown innovation with Lookout Mountain trails, the Tennessee River, and neighborhoods like North Shore, Southside, and Signal Mountain at costs well below Nashville. EPB fiber, Volkswagen and Amazon logistics employment, and a progressive startup scene draw Atlanta transplants, Midwest remote workers, and Northeast professionals seeking mountain-and-river lifestyle without big-metro premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Hamilton County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Chattanooga — Tennessee\'s Gig City and a top inbound market for outdoor enthusiasts and remote tech workers in 2026 — pairs fiber-connected downtown innovation with Lookout Mountain trails, the Tennessee River, and neighborhoods like North Shore, Southside, and Signal Mountain at costs well below Nashville. EPB fiber, Volkswagen and Amazon logistics employment, and a progressive startup scene draw Atlanta transplants, Midwest remote workers, and Northeast professionals seeking mountain-and-river lifestyle without big-metro premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Hamilton County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Atlanta into a North Shore loft, moving a young family from Chicago into a Signal Mountain subdivision with trail access, or transferring a remote-work household from Detroit into a Southside mixed-use building steps from the Walnut Street Bridge, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Chattanooga moves involve East Tennessee logistics that generic Tennessee guides overlook: Lookout Mountain grade restrictions, riverfront parking on Market Street, narrow historic streets in St. Elmo, and bridge traffic on I-24 and I-75 — all legitimate cost drivers that should appear in writing before you book.',
@@ -34,22 +34,22 @@ export const chattanoogaTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Atlanta → Chattanooga',
-      href: '/from-atlanta-to-chattanooga',
+      href: '/moving-to/tennessee/chattanooga-tn',
       miles: '≈120 miles',
     },
     {
       label: 'Chicago → Chattanooga',
-      href: '/from-chicago-to-chattanooga',
+      href: '/moving-to/tennessee/chattanooga-tn',
       miles: '≈590 miles',
     },
     {
       label: 'Detroit → Chattanooga',
-      href: '/from-detroit-to-chattanooga',
+      href: '/moving-to/tennessee/chattanooga-tn',
       miles: '≈630 miles',
     },
     {
       label: 'New York → Chattanooga',
-      href: '/from-new-york-to-chattanooga',
+      href: '/moving-to/tennessee/chattanooga-tn',
       miles: '≈780 miles',
     },
   ],
@@ -107,7 +107,7 @@ export const chattanoogaTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Chattanooga delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, kayak and bike gear, porch furniture, and home-office setups common in Chattanooga\'s outdoor-oriented inventory. Send the same inventory to every carrier you compare.',
         'Ask about mountain and riverfront logistics. Lookout Mountain and Signal Mountain homes may need shuttle trucks on steep grades with limited turnaround space. North Shore and downtown riverfront condos often involve parking permits, elevator reservations, and weekend festival traffic on the Walnut Street Bridge corridor. St. Elmo\'s historic streets reward carriers who understand narrow oak-canopied access. These accessorials are standard in Hamilton County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations into Volkswagen or Amazon-adjacent employment centers, confirm delivery windows align with lease start dates and building move-in rules.',
@@ -116,7 +116,7 @@ export const chattanoogaTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Chattanooga metro',
       paragraphs: [
-        'Hamilton County is the primary jurisdiction for Chattanooga, East Brainerd, Hixson, Ooltewah, and Lookout Mountain communities on both sides of the Tennessee–Georgia line. Bradley County to the northeast serves Cleveland and Charleston spillover for families comparing the greater Chattanooga employment basin. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain-grade shuttle protocols and riverfront downtown deliveries.',
+        'Hamilton County is the primary jurisdiction for Chattanooga, East Brainerd, Hixson, Ooltewah, and Lookout Mountain communities on both sides of the Tennessee–Georgia line. Bradley County to the northeast serves Cleveland and Charleston spillover for families comparing the greater Chattanooga employment basin. Our Hamilton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with mountain-grade shuttle protocols and riverfront downtown deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Atlanta, Chicago, Detroit, and the Northeast into Southeast Tennessee. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your Lookout Mountain driveway, gated Ooltewah subdivision, or North Shore condo requires it.',
       ],
     },
@@ -137,7 +137,7 @@ export const chattanoogaTnContent: CityHubContent = {
     },
     {
       title: 'Browse Hamilton County local movers',
-      description: '10+ vetted companies with mountain, riverfront, and suburban move experience.',
+      description: '10+ checked companies with mountain, riverfront, and suburban move experience.',
       href: '/local-movers/tennessee/hamilton',
     },
     {
@@ -162,12 +162,12 @@ export const chattanoogaTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

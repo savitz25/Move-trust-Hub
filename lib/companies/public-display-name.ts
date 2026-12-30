@@ -155,12 +155,24 @@ export function extractUsdotFromFmcsaRaw(raw: unknown): string | null {
     carrier.carrier && typeof carrier.carrier === 'object'
       ? (carrier.carrier as Record<string, unknown>)
       : null;
+  const content =
+    carrier.content && typeof carrier.content === 'object'
+      ? (carrier.content as Record<string, unknown>)
+      : null;
+  const contentCarrier =
+    content?.carrier && typeof content.carrier === 'object'
+      ? (content.carrier as Record<string, unknown>)
+      : null;
   const value =
     stringOrNull(carrier.dotNumber) ??
     stringOrNull(carrier.dot_number) ??
     stringOrNull(carrier.usdot) ??
     stringOrNull(nested?.dotNumber) ??
-    stringOrNull(nested?.dot_number);
+    stringOrNull(nested?.dot_number) ??
+    stringOrNull(contentCarrier?.dotNumber) ??
+    stringOrNull(contentCarrier?.dot_number) ??
+    stringOrNull(content?.dotNumber) ??
+    stringOrNull(content?.dot_number);
   const digits = digitsOnly(value);
   return digits || null;
 }

@@ -7,7 +7,7 @@ export const standishMeContent: CityHubContent = {
     title:
       'Moving to Standish, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Standish in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Hyper-growth lakeside community, Sebago Lake access, Portland proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Standish in Cumberland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Hyper-growth lakeside community, Sebago Lake access, Portland proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to standish me',
       'standish maine movers',
@@ -109,7 +109,7 @@ export const standishMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Standish delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Cumberland County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, outdoor recreation gear, and patio furniture common among lakeside relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cumberland County and Standish suburban logistics. Lakeside properties frequently require driveway long carries and shuttle trucks on narrow access roads. New-construction cul-de-sacs often need careful scheduling around builder handoff dates. Summer closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New Hampshire, New York, and beyond.',
@@ -118,7 +118,7 @@ export const standishMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Standish corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Standish (ZIP 04084), Portland, Gorham, South Portland, and Falmouth. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakeside driveway deliveries, cul-de-sac shuttle accessorial protocols, and new-construction staging.',
+        'Cumberland County is the primary jurisdiction for Standish (ZIP 04084), Portland, Gorham, South Portland, and Falmouth. Our Cumberland County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with lakeside driveway deliveries, cul-de-sac shuttle accessorial protocols, and new-construction staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Greater Portland corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your lakeside property, cul-de-sac, or narrow access road requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Gorham guide for USM suburban corridors, our South Portland guide for waterfront commercial living, our Falmouth guide for affluent coastal schools, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04084.',
         'Sebago Lake recreation demand, Portland commuter growth, and Massachusetts-New Hampshire suburban spillover shape neighborhood preferences across Standish. Families often target Sebago Lake corridor and Richville for school-district value. Commuters frequently choose Route 25 corridors for Portland proximity. Recreation buyers gravitate toward lakeside waterfront inventory. Wherever you land in Standish, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const standishMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const standishMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Standish?',
       answer:
-        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakeside or cul-de-sac accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakeside or cul-de-sac accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Standish compare to Portland for moving costs?',

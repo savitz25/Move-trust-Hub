@@ -7,7 +7,7 @@ export const lubbockTxContent: CityHubContent = {
     title:
       'Moving to Lubbock, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lubbock? Compare FMCSA-verified movers serving Lubbock County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lubbock? Compare movers’ FMCSA records for Lubbock County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lubbock tx',
       'lubbock movers',
@@ -25,7 +25,7 @@ export const lubbockTxContent: CityHubContent = {
       '2026 interstate moving costs to Lubbock TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Lubbock — the Hub City of West Texas and home to Texas Tech University — combines prairie affordability, a growing healthcare sector, and a laid-back college-town lifestyle at price points well below Austin, DFW, and Houston. California, Oklahoma, New Mexico, and in-state Texas relocations consistently rank among the largest origin markets for faculty hires, medical professionals, and families seeking space without coastal housing premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Lubbock County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Lubbock — the Hub City of West Texas and home to Texas Tech University — combines prairie affordability, a growing healthcare sector, and a laid-back college-town lifestyle at price points well below Austin, DFW, and Houston. California, Oklahoma, New Mexico, and in-state Texas relocations consistently rank among the largest origin markets for faculty hires, medical professionals, and families seeking space without coastal housing premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Lubbock County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a Texas Tech faculty or staff position, relocating from California or Oklahoma for West Texas affordability, or moving a young family into a South Lubbock or Wolfforth suburban home, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Lubbock moves involve West Texas logistics that generic state guides overlook: I-27 and US-84 corridor routing, wind and dust-storm loading delays, limited 53-foot trailer access on older Tech Terrace streets, and August university move-in season that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -107,7 +107,7 @@ export const lubbockTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lubbock delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Lubbock routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, home-office setups, and outdoor gear common in West Texas households. Send the same inventory to every carrier you compare.',
         'Ask about prairie and university logistics. Tech Terrace and older central Lubbock streets may need shuttle trucks on narrow blocks. South Lubbock new-build cul-de-sacs sometimes prohibit 53-foot trailers. Hockley County ranch properties frequently require long-driveway shuttles and wind-contingency scheduling. August Texas Tech move-in compresses delivery windows across the metro. These accessorials are standard in Lubbock — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For university and healthcare relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const lubbockTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Lubbock metro',
       paragraphs: [
-        'Lubbock County is the primary jurisdiction for downtown Lubbock, Tech Terrace, South Lubbock, Wolfforth, Shallowater, and the Hub City\'s full urban and suburban footprint. Hockley County to the west covers Levelland and prairie communities for households comparing Lubbock proper against more rural West Texas inventory. Our Lubbock County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university move-in protocols and prairie property deliveries.',
+        'Lubbock County is the primary jurisdiction for downtown Lubbock, Tech Terrace, South Lubbock, Wolfforth, Shallowater, and the Hub City\'s full urban and suburban footprint. Hockley County to the west covers Levelland and prairie communities for households comparing Lubbock proper against more rural West Texas inventory. Our Lubbock County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with university move-in protocols and prairie property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Oklahoma, New Mexico, and Texas into West Texas. Pair a reputable interstate linehaul carrier with a Lubbock County local crew for final-mile shuttle service when your Tech Terrace street, new-build cul-de-sac, or Hockley County ranch requires it. Cross-link to our Midland–Odessa and El Paso guides if you are still deciding between West Texas energy corridors and Lubbock\'s university anchor.',
       ],
     },
@@ -137,7 +137,7 @@ export const lubbockTxContent: CityHubContent = {
     },
     {
       title: 'Browse Lubbock County local movers',
-      description: '10+ vetted companies with university, suburban, and prairie move experience.',
+      description: '10+ checked companies with university, suburban, and prairie move experience.',
       href: '/local-movers/texas/lubbock',
     },
     {
@@ -172,12 +172,12 @@ export const lubbockTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

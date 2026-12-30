@@ -12,10 +12,10 @@ import {
   parseVerificationSources,
   publicScrapeFromVerificationSources,
 } from '@/lib/verification/backfill-helpers';
-import { hasBbbPublicScrapeData } from '@/lib/verification/bbb-public-display';
 import { isUsableGoogleSnapshot, mergeGoogleSnapshots } from '@/lib/verification/google-places';
 import type { GooglePlacesData, PublicScrapeData } from '@/lib/verification/types';
 import type { Company } from '@/types';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 
 /** Drop bulky raw API payloads before sending Google data to the client. */
 export function sanitizeGooglePlacesForDisplay(
@@ -64,6 +64,7 @@ export function resolvePublicScrapeFromRow(
 export function isDisplayableGoogleForUi(
   data: GooglePlacesData | null | undefined
 ): boolean {
+  if (!SHOW_STORED_GOOGLE_PLACES_CONTENT) return false;
   if (!data) return false;
   const status = data.status ?? 'ok';
   if (status !== 'ok') return false;
@@ -97,37 +98,26 @@ export function resolveGooglePlacesForCompany(
   return direct;
 }
 
-/**
- * Confirmed BBB scrape only — never promote bare companies.bbb_rating letter
- * grades without a matched bbb.org profile (strict accuracy rules).
- */
+/** BBB integration removed — stored grades are never confirmed for display. */
 export function resolveConfirmedPublicScrapeForCompany(
-  company: Pick<Company, 'publicScrapeData'>
+  _company: Pick<Company, 'publicScrapeData'>
 ): PublicScrapeData | null {
-  const scrape = company.publicScrapeData ?? null;
-  return hasBbbPublicScrapeData(scrape) ? scrape : null;
+  return null;
 }
 
-/**
- * BBB letter for directory/cards: only when scrape confirms a listing.
- * Otherwise NR (never show stale column grades from failed search scrapes).
- */
+/** BBB letter grades are not shown from stored data. */
 export function resolveDisplayBbbRating(
-  publicScrapeData: PublicScrapeData | null | undefined,
+  _publicScrapeData?: PublicScrapeData | null,
   _columnBbbRating?: string | null
 ): Company['bbbRating'] {
-  if (hasBbbPublicScrapeData(publicScrapeData) && publicScrapeData?.bbb_rating) {
-    return publicScrapeData.bbb_rating as Company['bbbRating'];
-  }
   return 'NR';
 }
 
 export function resolveDisplayBbbAccredited(
-  publicScrapeData: PublicScrapeData | null | undefined,
+  _publicScrapeData?: PublicScrapeData | null,
   _columnAccredited?: boolean | null
 ): boolean {
-  if (!hasBbbPublicScrapeData(publicScrapeData)) return false;
-  return Boolean(publicScrapeData?.bbb_accredited);
+  return false;
 }
 
 /** Lightweight summary for directory cards (no snippets / raw). */

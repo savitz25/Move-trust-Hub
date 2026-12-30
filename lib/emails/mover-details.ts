@@ -8,6 +8,7 @@ import {
   formatCompanyHeadquarters,
   formatFoundedLabel,
 } from '@/lib/directory/normalize-company';
+import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 
 export type MoverDetailsEmailData = {
   recipientName?: string | null;
@@ -15,7 +16,7 @@ export type MoverDetailsEmailData = {
   profileUrl: string;
   reputationScore: number;
   overallRating: number;
-  reviewCount: number;
+  reviewCount: number | null;
   headquarters: string;
   foundedLabel: string | null;
   usdotNumber: string;
@@ -37,6 +38,12 @@ function escapeHtml(text: string): string {
 function firstName(name: string | null | undefined): string {
   if (!name?.trim()) return '';
   return name.trim().split(/\s+/)[0];
+}
+
+function formatEmailRating(data: { overallRating: number; reviewCount: number | null }): string {
+  if (data.reviewCount == null) return 'Rating not available';
+  if (data.overallRating === 0 && data.reviewCount === 0) return 'Rating not available';
+  return `${data.overallRating.toFixed(1)} / 5 (${data.reviewCount.toLocaleString()} reviews)`;
 }
 
 function detailRow(label: string, value: string): string {
@@ -84,7 +91,7 @@ export function buildMoverDetailsEmailHtml(data: MoverDetailsEmailData): string 
               <p style="margin:0 0 8px;font-size:15px;line-height:1.6;color:#334155;">${intro} <strong style="color:#0f172a;">${escapeHtml(data.companyName)}</strong>.</p>
               <p style="margin:0 0 20px;font-size:14px;line-height:1.6;color:#64748b;">Saved to your My Move shortlist. Review the profile, compare carriers, and verify FMCSA licensing before you book.</p>
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-                ${detailRow('Overall rating', `${data.overallRating.toFixed(1)} / 5 (${data.reviewCount.toLocaleString()} reviews)`)}
+                ${detailRow('Overall rating', formatEmailRating(data))}
                 ${detailRow('Headquarters', `${escapeHtml(formatCompanyHeadquarters(data.headquarters))}${founded}`)}
                 ${detailRow('USDOT', data.usdotNumber ? escapeHtml(data.usdotNumber) : '—')}
                 ${detailRow('MC number', data.mcNumber ? escapeHtml(data.mcNumber) : '—')}
@@ -122,7 +129,7 @@ export function buildMoverDetailsEmailText(data: MoverDetailsEmailData): string 
     '',
     `Here are the details you asked for about ${data.companyName}.`,
     '',
-    `Overall rating: ${data.overallRating.toFixed(1)} / 5 (${data.reviewCount} reviews)`,
+    `Overall rating: ${formatEmailRating(data)}`,
     `Headquarters: ${formatCompanyHeadquarters(data.headquarters)}${data.foundedLabel ? ` • ${data.foundedLabel}` : ''}`,
     `USDOT: ${data.usdotNumber || '—'}`,
     `MC number: ${data.mcNumber || '—'}`,
@@ -146,7 +153,7 @@ export function companyToMoverEmailData(
     slug: string;
     reputationScore: number;
     overallRating: number;
-    reviewCount: number;
+    reviewCount: number | null;
     headquarters: string;
     foundedYear: number;
     usdotNumber: string;
@@ -155,11 +162,19 @@ export function companyToMoverEmailData(
     fmcsaSafetyRating: string;
     avgPricePerMove: number;
     website: string;
+    fmcsaRaw?: Record<string, unknown> | null;
+    fmcsaLastChecked?: string | null;
+    entityType?: string | null;
+    serviceScope?: 'interstate' | 'intrastate' | null;
+    authorityActive?: boolean | null;
+    powerUnits?: number | null;
+    fmcsaLegalName?: string | null;
   },
   recipientName?: string | null
 ): MoverDetailsEmailData {
   const profileUrl = `https://www.movetrusthub.com/companies/${company.slug}`;
   const website = company.website?.trim() || null;
+  const evidence = resolveRegulatoryEvidence(company);
 
   return {
     recipientName,
@@ -170,10 +185,10 @@ export function companyToMoverEmailData(
     reviewCount: company.reviewCount,
     headquarters: company.headquarters,
     foundedLabel: formatFoundedLabel(company.foundedYear),
-    usdotNumber: company.usdotNumber,
-    mcNumber: company.mcNumber,
+    usdotNumber: evidence.usdot || company.usdotNumber,
+    mcNumber: evidence.mcFormatted || evidence.mcDigits || company.mcNumber,
     shortDescription: company.shortDescription,
-    fmcsaSafetyRating: company.fmcsaSafetyRating,
+    fmcsaSafetyRating: evidence.safetyRating,
     avgPriceLabel: formatAvgPricePerMove(company.avgPricePerMove),
     website: website && /^https?:\/\//i.test(website) ? website : website ? `https://${website}` : null,
   };

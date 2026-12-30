@@ -1,9 +1,10 @@
 /**
  * Services Offered filter chips ↔ company type badges (shown under the name).
  *
- * Type chips (Interstate Carrier, Broker, Local / Intrastate, Carrier + Broker) match the same
+ * Type chips (Carrier, Broker, Local / Intrastate, Carrier + Broker) match the same
  * resolution used by CompanyTypeBadges — not the optional service tags at the
- * bottom of cards (Full Service, Storage, etc.).
+ * bottom of cards (Full Service, Storage, etc.). The Carrier chip matches a carrier role on file,
+ * whether or not interstate authority is confirmed. The badge says which.
  */
 
 import {

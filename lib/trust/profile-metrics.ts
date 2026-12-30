@@ -1,3 +1,8 @@
+import {
+  readFmcsaComplaintCheckFailure,
+  readFmcsaComplaintEvidence,
+  type DirectoryComplaintEvidence,
+} from '@/lib/fmcsa/complaint-evidence';
 import type { Company } from '@/types';
 import {
   EDITORIAL_REVIEW_VOLUME_NOTE,
@@ -10,7 +15,7 @@ import type { GooglePlacesData } from '@/lib/verification/types';
 
 export const PROFILE_METRIC_TOOLTIPS = {
   overallRating:
-    'Editorial star rating from third-party review platforms (Google, BBB, industry surveys). Not collected or verified on Move Trust Hub.',
+    'Not shown. Move Trust Hub does not publish Google ratings, Google review counts, or BBB grades.',
   editorialVolume: EDITORIAL_REVIEW_VOLUME_NOTE,
   reputationScore:
     'Not shown. Move Trust Hub does not publish a proprietary 0–100 score or a quality ranking.',
@@ -19,15 +24,15 @@ export const PROFILE_METRIC_TOOLTIPS = {
   avgPriceAuto:
     'Estimated average for an open-carrier, cross-country vehicle shipment. Enclosed transport and expedited delivery cost more.',
   complaintEvidence:
-    'FMCSA consumer complaints on file for this carrier. The complaint count itself comes from the FMCSA complaints API. A normalized per-shipment rate is not shown because no verified shipment-volume source exists — see the note next to the rate.',
+    'FMCSA consumer complaints on file for this carrier. The complaint count itself comes from the FMCSA complaints API. A normalized per-shipment rate is not shown because no documented shipment-volume source exists — see the note next to the rate.',
   coverage:
     'Geographic service area from the carrier profile and county directory assignments. Confirm your origin and destination with the mover.',
   fmcsaSafety:
     'Federal Motor Carrier Safety Administration safety rating from the latest SAFER snapshot. "Not Rated" means FMCSA has not assigned a rating yet — verify on FMCSA.gov.',
   googlePlaces:
-    'Stored snapshot from the Google Places API, refreshed periodically — not a live feed. Separate from Move Trust Hub community reviews.',
+    'A company profile may link out to Google Maps. Stored Google ratings and review text are not published.',
   onSiteReviews:
-    'Named third-party reviews (e.g. Google) republished on Move Trust Hub with reviewer attribution and an outbound link. Full review text is not republished. A small curated set — not the full third-party feed, and not the same as Move Trust Hub community reviews.',
+    'Move Trust Hub does not republish third-party review text. A profile may link out. Moderated community reviews are separate.',
 } as const;
 
 /**
@@ -38,11 +43,13 @@ export const PROFILE_METRIC_TOOLTIPS = {
  * heuristic, not FMCSA evidence. This explains why 569/610 nonzero rows
  * were found to be exactly 1000 (the formula's floor, not a coincidence).
  *
- * `fmcsaComplaints` (== `complaints_last_12m`), by contrast, IS real: it
- * comes from a live call to the FMCSA QC Mobile complaints API
- * (fetchComplaintsByDot in fetch-carrier-core.ts), with a fallback to the
- * carrier-profile API's own totalComplaints/complaintCount field — both
- * genuine FMCSA sources.
+ * `fmcsaComplaints` is an FMCSA complaints-API count only when fmcsa_raw
+ * carries `_fmcsaComplaintEvidence` with source `fmcsa_complaints_api`,
+ * a retrieval time, and status `verified` (including a verified zero).
+ * A column value, a default zero, or a census key without that record is
+ * not displayed. Catalog numbers in data/seed-companies.ts have no API
+ * retrieval time. PR #292's `_safer_hhg_audit` key on the same object is
+ * a different fact and is left alone.
  *
  * Per the V3-001D fail-closed decision: the raw complaint COUNT is real
  * evidence and stays. A normalized "per 1,000 shipments" rate is NEVER
@@ -56,10 +63,16 @@ export const PROFILE_METRIC_TOOLTIPS = {
  */
 export type ComplaintEvidence =
   | { status: 'no_record' }
-  | { status: 'recorded'; complaints: number };
+  | { status: 'not_available' }
+  | {
+      status: 'recorded';
+      complaints: number;
+      retrievedAt: string;
+      latestCheckFailed: boolean;
+    };
 
 export const NORMALIZED_COMPLAINT_RATE_UNAVAILABLE_NOTE =
-  'Unavailable — a verified shipment denominator is not available. The complaint count above comes from the FMCSA complaints API; shipment volume does not.';
+  'Unavailable — a documented shipment denominator is not available. The complaint count above comes from the FMCSA complaints API; shipment volume does not.';
 
 /** Whether this profile has any real FMCSA identity to attach complaint evidence to. */
 function hasFmcsaRecord(
@@ -68,18 +81,80 @@ function hasFmcsaRecord(
   return Boolean(company.usdotNumber?.trim()) || Boolean(company.fmcsaLastChecked);
 }
 
-/** Real complaint evidence only — never a rate derived from the synthetic shipment estimate. */
+/** QCMobile census rows in this project do not carry an FMCSA complaint count unless one of these fields is present. */
+export function censusComplaintCount(raw: unknown): number | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const record = raw as Record<string, unknown>;
+  for (const key of ['complaintCount', 'complaints', 'totalComplaints', 'hhgComplaints']) {
+    if (record[key] == null || record[key] === '') continue;
+    const value = Number(record[key]);
+    if (Number.isFinite(value) && value >= 0) return value;
+  }
+  return null;
+}
+
+/**
+ * Real complaint evidence only — never a rate derived from the synthetic shipment estimate.
+ * The profile card, Before you book, and the shortlist "No complaints" filter all use this.
+ * A verified API count, including zero, is recorded. Anything else is not a zero.
+ */
+function recordedFromDirectory(
+  value: DirectoryComplaintEvidence | null | undefined
+): ComplaintEvidence | null {
+  if (!value || value.source !== 'fmcsa_complaints_api') return null;
+  if (typeof value.retrievedAt !== 'string' || value.retrievedAt.trim().length === 0) return null;
+  if (typeof value.count !== 'number' || !Number.isFinite(value.count) || value.count < 0) return null;
+  return {
+    status: 'recorded',
+    complaints: value.count,
+    retrievedAt: value.retrievedAt,
+    latestCheckFailed: value.failedCheck === true,
+  };
+}
+
 export function getComplaintEvidence(
-  company: Pick<Company, 'fmcsaComplaints' | 'usdotNumber' | 'fmcsaLastChecked'>
+  company: Pick<
+    Company,
+    | 'fmcsaComplaints'
+    | 'usdotNumber'
+    | 'fmcsaLastChecked'
+    | 'fmcsaComplaintsRecorded'
+    | 'fmcsaRaw'
+    | 'complaintEvidence'
+  >
 ): ComplaintEvidence {
   if (!hasFmcsaRecord(company)) return { status: 'no_record' };
-  return { status: 'recorded', complaints: company.fmcsaComplaints ?? 0 };
+  const fromDirectory = recordedFromDirectory(company.complaintEvidence);
+  if (fromDirectory) return fromDirectory;
+  const stored = readFmcsaComplaintEvidence(company.fmcsaRaw);
+  if (stored?.status === 'verified') {
+    return {
+      status: 'recorded',
+      complaints: stored.count,
+      retrievedAt: stored.retrievedAt,
+      latestCheckFailed: readFmcsaComplaintCheckFailure(company.fmcsaRaw) != null,
+    };
+  }
+  return { status: 'not_available' };
+}
+
+function complaintRetrievedDate(retrievedAt: string): string {
+  const parsed = new Date(retrievedAt);
+  if (Number.isNaN(parsed.getTime())) return retrievedAt.slice(0, 10);
+  return parsed.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
 }
 
 export function formatComplaintEvidenceLabel(evidence: ComplaintEvidence): string {
   if (evidence.status === 'no_record') return 'No FMCSA complaint record on file';
+  if (evidence.status === 'not_available') return 'Not available';
+  if (evidence.latestCheckFailed) return 'FMCSA complaint count is not available. The latest check failed.';
   const word = evidence.complaints === 1 ? 'complaint' : 'complaints';
-  return `${evidence.complaints.toLocaleString()} ${word} recorded`;
+  return `${evidence.complaints.toLocaleString()} ${word} recorded on ${complaintRetrievedDate(evidence.retrievedAt)}`;
 }
 
 export function formatFmcsaSafetyLabel(rating: Company['fmcsaSafetyRating']): string {
@@ -91,7 +166,7 @@ export function formatFmcsaSafetyLabel(rating: Company['fmcsaSafetyRating']): st
 
 export type ProfileReviewSources = {
   editorialRating: number;
-  editorialReviewCount: number;
+  editorialReviewCount: number | null;
   editorialVolumeLabel: string;
   attributableOnSiteCount: number;
   attributableOnSiteLabel: string;

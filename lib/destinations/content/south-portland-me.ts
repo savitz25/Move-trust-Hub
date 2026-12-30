@@ -7,7 +7,7 @@ export const southPortlandMeContent: CityHubContent = {
     title:
       'Moving to South Portland, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to South Portland in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal commercial hub, waterfront parks, retail corridors, Portland proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to South Portland in Cumberland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Coastal commercial hub, waterfront parks, retail corridors, Portland proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to south portland me',
       'south portland maine movers',
@@ -109,7 +109,7 @@ export const southPortlandMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a South Portland delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Cumberland County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, and outdoor recreation gear common among coastal relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cumberland County and South Portland coastal logistics. Willard Beach waterfront neighborhoods frequently require shuttle trucks on narrow coastal blocks. Knightville walk-ups often need stairwell equipment constraints and long carries. Summer tourism closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New York, New Hampshire, and beyond.',
@@ -118,7 +118,7 @@ export const southPortlandMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the South Portland corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for South Portland (ZIP 04106), Portland, Falmouth, Gorham, and Brunswick. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with waterfront neighborhood deliveries, Knightville shuttle accessorial protocols, and coastal staging.',
+        'Cumberland County is the primary jurisdiction for South Portland (ZIP 04106), Portland, Falmouth, Gorham, and Brunswick. Our Cumberland County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with waterfront neighborhood deliveries, Knightville shuttle accessorial protocols, and coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Greater Portland corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your waterfront condo, village walk-up, or narrow coastal street requires it. Households still weighing Maine corridors should cross-link to our Portland guide for Old Port cultural comparison, our Falmouth guide for affluent coastal schools, our Gorham guide for suburban USM corridors, our Brunswick guide for Bowdoin college-town living, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04106.',
         'Portland employment growth, waterfront recreation demand, and Massachusetts-New York coastal spillover shape neighborhood preferences across South Portland. Commuters often target Brick Hill and Thornton Heights for Portland proximity. Waterfront buyers gravitate toward Willard Beach and Bug Light Park corridors. Village-character households frequently choose Knightville walkable inventory. Wherever you land in South Portland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const southPortlandMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const southPortlandMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to South Portland?',
       answer:
-        'From Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does South Portland compare to Portland for moving costs?',

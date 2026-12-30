@@ -8,7 +8,7 @@ import { VerificationTransparency } from '@/components/trust/verification-transp
 import { TrustToolsBar } from '@/components/seo/trust-tools-bar';
 import { directoryFiltersFromSearchParams } from '@/lib/directory/build-directory-api-query';
 import { DIRECTORY_PAGE_SIZE } from '@/lib/directory/page-size';
-import { queryDirectoryPage } from '@/lib/directory/query-directory-page';
+import { queryDirectoryFirstScreen, queryDirectoryPage } from '@/lib/directory/query-directory-page';
 import { buildCompaniesDirectorySchemaGraph } from '@/lib/seo/build-directory-list-schema';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
@@ -20,9 +20,9 @@ import { parseDirectoryResearchQuery } from '@/lib/directory/parse-directory-res
  */
 export const revalidate = 300;
 
-const COMPANIES_TITLE = 'Compare FMCSA-Licensed Interstate Movers | Independent Directory';
+const COMPANIES_TITLE = 'Research Interstate Movers | Independent Directory';
 const COMPANIES_DESCRIPTION =
-  'Search FMCSA-licensed interstate movers with active operating authority. Optional sorts include attributable reviews, price, complaints, or years in business. Default order is name. Independent directory — no lead fees.';
+  'Search moving companies on file. FMCSA authority status is shown only where a current, matched FMCSA record confirms it. Optional sorts include price or years in business. Default order is name. Independent directory — no lead fees.';
 
 /** Faceted/param URLs keep a clean canonical (/companies) and stay noindex to prevent index bloat. */
 function directoryHasFacetParams(
@@ -65,12 +65,9 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
   const engineRaw = params.engine;
   const engine = Array.isArray(engineRaw) ? engineRaw[0] : engineRaw;
 
-  const firstPage = await queryDirectoryPage({
-    offset: 0,
-    limit: DIRECTORY_PAGE_SIZE,
-    filters,
-    engine,
-  });
+  const firstPage = directoryHasFacetParams(params)
+    ? await queryDirectoryPage({ offset: 0, limit: DIRECTORY_PAGE_SIZE, filters, engine })
+    : await queryDirectoryFirstScreen();
 
   const directorySchema = buildCompaniesDirectorySchemaGraph(firstPage.companies, {
     limit: 24,
@@ -92,7 +89,7 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
                 : 'Auto Transport research'
               : researchMode
               ? `Research results for “${researchQuery || originalSearch}”`
-              : 'Compare FMCSA-Licensed Interstate Movers'}
+              : 'Research interstate movers'}
           </h1>
           <p className="mt-2 max-w-2xl text-muted-foreground">
             {queryPlan.researchMode
@@ -105,13 +102,13 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
               ? 'These are identity matches, not a ranking. Brand name is not the FMCSA legal entity. Headquarters is not service territory. If several operators share a name, use the legal name, city or USDOT on your paperwork.'
               : (
                 <>
-                  Your shortlist starts here. Search interstate movers licensed by the U.S. Department of
-                  Transportation (FMCSA) for state-to-state moves — filter by Local Mover, coverage
-                  (national / state / county), services, and price. Every profile includes{' '}
+                  Your shortlist starts here. Search movers on file for state-to-state moves — filter by
+                  Local Mover, coverage (national / state / county), services, and price. A profile shows{' '}
                   <Link href="/resources/fmcsa" className="text-primary underline underline-offset-2">
-                    FMCSA licensing
+                    FMCSA authority
                   </Link>{' '}
-                  context and attributed customer reviews. This is a curated directory —{' '}
+                  only where a matched record confirms it. Moderated community reviews are separate, and
+                  third-party review text is not republished. This is a research directory —{' '}
                   <Link
                     href="/about/methodology#how-we-vet"
                     className="text-primary underline underline-offset-2"
@@ -139,8 +136,8 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
         <ReviewHighlights
           className="py-16 mt-8 border-t"
           compact
-          title="Movers with attributed reviews"
-          subtitle="Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking."
+          title="Movers on file"
+          subtitle="Alphabetical list. Not a score and not a ranking. Third-party review text is not republished."
         />
 
         <InternalLinkHub className="mt-12" />

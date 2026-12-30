@@ -1,4 +1,3 @@
-import { organizationSchema } from '@/lib/seo/schemas';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges';
@@ -6,10 +5,13 @@ import type { Company } from '@/types';
 
 /**
  * Directory company profile schema — FMCSA identifiers, no fabricated AggregateRating.
- * Community ratings live on /company/[slug] with moderated Supabase reviews only.
+ * Community ratings live on /companies/[slug] with moderated Supabase reviews only.
  * Google/BBB snapshots are never emitted as Review / AggregateRating.
  */
-export function buildCompanyDirectorySchemaGraph(company: Company) {
+export function buildCompanyDirectorySchemaGraph(
+  company: Company,
+  options?: { description?: string },
+) {
   const canonical = `${SITE_URL}/companies/${company.slug}`;
   const publicName = (company.name || '').replace(/\s+/g, ' ').trim() || 'Moving company';
   const typeBadges = resolveCompanyTypeBadgesFromCompany(company);
@@ -22,16 +24,18 @@ export function buildCompanyDirectorySchemaGraph(company: Company) {
     ? (['Organization', 'ProfessionalService'] as const)
     : (['LocalBusiness', 'MovingCompany'] as const);
 
-  const baseDescription =
-    company.shortDescription?.trim() ||
-    company.description?.trim() ||
-    `${publicName} research profile on Move Trust Hub.`;
+  const supplied = options?.description?.replace(/\s+/g, ' ').trim();
+  // Never the company's own marketing copy (MOVE-GOOGLE-SEO-RECOVERY-001).
+  const baseDescription = supplied || `${publicName} research profile on Move Trust Hub.`;
 
-  const roleNote = isBrokerOnly
-    ? ' Household goods broker — arranges transportation with motor carriers; does not itself operate as the hauling carrier unless carrier authority is also held.'
-    : isCarrierBroker
-      ? ' Holds both motor carrier and broker authority — confirm in writing who will physically transport the shipment.'
-      : '';
+  const roleNote =
+    supplied
+      ? ''
+      : isBrokerOnly
+        ? ' Household goods broker — arranges transportation with motor carriers; does not itself operate as the hauling carrier unless carrier authority is also held.'
+        : isCarrierBroker
+          ? ' Holds both motor carrier and broker authority — confirm in writing who will physically transport the shipment.'
+          : '';
 
   const hq = parseHeadquarters(company.headquarters);
   const additionalProperty: Array<Record<string, unknown>> = [];
@@ -58,12 +62,6 @@ export function buildCompanyDirectorySchemaGraph(company: Company) {
     name: publicName,
     url: canonical,
     description: `${baseDescription}${roleNote}`.trim(),
-    parentOrganization: {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: 'Move Trust Hub',
-      url: SITE_URL,
-    },
   };
 
   if (company.fmcsaLegalName?.trim() && company.fmcsaLegalName.trim() !== publicName) {
@@ -115,7 +113,6 @@ export function buildCompanyDirectorySchemaGraph(company: Company) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,

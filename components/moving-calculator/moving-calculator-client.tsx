@@ -13,7 +13,11 @@ import { InventoryBuilder } from '@/components/moving-calculator/inventory-build
 import { MobileInventoryBuilder } from '@/components/moving-calculator/mobile-inventory-builder';
 import { MoveBasketSummary } from '@/components/moving-calculator/move-basket-summary';
 import { MobileStickySummary } from '@/components/moving-calculator/mobile-sticky-summary';
-import { useCalculatorStore, type InventoryItem } from '@/store/calculator-store';
+import {
+  bindCalculatorInventoryGuard,
+  useCalculatorStore,
+  type InventoryItem,
+} from '@/store/calculator-store';
 import {
   getMoveRecommendation,
   estimateWeight,
@@ -24,10 +28,13 @@ import {
 } from '@/lib/moving-calculator/share-url';
 import { readCalculatorPrefill } from '@/lib/moving-calculator/url-prefill';
 import {
+  commitAutomaticCalculatorInventory,
   isCalculatorFromPlan,
-  pushCalculatorInventoryIntoPlan,
   seedCalculatorFromPlan,
 } from '@/lib/my-move-plan/calculator-bridge';
+import { hasFinishedIdentityCheck } from '@/lib/my-move-plan/plan-owner';
+import { clearCalculatorChangedMark, releaseCalculatorForViewer } from '@/lib/my-move-plan/storage';
+import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
   ReturnToPlanBanner,
   ReturnToPlanBottomPanel,
@@ -233,12 +240,22 @@ export function MovingCalculatorClient() {
     }
   }, [storeReady, fromPlan, loadFromShare, markCalculatorStarted]);
 
-  // Keep Move Plan session inventory in sync while refining from the calculator
+  useEffect(() => {
+    bindCalculatorInventoryGuard();
+    clearCalculatorChangedMark();
+    if (hasFinishedIdentityCheck()) {
+      const viewer = activeAccountPartition();
+      releaseCalculatorForViewer(viewer, viewer);
+    }
+  }, []);
+
+  // Keep Move Plan session inventory in sync while refining from the calculator.
+  // A leftover list, or a list from a plan that was removed, is not written.
   useEffect(() => {
     if (!storeReady || !fromPlan) return;
     if (inventory.length === 0) return;
     const t = window.setTimeout(() => {
-      pushCalculatorInventoryIntoPlan({
+      commitAutomaticCalculatorInventory({
         inventory,
         movePreset,
         step: 'report',

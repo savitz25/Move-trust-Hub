@@ -4,6 +4,7 @@ import { directoryStateName, parseDirectoryResearchQuery } from '../directory/pa
 import { MOVE_SPECIALIST_EXECUTION_CONTRACT } from '../specialist-execution/contract';
 import { completeJourney, journeyConsent, parseJourney, resolveMovePlace } from './journey';
 import { parseMoveIdentifiers } from './identifier';
+import { classifyAskLocality } from '@/lib/geo/ask-locality';
 
 export type MoveRequestInput = { q?: unknown; page?: unknown; role?: unknown; state?: unknown; authority?: unknown; company?: unknown; originState?: unknown; destinationState?: unknown; location?: unknown; mover?: unknown; research?: unknown; consent?: unknown };
 export class MoveRequestError extends Error {}
@@ -36,13 +37,22 @@ export function inputFromSearchParams(params: URLSearchParams): MoveRequestInput
 /** The only selection policy for homepage submissions, native /ask and /api/ask. */
 export function planMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   const input = validateMoveRequest(raw);
-  const j = parseJourney(input.q);
   const choices: Record<string, string | undefined> = {};
   for (const key of ['originState', 'destinationState', 'location', 'mover', 'research', 'consent'] as const) {
     const value = raw[key];
     if (value === undefined || value === '') continue;
     if (typeof value !== 'string' || value.length > 80 || /[\x00-\x1f\x7f<>]/.test(value)) throw new MoveRequestError('Choose a valid, bounded journey refinement.');
     choices[key] = value.trim();
+  }
+  const askPlace = classifyAskLocality(input.q);
+  // A recognized city normally executes directly. Retain its journey locality only when the
+  // request carries an explicit recorded-state broadening choice so that consent-bound option
+  // can be validated without silently widening a city search.
+  const j = parseJourney(input.q, {
+    retainKnownLocality: Boolean(choices.research || choices.consent),
+  });
+  if (askPlace.kind === 'place' && j?.task === 'UNSUPPORTED_LOCALITY' && !Object.keys(choices).length) {
+    return planLegacyMoveRequest(raw);
   }
   if (!j) {
     if (Object.keys(choices).length) throw new MoveRequestError('Journey choices do not apply to this question. Submit the edited question again.');
@@ -115,15 +125,24 @@ export function planMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   parsed.query.role = j.role ?? parsed.query.role;
   parsed.query.constraints = [...(parsed.query.constraints ?? []), ...constraints];
   parsed.query.overrides = { role: input.role, state: input.state, authority: input.authority };
-  parsed.interpretation = [
-    ...(parsed.query.nameQuery ? [{ label: 'Company name', value: parsed.query.nameQuery }] : []),
-    { label: 'Task', value: j.task.replaceAll('_', ' ') },
-    ...Object.entries({ Origin: j.origin, Destination: j.destination, 'Requested locality': j.locality }).filter(([, p]) => p).map(([label, p]) => ({ label, value: `${p!.raw} (${p!.resolution.replaceAll('_', ' ').toLowerCase()})` })),
-    { label: 'Move type', value: j.moveType.replaceAll('_', ' ') },
-    { label: 'Role', value: j.role ?? 'Not specified; carrier and broker remain distinct' },
-    { label: 'Research scope', value: j.authorityGrain.replaceAll('_', ' ') },
-    { label: 'Availability', value: 'Not established' },
-  ];
+  parsed.interpretation = j.outcome === 'USER_APPROVED_RELAXATION' && j.executionGeography
+    ? [
+        { label: 'Task', value: 'Recorded-state identity research' },
+        { label: 'Requested locality', value: `${j.locality?.raw ?? 'Original locality'} retained; not used as a service-area claim` },
+        { label: 'Role', value: j.role ?? parsed.query.role ?? 'Not specified; carrier and broker remain distinct' },
+        { label: 'Research scope', value: `${directoryStateName(j.executionGeography.state) ?? j.executionGeography.state} recorded headquarters` },
+        ...(parsed.query.authorityCurrent === true ? [{ label: 'Authority', value: 'Current resolved FMCSA evidence' }] : parsed.query.authorityCurrent === 'not_current' ? [{ label: 'Authority', value: 'Not current in resolved FMCSA evidence' }] : []),
+        { label: 'Availability', value: 'Not established' },
+      ]
+    : [
+        ...(parsed.query.nameQuery ? [{ label: 'Company name', value: parsed.query.nameQuery }] : []),
+        { label: 'Task', value: j.task.replaceAll('_', ' ') },
+        ...Object.entries({ Origin: j.origin, Destination: j.destination, 'Requested locality': j.locality }).filter(([, p]) => p).map(([label, p]) => ({ label, value: `${p!.raw} (${p!.resolution.replaceAll('_', ' ').toLowerCase()})` })),
+        { label: 'Move type', value: j.moveType.replaceAll('_', ' ') },
+        { label: 'Role', value: j.role ?? 'Not specified; carrier and broker remain distinct' },
+        { label: 'Research scope', value: j.authorityGrain.replaceAll('_', ' ') },
+        { label: 'Availability', value: 'Not established' },
+      ];
   return parsed;
 }
 
@@ -131,6 +150,19 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   const input = validateMoveRequest(raw);
   const parsed = interpretMoveAskQuery(input.q, input.page);
   const q = parsed.query;
+  const askPlace = classifyAskLocality(input.q);
+  if (askPlace.kind === 'place') {
+    q.nameQuery = undefined;
+    q.nameRequest = undefined;
+    q.evidenceFamily = undefined;
+    q.mode = 'entity';
+    q.failReason = undefined;
+    const carrier = /\bcarriers?\b/i.test(input.q), broker = /\bbrokers?\b/i.test(input.q);
+    q.role = carrier && broker ? 'carrier_broker' : carrier ? 'carrier' : broker ? 'broker' : undefined;
+    if (/\b(?:not current|inactive)\b/i.test(input.q)) q.authorityCurrent = 'not_current';
+    else if (/\b(?:current|active)\b/i.test(input.q)) q.authorityCurrent = true;
+    parsed.interpretation = parsed.interpretation.filter((line) => !['Company name', 'Research task', 'Match policy', 'Name research'].includes(line.label));
+  }
   q.executor = 'records';
   const constraints: MoveConstraint[] = [];
   q.constraints = constraints;
@@ -147,6 +179,19 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
     return parsed;
   }
   const directory = parseDirectoryResearchQuery(input.q);
+  if (askPlace.kind === 'place') {
+    directory.researchMode = true;
+    directory.entityClass = directory.entityClass ?? 'mover';
+    directory.locationIntent = 'RECORDED_HQ';
+    directory.geography = {
+      stateCode: askPlace.hit.stateCode,
+      stateName: askPlace.hit.stateName,
+      city: askPlace.hit.city,
+      interpretation: 'recorded headquarters',
+    };
+    directory.coverageIntent = 'local';
+    directory.routeStates = [askPlace.hit.stateCode];
+  }
   if (/^[\d\s.,+-]+$/.test(input.q) && !q.identifier) {
     q.mode = 'fail_closed'; q.failReason = 'Numbers without a label are ambiguous. Specify USDOT or MC before searching.';
   }
@@ -165,11 +210,14 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   // Generic "mover" discovery has no implicit carrier-only requirement.
   if (directory.researchMode && !explicitRole && q.mode === 'entity') q.role = undefined;
   if (!q.jurisdiction && directory.geography && !q.identifier) q.jurisdiction = { state: directory.geography.stateCode, meaning: 'recorded_headquarters_state' };
+  if (askPlace.kind === 'place' && !q.identifier) q.jurisdiction = { state: askPlace.hit.stateCode, meaning: 'recorded_headquarters_state' };
 
   const stop = (reason: string, field: string, value: string, outcome: MoveConstraint['outcome']) => {
     constraints.push({ field, value, outcome, detail: reason });
     q.mode = 'fail_closed'; q.failReason = reason;
-    q.alternatives = ['Find USDOT 3244649.', ...(q.jurisdiction ? [`Show movers headquartered in ${directoryStateName(q.jurisdiction.state) ?? q.jurisdiction.state}.`] : [])];
+    const statewideRole = q.role === 'broker' ? 'brokers' : q.role === 'carrier' || q.role === 'carrier_broker' ? 'carriers' : 'movers';
+    const statewideAuthority = q.authorityCurrent === true ? 'current ' : q.authorityCurrent === 'not_current' ? 'not current ' : '';
+    q.alternatives = ['Find USDOT 3244649.', ...(q.jurisdiction ? [`Show ${statewideAuthority}${statewideRole} headquartered in ${directoryStateName(q.jurisdiction.state) ?? q.jurisdiction.state}.`] : [])];
   };
   for (const [field, value] of Object.entries(q.overrides)) {
     if (!value) continue;
@@ -208,13 +256,21 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
     for (const id of q.identifiers ?? []) constraints.push({ field: id.type, value: id.value, outcome: 'APPLIED', detail: 'Exact stored identifier equality; no prefix or approximate fallback.' });
   }
   if (q.role) constraints.push({ field: 'role', value: q.role, outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: q.identifier ? 'Compared with returned identity evidence; identity resolution does not establish role eligibility.' : 'Applied to source role classes; dual-role treatment is explicit.' });
-  if (q.jurisdiction) constraints.push({ field: 'recorded headquarters state', value: q.jurisdiction.state, outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: 'Recorded address only; does not establish service territory or NJ state licensing.' });
-  if (q.authorityCurrent !== undefined && q.authorityCurrent !== 'any') constraints.push({ field: 'authority', value: q.authorityCurrent === true ? 'current' : 'not_current', outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: 'Source authority_active must equal the requested boolean; unknown is excluded.' });
+  if (q.jurisdiction) {
+    const licensing = q.jurisdiction.state === 'NJ'
+      ? ' Recorded address only; does not establish service territory or NJ state licensing.'
+      : ' Recorded address only; does not establish service territory.';
+    constraints.push({ field: 'recorded headquarters state', value: q.jurisdiction.state, outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: licensing.trim() });
+  }
+  if (q.authorityCurrent !== undefined && q.authorityCurrent !== 'any') constraints.push({ field: 'authority', value: q.authorityCurrent === true ? 'current' : 'not_current', outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: 'Resolved FMCSA evidence must show the requested current or not-current status; unknown stays unknown and is excluded from either filtered cohort.' });
   if (q.mode === 'count') constraints.push({ field: 'operation', value: 'count', outcome: 'APPLIED', detail: 'Count the published role-specific cohort; do not return a general directory instead.' });
 
   // Directory cohorts preserve supported auto-transport/public recorded-location
   // discovery. Counts/authority, definitions, registrations and identities use
   // their specific record executors, with no response-dependent fallback.
+  if (directory.geography?.city && directory.locationIntent !== 'SERVICE_TERRITORY' && directory.locationIntent !== 'ROUTE_OR_AVAILABILITY') {
+    q.recordedCity = directory.geography.city;
+  }
   if (q.mode === 'entity' && directory.researchMode && !q.identifier && !q.floridaIm && !q.overlapFmcsaFdacs && !q.nameQuery && (!q.authorityCurrent || q.authorityCurrent === 'any')) {
     q.executor = 'directory';
     q.directoryRequest = { contract: MOVE_SPECIALIST_EXECUTION_CONTRACT, queryType: 'cohort', entityClass: directory.entityClass ?? 'mover',
@@ -224,6 +280,12 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   if (directory.entityClass === 'auto_transport' && (q.mode === 'count' || q.authorityCurrent === true || q.authorityCurrent === 'not_current')) stop('This auto-transport operation is not available with all requested filters. No household-goods cohort was substituted.', 'entity class', 'auto_transport', 'UNSUPPORTED');
   parsed.interpretation = parsed.interpretation.filter((line) => !['Entity', 'State', 'Status'].includes(line.label));
   for (const constraint of constraints) parsed.interpretation.push({ label: constraint.field, value: `${constraint.value} — ${constraint.outcome.replaceAll('_', ' ').toLowerCase()}` });
-  if (q.executor === 'directory') parsed.interpretation.push({ label: 'Discovery', value: 'Published identities by recorded headquarters/address. Includes available directory and regulatory identities; not an NJ licensing roster.' });
+  if (q.recordedCity && q.jurisdiction?.state) {
+    parsed.interpretation.push({ label: 'Recorded city', value: `Companies based in ${q.recordedCity}, ${q.jurisdiction.state}. A recorded address is not a service area.` });
+  }
+  if (q.executor === 'directory') {
+    const roster = q.jurisdiction?.state === 'NJ' ? ' Not an NJ licensing roster.' : '';
+    parsed.interpretation.push({ label: 'Discovery', value: `Published identities by recorded headquarters/address. Includes available directory and regulatory identities.${roster}` });
+  }
   return parsed;
 }

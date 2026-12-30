@@ -7,7 +7,7 @@ export const fortWayneInContent: CityHubContent = {
     title:
       'Moving to Fort Wayne, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fort Wayne in Allen County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Second-largest Indiana city, riverfront redevelopment, sustained inbound growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fort Wayne in Allen County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Second-largest Indiana city, riverfront redevelopment, sustained inbound growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fort wayne in',
       'fort wayne in movers',
@@ -109,7 +109,7 @@ export const fortWayneInContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fort Wayne delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast Indiana corridors into Allen County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Michigan and Ohio spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Fort Wayne and Allen County logistics. Riverfront properties frequently require shuttle trucks and careful staging on narrow downtown streets. Aboite suburban cul-de-sacs may need long carries from street parking. Michigan and Ohio cross-border closing clusters (May–September) compress carrier availability on I-69 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Indiana-bound shipments from Michigan, Ohio, Illinois, and beyond.',
@@ -118,7 +118,7 @@ export const fortWayneInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Fort Wayne corridor',
       paragraphs: [
-        'Allen County is the primary jurisdiction for Fort Wayne city (ZIP 46802), New Haven, and Huntertown. Our Allen County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with riverfront shuttle deliveries, Aboite suburban accessorial protocols, and cross-border closing coordination from Michigan and Ohio origins.',
+        'Allen County is the primary jurisdiction for Fort Wayne city (ZIP 46802), New Haven, and Huntertown. Our Allen County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with riverfront shuttle deliveries, Aboite suburban accessorial protocols, and cross-border closing coordination from Michigan and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Michigan, Ohio, Illinois, and California into the Fort Wayne Northeast Indiana corridor. Pair a reputable interstate linehaul carrier with an Allen County local crew for final-mile shuttle service when your riverfront property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Columbus IN guide for Cummins corporate comparison, our Bloomington guide for university-town living, our Muncie and Evansville guides for affordable-tier markets, our Ohio statewide hub at /moving-to/ohio — including our Toledo-adjacent Cleveland and Mentor guides for lakefront comparison — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46802.',
         'Riverfront redevelopment, healthcare network expansion, and Aboite suburban growth shape neighborhood preferences across Fort Wayne. Families often target Aboite and Jefferson Pointe corridors for school reputation and retail access. Downtown buyers gravitate toward The Landing and riverfront inventory with walkable amenities. Professionals frequently choose established suburban blocks near I-69 corridor employment. Wherever you land in Allen County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const fortWayneInContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const fortWayneInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fort Wayne?',
       answer:
-        'From Michigan, Ohio, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, riverfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Michigan, Ohio, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, riverfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Fort Wayne compare to Indianapolis for moving costs?',

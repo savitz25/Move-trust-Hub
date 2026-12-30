@@ -7,7 +7,7 @@ export const saratogaSpringsEagleMountainUtContent: CityHubContent = {
     title:
       'Moving to Saratoga Springs & Eagle Mountain, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Saratoga Springs or Eagle Mountain in Utah County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. New-construction giants, Utah Lake views, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Saratoga Springs or Eagle Mountain in Utah County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. New-construction giants, Utah Lake views, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to saratoga springs ut',
       'eagle mountain utah movers',
@@ -110,7 +110,7 @@ export const saratogaSpringsEagleMountainUtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Saratoga Springs or Eagle Mountain delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 routes into Saratoga Springs and Eagle Mountain. Use our room-by-room calculator to document cubic feet and estimated weight — include patio furniture, garage workshop equipment, home-office setups, and outdoor recreation gear common among California spillover households and Utah Lake recreation relocations. Send the same inventory to every carrier you compare.',
         'Ask about Utah County and western-corridor logistics. Eagle Mountain cul-de-sacs and builder subdivisions frequently require shuttle trucks and staging on narrow or partially paved blocks when 53-foot trailers cannot navigate construction-phase approaches. Saratoga Springs lake-view deliveries often need HOA move-day reservations and gate coordination during peak summer recreation weekends. Utah County school-year closing clusters (May and August) and builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Master-planned HOA move-day reservations and timed move windows are standard across Saratoga Springs and Eagle Mountain subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Utah-bound shipments from California, Arizona, Texas, Colorado, New York, and Florida.',
@@ -119,7 +119,7 @@ export const saratogaSpringsEagleMountainUtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Saratoga Springs and Eagle Mountain corridor',
       paragraphs: [
-        'Utah County is the primary jurisdiction for Saratoga Springs, Eagle Mountain, Lehi, American Fork, and surrounding Silicon Slopes suburban communities. Our Utah County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Eagle Mountain builder-subdivision shuttle deliveries, Saratoga Springs HOA protocols, and master-planned new-construction accessorial requirements.',
+        'Utah County is the primary jurisdiction for Saratoga Springs, Eagle Mountain, Lehi, American Fork, and surrounding Silicon Slopes suburban communities. Our Utah County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Eagle Mountain builder-subdivision shuttle deliveries, Saratoga Springs HOA protocols, and master-planned new-construction accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the western Utah County corridor. Pair a reputable interstate linehaul carrier with a Utah County local crew for final-mile shuttle service when your Eagle Mountain cul-de-sac, Saratoga Springs lake-view home, or master-planned HOA-gated subdivision requires it. Households still weighing Utah destinations should cross-link to our Lehi guide for Silicon Slopes tech-corridor comparison, our American Fork guide for walkable hybrid living, our Provo & Orem guide for BYU-UVU academic culture, our Salt Lake City guide for urban basecamp inventory, our Draper guide for upscale foothill SunCrest prestige, our Park City guide for alpine resort living, our St. George guide for southern desert value, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84045.',
         'Master-planned builder pipelines, Utah County school-boundary expansion, and California affordable-housing arbitrage shape neighborhood preferences across Saratoga Springs and Eagle Mountain. First-time buyers and growing families often target Eagle Mountain for newer-build inventory at growth-suburb price points. Households prioritizing Utah Lake recreation gravitate toward Saratoga Springs shoreline corridors while preserving Utah County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Saratoga Springs and Eagle Mountain colonials for spacious suburban lots at lower carrying costs than coastal metros — though builder closing clusters during peak season can compress carrier availability. Wherever you land in Saratoga Springs or Eagle Mountain, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -179,12 +179,12 @@ export const saratogaSpringsEagleMountainUtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -229,7 +229,7 @@ export const saratogaSpringsEagleMountainUtContent: CityHubContent = {
       question:
         'How much does it cost to move a 3-bedroom home to Saratoga Springs or Eagle Mountain?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, builder-subdivision or HOA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, builder-subdivision or HOA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How do Saratoga Springs and Eagle Mountain compare to Lehi for moving costs?',

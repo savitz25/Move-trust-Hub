@@ -30,7 +30,7 @@ export const idahoClusterContent: IdahoClusterContent = {
     title:
       'Moving to Idaho (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Idaho inbound moving guides for Boise, Meridian, Eagle, Nampa, Coeur d\'Alene, Sandpoint, Idaho Falls, and Twin Falls. No retirement income tax, FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Idaho inbound moving guides for Boise, Meridian, Eagle, Nampa, Coeur d\'Alene, Sandpoint, Idaho Falls, and Twin Falls. No retirement income tax, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to idaho',
       'idaho movers',
@@ -44,7 +44,7 @@ export const idahoClusterContent: IdahoClusterContent = {
     canonicalPath: '/moving-to/idaho',
   },
   heroSubheadline:
-    'Idaho ranks among the top western inbound states in 2026 — drawing California, Washington, and Oregon households with no state income tax on retirement benefits, strong job growth in tech and healthcare, and an outdoor lifestyle spanning Treasure Valley urban living, Panhandle lakes, and Snake River canyon country. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Idaho ranks among the top western inbound states in 2026 — drawing California, Washington, and Oregon households with no state income tax on retirement benefits, strong job growth in tech and healthcare, and an outdoor lifestyle spanning Treasure Valley urban living, Panhandle lakes, and Snake River canyon country. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Boise\'s state capital corridor, Meridian\'s fastest-growing family suburbs, affordable Nampa and Caldwell entry points, lakeside Coeur d\'Alene and Sandpoint, or eastern Idaho\'s Idaho Falls and Twin Falls growth markets, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Idaho moves involve western logistics that generic guides overlook: summer peak-season demand in the Treasure Valley, winter mountain-pass delays on I-90 into the Panhandle, Idaho National Laboratory security coordination in eastern Idaho, and canyon-edge accessorials near Twin Falls — factors our city guides surface so you can plan with confidence.',
@@ -116,7 +116,7 @@ export const idahoClusterContent: IdahoClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Idaho delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western routes. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Idaho-specific accessorials. Treasure Valley new-build streets may require shuttle trucks. Panhandle lakefront and mountain homes may need smaller equipment. Idaho Falls INL-area moves may involve security or scheduling constraints. Twin Falls canyon-edge properties can require long carries. These are legitimate cost drivers — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -134,17 +134,17 @@ export const idahoClusterContent: IdahoClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Ada County local movers',
-      description: 'Boise, Meridian, and Eagle vetted movers with FMCSA data.',
+      description: 'Boise, Meridian, and Eagle checked movers with FMCSA data.',
       href: '/local-movers/idaho/ada',
     },
     {

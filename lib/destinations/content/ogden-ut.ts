@@ -7,7 +7,7 @@ export const ogdenUtContent: CityHubContent = {
     title:
       'Moving to Ogden, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ogden in Weber County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic budget-friendly alternative, Snowbasin, Powder Mountain, 25th Street, FrontRunner rail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ogden in Weber County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic budget-friendly alternative, Snowbasin, Powder Mountain, 25th Street, FrontRunner rail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ogden ut',
       'ogden utah movers',
@@ -111,7 +111,7 @@ export const ogdenUtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Ogden delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-15 and Weber County corridor routes into Ogden. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, ski and mountain-bike gear, and outdoor recreation equipment common among California spillover households and Weber State academic relocations. Send the same inventory to every carrier you compare.',
         'Ask about Weber County and Ogden logistics. East Bench foothill cul-de-sacs frequently require shuttle trucks and staging on graded driveways when 53-foot trailers cannot navigate hillside approaches. 25th Street walk-ups often need narrow-street shuttle coordination and historic-district parking restrictions during festival weekends and summer event seasons. Weber County school-year closing clusters (May and August) and Washington Terrace builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. HOA move-day reservations and gate coordination are standard in newer Roy and Harrisville subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Utah-bound shipments from California, Arizona, Texas, Colorado, New York, and Florida.',
@@ -120,7 +120,7 @@ export const ogdenUtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ogden corridor',
       paragraphs: [
-        'Weber County is the primary jurisdiction for Ogden (ZIP 84401), Roy, Washington Terrace, South Ogden, Harrisville, and surrounding northern Utah suburban communities. Our Weber County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with East Bench foothill shuttle deliveries, 25th Street narrow-street protocols, and Washington Terrace builder-subdivision accessorial requirements.',
+        'Weber County is the primary jurisdiction for Ogden (ZIP 84401), Roy, Washington Terrace, South Ogden, Harrisville, and surrounding northern Utah suburban communities. Our Weber County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with East Bench foothill shuttle deliveries, 25th Street narrow-street protocols, and Washington Terrace builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Ogden Weber County corridor. Pair a reputable interstate linehaul carrier with a Weber County local crew for final-mile shuttle service when your East Bench foothill home, 25th Street walk-up, or Roy HOA-gated property requires it. Households still weighing Utah destinations should cross-link to our Salt Lake City guide for urban basecamp comparison, our Farmington guide for Davis County FrontRunner jewel inventory, our Provo-Orem guide for Utah County brainy valley alternatives, our Park City guide for alpine resort prestige, our St. George guide for southern desert value corridors, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84401.',
         'Hill Air Force Base spillover, Weber State University institutional demand, and California-Arizona value-housing arbitrage shape neighborhood preferences across Ogden. Aerospace and defense professionals often target Washington Terrace and Roy for newer-build inventory and deliberate I-15 commute alignment toward Layton and Salt Lake City. Academic households prioritizing campus walkability gravitate toward East Bench and downtown Ogden corridors. California, Texas, Colorado, New York, and Florida remote workers frequently choose South Ogden and Harrisville corridor ranches for mountain trailhead access at lower carrying costs than coastal metros — at Weber County value-tier premiums that undercut Provo-Orem and Park City alternatives. Wherever you land in Ogden, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -179,12 +179,12 @@ export const ogdenUtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -227,7 +227,7 @@ export const ogdenUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Ogden?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Bench or 25th Street accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Bench or 25th Street accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Ogden compare to Salt Lake City for moving costs?',

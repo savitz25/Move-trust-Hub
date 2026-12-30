@@ -32,7 +32,7 @@ export const arizonaClusterContent: ArizonaClusterContent = {
     title:
       'Moving to Arizona (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Arizona inbound moving guides for Phoenix, Scottsdale, Gilbert, Chandler, Tempe, Buckeye, Queen Creek, Goodyear, Surprise, Maricopa, Casa Grande, Tucson, and Marana. Sunbelt growth, FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Arizona inbound moving guides for Phoenix, Scottsdale, Gilbert, Chandler, Tempe, Buckeye, Queen Creek, Goodyear, Surprise, Maricopa, Casa Grande, Tucson, and Marana. Sunbelt growth, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to arizona',
       'arizona movers',
@@ -46,7 +46,7 @@ export const arizonaClusterContent: ArizonaClusterContent = {
     canonicalPath: '/moving-to/arizona',
   },
   heroSubheadline:
-    'Arizona ranks among the top Sunbelt inbound destinations in 2026 — drawing California, Illinois, Washington, and Texas households with robust job growth in tech, aerospace, and healthcare, favorable tax treatment for many income types, 300+ days of sunshine, and diverse lifestyles from urban Phoenix and ASU\'s Tempe campus to hyper-growth West Valley suburbs and Tucson\'s mountain-backed relaxed pace. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Arizona ranks among the top Sunbelt inbound destinations in 2026 — drawing California, Illinois, Washington, and Texas households with robust job growth in tech, aerospace, and healthcare, favorable tax treatment for many income types, 300+ days of sunshine, and diverse lifestyles from urban Phoenix and ASU\'s Tempe campus to hyper-growth West Valley suburbs and Tucson\'s mountain-backed relaxed pace. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Phoenix\'s downtown revitalization, Scottsdale\'s luxury golf corridors, Chandler\'s Silicon Desert tech employment, Gilbert\'s top-ranked family suburbs, Buckeye\'s master-planned affordability, Queen Creek\'s East Valley community feel, Goodyear and Surprise West Valley value, Pinal County\'s Maricopa and Casa Grande commute corridors, or Tucson and Marana\'s lower-cost mountain lifestyle, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Arizona moves involve Sunbelt logistics that generic guides overlook: summer heat limiting loading hours, new-build subdivision shuttle requirements in hyper-growth corridors, HOA move-day scheduling across master-planned communities, and monsoon-season delivery contingency planning — factors our city guides surface so you can plan with confidence.',
@@ -134,7 +134,7 @@ export const arizonaClusterContent: ArizonaClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Arizona delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt routes. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Arizona-specific accessorials. Summer heat scheduling, HOA move-day windows in master-planned communities, shuttle trucks in Buckeye and Queen Creek subdivisions, and monsoon-season contingency language are legitimate cost drivers — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -152,17 +152,17 @@ export const arizonaClusterContent: ArizonaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Phoenix metro vetted movers with FMCSA data.',
+      description: 'Phoenix metro checked movers with FMCSA data.',
       href: '/local-movers/arizona/maricopa',
     },
     {

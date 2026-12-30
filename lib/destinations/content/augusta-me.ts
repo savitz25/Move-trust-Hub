@@ -7,7 +7,7 @@ export const augustaMeContent: CityHubContent = {
     title:
       'Moving to Augusta, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Augusta in Kennebec County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable state capital, Kennebec River, government employment, Western Avenue corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Augusta in Kennebec County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable state capital, Kennebec River, government employment, Western Avenue corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to augusta me',
       'augusta maine movers',
@@ -109,7 +109,7 @@ export const augustaMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Augusta delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Kennebec County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, outdoor recreation gear, and patio furniture common among capital-value relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Kennebec County and Augusta logistics. Capitol area walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks near the State House complex. Western Avenue corridor colonials often need driveway long carries and legislative-session traffic planning. State government fiscal-year transfer clusters (July–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing. California, Texas, and Florida origin moves require longer transit windows — confirm whether your carrier consolidates through Northeast hubs or maintains direct linehaul.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New Hampshire, New York, California, Texas, Florida, and beyond.',
@@ -118,7 +118,7 @@ export const augustaMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Augusta corridor',
       paragraphs: [
-        'Kennebec County is the primary jurisdiction for Augusta (ZIP 04330), Hallowell, Gardiner, and surrounding central Maine communities. Our Kennebec County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Capitol area walk-up deliveries, Western Avenue corridor driveway accessorial protocols, and I-95 corridor staging.',
+        'Kennebec County is the primary jurisdiction for Augusta (ZIP 04330), Hallowell, Gardiner, and surrounding central Maine communities. Our Kennebec County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Capitol area walk-up deliveries, Western Avenue corridor driveway accessorial protocols, and I-95 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Augusta capital corridor. Pair a reputable interstate linehaul carrier with a Kennebec County local crew for final-mile shuttle service when your walk-up, narrow driveway, or riverfront cul-de-sac requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Lewiston / Auburn guide for twin-city industrial value, our Bangor guide for central Maine affordable hub corridors, our Brunswick guide for Bowdoin college-town living, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our California statewide hub, our Texas statewide hub, our Florida statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04330.',
         'State government hiring, healthcare leadership demand, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Augusta. Government professionals often target Capitol area and Western Avenue corridors for employment proximity. Families frequently choose suburban colonials with school-district value along the Western Avenue spine. Outdoor recreation buyers gravitate toward Kennebec River trail-adjacent inventory. Remote workers from California, Texas, and Florida increasingly select Augusta for capital-value housing with genuine four-season recreation access. Wherever you land in Augusta, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -187,12 +187,12 @@ export const augustaMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -245,7 +245,7 @@ export const augustaMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Augusta?',
       answer:
-        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or driveway accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or driveway accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Augusta compare to Portland for moving costs?',

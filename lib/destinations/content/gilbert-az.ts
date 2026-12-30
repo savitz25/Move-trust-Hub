@@ -7,7 +7,7 @@ export const gilbertAzContent: CityHubContent = {
     title:
       'Moving to Gilbert, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Gilbert or the East Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Gilbert or the East Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to gilbert az',
       'gilbert movers',
@@ -107,7 +107,7 @@ export const gilbertAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Gilbert delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Gilbert deliveries into Heritage District townhomes, Power Ranch single-family homes with three-car garages, and newer Agritopia streets each create different accessorial profiles — disclose patio furniture, garage contents, and play equipment early.',
         'Ask about East Valley and Gilbert-specific logistics. Summer heat from June through August routinely limits loading and unloading to early-morning windows when pavement temperatures exceed safe working limits — this should appear in your estimate, not surface as a surprise fee on delivery day. HOA-governed subdivisions across Gilbert require move-in certificates, certificate-of-insurance paperwork naming the community, designated weekday move windows, and sometimes shuttle trucks when cul-de-sacs prohibit 53-foot trailers. Newer streets in expanding corridors may restrict large equipment entirely, requiring a smaller truck relay from a staging lot. Monsoon-season contingency language protects both parties when July–September storms delay southern-Arizona deliveries.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arizona-bound shipments into Gilbert\'s family-oriented housing stock.',
@@ -116,7 +116,7 @@ export const gilbertAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Gilbert corridor',
       paragraphs: [
-        'Gilbert sits entirely within Maricopa County in the East Valley, bordered by Mesa to the north, Chandler to the south, and Queen Creek to the southeast. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the HOA logistics and subdivision shuttle requirements common in Gilbert\'s master-planned communities.',
+        'Gilbert sits entirely within Maricopa County in the East Valley, bordered by Mesa to the north, Chandler to the south, and Queen Creek to the southeast. Our Maricopa County directory lists local and regional movers with public registration records where available and cost guides — many handle the HOA logistics and subdivision shuttle requirements common in Gilbert\'s master-planned communities.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona on I-10 and Loop 202. Compare Gilbert against Chandler for Silicon Desert tech-employment proximity, Queen Creek for fast-growing upscale suburban alternatives, Tempe for ASU corridor urban energy, and Phoenix for major-metro downtown scale — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your gated community, Heritage District townhome, or new-build subdivision requires final-mile shuttle service.',
       ],
     },
@@ -154,17 +154,17 @@ export const gilbertAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Gilbert and East Valley vetted companies with ratings, services, and county cost data.',
+      description: 'Gilbert and East Valley checked companies with ratings, services, and county cost data.',
       href: '/local-movers/arizona/maricopa',
     },
     {
@@ -181,7 +181,7 @@ export const gilbertAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,200 comparing four FMCSA-verified carriers on the same inventory. The Power Ranch HOA shuttle fee and move-in certificate requirements were quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,200 comparing four carriers’ FMCSA records on the same inventory. The Power Ranch HOA shuttle fee and move-in certificate requirements were quoted upfront instead of surprising us on delivery day.',
       name: 'Michelle & Robert H.',
       detail: 'Relocated from San Diego to Gilbert Heritage District · June 2026',
     },
@@ -217,7 +217,7 @@ export const gilbertAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Gilbert?',
       answer:
-        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, summer heat scheduling, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, summer heat scheduling, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arizona?',

@@ -3,9 +3,7 @@ import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 import { DotReadonlyFields } from '@/components/suggestions/dot-readonly-fields';
 import { GoogleRatingBadge } from '@/components/verification/google-rating-badge';
-import { BbbOnboardingPreview } from '@/components/verification/bbb-onboarding-preview';
 import { PublicScrapeBadges } from '@/components/verification/public-scrape-badges';
-import { hasBbbPublicScrapeData } from '@/lib/verification/bbb-public-display';
 import type { EnrichedCompanyPreview } from '@/lib/suggestions/types';
 
 type Props = {
@@ -15,7 +13,6 @@ type Props = {
 
 export function MultiSourcePreviewCard({ preview, showFmcsa = true }: Props) {
   const { fmcsa, google, publicScrape } = preview;
-  const showBbb = publicScrape ? hasBbbPublicScrapeData(publicScrape) : false;
 
   return (
     <div className="space-y-4">
@@ -55,8 +52,6 @@ export function MultiSourcePreviewCard({ preview, showFmcsa = true }: Props) {
         </p>
       ) : null}
 
-      {showBbb && publicScrape ? <BbbOnboardingPreview data={publicScrape} /> : null}
-
       {publicScrape &&
       (publicScrape.trustpilot_rating != null || publicScrape.yelp_rating != null) ? (
         <Card className="border-muted bg-muted/30 p-4 space-y-3">
@@ -79,7 +74,7 @@ export function MultiSourcePreviewCard({ preview, showFmcsa = true }: Props) {
           <ShieldCheck className="h-3.5 w-3.5 shrink-0 mt-0.5 text-primary" aria-hidden />
           <span>
             <strong className="font-medium text-foreground">FMCSA is primary.</strong> Google
-            Places API is supplemental. BBB and other public scrape data are shown for
+            Places API is supplemental. Other public scrape data are shown for
             transparency only — lowest confidence tier.
           </span>
         </p>

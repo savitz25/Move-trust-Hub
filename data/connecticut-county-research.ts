@@ -23,7 +23,7 @@ export const connecticutCountyResearch: Record<string, CuratedCountyResearch> = 
       'Merritt Parkway, I-95, and Metro-North corridor traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value estates, condominiums, and multi-floor loading zones — request supplemental coverage for art and antiques.',
       'Book early for peak seasons (May–September), corporate transfer windows, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hartford: {
@@ -41,7 +41,7 @@ export const connecticutCountyResearch: Record<string, CuratedCountyResearch> = 
       'Heavy urban and interstate traffic on I-84 and I-91 impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'new-haven': {
@@ -59,7 +59,7 @@ export const connecticutCountyResearch: Record<string, CuratedCountyResearch> = 
       'Regional traffic on I-95 and I-91 impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value urban and suburban homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and semester changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   litchfield: {
@@ -77,7 +77,7 @@ export const connecticutCountyResearch: Record<string, CuratedCountyResearch> = 
       'Rural and hillside properties may require longer drive times — confirm crew coverage radius.',
       'Confirm insurance for high-value homes and seasonal properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   middlesex: {
@@ -95,7 +95,7 @@ export const connecticutCountyResearch: Record<string, CuratedCountyResearch> = 
       'River valley communities may require bridge crossing coordination — confirm crew routing.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'new-london': {
@@ -113,7 +113,7 @@ export const connecticutCountyResearch: Record<string, CuratedCountyResearch> = 
       'Naval-base and waterfront communities may require access coordination — confirm building access.',
       'Confirm insurance for high-value waterfront homes and multi-floor loading zones.',
       'Book early for peak tourist seasons (June–August) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   tolland: {
@@ -131,7 +131,7 @@ export const connecticutCountyResearch: Record<string, CuratedCountyResearch> = 
       'Suburban and rural communities may require longer drive times — confirm crew coverage radius.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   windham: {
@@ -149,7 +149,7 @@ export const connecticutCountyResearch: Record<string, CuratedCountyResearch> = 
       'Rural communities may require longer drive times — confirm crew coverage radius.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

@@ -7,7 +7,7 @@ export const laCrosseWiContent: CityHubContent = {
     title:
       'Moving to La Crosse, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to La Crosse in La Crosse County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Mississippi jewel, UW-La Crosse, Grandad Bluff, bluff homes. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to La Crosse in La Crosse County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Mississippi jewel, UW-La Crosse, Grandad Bluff, bluff homes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to la crosse wi',
       'la crosse wisconsin movers',
@@ -109,7 +109,7 @@ export const laCrosseWiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a La Crosse delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 and La Crosse County corridor routes into bluff neighborhoods. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, kayak gear, and outdoor recreation equipment common among Mississippi bluff relocations and Minnesota spillover households. Send the same inventory to every carrier you compare.',
         'Ask about La Crosse County and bluff-country logistics. Grandad Bluff hillside streets frequently require shuttle trucks and staging on lower-elevation arterials when 53-foot trailers cannot navigate steep grades. Downtown riverfront walk-ups often need narrow-street shuttle coordination and Mississippi bridge-corridor parking restrictions. La Crosse County school-year closing clusters (May and August) and UW semester move-in windows (August and January) compress carrier availability — book early and confirm delivery spread windows in writing. Onalaska HOA move-day reservations and gate coordination are standard in newer subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wisconsin-bound shipments from Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const laCrosseWiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the La Crosse corridor',
       paragraphs: [
-        'La Crosse County is the primary jurisdiction for La Crosse city (ZIP 54601), Onalaska, Holmen, and surrounding western Wisconsin Mississippi bluff communities. Our La Crosse County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Grandad Bluff hillside shuttle deliveries, downtown riverfront narrow-street protocols, and bluff-home driveway accessorial requirements.',
+        'La Crosse County is the primary jurisdiction for La Crosse city (ZIP 54601), Onalaska, Holmen, and surrounding western Wisconsin Mississippi bluff communities. Our La Crosse County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Grandad Bluff hillside shuttle deliveries, downtown riverfront narrow-street protocols, and bluff-home driveway accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Minnesota, Illinois, Iowa, and Michigan into the La Crosse Mississippi bluff corridor. Pair a reputable interstate linehaul carrier with a La Crosse County local crew for final-mile shuttle service when your Grandad Bluff hillside home, riverfront walk-up, or Onalaska HOA-gated subdivision requires it. Households still weighing Wisconsin and Minnesota corridors should cross-link to our Eau Claire guide for creative western Wisconsin comparison, our Madison guide for UW-Madison isthmus culture, our Green Bay guide for Fox Valley affordability, our Rochester MN guide for Mayo Clinic corridor comparison, our Duluth guide for Lake Superior north-country alternatives, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 54601.',
         'Healthcare employment density, UW-La Crosse academic culture, and Minnesota-Iowa bluff-country spillover shape neighborhood preferences across La Crosse. Medical professionals often target Onalaska and French Island for school-outcome prestige and deliberate I-90 commute alignment toward Rochester and Eau Claire. Families prioritizing Grandad Bluff recreation gravitate toward hillside inventory with panoramic trail access. California, Texas, New York, and Florida remote workers frequently choose downtown riverfront condos and Onalaska corridor ranches for walkable culture at lower carrying costs than coastal metros — though bluff-home premiums exceed flat western Wisconsin alternatives. Wherever you land in La Crosse, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes on steep bluff streets.',
       ],
@@ -177,12 +177,12 @@ export const laCrosseWiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const laCrosseWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to La Crosse?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Grandad Bluff or riverfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Grandad Bluff or riverfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does La Crosse compare to Rochester for moving costs?',

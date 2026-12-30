@@ -1,8 +1,8 @@
 import type { Company } from '@/types';
-import { formatObservedRefresh, researchRole, type ResearchRole } from '@/lib/company/research-profile';
-import { getComplaintEvidence } from '@/lib/trust/profile-metrics';
+import { formatComplaintEvidenceLabel, getComplaintEvidence } from '@/lib/trust/profile-metrics';
 import { assessLicense, buildFmcsaSaferUrl, normalizeUsdot } from '@/lib/trust/license-verification';
 import { buildVerifyDotHref } from '@/lib/directory/verify-dot-link';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 
 export const BEFORE_YOU_BOOK_TITLE = 'Before you book';
 export const BEFORE_YOU_BOOK_SUBTITLE =
@@ -44,7 +44,7 @@ function usdotIdentity(company: Pick<Company, 'usdotNumber' | 'mcNumber' | 'iden
   const corroborated =
     !integrity || (Boolean(stored) && integrity.corroboratedUsdot === stored);
   const matched = assessment.isDisplayable && Boolean(stored) && corroborated;
-  const href = matched ? officialRecordUrl(company) : officialRecordUrl(company);
+  const href = officialRecordUrl(company);
   return {
     id: 'usdot-identity',
     label: 'USDOT identity',
@@ -57,49 +57,28 @@ function usdotIdentity(company: Pick<Company, 'usdotNumber' | 'mcNumber' | 'iden
   };
 }
 
-function hhgAuthority(
-  company: Pick<Company, 'authorityActive' | 'entityType' | 'services' | 'serviceScope' | 'usdotNumber' | 'identifierIntegrity'>
-): BeforeYouBookRow {
-  const role = researchRole(company);
-  const carrierSide = role === 'Carrier' || role === 'Carrier / Broker';
-  const interstate = company.serviceScope !== 'intrastate';
+function hhgAuthority(company: Company): BeforeYouBookRow {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
   const href = officialRecordUrl(company);
-  const current = company.authorityActive === true && carrierSide && interstate;
-  let value = 'Unknown';
-  let detail =
-    'Interstate household-goods authority is not established on this profile. Unknown is not inactive.';
-  if (current) {
-    value = 'Current record';
-    detail =
-      'A current carrier operating-authority flag is stored. Open the official record before you treat it as household-goods authority.';
-  } else if (company.authorityActive === false) {
-    value = 'Confirm before booking';
-    detail = 'Stored evidence does not show current operating authority.';
-  } else if (company.authorityActive === true && role === 'Broker') {
-    detail =
-      'The stored authority flag is a broker record, not interstate household-goods carrier authority.';
-  } else if (company.authorityActive === true && company.serviceScope === 'intrastate') {
-    detail = 'This profile is marked in-state. Interstate household-goods authority is not established here.';
-  }
   return {
     id: 'hhg-authority',
     label: 'Interstate household-goods authority',
-    value,
-    detail,
+    value: evidence.interstateHhgAuthorityLabel,
+    detail: evidence.interstateHhgAuthorityDetail,
     href,
     hrefLabel: href ? 'Official record' : null,
   };
 }
 
-function roleRow(company: Pick<Company, 'entityType' | 'services' | 'usdotNumber' | 'identifierIntegrity'>): BeforeYouBookRow {
-  const role: ResearchRole = researchRole(company);
+function roleRow(company: Company): BeforeYouBookRow {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
   const href = officialRecordUrl(company);
   return {
     id: 'business-role',
     label: 'Business role',
-    value: role,
+    value: evidence.role,
     detail:
-      role === 'Unknown'
+      evidence.role === 'Unknown'
         ? 'Unknown is not the same as broker or unlicensed.'
         : 'Role is a business-model fact from the stored record. It is not a quality judgment.',
     href,
@@ -107,33 +86,38 @@ function roleRow(company: Pick<Company, 'entityType' | 'services' | 'usdotNumber
   };
 }
 
-function insuranceRow(company: Pick<Company, 'usdotNumber' | 'identifierIntegrity'>): BeforeYouBookRow {
+function insuranceRow(company: Company): BeforeYouBookRow {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
   const href = officialRecordUrl(company);
   return {
     id: 'insurance',
     label: 'Insurance on file',
-    value: 'Needs confirmation',
-    detail: 'An insurance filing is not stored on this profile. Confirm it on the official record.',
+    value: evidence.insuranceLabel,
+    detail: evidence.insuranceDetail,
     href,
     hrefLabel: href ? 'Official record' : null,
   };
 }
 
-function complaintsRow(
-  company: Pick<Company, 'fmcsaComplaints' | 'usdotNumber' | 'fmcsaLastChecked' | 'powerUnits' | 'identifierIntegrity'>
-): BeforeYouBookRow {
+function fleetSentence(powerUnits: number | null): string {
+  if (typeof powerUnits !== 'number' || powerUnits <= 0) return '';
+  return ` Fleet size on the stored census: ${powerUnits.toLocaleString()} power units. Not a rate.`;
+}
+
+function complaintsRow(company: Company): BeforeYouBookRow {
   const evidence = getComplaintEvidence(company);
+  const regulatory = resolveRegulatoryEvidenceFromCompany(company);
   const href = officialRecordUrl(company);
-  const fleet =
-    typeof company.powerUnits === 'number' && company.powerUnits > 0
-      ? ` Fleet size on the stored census: ${company.powerUnits.toLocaleString()} power units. Not a rate.`
-      : ' Fleet size is not on this record.';
-  if (evidence.status === 'no_record') {
+  const fleet = fleetSentence(regulatory.powerUnits);
+  if (evidence.status === 'no_record' || evidence.status === 'not_available') {
     return {
       id: 'complaints',
       label: 'Complaints (24-month or available period)',
-      value: 'Unknown',
-      detail: 'No FMCSA complaint count is stored for an available period. Unknown is not zero.',
+      value: evidence.status === 'not_available' ? 'Not available' : 'Unknown',
+      detail:
+        evidence.status === 'not_available'
+          ? `A verified FMCSA complaint count is not available. Not available is not zero.${fleet}`
+          : 'No FMCSA complaint count is stored for an available period. Unknown is not zero.',
       href,
       hrefLabel: href ? 'Official record' : null,
     };
@@ -142,21 +126,28 @@ function complaintsRow(
     id: 'complaints',
     label: 'Complaints (24-month or available period)',
     value: String(evidence.complaints),
-    detail: `Available period: 12-month FMCSA complaint count.${fleet}`,
+    detail: `${formatComplaintEvidenceLabel(evidence)} Available period: ${regulatory.complaintPeriodLabel}.${fleet || ' Fleet size is not on this record.'}`,
     href,
     hrefLabel: href ? 'Official record' : null,
   };
 }
 
-function freshnessRow(company: Pick<Company, 'fmcsaLastChecked'>): BeforeYouBookRow {
-  const refresh = formatObservedRefresh(company.fmcsaLastChecked);
+function freshnessRow(company: Company): BeforeYouBookRow {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
+  const refresh = evidence.evidenceAsOfLabel;
+  const censusGap =
+    Boolean(normalizeUsdot(company.usdotNumber)) && evidence.censusOnFile === false
+      ? ' Not in the stored record — check the official record.'
+      : '';
   return {
     id: 'freshness',
     label: 'Data freshness',
     value: refresh ?? 'Refresh date unavailable',
     detail: refresh
-      ? 'This is the latest FMCSA refresh observed by Move Trust Hub. It is not a quality finding.'
-      : 'No FMCSA refresh date is stored on this profile.',
+      ? evidence.citeSnapshot
+        ? `SAFER snapshot as of ${refresh}. This is an evidence date, not a quality finding.${censusGap}`
+        : `This is the latest FMCSA refresh observed by Move Trust Hub. It is not a quality finding.${censusGap}`
+      : `No FMCSA refresh date is stored on this profile.${censusGap}`,
     href: null,
     hrefLabel: null,
   };

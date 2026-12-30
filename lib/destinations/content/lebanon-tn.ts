@@ -7,7 +7,7 @@ export const lebanonTnContent: CityHubContent = {
     title:
       'Moving to Lebanon, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lebanon? Compare FMCSA-verified movers serving Wilson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lebanon? Compare movers’ FMCSA records for Wilson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lebanon tn',
       'lebanon tn movers',
@@ -25,7 +25,7 @@ export const lebanonTnContent: CityHubContent = {
       '2026 interstate moving costs to Lebanon TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Lebanon — the county seat of fast-growing Wilson County and a top Nashville-adjacent inbound market in 2026 — offers larger lots, quieter suburban pace, and strong schools within 30 minutes of downtown Nashville via I-40. Historic Lebanon Square, new master-planned subdivisions along Hwy 109, and a family-oriented community draw Illinois and California transferees, Ohio young families, and Georgia households seeking Middle Tennessee value without Williamson County price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Wilson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Lebanon — the county seat of fast-growing Wilson County and a top Nashville-adjacent inbound market in 2026 — offers larger lots, quieter suburban pace, and strong schools within 30 minutes of downtown Nashville via I-40. Historic Lebanon Square, new master-planned subdivisions along Hwy 109, and a family-oriented community draw Illinois and California transferees, Ohio young families, and Georgia households seeking Middle Tennessee value without Williamson County price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wilson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a corporate household from Chicago into a new-build subdivision off Hwy 109, moving a young family from Ohio into a Lebanon Square-adjacent neighborhood with room for a backyard, or downsizing from California into a Wilson County ranch on acreage, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Lebanon moves involve Middle Tennessee logistics that generic Nashville guides overlook: I-40 commuter traffic between Lebanon and Nashville, narrow streets in new subdivisions that cannot fit 53-foot trailers, and rapid new-construction turnover that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -34,22 +34,22 @@ export const lebanonTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Chicago → Lebanon',
-      href: '/from-chicago-to-lebanon',
+      href: '/moving-to/tennessee/lebanon-tn',
       miles: '≈470 miles',
     },
     {
       label: 'Atlanta → Lebanon',
-      href: '/from-atlanta-to-lebanon',
+      href: '/moving-to/tennessee/lebanon-tn',
       miles: '≈250 miles',
     },
     {
       label: 'Ohio → Lebanon',
-      href: '/from-ohio-to-lebanon',
+      href: '/moving-to/tennessee/lebanon-tn',
       miles: '≈400 miles',
     },
     {
       label: 'California → Lebanon',
-      href: '/from-california-to-lebanon',
+      href: '/moving-to/tennessee/lebanon-tn',
       miles: '≈2,000 miles',
     },
   ],
@@ -107,7 +107,7 @@ export const lebanonTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lebanon delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Middle Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, play structures, and home-office setups common in Wilson County\'s suburban inventory. Send the same inventory to every carrier you compare.',
         'Ask about new-construction and subdivision logistics. Many Lebanon inbound moves land in communities where 53-foot trailers cannot navigate cul-de-sacs or where builders enforce specific delivery windows. Historic properties near Lebanon Square may need shuttle trucks on narrower streets. HOA move-in rules and builder closing-date alignment are standard in Wilson County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations into Nashville-adjacent employment, confirm delivery dates align with lease or closing timelines and utility activation schedules.',
@@ -116,7 +116,7 @@ export const lebanonTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Lebanon metro area',
       paragraphs: [
-        'Wilson County is the primary jurisdiction for Lebanon, Watertown, and the I-40 corridor communities absorbing Nashville commuter growth. Davidson County to the west serves households comparing Lebanon against closer-in Nashville suburbs or requiring final-mile coordination from a Nashville staging point. Our Wilson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction deliveries and larger-lot rural access.',
+        'Wilson County is the primary jurisdiction for Lebanon, Watertown, and the I-40 corridor communities absorbing Nashville commuter growth. Davidson County to the west serves households comparing Lebanon against closer-in Nashville suburbs or requiring final-mile coordination from a Nashville staging point. Our Wilson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with new-construction deliveries and larger-lot rural access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, California, Georgia, and Ohio into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Wilson County local crew for final-mile shuttle service when your subdivision street, gated community, or rural driveway requires it.',
       ],
     },
@@ -137,7 +137,7 @@ export const lebanonTnContent: CityHubContent = {
     },
     {
       title: 'Browse Wilson County local movers',
-      description: '10+ vetted companies with suburban, new-build, and rural move experience.',
+      description: '10+ checked companies with suburban, new-build, and rural move experience.',
       href: '/local-movers/tennessee/wilson',
     },
     {
@@ -162,12 +162,12 @@ export const lebanonTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -7,7 +7,7 @@ export const taosNmContent: CityHubContent = {
     title:
       'Moving to Taos, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Taos in Taos County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Artistic mountain town, historic adobe architecture, Taos Ski Valley, hiking and cultural heritage. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Taos in Taos County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Artistic mountain town, historic adobe architecture, Taos Ski Valley, hiking and cultural heritage. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to taos nm',
       'taos nm movers',
@@ -109,7 +109,7 @@ export const taosNmContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Taos delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southwest mountain corridors into Taos County. Use our room-by-room calculator to document cubic feet and estimated weight — include studio equipment, outdoor recreation gear, and home-office setups common among California and Colorado creative relocations. Send the same inventory to every carrier you compare.',
         'Ask about Taos and Sangre de Cristo logistics. Historic Plaza and Kit Carson district properties frequently require shuttle trucks on narrow adobe streets. Ski-valley and mountain parcels may need seasonal road-condition planning and driveway grade disclosure. Winter snow-season scheduling (November–March) may affect carrier availability and delivery spread windows. Texas and Colorado relocation clusters (May–September) compress carrier availability on mountain routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Mexico-bound shipments from Texas, Arizona, Colorado, and California.',
@@ -118,7 +118,7 @@ export const taosNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Taos corridor',
       paragraphs: [
-        'Taos County is the primary jurisdiction for Taos city (ZIP 87571), Taos Ski Valley corridor addresses, and Arroyo Seco mountain parcels. Our Taos County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic adobe shuttle deliveries, mountain-grade long carries, and cross-state closing coordination from Texas and Colorado origins.',
+        'Taos County is the primary jurisdiction for Taos city (ZIP 87571), Taos Ski Valley corridor addresses, and Arroyo Seco mountain parcels. Our Taos County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic adobe shuttle deliveries, mountain-grade long carries, and cross-state closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Taos Northern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Taos County local crew for final-mile shuttle service when your property, narrow historic street, or mountain driveway requires it. Households still weighing New Mexico corridors should cross-link to our Santa Fe guide for arts-capital prestige, our Los Alamos guide for national-laboratory quality of life, our Ruidoso guide for Sierra Blanca resort retirement, our Rio Rancho guide for Intel corridor affordability, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87571.',
         'Artistic mountain-town living, Taos Ski Valley recreation, and Rio Grande Gorge access shape neighborhood preferences across Taos. Creative professionals often target Plaza and Kit Carson corridors for gallery walkability and studio space. Outdoor enthusiasts gravitate toward ski-valley and Carson National Forest-adjacent blocks for hiking and winter sports access. Retirees frequently choose Ranchos de Taos and valley neighborhoods for adobe character with manageable maintenance. Wherever you land in Taos County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const taosNmContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const taosNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Taos?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district or mountain accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district or mountain accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Taos compare to Santa Fe for moving costs?',

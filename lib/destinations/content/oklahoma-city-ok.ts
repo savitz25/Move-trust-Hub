@@ -7,7 +7,7 @@ export const oklahomaCityOkContent: CityHubContent = {
     title:
       'Moving to Oklahoma City, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Oklahoma City or the greater OKC metro? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Oklahoma City or the greater OKC metro? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to oklahoma city ok',
       'oklahoma city movers',
@@ -28,7 +28,7 @@ export const oklahomaCityOkContent: CityHubContent = {
     'Oklahoma City continues to attract Texas, California, Colorado, and Missouri households drawn to MAPS-funded downtown revitalization, a diversified economy spanning aerospace, energy, technology, and healthcare, and a distinctive blend of cowboy culture with modern urban energy — from Bricktown and Scissortail Park to Midtown galleries and the Plaza District. Our independent directory lets you compare FMCSA-licensed interstate movers serving Oklahoma, Canadian, and Cleveland counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Oklahoma City and the greater OKC metro remain one of the most affordable high-growth inbound destinations in the South Central corridor for 2026. Whether you are relocating from Dallas, Los Angeles, Denver, or Kansas City, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Oklahoma City, Bricktown, Midtown, the Plaza District, and surrounding Oklahoma County communities, with corridor context for Edmond and Norman in Canadian and Cleveland counties. Interstate shipments into OKC often involve MAPS-era urban infill access, tornado-season contingency planning, summer heat loading windows, and I-35 corridor scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -107,7 +107,7 @@ export const oklahomaCityOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Oklahoma City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 and I-40 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. OKC deliveries into Bricktown lofts, Midtown condos with elevator reservations, historic Heritage Hills homes with narrow staircases, and fast-growing Edmond subdivisions each create different accessorial profiles — disclose them early.',
         'Ask about OKC metro logistics. MAPS revitalization districts include mixed-use buildings with loading dock rules, certificate-of-insurance requirements, and restricted street parking during event weekends. New construction streets in northern and western suburbs may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. Tornado season (April through June) warrants flexible delivery language in your bill of lading, and summer heat can limit loading hours — legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -117,7 +117,7 @@ export const oklahomaCityOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the OKC metro',
       paragraphs: [
         'Oklahoma County is the primary jurisdiction for Oklahoma City, Midwest City, Del City, and much of the urban core employers rely on. Canadian County covers Yukon, Mustang, Piedmont, and Edmond — many families live north of the capital while working OKC aerospace, energy, and healthcare employers. Cleveland County includes Norman, Moore, and south-metro communities popular with University of Oklahoma faculty, staff, and students who want campus proximity with suburban housing options.',
-        'Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into Oklahoma. Compare Oklahoma City against Edmond for top-ranked suburban schools, Norman for university-town lifestyle, and Tulsa for a Deco District and Gathering Place alternative linked from /moving-to/oklahoma.',
+        'Our county directories list checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into Oklahoma. Compare Oklahoma City against Edmond for top-ranked suburban schools, Norman for university-town lifestyle, and Tulsa for a Deco District and Gathering Place alternative linked from /moving-to/oklahoma.',
         'Pair a reputable interstate linehaul carrier with an Oklahoma County local crew when your destination requires final-mile shuttle service — common in Bricktown, the Plaza District, and newer Edmond streets built for residential traffic rather than tractor-trailers. Cross-link to our Edmond and Norman guides if you are still deciding between urban OKC and suburban alternatives before locking in a delivery address.',
       ],
     },
@@ -149,17 +149,17 @@ export const oklahomaCityOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Oklahoma County local movers',
-      description: '10 vetted companies with ratings, services, and county cost data.',
+      description: '10 checked companies with ratings, services, and county cost data.',
       href: '/local-movers/oklahoma/oklahoma',
     },
     {
@@ -186,7 +186,7 @@ export const oklahomaCityOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,400 comparing four FMCSA-verified carriers on the same inventory. The Bricktown loft elevator reservation and COI filing were quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,400 comparing four carriers’ FMCSA records on the same inventory. The Bricktown loft elevator reservation and COI filing were quoted upfront instead of surprising us on delivery day.',
       name: 'Rachel & James T.',
       detail: 'Relocated from Dallas to Bricktown OKC · June 2026',
     },
@@ -222,7 +222,7 @@ export const oklahomaCityOkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Oklahoma City?',
       answer:
-        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Oklahoma?',

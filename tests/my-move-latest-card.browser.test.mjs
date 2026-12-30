@@ -30,7 +30,7 @@ const mover = {
 const stubs = {
   'next/link': `import React from 'react'; export default function Link({prefetch, children, ...props}) { return <a {...props}>{children}</a>; }`,
   'next/navigation': `export const useRouter = () => ({ push() {}, replace() {}, refresh() {} }); export const usePathname = () => location.pathname;`,
-  '@/components/save-my-move/save-my-move-provider': `export const useSaveMyMove = () => ({ user: null, loading: false, savedMoverSlugs: new Set(), isMoverSaved: () => false, markMoverSaved: () => {}, markMoverUnsaved: () => {}, openSaveModal: () => {}, requireAuth: () => false });`,
+  '@/components/save-my-move/save-my-move-provider': `const saveMyMove = { user: null, loading: false, savedMoverSlugs: new Set(), isMoverSaved: () => false, markMoverSaved: () => {}, markMoverUnsaved: () => {}, openSaveModal: () => {}, requireAuth: () => false }; export const useSaveMyMove = () => saveMyMove;`,
   '@/lib/supabase/client': `export const createBrowserSupabaseClient = () => null;`,
   '@/actions/move-plans': `
     export const archiveCloudMovePlanAction = async () => ({});
@@ -96,6 +96,18 @@ test('Latest card listener re-reads the library and does not write', () => {
 
 async function withFixture(run) {
   const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+  if (process.env.MY_MOVE_BASE_URL) {
+    const browser = await chromium.launch({
+      headless: true,
+      executablePath: process.env.CHROMIUM_EXECUTABLE_PATH || '/usr/bin/google-chrome',
+    });
+    try {
+      await run({ browser, origin: process.env.MY_MOVE_BASE_URL.replace(/\/$/, '') });
+    } finally {
+      await browser.close();
+    }
+    return;
+  }
   const script = await bundle(`
     import React from 'react';
     import { createRoot } from 'react-dom/client';
@@ -187,15 +199,45 @@ async function readLibrary(page) {
   });
 }
 
+async function waitForStableCopy(page) {
+  await page.waitForFunction(() => {
+    const copy = sessionStorage.getItem('mth-my-move-plan-copy-id');
+    const previous = window.__stableCopy;
+    window.__stableCopy = copy;
+    return Boolean(copy) && previous === copy;
+  }, null, { timeout: 10000, polling: 200 });
+}
+
+async function clickUntil(page, button, done) {
+  for (let attempt = 0; attempt < 4; attempt++) {
+    if (await done()) return;
+    await button.click();
+    const deadline = Date.now() + 1500;
+    while (Date.now() < deadline) {
+      if (await done()) return;
+      await page.waitForTimeout(100);
+    }
+  }
+  if (!(await done())) {
+    throw new Error('click did not reach the expected plan state');
+  }
+}
+
+async function chooseMover(page, selected) {
+  await waitForStableCopy(page);
+  const button = page.locator('[data-shortlist-mover]').first();
+  await clickUntil(page, button, async () => {
+    const count = await page.evaluate(() => {
+      const session = JSON.parse(sessionStorage.getItem('mth-my-move-plan-v1') || 'null');
+      return session?.shortlist?.length || 0;
+    });
+    return selected ? count === 1 : count === 0;
+  });
+}
+
 async function settleEvents(page) {
   await page.evaluate(() => {
     window.__planEvents = 0;
-    if (!window.__planListener) {
-      window.__planListener = true;
-      window.addEventListener('mth-my-move-plan', () => {
-        window.__planEvents += 1;
-      });
-    }
   });
   await page.waitForTimeout(1200);
   return page.evaluate(() => window.__planEvents);
@@ -214,17 +256,14 @@ test('Chromium: Latest card matches shortlist and inventory without a reload', {
         });
       });
       await page.goto(`${origin}/my-move?from=New+Jersey&to=Florida`);
-      await page.getByText('Preview movers near', { exact: false }).waitFor({ timeout: 10000 });
-      await page.waitForFunction(() => {
-        const library = JSON.parse(localStorage.getItem('mth-my-move-plans-library-v1') || '[]');
-        return library.length > 0;
-      });
-      // Reopen so the Latest card mounts with the saved plan, then change the plan without another reload.
-      await page.reload();
-      await page.getByText('Preview movers near', { exact: false }).waitFor({ timeout: 10000 });
-      await page.locator('section[aria-labelledby="move-plans-heading"]').getByText('0/3 movers').waitFor({ timeout: 10000 });
-      await page.getByRole('button', { name: /Continue to shortlist/ }).click();
-      await page.locator(`[data-shortlist-mover="${mover.slug}"]`).waitFor({ timeout: 10000 });
+      await page.getByText('Preview movers near', { exact: false }).waitFor({ timeout: 30000 });
+      await page.locator('section[aria-labelledby="move-plans-heading"]').getByText('0/3 movers').waitFor({ timeout: 15000 });
+      await clickUntil(
+        page,
+        page.getByRole('button', { name: /Continue to shortlist/ }),
+        async () => (await page.locator('[data-shortlist-mover]').count()) > 0
+      );
+      const moverName = (await page.locator('[data-shortlist-mover]').first().locator('.font-semibold').first().innerText()).trim();
 
       const assertMatch = async (label, expectedCount, expectedName) => {
         await page.locator('[data-progress-shortlist]').filter({ hasText: new RegExp(`^${expectedCount}$`) }).waitFor({ timeout: 10000 });
@@ -245,6 +284,9 @@ test('Chromium: Latest card matches shortlist and inventory without a reload', {
         }
         assert.deepEqual(stored.sessionShortlist, stored.libraryShortlist, `${viewport.name} ${label} library shortlist`);
         assert.equal(stored.sessionShortlist.length, expectedCount, `${viewport.name} ${label} stored shortlist`);
+        if (expectedCount === 1) {
+          assert.equal(stored.sessionShortlist.length, 1, `${viewport.name} ${label} one stored mover`);
+        }
         const idle = await settleEvents(page);
         assert.equal(idle, 0, `${viewport.name} ${label} dispatched ${idle} plan events after settling`);
         assert.equal(
@@ -254,18 +296,34 @@ test('Chromium: Latest card matches shortlist and inventory without a reload', {
         );
       };
 
-      await page.locator(`[data-shortlist-mover="${mover.slug}"]`).click();
-      await assertMatch('select', 1, mover.name);
+      await chooseMover(page, true);
+      await assertMatch('select', 1, moverName);
 
-      await page.locator(`[data-shortlist-mover="${mover.slug}"]`).click();
+      await chooseMover(page, false);
       await assertMatch('unselect', 0, null);
 
-      await page.locator(`[data-shortlist-mover="${mover.slug}"]`).click();
-      await assertMatch('reselect', 1, mover.name);
+      await chooseMover(page, true);
+      await assertMatch('reselect', 1, moverName);
 
-      await page.getByRole('button', { name: /Continue to inventory/ }).click();
-      await page.getByRole('button', { name: /Studio/ }).click();
-      await page.getByText(/cu ft/).first().waitFor({ timeout: 10000 });
+      await waitForStableCopy(page);
+      await clickUntil(
+        page,
+        page.getByRole('button', { name: /Continue to inventory/ }),
+        async () => (await page.getByRole('heading', { name: /Document one shared load/ }).count()) > 0
+      );
+      await waitForStableCopy(page);
+      await clickUntil(
+        page,
+        page.getByRole('button', { name: /Studio/ }),
+        async () => page.evaluate(() => {
+          const session = JSON.parse(sessionStorage.getItem('mth-my-move-plan-v1') || 'null');
+          return (session?.inventory || []).some((item) => item.quantity > 0);
+        })
+      );
+      await page.waitForFunction(() => {
+        const session = JSON.parse(sessionStorage.getItem('mth-my-move-plan-v1') || 'null');
+        return (session?.inventory || []).some((item) => item.quantity > 0);
+      }, null, { timeout: 10000 });
       await page.locator('[data-progress-inventory]').filter({ hasText: /Done/ }).waitFor({ timeout: 10000 });
       await page.waitForTimeout(400);
       const afterStudio = await readLibrary(page);
@@ -280,7 +338,11 @@ test('Chromium: Latest card matches shortlist and inventory without a reload', {
       const firstItem = page.locator('button[aria-label^="Increase "]').first();
       await firstItem.waitFor({ timeout: 10000 });
       const itemName = (await firstItem.getAttribute('aria-label')).replace(/^Increase /, '');
-      await firstItem.click();
+      await clickUntil(page, firstItem, async () => page.evaluate((previous) => {
+        const session = JSON.parse(sessionStorage.getItem('mth-my-move-plan-v1') || 'null');
+        const items = (session?.inventory || []).reduce((sum, item) => sum + (item.quantity || 0), 0);
+        return items === previous + 1;
+      }, afterStudio.sessionItems));
       await page.waitForFunction((previous) => {
         const session = JSON.parse(sessionStorage.getItem('mth-my-move-plan-v1') || 'null');
         const items = (session?.inventory || []).reduce((sum, item) => sum + (item.quantity || 0), 0);

@@ -1,8 +1,4 @@
-import { organizationSchema } from '@/lib/seo/schemas';
-import {
-  buildEditorPersonSchema,
-  getPrimaryEditorForContent,
-} from '@/lib/trust/editorial-team';
+import { moveOrganizationRef } from '@/lib/seo/schemas';
 import type { CityHubContent } from '@/lib/destinations/types';
 import type { Market } from '@/lib/destinations/types';
 import type { MarketMoverEntry } from '@/lib/destinations/get-movers-for-market';
@@ -25,7 +21,6 @@ function buildDestinationMoverNode(
     '@type': ['MovingCompany', 'LocalBusiness'],
     '@id': `${canonical}#mover-${mover.id}`,
     name: mover.name,
-    description: mover.shortDescription,
     url: canonical,
     ...(mover.city
       ? {
@@ -92,12 +87,7 @@ export function buildCityHubSchemaGraph(
     },
   ];
 
-  const editor = getPrimaryEditorForContent('city-hub');
-  const editorSchema = buildEditorPersonSchema(editor);
-
   const graph: Record<string, unknown>[] = [
-    organizationSchema,
-    editorSchema,
     {
       '@type': 'BreadcrumbList',
       '@id': `${canonical}#breadcrumbs`,
@@ -111,7 +101,7 @@ export function buildCityHubSchemaGraph(
       url: canonical,
       inLanguage: 'en-US',
       dateModified: CITY_HUBS_CONTENT_UPDATED.toISOString().split('T')[0],
-      author: { '@id': editorSchema['@id'] as string },
+      author: moveOrganizationRef,
       about: { '@id': `${canonical}#place` },
       mainEntity: { '@id': `${canonical}#faq` },
     },
@@ -129,7 +119,7 @@ export function buildCityHubSchemaGraph(
       '@type': 'LocalBusiness',
       '@id': serviceId,
       name: `Moving Companies Serving ${destinationLabel}`,
-      description: `FMCSA-licensed interstate and local movers serving ${destinationLabel} and surrounding counties.`,
+      description: `Movers on file serving ${destinationLabel} and surrounding counties. Licensing is shown only where a matched regulatory record confirms it.`,
       url: canonical,
       areaServed: { '@id': `${canonical}#place` },
     },
@@ -138,7 +128,7 @@ export function buildCityHubSchemaGraph(
       '@id': `${canonical}#directory-service`,
       name: `Interstate Moving Research for ${destinationLabel}`,
       serviceType: 'Interstate moving mover research',
-      provider: { '@id': `${organizationSchema['@id']}` },
+      provider: moveOrganizationRef,
       areaServed: { '@id': `${canonical}#place` },
       offers: {
         '@type': 'Offer',
@@ -174,13 +164,13 @@ export function buildCityHubSchemaGraph(
           '@type': 'HowToStep',
           position: 2,
           name: 'Verify FMCSA licensing',
-          text: "Check each carrier's USDOT and MC numbers on FMCSA.gov and review complaint ratios before booking.",
+          text: "Check each carrier's USDOT and MC numbers on FMCSA.gov and review the complaint record before booking.",
         },
         {
           '@type': 'HowToStep',
           position: 3,
           name: 'Compare movers',
-          text: 'Browse FMCSA-licensed movers in our independent directory and compare licensing, complaints, and reviews. Not a quality ranking.',
+          text: 'Browse movers on file and compare authority and complaint records where a matched record confirms them. Third-party review text is not republished. Not a quality ranking.',
         },
       ],
     },
@@ -193,9 +183,9 @@ export function buildCityHubSchemaGraph(
       name: `Movers serving ${destinationLabel}`,
       description: 'Location groups, then name. Not a quality ranking.',
       numberOfItems: featuredMovers.length,
-      itemListElement: featuredMovers.map((entry, index) => ({
+      itemListOrder: 'https://schema.org/ItemListUnordered',
+      itemListElement: featuredMovers.map((entry) => ({
         '@type': 'ListItem',
-        position: index + 1,
         name: entry.mover.name,
         item: { '@id': `${canonical}#mover-${entry.mover.id}` },
       })),

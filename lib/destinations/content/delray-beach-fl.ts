@@ -7,7 +7,7 @@ export const delrayBeachFlContent: CityHubContent = {
     title:
       'Moving to Delray Beach, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Delray Beach? Compare FMCSA-verified movers serving Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Delray Beach? Compare movers’ FMCSA records for Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to delray beach fl',
       'delray beach movers',
@@ -106,7 +106,7 @@ export const delrayBeachFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Delray Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Delray Beach moves range from compact downtown apartments to full suburban households — phone guesses rarely capture the difference. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about downtown and beach-access logistics. Atlantic Avenue and beachside condos frequently require elevator reservations, COI filings, and time-limited loading zones. Festival season can block truck access on weekends. Historic-district streets may not accommodate 53-foot trailers, requiring shuttle service from a staging lot. These accessorials should appear in writing before you book.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -115,7 +115,7 @@ export const delrayBeachFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Delray Beach corridor',
       paragraphs: [
-        'Palm Beach County is the primary jurisdiction for Delray Beach, with Boca Raton to the south and Boynton Beach to the north sharing regional carrier networks. Our Palm Beach County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with Atlantic Avenue and beach-condo protocols.',
+        'Palm Beach County is the primary jurisdiction for Delray Beach, with Boca Raton to the south and Boynton Beach to the north sharing regional carrier networks. Our Palm Beach County directory lists local and regional movers with public registration records where available and county cost guides — including teams familiar with Atlantic Avenue and beach-condo protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Midwest, and West Coast into South Florida. A Palm Beach County local crew can handle final-mile shuttle service when downtown or beach access restricts full-size trailer delivery.',
       ],
     },
@@ -128,7 +128,7 @@ export const delrayBeachFlContent: CityHubContent = {
     },
     {
       title: 'Browse Palm Beach County local movers',
-      description: '10+ vetted companies with ratings, services, and county cost data.',
+      description: '10+ checked companies with ratings, services, and county cost data.',
       href: '/local-movers/florida/palm-beach',
     },
     {
@@ -138,12 +138,12 @@ export const delrayBeachFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

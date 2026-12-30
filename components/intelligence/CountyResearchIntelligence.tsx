@@ -3,6 +3,7 @@ import { COVERAGE_LABEL } from '@/lib/intelligence/coverage';
 import { publicCountyMetrics } from '@/lib/intelligence/county-payload';
 import type { CountyMoveIntelligencePayload } from '@/lib/intelligence/payload-types';
 import { CoverageChip } from './CoverageChip';
+import { CredentialCountBreakdown } from './CredentialCountBreakdown';
 import { formatAsOf, formatIntelNumber } from './format';
 
 export function CountyResearchIntelligence({
@@ -71,6 +72,12 @@ export function CountyResearchIntelligence({
                   </p>
                   <p className="mt-1 text-sm font-medium">{m.label}</p>
                   <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{m.disclosure}</p>
+                  {m.id === 'county_published_credentials' && payload.credentials.publishedCounts ? (
+                    <CredentialCountBreakdown
+                      counts={payload.credentials.publishedCounts}
+                      totalLabel="All published credentials"
+                    />
+                  ) : null}
                 </li>
               ))}
             </ul>

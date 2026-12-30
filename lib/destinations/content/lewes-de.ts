@@ -7,7 +7,7 @@ export const lewesDeContent: CityHubContent = {
     title:
       'Moving to Lewes, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lewes at Cape Henlopen? Compare FMCSA-verified movers, estimate Sussex County coastal costs with our free calculator, and research carriers in our independent directory. Historic Lewes, Cape Region, quiet luxury. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lewes at Cape Henlopen? Compare movers’ FMCSA records, estimate Sussex County coastal costs with our free calculator, and research carriers in our independent directory. Historic Lewes, Cape Region, quiet luxury. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lewes de',
       'lewes delaware movers',
@@ -109,7 +109,7 @@ export const lewesDeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lewes delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Mid-Atlantic routes into Sussex County. Use our room-by-room calculator to document cubic feet and estimated weight — include antiques, wine collections, patio furniture, and garage workshop contents common among retirement relocations and second-home buyers. Send the same inventory to every carrier you compare.',
         'Ask about Cape Henlopen and Lewes coastal logistics. Pine Creek and similar gated communities require advance gate notification, COI filings, and shuttle trucks when 53-foot trailers cannot clear entrance gates. Historic Lewes narrow lanes frequently need box-truck shuttle staging from Route 1 parking areas. Savannahs planned neighborhoods may involve HOA move-in certificates and weekend delivery windows. Summer tourism season (June–August) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Delaware-bound shipments from Pennsylvania, New York, and beyond.',
@@ -118,7 +118,7 @@ export const lewesDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lewes corridor',
       paragraphs: [
-        'Sussex County is the primary jurisdiction for Lewes (ZIP 19958), Rehoboth Beach, and Milton. Our Sussex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pine Creek gate protocols, Historic Lewes shuttle staging, and Cape Region waterfront deliveries.',
+        'Sussex County is the primary jurisdiction for Lewes (ZIP 19958), Rehoboth Beach, and Milton. Our Sussex County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Pine Creek gate protocols, Historic Lewes shuttle staging, and Cape Region waterfront deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Northeast and Mid-Atlantic lanes from Pennsylvania, New York, New Jersey, and Florida into Sussex County. Pair a reputable interstate linehaul carrier with a Sussex County local crew for final-mile shuttle service when your Historic Lewes cottage, Pine Creek estate, or Savannahs cul-de-sac requires it. Households still weighing Delaware destinations should cross-link to our Rehoboth Beach guide for boardwalk summer-capital comparison, our Milton guide for Dogfish Head craft-beer village pace, our Milford guide for Mispillion River arts-corridor value, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19958.',
         'Retirement migration volume, second-home demand, and Pennsylvania spillover buying shape neighborhood preferences across Lewes. Affluent retirees often target Historic Lewes and the Cape Region for walkable heritage lanes and marsh-front tranquility. Golf enthusiasts gravitate toward Pine Creek fairway inventory. Families prioritizing planned-community amenities choose Savannahs and western Lewes suburban stock. Wherever you land in Lewes, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const lewesDeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const lewesDeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lewes?',
       answer:
-        'From Pennsylvania, New York, New Jersey, Maryland, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Pine Creek or Cape Region accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pennsylvania, New York, New Jersey, Maryland, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Pine Creek or Cape Region accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lewes compare to Rehoboth Beach for moving costs?',

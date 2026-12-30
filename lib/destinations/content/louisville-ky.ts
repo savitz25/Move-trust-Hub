@@ -7,7 +7,7 @@ export const louisvilleKyContent: CityHubContent = {
     title:
       'Moving to Louisville, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Louisville in Jefferson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural heavyweight, Highlands, Old Louisville, UPS Worldport. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Louisville in Jefferson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Cultural heavyweight, Highlands, Old Louisville, UPS Worldport. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to louisville ky',
       'louisville ky movers',
@@ -109,7 +109,7 @@ export const louisvilleKyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Louisville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-65 and I-64 corridor routes into Jefferson County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, bourbon collections, patio furniture, and garage storage common among Indiana spillover households and Highlands relocations. Send the same inventory to every carrier you compare.',
         'Ask about Jefferson County and Louisville urban logistics. Highlands and Old Louisville buildings frequently require narrow-street shuttle staging, stairwell long carries, and parking permits that can add half a day to delivery scheduling. NuLu mixed-use buildings often need elevator reservations and loading-zone coordination. St. Matthews subdivisions may require HOA move-day gate codes. Summer builder closing season and Kentucky Derby corridor events (April–May) compress carrier availability along I-65 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kentucky-bound shipments from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const louisvilleKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Louisville corridor',
       paragraphs: [
-        'Jefferson County is the primary jurisdiction for Louisville (ZIP 40202), the Highlands, NuLu, Old Louisville, St. Matthews, and surrounding Ohio River communities. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Highlands narrow-street protocols, Old Louisville Victorian long carries, and NuLu mixed-use elevator scheduling.',
+        'Jefferson County is the primary jurisdiction for Louisville (ZIP 40202), the Highlands, NuLu, Old Louisville, St. Matthews, and surrounding Ohio River communities. Our Jefferson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Highlands narrow-street protocols, Old Louisville Victorian long carries, and NuLu mixed-use elevator scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ohio Valley and Upper South lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Jefferson County. Pair a reputable interstate linehaul carrier with a Jefferson County local crew for final-mile shuttle service when your Highlands bungalow, Old Louisville Victorian, NuLu loft, or St. Matthews cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Lexington guide for UK intellectual culture and horse-farm inventory, our Covington guide for Cincinnati riverfront alternatives, our Georgetown guide for Toyota manufacturing stability, our Bowling Green guide for WKU and Corvette plant growth, our Florence guide for CVG airport corridor logistics, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40202.',
         'UPS Worldport employment, bourbon-industry hiring, and Indiana spillover volume shape neighborhood preferences across Louisville. Logistics and healthcare professionals often target St. Matthews and eastern Jefferson County for UPS corridor proximity. Young professionals frequently choose NuLu and the Highlands for restaurant density with short commutes to downtown. Families prioritizing historic character gravitate toward Old Louisville while preserving Jefferson County school access. Illinois and California spillover buyers gravitate toward Highlands bungalows for walkable living at lower per-square-foot costs than coastal metros. Wherever you land in Louisville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const louisvilleKyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const louisvilleKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Louisville?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Highlands or Old Louisville accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Highlands or Old Louisville accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Louisville compare to Lexington for moving costs?',

@@ -7,7 +7,7 @@ export const newRochelleNyContent: CityHubContent = {
     title:
       'Moving to New Rochelle, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to New Rochelle in Westchester County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse coastal city, waterfront revitalization, quick Manhattan access via Metro-North. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to New Rochelle in Westchester County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Diverse coastal city, waterfront revitalization, quick Manhattan access via Metro-North. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to new rochelle ny',
       'new rochelle ny movers',
@@ -109,7 +109,7 @@ export const newRochelleNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a New Rochelle delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-95 corridor routes into Westchester County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and NYC spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Westchester County and New Rochelle urban logistics. Downtown and New Roc City high-rises require COI filings, freight elevator reservations, and loading-dock scheduling — often with strict move-in windows and building management coordination. Wykagyl, Beechmont, and historic blocks may need shuttle trucks on narrow colonial-era streets where 53-foot trailers cannot access. Metro-North station-adjacent parking permit limits and month-end lease turnover compress delivery scheduling May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const newRochelleNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the New Rochelle corridor',
       paragraphs: [
-        'Westchester County is the primary jurisdiction for New Rochelle (ZIP 10801), White Plains, Yonkers, Rye, and the greater Metro-North Hudson corridor. Our Westchester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, coastal revitalization deliveries, and historic-district shuttle staging.',
+        'Westchester County is the primary jurisdiction for New Rochelle (ZIP 10801), White Plains, Yonkers, Rye, and the greater Metro-North Hudson corridor. Our Westchester County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with high-rise COI protocols, coastal revitalization deliveries, and historic-district shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the I-95 Westchester corridor. Pair a reputable interstate linehaul carrier with a Westchester County local crew for final-mile shuttle service when your high-rise building, historic colonial block, or tight downtown street requires it. Households still weighing Downstate corridors should cross-link to our White Plains guide for corporate mini-metropolis comparison, our Lindenhurst guide for Long Island maritime village alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 10801.',
         'New Rochelle\'s Echo Bay waterfront redevelopment, New Roc City mixed-use growth, and Metro-North express station shape neighborhood demand across Westchester County. NYC spillover professionals often target downtown high-rises and New Roc City towers. Diverse-culture households cluster near downtown restaurant corridors and walkable station-adjacent blocks. Families seeking colonial character choose Wykagyl and Beechmont school corridors. Wherever you land in Westchester County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const newRochelleNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const newRochelleNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to New Rochelle?',
       answer:
-        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does New Rochelle compare to White Plains for moving costs?',

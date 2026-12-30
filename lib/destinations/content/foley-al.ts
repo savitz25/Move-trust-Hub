@@ -7,7 +7,7 @@ export const foleyAlContent: CityHubContent = {
     title:
       'Moving to Foley, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Foley or Baldwin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing coastal retail hub, Gulf beach proximity, Tanger Outlets corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Foley or Baldwin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing coastal retail hub, Gulf beach proximity, Tanger Outlets corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to foley al',
       'foley al movers',
@@ -28,7 +28,7 @@ export const foleyAlContent: CityHubContent = {
     'Foley anchors Baldwin County\'s fastest-growing inland corridor — a retail and services hub minutes from Gulf Shores and Orange Beach with Tanger Outlets, OWA entertainment district, and explosive percentage growth drawing Texas, Florida, Georgia, and Midwest households seeking Gulf Coast lifestyle without direct beachfront insurance premiums. Master-planned subdivisions along Highway 59 and the Foley Beach Express expand daily as remote workers and retirees trade urban congestion for Southern hospitality and 20-minute beach access. Our independent directory lets you compare FMCSA-licensed interstate movers serving Foley, Elberta, and the greater Baldwin County corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Foley ranks among Alabama\'s highest-percentage inbound growth destinations for 2026 — whether you are relocating from Houston, Atlanta, Nashville, Chicago, or a Florida Panhandle metro chasing Baldwin County\'s retail corridor and Gulf beach proximity, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Foley, Elberta, Magnolia Springs spillover, and surrounding Baldwin County communities, with corridor context for Gulf Shores and Orange Beach deliveries on shared Highway 59 and Foley Beach Express lanes. Interstate shipments into Foley often involve new-build subdivision shuttle requirements, summer peak-season demand overlapping hurricane contingency windows, and OWA-district traffic that affects delivery scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const foleyAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Foley delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-10 and Highway 59 corridors into Baldwin County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Foley deliveries into OWA-adjacent townhomes, Tanger corridor apartments, and new-build subdivisions with unfinished streets each create different accessorial profiles — disclose them early.',
         'Ask about Baldwin County logistics and Gulf Coast accessorials. New construction streets in Foley and Elberta may prohibit 53-foot trailers, requiring shuttle trucks from staging areas on Highway 59 or the Foley Beach Express frontage roads. Summer peak season and hurricane contingency windows (June–November) can delay deliveries — confirm whether your quote includes weather-delay provisions and storage-in-transit options. Fewer carriers operate dedicated Baldwin County lanes than major Florida routes — confirm whether your quote includes direct Foley delivery or warehouse consolidation. Tight closing-date windows during summer should include delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alabama-bound shipments.',
@@ -117,7 +117,7 @@ export const foleyAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Foley corridor',
       paragraphs: [
-        'Baldwin County is the primary jurisdiction for Foley, Elberta, Gulf Shores, Orange Beach, Daphne, and Fairhope — one of Alabama\'s largest and fastest-growing counties by net migration. Our Baldwin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Foley\'s inland position often simplifies trailer access compared to beachfront condos, but master-planned communities still require HOA move-in certificates, gate codes, and occasional shuttle staging.',
+        'Baldwin County is the primary jurisdiction for Foley, Elberta, Gulf Shores, Orange Beach, Daphne, and Fairhope — one of Alabama\'s largest and fastest-growing counties by net migration. Our Baldwin County directory lists local and regional movers with public registration records where available and county cost guides. Foley\'s inland position often simplifies trailer access compared to beachfront condos, but master-planned communities still require HOA move-in certificates, gate codes, and occasional shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, Georgia, and the Midwest into coastal Alabama. Pair a reputable interstate linehaul carrier with a Baldwin County local crew for final-mile shuttle service when your Foley subdivision or Elberta property requires it. Compare Foley against Daphne for eastern Mobile Bay tranquility, and Fairhope & Gulf Shores for artistic luxury and resort living — all linked from /moving-to/alabama.',
       ],
     },
@@ -143,12 +143,12 @@ export const foleyAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -170,7 +170,7 @@ export const foleyAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We relocated from Houston to a new Foley subdivision off Highway 59. Comparing four FMCSA-verified carriers on identical inventory saved us $1,400 — and the shuttle fee for our unfinished street was quoted upfront instead of surprising us on delivery day.',
+        'We relocated from Houston to a new Foley subdivision off Highway 59. Comparing four carriers’ FMCSA records on identical inventory saved us $1,400 — and the shuttle fee for our unfinished street was quoted upfront instead of surprising us on delivery day.',
       name: 'Marcus & Elena R.',
       detail: 'Remote-work relocation from Texas to Foley · June 2026',
     },
@@ -206,7 +206,7 @@ export const foleyAlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Foley?',
       answer:
-        'From Texas, Florida, Georgia, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, season, and hurricane-season scheduling. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, Georgia, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, season, and hurricane-season scheduling. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does hurricane season affect moves to Foley?',

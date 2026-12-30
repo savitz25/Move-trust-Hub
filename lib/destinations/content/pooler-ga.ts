@@ -7,7 +7,7 @@ export const poolerGaContent: CityHubContent = {
     title:
       'Moving to Pooler, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Pooler in Chatham County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal boomtown, Hyundai EV plant influence, I-95 corridor growth, rapid expansion. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Pooler in Chatham County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Coastal boomtown, Hyundai EV plant influence, I-95 corridor growth, rapid expansion. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to pooler ga',
       'pooler ga movers',
@@ -110,7 +110,7 @@ export const poolerGaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Pooler delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast coastal corridors into Chatham County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Florida and Carolinas spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Pooler and Chatham County logistics. New-construction communities along Pooler Parkway frequently require shuttle trucks and careful staging on active construction routes. I-95 interchange traffic peaks can compress delivery windows during commuter hours. Florida and Carolinas corporate transfer clusters (May–September) tighten carrier availability on coastal routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Georgia-bound shipments from Florida, South Carolina, New York, and beyond.',
@@ -119,7 +119,7 @@ export const poolerGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Pooler corridor',
       paragraphs: [
-        'Chatham County is the primary jurisdiction for Pooler city (ZIP 31322), Godley Station, West Chatham spillover, and Garden City port-logistics communities. Our Chatham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction shuttle deliveries, I-95 corridor accessorial protocols, and cross-state closing coordination from Florida and Carolinas origins.',
+        'Chatham County is the primary jurisdiction for Pooler city (ZIP 31322), Godley Station, West Chatham spillover, and Garden City port-logistics communities. Our Chatham County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with new-construction shuttle deliveries, I-95 corridor accessorial protocols, and cross-state closing coordination from Florida and Carolinas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, South Carolina, New York, and Texas into the Pooler coastal boomtown corridor. Pair a reputable interstate linehaul carrier with a Chatham County local crew for final-mile shuttle service when your new-construction community, cul-de-sac, or active construction zone requires it. Households still weighing Georgia corridors should cross-link to our Savannah guide for historic coastal comparison, our Hilton Head guide for Lowcountry lifestyle comparison, our Jacksonville guide for Florida coastal employment comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31322.',
         'Hyundai EV plant influence, I-95 corridor growth, and new-construction affordability shape neighborhood preferences across Pooler. EV-supplier and manufacturing professionals often target Rice Hope and Hyundai corridor developments for commute proximity. Families frequently choose Godley Station and Pooler Parkway subdivisions for school access and retail convenience. Value-focused buyers gravitate toward West Chatham for established inventory at lower costs than Savannah historic premiums. Wherever you land in Pooler, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -168,12 +168,12 @@ export const poolerGaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const poolerGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Pooler?',
       answer:
-        'From Florida, South Carolina, New York, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, new-construction or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Florida, South Carolina, New York, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, new-construction or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Pooler compare to Savannah for moving costs?',

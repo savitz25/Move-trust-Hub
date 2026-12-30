@@ -2,6 +2,13 @@ import 'server-only';
 
 import { revalidatePath } from 'next/cache';
 import { computeReputationScore } from '@/data/seed-companies';
+import {
+  complaintEvidencePersistPatch,
+  normalizeFmcsaUsdot,
+  planSnapshotRaw,
+  recordCarrierLookupFailure,
+  verifiedComplaintCount,
+} from '@/lib/fmcsa/complaint-evidence';
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
 import { extractDisplayFieldsFromSnapshot } from '@/lib/fmcsa/refresh/batch-fields';
 import {
@@ -31,6 +38,7 @@ import { FMCSA_CANARY_MAX_LIMIT } from '@/lib/fmcsa/refresh/canary';
 import { resolvePublicCompanyNameFromSources } from '@/lib/companies/public-display-name';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
+import { guardedCompanyFmcsaUpdate, type BuiltFmcsaPatch } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
 
 /** Query builder surface used by the refresh runner. Tests pass an in-memory fake. */
 export type FmcsaRefreshDb = {
@@ -43,6 +51,7 @@ export type FmcsaRefreshQuery = {
   update: (row: Record<string, unknown>) => FmcsaRefreshQuery;
   eq: (column: string, value: unknown) => FmcsaRefreshQuery;
   neq: (column: string, value: unknown) => FmcsaRefreshQuery;
+  is: (column: string, value: null) => FmcsaRefreshQuery;
   not: (column: string, operator: string, value: unknown) => FmcsaRefreshQuery;
   or: (filters: string) => FmcsaRefreshQuery;
   order: (
@@ -179,7 +188,7 @@ async function selectCompanies(
   let query = supabase
     .from('companies')
     .select(
-      'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business'
+      'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, updated_at'
     )
     .not('usdot_number', 'is', null)
     .neq('usdot_number', '')
@@ -260,15 +269,16 @@ export async function runFmcsaRefresh(
         errors: [reason],
       });
     }
-    const pause = fmcsaRefreshPause('incremental');
-    if (pause.paused) {
-      return emptyResult(options, started, now, {
-        status: 'failed',
-        skipped: true,
-        skipReason: pause.reason,
-        errors: [pause.reason],
-      });
-    }
+  }
+
+  const pause = fmcsaRefreshPause(options.mode);
+  if (pause.paused) {
+    return emptyResult(options, started, now, {
+      status: 'failed',
+      skipped: true,
+      skipReason: pause.reason,
+      errors: [pause.reason],
+    });
   }
 
   const supabase = deps?.supabase ?? (createAdminClient() as unknown as FmcsaRefreshDb);
@@ -435,6 +445,29 @@ export async function runFmcsaRefresh(
       .eq('id', companyId);
   }
 
+  async function persistLookupFailure(company: CompanyRefreshRow): Promise<void> {
+    const checkedAt = new Date(now()).toISOString();
+    const write = await guardedCompanyFmcsaUpdate({
+      client: supabase,
+      companyId: company.id,
+      initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+      buildPatch: (current) => {
+        const recorded = recordCarrierLookupFailure(current.fmcsa_raw, checkedAt, {
+          currentUsdot: current.usdot_number,
+          resultingUsdot: current.usdot_number,
+        });
+        return {
+          patch: { fmcsa_last_checked: checkedAt, updated_at: checkedAt },
+          ...(recorded.writeRaw ? { nextRaw: recorded.raw } : {}),
+        };
+      },
+    });
+    if (!write.ok) {
+      errors.push(`${company.slug}: DB update failed — ${write.error ?? write.status}`);
+      await bumpLastChecked(company.id);
+    }
+  }
+
   async function checkpoint(force: boolean): Promise<void> {
     if (pastDeadline()) return;
     const due =
@@ -511,7 +544,7 @@ export async function runFmcsaRefresh(
             processed++;
             failed++;
             errors.push(`${company.slug}: FMCSA fetch aborted before the platform deadline`);
-            await bumpLastChecked(company.id);
+            await persistLookupFailure(company);
             outcome = 'budget';
             break;
           }
@@ -524,7 +557,7 @@ export async function runFmcsaRefresh(
           processed++;
           failed++;
           errors.push(`${company.slug}: FMCSA fetch aborted before the platform deadline`);
-          await bumpLastChecked(company.id);
+          await persistLookupFailure(company);
           outcome = 'budget';
           break;
         }
@@ -536,6 +569,14 @@ export async function runFmcsaRefresh(
 
         if (fetchResult.lookupMethod === 'skipped_existing') {
           processed++;
+          failed++;
+          errors.push(
+            `${company.slug}: ${
+              fetchResult.skippedReason ??
+              'USDOT lookup failed but existing FMCSA data preserved'
+            }`
+          );
+          await persistLookupFailure(company);
           await checkpoint(false);
           continue;
         }
@@ -550,7 +591,20 @@ export async function runFmcsaRefresh(
           errors.push(
             `${company.slug}: ${fetchResult.error ?? `FMCSA lookup failed for DOT ${dot}`}${suffix}`
           );
-          await bumpLastChecked(company.id);
+          await persistLookupFailure(company);
+          await checkpoint(false);
+          continue;
+        }
+
+        const returnedDot = normalizeFmcsaUsdot(snapshot.dotNumber);
+        const companyDot = normalizeFmcsaUsdot(company.usdot_number);
+        if (returnedDot && companyDot && returnedDot !== companyDot) {
+          processed++;
+          failed++;
+          errors.push(
+            `${company.slug}: FMCSA lookup returned USDOT ${returnedDot}, which does not match company USDOT ${companyDot}`
+          );
+          await persistLookupFailure(company);
           await checkpoint(false);
           continue;
         }
@@ -573,11 +627,44 @@ export async function runFmcsaRefresh(
             outcome = 'budget';
             break;
           }
-          await supabase
-            .from('companies')
-            .update({ fmcsa_last_checked: new Date(now()).toISOString() })
-            .eq('id', company.id);
+          const checkedAt = new Date(now()).toISOString();
+          // The carrier hash ignores complaint provenance. Every successful
+          // complaints lookup still stores its retrieval time. A failed lookup
+          // keeps a previous verified count and records the failure separately.
+          // A different USDOT was already rejected above, so this write stays
+          // on the company's existing carrier.
+          const unchangedWrite = await guardedCompanyFmcsaUpdate({
+            client: supabase,
+            companyId: company.id,
+            initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+            buildPatch: (current) => {
+              const evidencePatch = complaintEvidencePersistPatch(current.fmcsa_raw, snapshot, {
+                currentUsdot: companyDot,
+                resultingUsdot: companyDot,
+              });
+              if (!evidencePatch) return { patch: { fmcsa_last_checked: checkedAt } };
+              const { fmcsa_raw: nextRaw, ...columns } = evidencePatch;
+              return {
+                patch: { fmcsa_last_checked: checkedAt, updated_at: checkedAt, ...columns },
+                nextRaw,
+                nextUsdot: companyDot,
+                storedCarrierDropped: planSnapshotRaw(current.fmcsa_raw, snapshot, {
+                  currentUsdot: companyDot,
+                  resultingUsdot: companyDot,
+                }).droppedStoredCarrier,
+              };
+            },
+          });
+          if (!unchangedWrite.ok) {
+            processed++;
+            failed++;
+            errors.push(`${company.slug}: DB update failed — ${unchangedWrite.error ?? unchangedWrite.status}`);
+            await bumpLastChecked(company.id);
+            await checkpoint(false);
+            continue;
+          }
           processed++;
+          if (unchangedWrite.patch && 'fmcsa_raw' in unchangedWrite.patch) updated++;
           await checkpoint(false);
           continue;
         }
@@ -586,66 +673,102 @@ export async function runFmcsaRefresh(
         const existingServices = (company.services ?? []) as import('@/types').ServiceType[];
         const services = mergeServicesWithEntityType(existingServices, display.entityType);
 
-        const reputationScore = computeReputationScore({
-          overallRating: company.overall_rating ?? 0,
-          reviewCount: company.review_count,
-          fmcsaComplaints: snapshot.complaintsLast12m,
-          fmcsaShipments: snapshot.shipments,
-          bbbRating: (company.bbb_rating as 'NR') ?? 'NR',
-          bbbAccredited: company.bbb_accredited,
-          isVerified: company.is_verified,
-          yearsInBusiness: company.years_in_business ?? 0,
-        });
+        // Runs again on the fresh row if the compare-and-set misses, so complaint evidence,
+        // supplemental lists and the audit always come from the row being replaced.
+        const buildUpdate = (current: CompanyRefreshRow): BuiltFmcsaPatch | null => {
+          const rawPlan = planSnapshotRaw(current.fmcsa_raw, snapshot, {
+            currentUsdot: companyDot,
+            resultingUsdot: companyDot,
+          });
+          if (!rawPlan.writeRaw) return null;
 
-        const contact = extractContactFromFmcsaRaw(snapshot.raw);
-        const updateRow: Record<string, unknown> = {
-          fmcsa_safety_rating: snapshot.safetyRating,
-          fmcsa_complaints: snapshot.complaintsLast12m,
-          fmcsa_shipments: snapshot.shipments,
-          complaints_last_12m: snapshot.complaintsLast12m,
-          authority_active: snapshot.authorityActive,
-          out_of_service: snapshot.outOfService,
-          revocation_date: snapshot.revocationDate,
-          data_hash: dataHash,
-          fmcsa_last_checked: new Date(now()).toISOString(),
-          fmcsa_legal_name: snapshot.legalName ?? null,
-          fmcsa_raw: snapshot.raw,
-          services,
-          reputation_score: reputationScore,
-          last_updated: new Date(now()).toISOString(),
-          updated_at: new Date(now()).toISOString(),
-        };
-        const publicNames = resolvePublicCompanyNameFromSources({
-          storedName: company.name,
-          legalName: snapshot.legalName,
-          dbaName: snapshot.dbaName,
-          fmcsaRaw: snapshot.raw,
-        });
-        if (publicNames.shouldUpdateStoredName && publicNames.publicName) {
-          updateRow.name = publicNames.publicName;
-        }
-        if (contact.physicalAddress) {
-          updateRow.physical_address = contact.physicalAddress;
-          if (!company.headquarters?.trim()) {
-            updateRow.headquarters = contact.physicalAddress;
+          const reputationScore = computeReputationScore({
+            overallRating: company.overall_rating ?? 0,
+            reviewCount: company.review_count,
+            fmcsaComplaints: rawPlan.droppedStoredCarrier
+              ? verifiedComplaintCount(snapshot)
+              : verifiedComplaintCount(snapshot) ?? company.fmcsa_complaints,
+            fmcsaShipments: snapshot.shipments,
+            bbbRating: (company.bbb_rating as 'NR') ?? 'NR',
+            bbbAccredited: company.bbb_accredited,
+            isVerified: company.is_verified,
+            yearsInBusiness: company.years_in_business ?? 0,
+          });
+
+          const contact = extractContactFromFmcsaRaw(snapshot.raw);
+          const updateRow: Record<string, unknown> = {
+            fmcsa_safety_rating: snapshot.safetyRating,
+            fmcsa_shipments: snapshot.shipments,
+            authority_active: snapshot.authorityActive,
+            out_of_service: snapshot.outOfService,
+            revocation_date: snapshot.revocationDate,
+            data_hash: dataHash,
+            fmcsa_last_checked: new Date(now()).toISOString(),
+            fmcsa_legal_name: snapshot.legalName ?? null,
+            services,
+            reputation_score: reputationScore,
+            last_updated: new Date(now()).toISOString(),
+            updated_at: new Date(now()).toISOString(),
+            ...(rawPlan.setComplaintColumns
+              ? {
+                  fmcsa_complaints: rawPlan.complaintCount,
+                  complaints_last_12m: rawPlan.complaintCount,
+                }
+              : {}),
+          };
+          const publicNames = resolvePublicCompanyNameFromSources({
+            storedName: company.name,
+            legalName: snapshot.legalName,
+            dbaName: snapshot.dbaName,
+            fmcsaRaw: snapshot.raw,
+          });
+          if (publicNames.shouldUpdateStoredName && publicNames.publicName) {
+            updateRow.name = publicNames.publicName;
           }
+          if (contact.physicalAddress) {
+            updateRow.physical_address = contact.physicalAddress;
+            if (!company.headquarters?.trim()) {
+              updateRow.headquarters = contact.physicalAddress;
+            }
+          }
+          if (contact.phone) updateRow.phone = contact.phone;
+          return {
+            patch: updateRow,
+            nextRaw: rawPlan.raw,
+            nextUsdot: companyDot,
+            storedCarrierDropped: rawPlan.droppedStoredCarrier,
+          };
+        };
+        if (!buildUpdate(company)) {
+          processed++;
+          failed++;
+          errors.push(
+            `${company.slug}: FMCSA record USDOT does not match company USDOT ${companyDot ?? dot}`
+          );
+          await bumpLastChecked(company.id);
+          await checkpoint(false);
+          continue;
         }
-        if (contact.phone) updateRow.phone = contact.phone;
 
         if (pastDeadline()) {
           outcome = 'budget';
           break;
         }
 
-        const { error: updateError } = await supabase
-          .from('companies')
-          .update(updateRow)
-          .eq('id', company.id);
+        // fmcsa_raw goes through the shared guarded writer: saved metadata such as
+        // _safer_hhg_audit is carried forward, and the write is compare-and-set on the
+        // USDOT, updated_at and audit that this run read (lib/fmcsa/fmcsa-raw-write.mjs).
+        const write = await guardedCompanyFmcsaUpdate({
+          client: supabase,
+          companyId: company.id,
+          initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+          buildPatch: (current) => buildUpdate(current as CompanyRefreshRow),
+        });
 
-        if (updateError) {
+        if (!write.ok || write.status === 'skipped') {
           processed++;
           failed++;
-          errors.push(`${company.slug}: DB update failed — ${updateError.message}`);
+          errors.push(`${company.slug}: DB update failed — ${write.error ?? write.status}`);
           await bumpLastChecked(company.id);
           await checkpoint(false);
           continue;

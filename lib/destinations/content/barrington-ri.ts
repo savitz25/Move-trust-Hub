@@ -7,7 +7,7 @@ export const barringtonRiContent: CityHubContent = {
     title:
       'Moving to Barrington, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Barrington in Bristol County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Prestigious East Bay coastal community, top-rated schools, luxury waterfront living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Barrington in Bristol County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Prestigious East Bay coastal community, top-rated schools, luxury waterfront living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to barrington ri',
       'barrington ri movers',
@@ -109,7 +109,7 @@ export const barringtonRiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Barrington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Bristol County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, dock equipment, and basement storage common among prestige-coastal relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Bristol County and Barrington waterfront logistics. Rumstick peninsula streets frequently require shuttle trucks and long carries from narrow blocks. Waterfront estates often need dock and bulkhead access coordination. Summer closing clusters (May–September) compress carrier availability on Route 114 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Rhode Island-bound shipments from New York, New Jersey, Massachusetts, and beyond.',
@@ -118,7 +118,7 @@ export const barringtonRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Barrington corridor',
       paragraphs: [
-        'Bristol County is the primary jurisdiction for Barrington city (ZIP 02806), Bristol, and Warren. Our Bristol County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with waterfront estate deliveries, peninsula shuttle accessorial protocols, and Hampden Meadows long-carry staging.',
+        'Bristol County is the primary jurisdiction for Barrington city (ZIP 02806), Bristol, and Warren. Our Bristol County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with waterfront estate deliveries, peninsula shuttle accessorial protocols, and Hampden Meadows long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Barrington Bristol County corridor. Pair a reputable interstate linehaul carrier with a Bristol County local crew for final-mile shuttle service when your waterfront estate, peninsula property, or narrow coastal street requires it. Households still weighing Rhode Island corridors should cross-link to our Bristol guide for historic patriotic waterfront comparison, our East Greenwich guide for upscale Main Street living, our Newport guide for Gilded Age resort prestige, our Providence guide for cultural capital access, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02806.',
         'Top-rated school demand, Providence executive spillover, and New York-New Jersey prestige-coastal inbound demand shape neighborhood preferences across Barrington. School-focused families often target Hampden Meadows for district access. Waterfront buyers gravitate toward Rumstick and Nayatt Point peninsula inventory. Providence professionals frequently choose County Road corridors for village walkability. Wherever you land in Barrington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const barringtonRiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const barringtonRiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Barrington?',
       answer:
-        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,400 to $15,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or estate accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,400 to $15,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or estate accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Barrington compare to Newport for moving costs?',

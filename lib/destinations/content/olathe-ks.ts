@@ -7,7 +7,7 @@ export const olatheKsContent: CityHubContent = {
     title:
       'Moving to Olathe, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Olathe in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Family choice suburb, master-planned communities, Olathe USD 233 schools, Lake Olathe lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Olathe in Johnson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Family choice suburb, master-planned communities, Olathe USD 233 schools, Lake Olathe lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to olathe ks',
       'olathe ks movers',
@@ -109,7 +109,7 @@ export const olatheKsContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Olathe delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-35 corridor routes into Johnson County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, and garage storage common among Texas spillover households and Cedar Creek new-build buyers. Send the same inventory to every carrier you compare.',
         'Ask about Johnson County and Olathe suburban logistics. Cedar Creek, Arbor Creek, and newer Lake Olathe-area subdivisions frequently require HOA move-day reservations, gate codes, and driveway weight restrictions that can add half a day to delivery coordination. Mahaffie corridor established streets may need shuttle trucks when 53-foot trailers cannot navigate tight turns. Summer builder closing season (May–September) compresses carrier availability along K-10 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kansas-bound shipments from Missouri, Illinois, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const olatheKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Olathe corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Olathe (ZIP 66062), Overland Park, Lenexa, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Cedar Creek HOA protocols, Lake Olathe area shuttle staging, and Arbor Creek new-build accessorials.',
+        'Johnson County is the primary jurisdiction for Olathe (ZIP 66062), Overland Park, Lenexa, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Cedar Creek HOA protocols, Lake Olathe area shuttle staging, and Arbor Creek new-build accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-35 Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Cedar Creek gated community, Lake Olathe cul-de-sac, or Mahaffie corridor street requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Blue Valley and Corporate Woods comparison, our Lenexa guide for City Center walkability, our Leawood guide for premium estate inventory, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66062.',
         'Olathe USD 233 school demand, master-planned community growth, and Missouri state-line spillover shape neighborhood preferences across Olathe. Families prioritizing new-build inventory and trail connectivity often target Cedar Creek and Arbor Creek. Lake Olathe-adjacent buyers gravitate toward recreation-forward streets with strong school catchments. Established-family households frequently choose the Mahaffie corridor for mature neighborhood character with Olathe USD 233 access. Wherever you land in Olathe, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const olatheKsContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const olatheKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Olathe?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Cedar Creek or Lake Olathe accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Cedar Creek or Lake Olathe accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Olathe compare to Overland Park for moving costs?',

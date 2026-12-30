@@ -15,6 +15,17 @@ export const ISOLATED_MOVE_BROWSER_AUTH_APPROVAL_ENV =
 export const ISOLATED_MOVE_BROWSER_AUTH_ORIGIN_ENV =
   'NEXT_PUBLIC_MOVE_ISOLATED_AUTH_ORIGIN';
 
+/** Isolated MOVE_QA project. Not production and not the reviewed preview branch. */
+export const MOVE_QA_PROJECT_REF = 'kqawdozpvoemvwbusrkd';
+export const MOVE_QA_SUPABASE_URL = `https://${MOVE_QA_PROJECT_REF}.supabase.co`;
+export const MOVE_QA_AUTH_APPROVAL_ENV = 'NEXT_PUBLIC_MOVE_QA_AUTH_APPROVED';
+export const MOVE_QA_AUTH_ORIGIN_ENV = 'NEXT_PUBLIC_MOVE_QA_AUTH_ORIGIN';
+/**
+ * Proposed dual-hub loopback. The cleared R6 launchers do not fix this port.
+ * Dashboard allowlisting waits for CoS/SUPASEC approval.
+ */
+export const PROPOSED_MOVE_QA_LOOPBACK_ORIGIN = 'http://127.0.0.1:3411';
+
 export function extractSupabaseProjectRef(url: string | undefined | null): string | null {
   if (!url?.trim()) return null;
   try {

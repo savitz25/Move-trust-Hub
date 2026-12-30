@@ -5,6 +5,7 @@
  * past the last row stays exact.
  */
 import type { DirectoryFilterInput } from '@/lib/directory/filter-companies';
+import { IDENTITY_HOLD_USDOT_MATCH, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 
 export const LISTING_HEAVY_JSON_COLUMNS = ['google_data', 'public_scrape_data'] as const;
 
@@ -17,6 +18,7 @@ export type ListingRankRow = {
   name?: string | null;
   publicationState?: string | null;
   serviceScope?: string | null;
+  usdotNumber?: string | null;
 };
 
 /**
@@ -33,6 +35,11 @@ WITH visible AS (
         OR c.publication_state IN ('PUBLISHABLE', 'INDEXABLE', 'VERIFIED')
          )
      AND c.service_scope IS DISTINCT FROM 'intrastate'
+     AND (
+           c.usdot_number IS NULL
+        OR btrim(c.usdot_number) = ''
+        OR COALESCE(c.usdot_number, '') !~ '${IDENTITY_HOLD_USDOT_MATCH}'
+         )
 ),
 totals AS (
   SELECT count(*)::bigint AS total_count
@@ -214,7 +221,9 @@ export function pageReputationListing<T extends ListingRankRow>(
   offset: number,
   limit: number,
   predicate: (row: T) => boolean = (row) =>
-    isListingVisible(row.publicationState) && isDefaultListingScope(row.serviceScope)
+    isListingVisible(row.publicationState) &&
+    isDefaultListingScope(row.serviceScope) &&
+    !isIdentityHeldUsdot(row.usdotNumber)
 ): { ids: string[]; total: number; hasMore: boolean } {
   const start = Math.max(offset, 0);
   const size = Math.max(limit, 0);

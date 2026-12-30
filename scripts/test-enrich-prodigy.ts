@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * One-off manual enrichment test — Prodigy Moving & Storage, LLC
  *
@@ -17,9 +18,7 @@ import { readFileSync } from 'fs';
 import { resolve } from 'path';
 import { createClient } from '@supabase/supabase-js';
 import { FMCSA_PROTECTED_COLUMNS } from '../lib/verification/backfill-helpers';
-import { fetchBbbPublicProfile } from '../lib/verification/bbb-public-profile';
 import { fetchGooglePlacesData } from '../lib/verification/google-places';
-import type { PublicScrapeData } from '../lib/verification/types';
 
 const TARGET_NAME = 'Prodigy Moving & Storage, LLC';
 const TARGET_NAME_PATTERN = '%Prodigy Moving%';
@@ -116,16 +115,9 @@ async function main() {
   console.log(`  hq:     ${company.headquarters ?? '—'}`);
   console.log(`  profile: https://www.movetrusthub.com/companies/${company.slug}\n`);
 
-  console.log('Fetching BBB public profile (search → HQ profile → reviews)…');
-  const bbb = await fetchBbbPublicProfile({
-    companyName: company.name,
-    headquarters: company.headquarters,
-  });
+  console.log('BBB public profile fetch skipped (ingestion disabled).\n');
 
-  console.log('\n── BBB scrape results ──');
-  console.log(JSON.stringify(bbb, null, 2));
-
-  console.log('\nFetching Google Places (if API key configured)…');
+  console.log('Fetching Google Places (if API key configured)…');
   const google = await fetchGooglePlacesData({
     legalName: company.name,
     headquarters: company.headquarters,
@@ -148,31 +140,7 @@ async function main() {
     )
   );
 
-  const existingScrape = (company.public_scrape_data ?? null) as PublicScrapeData | null;
-  const mergedScrape: PublicScrapeData = {
-    confidence: 'public',
-    bbb_rating: bbb.bbb_rating,
-    bbb_review_count: bbb.bbb_review_count,
-    bbb_accredited: bbb.bbb_accredited,
-    bbb_accreditation_status: bbb.bbb_accreditation_status,
-    bbb_file_opened: bbb.bbb_file_opened,
-    bbb_accredited_since: bbb.bbb_accredited_since,
-    bbb_profile_url: bbb.bbb_profile_url,
-    bbb_recent_reviews: bbb.bbb_recent_reviews,
-    trustpilot_rating: existingScrape?.trustpilot_rating ?? null,
-    trustpilot_review_count: existingScrape?.trustpilot_review_count ?? null,
-    yelp_rating: existingScrape?.yelp_rating ?? null,
-    yelp_review_count: existingScrape?.yelp_review_count ?? null,
-    sources: {
-      bbb: bbb.meta,
-      trustpilot: existingScrape?.sources?.trustpilot,
-      yelp: existingScrape?.sources?.yelp,
-    },
-    last_scraped_at: new Date().toISOString(),
-  };
-
   const updates: Record<string, unknown> = {
-    public_scrape_data: mergedScrape,
     last_updated: new Date().toISOString().slice(0, 10),
   };
 

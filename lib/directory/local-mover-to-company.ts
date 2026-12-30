@@ -23,7 +23,6 @@ export function localMoverToCompany(mover: LocalMover): Company {
   const slug =
     mover.profileSlug ||
     predictCompanyProfileSlug({ name: mover.name, usdot: mover.usdotNumber });
-  const bbb = mover.bbbRating as Company['bbbRating'] | undefined;
 
   return normalizeCompanyForDisplay({
     id: mover.id,
@@ -38,16 +37,19 @@ export function localMoverToCompany(mover: LocalMover): Company {
     mcNumber: mover.mcNumber || '',
     fmcsaSafetyRating: mover.fmcsaSafetyRating || 'Not Rated',
     fmcsaComplaints: 0,
-    fmcsaShipments: 1000,
-    bbbRating: bbb && bbb !== 'NR' ? bbb : 'NR',
+    fmcsaComplaintsRecorded: false,
+    fmcsaShipments: null,
+    bbbRating: 'NR',
     bbbAccredited: false,
-    overallRating: mover.rating,
-    reviewCount: mover.reviewCount,
+    overallRating: 0,
+    reviewCount: null,
     reputationScore: 0,
     yearsInBusiness: 0,
     avgPricePerMove: 0,
     priceRange: '$$',
     coverage: 'Continental US',
+    // The value above is a default, not a coverage statement.
+    coverageListed: false,
     services: mapServices(mover.services),
     specialties: mover.specialties || [],
     ratingBreakdown: {
@@ -57,7 +59,8 @@ export function localMoverToCompany(mover: LocalMover): Company {
       twoStar: 0,
       oneStar: 0,
     },
-    isVerified: Boolean(mover.usdotNumber),
+    // A listed USDOT number is not a verification.
+    isVerified: false,
     lastUpdated: '',
   });
 }

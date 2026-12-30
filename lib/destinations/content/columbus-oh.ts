@@ -7,7 +7,7 @@ export const columbusOhContent: CityHubContent = {
     title:
       'Moving to Columbus, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbus in Franklin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing capital, Intel/Google/Amazon Silicon Heartland, diverse economy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbus in Franklin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing capital, Intel/Google/Amazon Silicon Heartland, diverse economy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbus oh',
       'columbus oh movers',
@@ -109,7 +109,7 @@ export const columbusOhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Columbus delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on cross-country corridors into Franklin County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among California and Texas tech relocations. Send the same inventory to every carrier you compare.',
         'Ask about Columbus and Silicon Heartland logistics. German Village and Short North narrow streets frequently require shuttle trucks. New-build suburban communities in New Albany and Powell may need long carries from street staging. Intel corridor corporate transfer peaks (May–September) compress carrier availability on I-71 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ohio-bound shipments from California, Texas, Florida, and beyond.',
@@ -118,7 +118,7 @@ export const columbusOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Columbus corridor',
       paragraphs: [
-        'Franklin County is the primary jurisdiction for Columbus city (ZIP 43215), Dublin, Powell, and New Albany spillover. Our Franklin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with German Village shuttle deliveries, new-build suburban accessorial protocols, and Intel corridor corporate closing coordination.',
+        'Franklin County is the primary jurisdiction for Columbus city (ZIP 43215), Dublin, Powell, and New Albany spillover. Our Franklin County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with German Village shuttle deliveries, new-build suburban accessorial protocols, and Intel corridor corporate closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Florida, and the Northeast into the Columbus Silicon Heartland corridor. Pair a reputable interstate linehaul carrier with a Franklin County local crew for final-mile shuttle service when your historic walk-up, narrow street, or new-build cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Cincinnati guide for riverfront corporate comparison, our Cleveland guide for lakefront healthcare-hub living, our Mentor guide for ranked suburban value, our Pennsylvania statewide hub, our Indiana statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 43215.',
         'Silicon Heartland hiring, capital-region stability, and fast-growing suburban inventory shape neighborhood preferences across Columbus. Tech professionals often target New Albany and Dublin for Intel corridor proximity. Urban buyers gravitate toward Short North and German Village walkable character. Families frequently choose Powell and suburban blocks near top-rated school zones. Wherever you land in Columbus, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,12 +162,12 @@ export const columbusOhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const columbusOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Columbus?',
       answer:
-        'From California, Texas, Florida, and Northeast origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Texas, Florida, and Northeast origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Columbus compare to Cincinnati for moving costs?',

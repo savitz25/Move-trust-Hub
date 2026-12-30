@@ -7,7 +7,7 @@ export const auburnMeContent: CityHubContent = {
     title:
       'Moving to Auburn, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Auburn in Androscoggin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Inland growth hub, manufacturing corridors, outdoor trails, affordable housing. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Auburn in Androscoggin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Inland growth hub, manufacturing corridors, outdoor trails, affordable housing. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to auburn me',
       'auburn maine movers',
@@ -109,7 +109,7 @@ export const auburnMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Auburn delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Androscoggin County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, outdoor recreation gear, and patio furniture common among inland relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Androscoggin County and Auburn logistics. Downtown walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks. Suburban colonials often need driveway long carries and winter weather planning. Summer closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New York, New Hampshire, and beyond.',
@@ -118,7 +118,7 @@ export const auburnMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Auburn corridor',
       paragraphs: [
-        'Androscoggin County is the primary jurisdiction for Auburn (ZIP 04210), Lewiston, and surrounding inland Maine communities. Our Androscoggin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
+        'Androscoggin County is the primary jurisdiction for Auburn (ZIP 04210), Lewiston, and surrounding inland Maine communities. Our Androscoggin County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Auburn-Lewiston corridor. Pair a reputable interstate linehaul carrier with an Androscoggin County local crew for final-mile shuttle service when your walk-up, narrow driveway, or suburban cul-de-sac requires it. Households still weighing Maine corridors should cross-link to our Lewiston guide for Bates College affordable comparison, our Portland guide for coastal-cultural corridors, our Bangor guide for central Maine value, our Brunswick guide for college-town living, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04210.',
         'Manufacturing employment growth, Lewiston twin-city hiring, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Auburn. Manufacturing professionals often target New Auburn and downtown corridors for employment proximity. Families frequently choose Lake Auburn and suburban colonials for recreation-and-school value. Outdoor recreation buyers gravitate toward trail-adjacent inventory. Wherever you land in Auburn, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const auburnMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const auburnMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Auburn?',
       answer:
-        'From Massachusetts, New York, New Hampshire, Vermont, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or driveway accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, New Hampshire, Vermont, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or driveway accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Auburn compare to Portland for moving costs?',

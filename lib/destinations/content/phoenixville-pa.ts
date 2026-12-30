@@ -7,7 +7,7 @@ export const phoenixvillePaContent: CityHubContent = {
     title:
       'Moving to Phoenixville, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Phoenixville in Chester County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Reinvented dining, brewery, and arts hub in Chester County. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Phoenixville in Chester County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Reinvented dining, brewery, and arts hub in Chester County. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to phoenixville pa',
       'phoenixville pa movers',
@@ -110,7 +110,7 @@ export const phoenixvillePaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Phoenixville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Philadelphia-orbit corridors into Chester County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among remote-work relocations and Philadelphia spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Phoenixville and Chester County logistics. Bridge Street and Gay Street historic properties may need shuttle trucks on narrow borough blocks, especially during First Friday event weekends when street closures affect staging. Schuylkill River hillside homes frequently involve long carries from the nearest level road. Chester County township subdivisions may prohibit 53-foot trailers on unfinished streets. Summer peak season and Philadelphia spillover closing-date clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from Philadelphia, New Jersey, and beyond.',
@@ -119,7 +119,7 @@ export const phoenixvillePaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Phoenixville corridor',
       paragraphs: [
-        'Chester County is the primary jurisdiction for Phoenixville borough (ZIP 19460), Kimberton, Mont Clare, Charlestown Township, Schuylkill Township, and the greater Route 422 and Schuylkill River corridor. Our Chester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Phoenixville historic rowhome shuttle staging, Schuylkill River hillside deliveries, and Chester County subdivision protocols.',
+        'Chester County is the primary jurisdiction for Phoenixville borough (ZIP 19460), Kimberton, Mont Clare, Charlestown Township, Schuylkill Township, and the greater Route 422 and Schuylkill River corridor. Our Chester County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Phoenixville historic rowhome shuttle staging, Schuylkill River hillside deliveries, and Chester County subdivision protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Philadelphia, New Jersey, New York, Maryland, and Pennsylvania into the Chester County corridor. Pair a reputable interstate linehaul carrier with a Chester County local crew for final-mile shuttle service when your borough rowhome, hillside property, or township subdivision requires it. Households still weighing Pennsylvania corridors should cross-link to our Hatfield & Spring City guide for Montgomery County comparison, our Montgomery Main Line guide, our Bucks & Delaware guide, our Lancaster guide, our Harrisburg Capital Region guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 19460.',
         'Phoenixville\'s brewery district revitalization, Colonial Theatre programming, and Chester County\'s Exton and West Chester employment gravity shape neighborhood demand across the corridor. Remote workers and young professionals frequently target Bridge Street and walkable borough inventory. Families often choose Charlestown and Schuylkill township subdivisions for school quality with brewery-town weekend access. Healthcare professionals cluster near Exton corridor medical campuses. Kimberton and rural Chester County buyers prioritize acreage with Phoenixville dining proximity. Wherever you land in the Phoenixville corridor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -198,12 +198,12 @@ export const phoenixvillePaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -256,7 +256,7 @@ export const phoenixvillePaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Phoenixville?',
       answer:
-        'From Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,300 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, borough or hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,300 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, borough or hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Phoenixville compare to West Chester for moving costs?',

@@ -7,7 +7,7 @@ export const severnaParkMdContent: CityHubContent = {
     title:
       'Moving to Severna Park, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Severna Park in Anne Arundel County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite waterfront peninsula, B&A Trail, Severn River, Round Bay, Ben Oaks. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Severna Park in Anne Arundel County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Elite waterfront peninsula, B&A Trail, Severn River, Round Bay, Ben Oaks. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to severna park md',
       'severna park md movers',
@@ -109,7 +109,7 @@ export const severnaParkMdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Severna Park delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Ritchie Highway and I-97 corridor routes into Anne Arundel County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, boating equipment, and patio furniture common among Virginia spillover households and waterfront relocations. Send the same inventory to every carrier you compare.',
         'Ask about Anne Arundel County and Severna Park peninsula logistics. Round Bay and Severn River waterfront properties frequently require long-driveway shuttle staging, dock-adjacent parking coordination, and narrow-peninsula access that can add half a day to delivery scheduling. Ben Oaks and established subdivisions often need HOA move-day reservations and gate coordination. Severna Park proper deliveries along Ritchie Highway frequently require off-peak scheduling when school-year traffic compresses corridor windows. Summer builder closing season (May–September) compresses carrier availability on the peninsula — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maryland-bound shipments from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins.',
@@ -118,7 +118,7 @@ export const severnaParkMdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Severna Park corridor',
       paragraphs: [
-        'Anne Arundel County is the primary jurisdiction for Severna Park (ZIP 21146), Round Bay, Ben Oaks, Severn River waterfront, and the B&A Trail corridor. Our Anne Arundel County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Severn River waterfront shuttle staging, Round Bay peninsula long carries, and Ben Oaks HOA move-day reservations.',
+        'Anne Arundel County is the primary jurisdiction for Severna Park (ZIP 21146), Round Bay, Ben Oaks, Severn River waterfront, and the B&A Trail corridor. Our Anne Arundel County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Severn River waterfront shuttle staging, Round Bay peninsula long carries, and Ben Oaks HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover into Anne Arundel County. Pair a reputable interstate linehaul carrier with an Anne Arundel County local crew for final-mile shuttle service when your Round Bay estate, Ben Oaks cul-de-sac, Severn River dock-adjacent home, or Severna Park proper colonial requires it. Households still weighing Maryland destinations should cross-link to our Annapolis guide for Naval Academy colonial waterfront culture, our Baltimore guide for Fells Point urban value, our Frederick guide for Catoctin mountain-town culture, our Easton guide for Eastern Shore arts pace, our Bethesda guide for NIH corridor employment, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21146.',
         'School-district prestige, B&A Trail lifestyle demand, and Virginia spillover volume shape neighborhood preferences across Severna Park. Defense contractors and corporate transferees often target Severna Park proper and Ben Oaks for school catchments and family stability. Waterfront enthusiasts frequently choose Round Bay and Severn River inventory with deliberate dock and driveway logistics planning. New York and California spillover households gravitate toward Ben Oaks colonials for space at lower per-square-foot costs than coastal metros. Pennsylvania families often compare Severna Park against Annapolis when weighing peninsula schools versus colonial downtown walkability. Wherever you land in Severna Park, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const severnaParkMdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const severnaParkMdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Severna Park?',
       answer:
-        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Round Bay or Ben Oaks accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Round Bay or Ben Oaks accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Severna Park compare to Annapolis for moving costs?',

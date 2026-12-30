@@ -7,7 +7,7 @@ export const madisonWiContent: CityHubContent = {
     title:
       'Moving to Madison, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Madison in Dane County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Vibrant consensus king, UW-Madison, isthmus lakes, Capitol, Near East, Monroe Street. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Madison in Dane County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Vibrant consensus king, UW-Madison, isthmus lakes, Capitol, Near East, Monroe Street. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to madison wi',
       'madison wisconsin movers',
@@ -109,7 +109,7 @@ export const madisonWiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Madison delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 and Dane County corridor routes into Madison. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, boat trailers, and outdoor recreation gear common among UW relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Dane County and Madison logistics. Near East cul-de-sacs frequently require shuttle trucks and staging on narrow tree-canopy blocks when 53-foot trailers cannot navigate isthmus approaches. Capitol district and isthmus walk-ups often need narrow-street shuttle coordination and State Street parking restrictions during summer festival weekends. Dane County school-year closing clusters (May and August) and UW semester transitions (August and January) compress carrier availability — book early and confirm delivery spread windows in writing. Lakefront HOA move-day reservations and gate coordination are standard in several isthmus subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wisconsin-bound shipments from Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const madisonWiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Madison corridor',
       paragraphs: [
-        'Dane County is the primary jurisdiction for Madison (ZIP 53703), Verona, Sun Prairie, and surrounding UW-Madison metro communities. Our Dane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with isthmus narrow-street shuttle deliveries, Capitol district elevator protocols, and Near East tree-canopy accessorial requirements.',
+        'Dane County is the primary jurisdiction for Madison (ZIP 53703), Verona, Sun Prairie, and surrounding UW-Madison metro communities. Our Dane County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with isthmus narrow-street shuttle deliveries, Capitol district elevator protocols, and Near East tree-canopy accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Madison Dane corridor. Pair a reputable interstate linehaul carrier with a Dane County local crew for final-mile shuttle service when your Near East cul-de-sac, isthmus walk-up, or lakefront HOA-gated home requires it. Households still weighing Wisconsin destinations should cross-link to our Verona guide for Epic Systems tech-sandbox comparison, our Sun Prairie guide for northeast Madison commuter-magnet inventory, our Brookfield guide for Milwaukee premium West suburb alternatives, our Appleton guide for Fox Valley powerhouse employment, our Green Bay guide for Titletown affordability, our Eau Claire guide for creative western Wisconsin character, our La Crosse guide for Mississippi bluff lifestyle, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53703.',
         'UW-Madison employment density, state government career paths, and Illinois-Minnesota affordable-housing spillover shape neighborhood preferences across Madison. University professionals often target Near East and Monroe Street for walkability prestige and deliberate campus commute alignment. Families prioritizing isthmus lake recreation gravitate toward lakefront corridors while preserving Dane County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose Capitol district and Near East inventory for established neighborhood character at lower carrying costs than coastal metros — though still at Madison metro premiums versus Fox Valley alternatives. Wherever you land in Madison, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,12 +177,12 @@ export const madisonWiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const madisonWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Madison?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Near East or isthmus accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Near East or isthmus accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Madison compare to Verona for moving costs?',

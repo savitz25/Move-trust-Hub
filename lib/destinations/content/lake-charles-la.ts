@@ -7,7 +7,7 @@ export const lakeCharlesLaContent: CityHubContent = {
     title:
       'Moving to Lake Charles, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lake Charles in Calcasieu Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Industrial and energy boom corridor, petrochemical and LNG growth, manufacturing jobs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lake Charles in Calcasieu Parish? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Industrial and energy boom corridor, petrochemical and LNG growth, manufacturing jobs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lake charles la',
       'lake charles la movers',
@@ -109,7 +109,7 @@ export const lakeCharlesLaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lake Charles delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-10 corridors into Calcasieu Parish. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among Texas and Florida spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Lake Charles and Southwest Louisiana logistics. Petrochemical-corridor addresses near Westlake and Sulphur may require industrial-access coordination and exact gate scheduling. Elevated-home deliveries in flood-adjacent zones can involve stair carries and limited trailer staging. Texas and Florida corporate transfer clusters (May–September) compress carrier availability on I-10 routes — book early and confirm delivery spread windows in writing. Hurricane-season policies should appear as explicit line items, not verbal assurances.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Louisiana-bound shipments from Texas, Florida, California, and beyond.',
@@ -118,7 +118,7 @@ export const lakeCharlesLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lake Charles corridor',
       paragraphs: [
-        'Calcasieu Parish is the primary jurisdiction for Lake Charles (ZIP 70601), Westlake, Sulphur, Moss Bluff, and Prien Lake. Our Calcasieu Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with petrochemical-corridor shuttle deliveries, elevated-home accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'Calcasieu Parish is the primary jurisdiction for Lake Charles (ZIP 70601), Westlake, Sulphur, Moss Bluff, and Prien Lake. Our Calcasieu Parish directory lists local and regional movers with public registration records where available and parish cost guides — including teams experienced with petrochemical-corridor shuttle deliveries, elevated-home accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Lake Charles I-10 corridor. Pair a reputable interstate linehaul carrier with a Calcasieu Parish local crew for final-mile shuttle service when your Prien Lake subdivision, industrial-community street, or narrow lakefront block requires it. Households still weighing Louisiana corridors should cross-link to our Lafayette guide for Cajun Country comparison, our Houma guide for bayou affordability, our Baton Rouge guide for capital-region employment, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70601.',
         'Industrial employment, energy-boom investment, and I-10 corridor affordability shape neighborhood preferences across Lake Charles. Families often target Moss Bluff and Prien Lake for Calcasieu Parish school access and lake recreation. Energy-sector professionals gravitate toward Westlake and Sulphur for refinery and chemical corridor proximity. Texas spillover households frequently choose South Lake Charles subdivisions with straightforward I-10 commute access. Wherever you land in Lake Charles, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const lakeCharlesLaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const lakeCharlesLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lake Charles?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Texas origins often fall toward the lower end due to shorter I-10 distances. Final price depends on exact volume, packing services, industrial-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Texas origins often fall toward the lower end due to shorter I-10 distances. Final price depends on exact volume, packing services, industrial-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lake Charles compare to Lafayette for moving costs?',

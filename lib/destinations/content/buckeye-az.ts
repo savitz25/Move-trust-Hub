@@ -7,7 +7,7 @@ export const buckeyeAzContent: CityHubContent = {
     title:
       'Moving to Buckeye, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Buckeye or the West Valley hyper-growth corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Buckeye or the West Valley hyper-growth corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to buckeye az',
       'buckeye arizona movers',
@@ -28,7 +28,7 @@ export const buckeyeAzContent: CityHubContent = {
     'Buckeye ranks among Arizona\'s fastest-growing inbound destinations in 2026 — drawing California, Illinois, Washington, and Texas households to master-planned communities, massive new housing inventory, and West Valley affordability minutes from Phoenix employment. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County\'s western corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Buckeye and the greater West Valley remain one of the highest-intent Sunbelt relocation markets for 2026. Whether you are exiting Southern California for a Verrado or Tartesso new build, transferring from Chicago into a Sun City Festival retirement community, or relocating from Seattle for remote-work flexibility with lower housing costs, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Buckeye, Verrado, Sundance, Tartesso, and surrounding Maricopa County West Valley communities, with corridor context for Goodyear, Surprise, and Avondale commuters. Interstate shipments into Buckeye\'s hyper-growth subdivisions often involve unfinished street grids, 53-foot trailer restrictions, summer heat loading windows, and HOA move-day scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -107,7 +107,7 @@ export const buckeyeAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Buckeye delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Buckeye deliveries into brand-new subdivisions with unpaved staging areas, age-restricted communities with strict move-in windows, and rural-property parcels on the city\'s outer edges each create different accessorial profiles — disclose them early.',
         'Ask about West Valley logistics. New construction streets in expanding master-planned communities may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging lot along Loop 303 or I-10 frontage roads. HOA-governed communities in Verrado and similar developments may need move-in certificates, certificate-of-insurance paperwork naming the association, and reserved two-hour delivery slots. Summer heat from June through August routinely pushes carriers toward 6 a.m.–10 a.m. loading windows — legitimate scheduling constraints that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arizona-bound shipments into Buckeye\'s fast-moving housing market.',
@@ -117,7 +117,7 @@ export const buckeyeAzContent: CityHubContent = {
       heading: 'Maricopa County mover coverage across the Buckeye corridor',
       paragraphs: [
         'Buckeye sits in Maricopa County\'s western growth band alongside Goodyear, Surprise, Avondale, and Litchfield Park — communities that share similar new-build logistics, summer heat scheduling, and I-10 / Loop 303 commute patterns into Phoenix, Tempe, and Chandler employers. Many inbound households compare Buckeye against Goodyear and Surprise for corporate-campus proximity or against Queen Creek and Gilbert for East Valley school reputations before locking a ZIP code.',
-        'Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Midwest, and Texas into the Phoenix metro. Compare Buckeye against Goodyear & Surprise for West Valley corporate employment and ballpark-district amenities, and against Maricopa & Casa Grande in Pinal County for even lower housing price points with a longer Phoenix commute — each linked from /moving-to/arizona.',
+        'Our county directories list checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Midwest, and Texas into the Phoenix metro. Compare Buckeye against Goodyear & Surprise for West Valley corporate employment and ballpark-district amenities, and against Maricopa & Casa Grande in Pinal County for even lower housing price points with a longer Phoenix commute — each linked from /moving-to/arizona.',
       ],
     },
   ],
@@ -142,17 +142,17 @@ export const buckeyeAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: '10 vetted West Valley and Phoenix metro companies with ratings and FMCSA data.',
+      description: '10 checked West Valley and Phoenix metro companies with ratings and FMCSA data.',
       href: '/local-movers/arizona/maricopa',
     },
     {
@@ -174,7 +174,7 @@ export const buckeyeAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,400 comparing four FMCSA-verified carriers on the same inventory. The Verrado shuttle fee was quoted upfront instead of surprising us on delivery day in July heat.',
+        'We saved $2,400 comparing four carriers’ FMCSA records on the same inventory. The Verrado shuttle fee was quoted upfront instead of surprising us on delivery day in July heat.',
       name: 'Jennifer & Mark S.',
       detail: 'Relocated from San Diego to Buckeye · June 2026',
     },
@@ -210,7 +210,7 @@ export const buckeyeAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Buckeye?',
       answer:
-        'From California, Midwest, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,900 to $10,700 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle fees in master-planned communities, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Midwest, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,900 to $10,700 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle fees in master-planned communities, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arizona?',

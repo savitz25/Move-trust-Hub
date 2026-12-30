@@ -7,7 +7,7 @@ export const codyWyContent: CityHubContent = {
     title:
       'Moving to Cody, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cody in Park County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic frontier gate, Yellowstone gateway, Sheridan Avenue, Buffalo Bill Center, Wapiti corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cody in Park County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic frontier gate, Yellowstone gateway, Sheridan Avenue, Buffalo Bill Center, Wapiti corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cody wy',
       'cody wyoming movers',
@@ -109,7 +109,7 @@ export const codyWyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Cody delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on gateway corridor routes into Cody. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, horse tack, patio furniture, and outdoor recreation gear common among Yellowstone gateway relocations and Montana spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Park County and Cody logistics. Wapiti corridor mountain roads frequently require shuttle trucks and staging when 53-foot trailers cannot navigate scenic approaches. Sheridan Avenue downtown walk-ups often need narrow-street shuttle coordination and Buffalo Bill Rodeo festival-weekend parking restrictions. Park County school-year closing clusters (May and August) and Yellowstone summer tourism (June–September) compress carrier availability — book early and confirm delivery spread windows in writing. Mountain-pass weather closures between November and March require flexible delivery scheduling — disclose your closing date constraints before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wyoming-bound shipments from Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const codyWyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cody corridor',
       paragraphs: [
-        'Park County is the primary jurisdiction for Cody (ZIP 82414) and surrounding Yellowstone gateway Wyoming communities. Our Park County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wapiti corridor mountain-road shuttle deliveries, Sheridan Avenue downtown narrow-street protocols, and Buffalo Bill Center-adjacent accessorial requirements.',
+        'Park County is the primary jurisdiction for Cody (ZIP 82414) and surrounding Yellowstone gateway Wyoming communities. Our Park County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Wapiti corridor mountain-road shuttle deliveries, Sheridan Avenue downtown narrow-street protocols, and Buffalo Bill Center-adjacent accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled gateway lanes from Montana, Colorado, Utah, and Idaho into the Cody Park corridor. Pair a reputable interstate linehaul carrier with a Park County local crew for final-mile shuttle service when your Wapiti corridor scenic home, Sheridan Avenue walk-up, or Shoshone River ranch requires it. Households still weighing Wyoming destinations should cross-link to our Sheridan guide for refined Bighorn foothills comparison, our Buffalo guide for base-of-the-Bighorns value play, our Jackson guide for Jackson Hole alpine premium comparison, our Casper guide for North Platte practical hub inventory, our Cheyenne guide for capital-region Front Range adjacency, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82414.',
         'Yellowstone gateway recreation demand, Park County school-boundary stability, and Montana-Idaho affordable-housing spillover shape neighborhood preferences across Cody. Hospitality professionals often target Sheridan Avenue and Buffalo Bill Center corridors for walkability prestige and deliberate downtown commute alignment. Families prioritizing Wapiti scenic corridor access gravitate toward gateway approaches while preserving Park County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Sheridan Avenue and Wapiti corridor inventory for frontier-town character at lower carrying costs than Jackson Hole — though still at Park County premiums versus central-basin alternatives. Wherever you land in Cody, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const codyWyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -230,7 +230,7 @@ export const codyWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Cody?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Wapiti corridor or Sheridan Avenue accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Wapiti corridor or Sheridan Avenue accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Cody compare to Jackson for moving costs?',

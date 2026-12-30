@@ -7,7 +7,7 @@ export const charlottesvilleVaContent: CityHubContent = {
     title:
       'Moving to Charlottesville, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Charlottesville? Compare FMCSA-verified movers serving Albemarle County and the City of Charlottesville, estimate interstate costs with our free calculator, and research carriers in our independent directory. UVA, healthcare, Blue Ridge access, culture, and remote-worker appeal. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Charlottesville? Compare movers’ FMCSA records for Albemarle County and the City of Charlottesville, estimate interstate costs with our free calculator, and research carriers in our independent directory. UVA, healthcare, Blue Ridge access, culture, and remote-worker appeal. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to charlottesville va',
       'charlottesville va movers',
@@ -29,7 +29,7 @@ export const charlottesvilleVaContent: CityHubContent = {
     'Charlottesville anchors Central Virginia as a university-town cultural hub — home to the University of Virginia, UVA Health\'s regional medical campus, a nationally recognized Downtown Mall, Monticello heritage tourism, and Blue Ridge Mountain access along Skyline Drive and the Shenandoah corridor. Washington, D.C., Northern Virginia, New York, and Florida households increasingly choose Charlottesville and Albemarle County for healthcare careers, remote-work lifestyle, and retiree downsizing at lower housing costs than the D.C. metro while keeping world-class arts, wine country, and mountain recreation within a short drive. Our independent directory lets you compare FMCSA-licensed interstate movers serving the City of Charlottesville (ZIP 22902) and surrounding Albemarle County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Charlottesville and Albemarle County continue to attract UVA faculty and staff, healthcare professionals joining UVA Health, remote workers leaving Northern Virginia and Northeast metros, and retirees trading D.C.-area density for vineyard-country acreage and walkable downtown living. Whether you are accepting a university affiliation, relocating into a Belmont historic home, or downsizing from New York into a Crozet mountain-view property, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Central Virginia households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Central Virginia households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Charlottesville (ZIP 22902), the UVA Grounds corridor, Belmont, Fry\'s Spring, Crozet, Keswick, Ivy, and Albemarle County\'s full suburban and rural footprint — with cross-links to Roanoke and Richmond for households still comparing Virginia mountain-and-metro corridors. Interstate deliveries into the Charlottesville market often involve UVA semester turnover windows, historic-district shuttle trucks, hillside vineyard properties, and summer corporate relocation season on the I-64 and US-29 corridors — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const charlottesvilleVaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Charlottesville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Central Virginia routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, wine-cellar storage, and home-office setups common among UVA relocations and remote-work households. Send the same inventory to every carrier you compare.',
         'Ask about downtown, hillside, and university-area logistics. Downtown Charlottesville lofts and mixed-use buildings require COI filings, freight elevator reservations, and loading-zone scheduling along the Downtown Mall. Historic neighborhoods in Belmont, Fry\'s Spring, and the UVA-adjacent corridors may need shuttle trucks on narrow streets. Crozet and western Albemarle hillside homes and vineyard properties often prohibit 53-foot trailers on interior driveways. These accessorials are standard in the Charlottesville metro — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For UVA and UVA Health relocations, confirm whether your carrier coordinates with building management, understands binding versus non-binding estimate rules, and can accommodate August semester windows without open-ended delivery spreads.',
@@ -118,7 +118,7 @@ export const charlottesvilleVaContent: CityHubContent = {
       heading: 'County-level mover coverage across the Charlottesville metro',
       paragraphs: [
         'Albemarle County is the primary jurisdiction for Crozet, Keswick, Ivy, Pantops, and the county\'s full suburban and rural footprint surrounding the independent City of Charlottesville. The City of Charlottesville covers downtown (ZIP 22902), Belmont, Fry\'s Spring, the UVA Grounds corridor, and the city\'s urban neighborhoods. Greene County to the north and Nelson County to the south capture Skyline Drive spillover and mountain-retreat addresses for households comparing Charlottesville proper against Shenandoah foothill inventory.',
-        'Our Albemarle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with UVA-area turnover, historic-district deliveries, and western Albemarle hillside access. Browse our Charlottesville city directory for downtown loft protocols and university-corridor move experience. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Washington, D.C., New York, Florida, and Ohio into the I-64 and US-29 Central Virginia corridors. Pair a reputable interstate linehaul carrier with an Albemarle County local crew for final-mile shuttle service when your downtown loft, historic street, or hillside vineyard property requires it.',
+        'Our Albemarle County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with UVA-area turnover, historic-district deliveries, and western Albemarle hillside access. Browse our Charlottesville city directory for downtown loft protocols and university-corridor move experience. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Washington, D.C., New York, Florida, and Ohio into the I-64 and US-29 Central Virginia corridors. Pair a reputable interstate linehaul carrier with an Albemarle County local crew for final-mile shuttle service when your downtown loft, historic street, or hillside vineyard property requires it.',
         'Households still weighing Virginia corridors should cross-link to our Roanoke guide for more affordable Blue Ridge valley alternatives and our Virginia statewide hub at /moving-to/virginia for side-by-side corridor comparison before you commit to a Central Virginia ZIP code. UVA Health\'s Pantops campus, the university\'s faculty housing cycles, and Monticello-area tourism traffic also shape neighborhood demand — medical professionals often target Pantops and eastern Albemarle, while faculty and remote workers cluster in Belmont, Crozet, and walkable downtown inventory.',
       ],
     },
@@ -154,7 +154,7 @@ export const charlottesvilleVaContent: CityHubContent = {
     },
     {
       title: 'Browse Albemarle County local movers',
-      description: '10+ vetted companies with Crozet, Keswick, and suburban move experience.',
+      description: '10+ checked companies with Crozet, Keswick, and suburban move experience.',
       href: '/local-movers/virginia/albemarle',
     },
     {
@@ -164,12 +164,12 @@ export const charlottesvilleVaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -222,7 +222,7 @@ export const charlottesvilleVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Charlottesville?',
       answer:
-        'From Washington, D.C., Northern Virginia, New York, Florida, and Ohio origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, D.C., Northern Virginia, New York, Florida, and Ohio origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Charlottesville compare to Northern Virginia for moving costs?',

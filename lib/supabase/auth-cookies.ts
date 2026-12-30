@@ -6,7 +6,10 @@ import type { NextRequest } from 'next/server';
  * Skips `auth.getUser()` on anonymous traffic (majority of HTML requests).
  */
 export function hasSupabaseAuthCookies(request: NextRequest): boolean {
-  return request.cookies.getAll().some(
-    (cookie) => cookie.name.startsWith('sb-') && cookie.name.includes('-auth-token'),
-  );
+  return supabaseAuthCookieNames(request.cookies.getAll().map((cookie) => cookie.name)).length > 0;
+}
+
+/** Names of Supabase auth cookies to drop after a specialist revocation. */
+export function supabaseAuthCookieNames(names: readonly string[]): string[] {
+  return names.filter((name) => name.startsWith('sb-') && name.includes('-auth-token'));
 }

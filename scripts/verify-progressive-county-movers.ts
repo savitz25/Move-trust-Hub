@@ -1,8 +1,9 @@
 /**
- * Quick verification of local-first ranking + progressive list edge cases.
+ * Quick verification of name order + progressive list edge cases.
  * Run: npx tsx scripts/verify-progressive-county-movers.ts
  */
 import { getMoversForCounty } from '../lib/local-movers/index';
+import { isTrueLocalMover } from '../lib/local-movers/locality-rules';
 import {
   COUNTY_MOVER_PAGE_SIZE,
   localRelevanceScore,
@@ -38,12 +39,18 @@ for (const { stateSlug, countySlug } of probes) {
   const deterministic =
     ranked.map((m) => m.id).join() === ranked2.map((m) => m.id).join();
 
-  // Local-first: any isLocalOnly should appear before all non-local-only
-  let localOrderOk = true;
-  let sawNonLocal = false;
-  for (const m of ranked) {
-    if (!m.isLocalOnly) sawNonLocal = true;
-    if (m.isLocalOnly && sawNonLocal) localOrderOk = false;
+  let nameOrderOk = true;
+  let enteredOther = false;
+  for (let i = 0; i < ranked.length; i += 1) {
+    const mover = ranked[i]!;
+    const local = isTrueLocalMover(mover, result.county);
+    if (local && enteredOther) nameOrderOk = false;
+    if (!local) enteredOther = true;
+    if (i === 0) continue;
+    const prev = ranked[i - 1]!;
+    if (isTrueLocalMover(prev, result.county) !== local) continue;
+    const diff = prev.name.localeCompare(mover.name, 'en', { sensitivity: 'base' });
+    if (diff > 0 || (diff === 0 && prev.id.localeCompare(mover.id) > 0)) nameOrderOk = false;
   }
 
   // Progressive edge cases
@@ -82,7 +89,7 @@ for (const { stateSlug, countySlug } of probes) {
         seat: result.county.seat,
         idsMatchSorted: idsMatch,
         deterministic,
-        localOrderOk,
+        nameOrderOk,
         showButton: total > COUNTY_MOVER_PAGE_SIZE,
         firstRevealLabel:
           total > COUNTY_MOVER_PAGE_SIZE
@@ -95,11 +102,11 @@ for (const { stateSlug, countySlug } of probes) {
     )
   );
 
-  if (!deterministic || !localOrderOk) failed++;
+  if (!deterministic || !nameOrderOk) failed++;
 }
 
 if (failed > 0) {
   console.error(`\n${failed} check(s) failed`);
   process.exit(1);
 }
-console.log('\nAll progressive mover ranking checks passed.');
+console.log('\nAll progressive mover name-order checks passed.');

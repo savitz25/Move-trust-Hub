@@ -7,7 +7,7 @@ export const woodburyMnContent: CityHubContent = {
     title:
       'Moving to Woodbury, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Woodbury in Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. East-metro master-planned powerhouse, Viking Lakes, Tamarack Village retail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Woodbury in Washington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. East-metro master-planned powerhouse, Viking Lakes, Tamarack Village retail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to woodbury mn',
       'woodbury mn movers',
@@ -109,7 +109,7 @@ export const woodburyMnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Woodbury delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-94 and I-90 corridor routes into Washington County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, basement storage, and patio furniture common among corporate relocations and Wisconsin spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Washington County and Woodbury suburban logistics. Viking Lakes and newer mixed-use buildings frequently require COI filings, freight elevator reservations, and HOA move-day gate coordination that can add half a day to delivery scheduling. Woodbury Lakes and Bailey Road cul-de-sacs often need shuttle trucks when 53-foot trailers cannot navigate tight turns or low tree canopy. Summer builder closing season (May–September) compresses carrier availability along I-94 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Minnesota-bound shipments from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const woodburyMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Woodbury corridor',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Woodbury (ZIP 55125), Stillwater, and surrounding east-metro and St. Croix River communities. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Viking Lakes HOA protocols, Woodbury Lakes estate shuttle staging, and Tamarack Village parking-restricted deliveries.',
+        'Washington County is the primary jurisdiction for Woodbury (ZIP 55125), Stillwater, and surrounding east-metro and St. Croix River communities. Our Washington County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Viking Lakes HOA protocols, Woodbury Lakes estate shuttle staging, and Tamarack Village parking-restricted deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Washington County. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your Viking Lakes high-rise, Woodbury Lakes cul-de-sac, or Bailey Road new-build requires it. Households still weighing Minnesota destinations should cross-link to our Edina guide for Galleria prestige comparison, our Eagan guide for MSP airport south-metro convenience, our Stillwater guide for St. Croix River bluff inventory, our Plymouth guide for Medicine Lake west-metro balance, our Eden Prairie guide for corporate-campus polish, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55125.',
         'Builder closing volume, Wisconsin cross-border spillover, and east-metro school demand shape neighborhood preferences across Woodbury. Corporate transferees and young families often target Viking Lakes and Tamarack Village for walk-to-retail proximity and trail connectivity. Wisconsin spillover buyers frequently choose Woodbury Lakes and Bailey Road colonials for space at lower per-square-foot costs than comparable inner-ring suburbs. Illinois and Iowa households gravitate toward master-planned inventory with deliberate HOA amenities. Wherever you land in Woodbury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const woodburyMnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const woodburyMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Woodbury?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Viking Lakes or Woodbury Lakes accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Viking Lakes or Woodbury Lakes accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Woodbury compare to Eagan for moving costs?',

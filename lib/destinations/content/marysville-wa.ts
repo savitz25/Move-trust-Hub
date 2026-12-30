@@ -7,7 +7,7 @@ export const marysvilleWaContent: CityHubContent = {
     title:
       'Moving to Marysville, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Marysville in Snohomish County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. North-Sound expansion outlet, Smokey Point, Getchell, Lakewood. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Marysville in Snohomish County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. North-Sound expansion outlet, Smokey Point, Getchell, Lakewood. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to marysville wa',
       'marysville washington movers',
@@ -109,7 +109,7 @@ export const marysvilleWaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Marysville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-5 and North Sound corridor routes into Marysville. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, boats, and outdoor recreation gear common among California spillover households and Everett aerospace relocations. Send the same inventory to every carrier you compare.',
         'Ask about Snohomish County and Marysville logistics. Getchell and Smokey Point cul-de-sacs frequently require shuttle trucks and staging on arterial blocks when 53-foot trailers cannot navigate fresh-grading approaches or tree-canopy blocks. Lakewood hillside homes often need graded-driveway shuttle coordination and long carries from street-level staging. Snohomish County school-year closing clusters (May and August) and Smokey Point builder closings (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Master-planned HOA move-day reservations and gate coordination are standard in Getchell and Smokey Point subdivisions — disclose HOA requirements before loading day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Washington-bound shipments from California, Oregon, Idaho, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const marysvilleWaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Marysville corridor',
       paragraphs: [
-        'Snohomish County is the primary jurisdiction for Marysville (ZIP 98270), Everett spillover, Arlington, Lake Stevens, and surrounding North Sound suburban communities. Our Snohomish County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Smokey Point builder-subdivision shuttle deliveries, Getchell cul-de-sac protocols, and Lakewood hillside accessorial requirements.',
+        'Snohomish County is the primary jurisdiction for Marysville (ZIP 98270), Everett spillover, Arlington, Lake Stevens, and surrounding North Sound suburban communities. Our Snohomish County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Smokey Point builder-subdivision shuttle deliveries, Getchell cul-de-sac protocols, and Lakewood hillside accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Marysville North Sound corridor. Pair a reputable interstate linehaul carrier with a Snohomish County local crew for final-mile shuttle service when your Smokey Point HOA-gated home, Getchell cul-de-sac property, or Lakewood hillside ranch requires it. Households still weighing Washington destinations should cross-link to our Everett guide for aerospace and port-economy comparison, our Lynnwood guide for King County spillover value, our Shoreline guide for Sound Transit gateway culture, our Arlington guide for rural North Sound inventory, our Sammamish guide for Eastside family-king alternatives, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98270.',
         'Everett aerospace employment density, Smokey Point builder-corridor demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Marysville. Corporate professionals often target Getchell and Smokey Point for deliberate I-5 employment reach and newer construction inventory. Families prioritizing Lakewood walkability gravitate toward tree-canopy corridors while preserving Snohomish County school catchments. California, Texas, New York, and Florida remote workers frequently choose Smokey Point and Getchell subdivisions for master-planned inventory at lower carrying costs than coastal metros — though still at Puget Sound growth-suburb premiums versus eastern Washington alternatives. Wherever you land in Marysville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,12 +172,12 @@ export const marysvilleWaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -220,7 +220,7 @@ export const marysvilleWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Marysville?',
       answer:
-        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Smokey Point or Lakewood accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Smokey Point or Lakewood accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Marysville compare to Shoreline or Everett for moving costs?',

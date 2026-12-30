@@ -7,7 +7,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     title:
       'Moving to Fort Lauderdale, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fort Lauderdale? Compare FMCSA-verified movers serving Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Las Olas, Victoria Park, and Intracoastal neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fort Lauderdale? Compare movers’ FMCSA records for Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Las Olas, Victoria Park, and Intracoastal neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fort lauderdale fl',
       'fort lauderdale movers',
@@ -24,7 +24,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
       '2026 interstate moving costs to Fort Lauderdale FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Fort Lauderdale — the "Venice of America" — continues to attract Northeast retirees, yachting enthusiasts, and remote workers seeking Intracoastal waterfront living, Las Olas dining, and beach-access condos without Miami\'s premium price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Broward County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Fort Lauderdale — the "Venice of America" — continues to attract Northeast retirees, yachting enthusiasts, and remote workers seeking Intracoastal waterfront living, Las Olas dining, and beach-access condos without Miami\'s premium price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Broward County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Northeast suburban home into a Las Olas high-rise, relocating a family to Victoria Park, or moving a waterfront estate along the Intracoastal, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Fort Lauderdale moves involve beach high-rise protocols, snowbird-season scheduling, HOA move windows, and I-95 corridor traffic — all legitimate factors that should appear on your written estimate before booking.',
@@ -110,7 +110,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Fort Lauderdale delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Broward routes. Use our room-by-room calculator to document cubic feet and estimated weight — include dock furniture, lanai sets, and downsizing contents from larger Northeast homes. Send the same inventory to every carrier you compare.',
         'Ask about beach and Intracoastal logistics. A1A high-rises require elevator reservations and COI filings. Intracoastal waterfront homes may have narrow driveways requiring shuttle trucks. Las Olas area buildings enforce strict move windows. These accessorials should be line items on your estimate before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -119,7 +119,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Fort Lauderdale metro',
       paragraphs: [
-        'Broward County is the primary jurisdiction for Fort Lauderdale, Hollywood, and Pompano Beach. Miami-Dade County to the south serves Miami spillover for families comparing both metros. Palm Beach County to the north covers Boca Raton and Delray Beach. Our Broward County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Broward County is the primary jurisdiction for Fort Lauderdale, Hollywood, and Pompano Beach. Miami-Dade County to the south serves Miami spillover for families comparing both metros. Palm Beach County to the north covers Boca Raton and Delray Beach. Our Broward County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. Pair a reputable interstate linehaul carrier with a Broward County local crew for final-mile shuttle service when your property requires it.',
       ],
     },
@@ -148,7 +148,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     },
     {
       title: 'Browse Broward County local movers',
-      description: '10+ vetted companies with beach high-rise and Intracoastal experience.',
+      description: '10+ checked companies with beach high-rise and Intracoastal experience.',
       href: '/local-movers/florida/broward',
     },
     {
@@ -168,12 +168,12 @@ export const fortLauderdaleFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

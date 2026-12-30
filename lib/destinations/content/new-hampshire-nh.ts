@@ -32,7 +32,7 @@ export const newHampshireClusterContent: NewHampshireClusterContent = {
     title:
       'Moving to New Hampshire (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore New Hampshire inbound moving guides for Nashua, Bedford, Merrimack, Amherst, Manchester, Portsmouth, Dover, Concord, Hanover, and Lebanon. No state income tax, no sales tax, strong schools, Boston proximity, diverse southern border to coastal to mountain lifestyle. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore New Hampshire inbound moving guides for Nashua, Bedford, Merrimack, Amherst, Manchester, Portsmouth, Dover, Concord, Hanover, and Lebanon. No state income tax, no sales tax, strong schools, Boston proximity, diverse southern border to coastal to mountain lifestyle. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to new hampshire',
       'new hampshire movers',
@@ -48,7 +48,7 @@ export const newHampshireClusterContent: NewHampshireClusterContent = {
     canonicalPath: '/moving-to/new-hampshire',
   },
   heroSubheadline:
-    'New Hampshire ranks among the Northeast\'s most strategically attractive inbound relocation markets for 2026 — a Live Free or Die state where no state income tax, no broad-based sales tax, strong public schools, high quality of life, and Boston proximity coexist with diverse lifestyle corridors from Nashua\'s #1-ranked Massachusetts-border commuter value and Bedford\'s affluent school-district suburbs to Manchester\'s mill-yard revitalization and tech-healthcare hub energy, Portsmouth\'s upscale historic seaport character, Concord\'s walkable state-capital government employment, and the Upper Valley\'s Dartmouth-adjacent Hanover and Lebanon academic corridors. Whether you prioritize southern-border Everett Turnpike commuting, Seacoast coastal prestige, capital-region stability, or White Mountains gateway living, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'New Hampshire ranks among the Northeast\'s most strategically attractive inbound relocation markets for 2026 — a Live Free or Die state where no state income tax, no broad-based sales tax, strong public schools, high quality of life, and Boston proximity coexist with diverse lifestyle corridors from Nashua\'s #1-ranked Massachusetts-border commuter value and Bedford\'s affluent school-district suburbs to Manchester\'s mill-yard revitalization and tech-healthcare hub energy, Portsmouth\'s upscale historic seaport character, Concord\'s walkable state-capital government employment, and the Upper Valley\'s Dartmouth-adjacent Hanover and Lebanon academic corridors. Whether you prioritize southern-border Everett Turnpike commuting, Seacoast coastal prestige, capital-region stability, or White Mountains gateway living, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a tech role along Manchester\'s Millyard innovation corridor, settling Bedford\'s top-rated school-district inventory minutes from Boston employment, joining Nashua\'s historic downtown and Massachusetts-border commuter rail spillover, relocating to Portsmouth\'s Market Square seaport walkability, targeting Concord\'s state-government and walkable downtown stability, or considering Upper Valley Hanover and Lebanon for Dartmouth-adjacent academic living, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. New Hampshire moves involve corridor logistics that generic Northeast guides overlook: Everett Turnpike and I-93 commuter peak windows in Nashua and Bedford, Manchester Millyard loft COI coordination, Portsmouth historic-district narrow-street shuttle protocols, Concord capital-region parking and walk-up constraints, summer Seacoast tourism peaks along Route 1 and I-95, and Massachusetts-border closing clusters in southern Hillsborough County — factors our city guides surface so you can plan with confidence.',
@@ -138,7 +138,7 @@ export const newHampshireClusterContent: NewHampshireClusterContent = {
     {
       heading: 'How to choose an interstate mover for a New Hampshire delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-93, Everett Turnpike, and I-95 corridors into New Hampshire. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about New Hampshire-specific accessorials. Southern-border suburban cul-de-sacs frequently require shuttle trucks. Manchester Millyard loft conversions need freight elevator and COI coordination. Portsmouth historic-district properties may restrict 53-foot trailer access. Everett Turnpike and I-93 commuter peak windows (May–September) compress carrier schedules — confirm these line items in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -158,12 +158,12 @@ export const newHampshireClusterContent: NewHampshireClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

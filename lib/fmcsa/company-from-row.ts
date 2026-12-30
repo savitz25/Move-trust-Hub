@@ -26,7 +26,10 @@ export type FmcsaFieldsFromRow = {
   usdotStatus: UsdotStatusLabel | null;
   powerUnits: number | null;
   services: ServiceType[];
-  /** Prefer persisted columns; fall back to fmcsa_raw */
+  /**
+   * Column, then FMCSA raw. The column is not provenance: a contact backfill
+   * can copy Google Places into it. Public display uses extractContactFromFmcsaRaw.
+   */
   physicalAddress: string | null;
   phone: string | null;
 };
@@ -82,21 +85,6 @@ export function extractFmcsaFieldsFromRow(
   const powerUnits = carrier ? extractPowerUnits(carrier) : null;
   const services = mergeServicesWithEntityType(existingServices, entityType);
   const fromRawContact = extractContactFromFmcsaRaw(row.fmcsa_raw);
-  // Prefer legacy google_data column, then verification_sources.google (production path).
-  const googlePhone =
-    phoneFromGoogleData(row.google_data) ||
-    phoneFromGoogleData(
-      row.verification_sources && typeof row.verification_sources === 'object'
-        ? (row.verification_sources as Record<string, unknown>).google
-        : null
-    );
-  const googleAddress = addressFromGoogleData(
-    row.google_data ||
-      (row.verification_sources && typeof row.verification_sources === 'object'
-        ? (row.verification_sources as Record<string, unknown>).google
-        : null)
-  );
-
   return {
     entityType,
     usdotStatus,
@@ -105,10 +93,11 @@ export function extractFmcsaFieldsFromRow(
     physicalAddress:
       stringOrNull(row.physical_address) ||
       fromRawContact.physicalAddress ||
-      googleAddress ||
       stringOrNull(row.headquarters),
-    // Prefer column → FMCSA raw → Google Places (verification_sources or google_data)
-    phone: stringOrNull(row.phone) || fromRawContact.phone || googlePhone,
+    // Column, then FMCSA raw. Not safe to publish: the column may be a Places copy.
+    phone:
+      stringOrNull(row.phone) ||
+      fromRawContact.phone,
   };
 }
 
@@ -129,9 +118,4 @@ export function phoneFromGoogleData(google: unknown): string | null {
     );
   }
   return null;
-}
-
-function addressFromGoogleData(google: unknown): string | null {
-  if (!google || typeof google !== 'object') return null;
-  return stringOrNull((google as Record<string, unknown>).formatted_address);
 }

@@ -7,7 +7,7 @@ export const merrimackNhContent: CityHubContent = {
     title:
       'Moving to Merrimack, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Merrimack in Hillsborough County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing suburb between Nashua and Manchester, strong schools, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Merrimack in Hillsborough County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing suburb between Nashua and Manchester, strong schools, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to merrimack nh',
       'merrimack nh movers',
@@ -109,7 +109,7 @@ export const merrimackNhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Merrimack delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Hillsborough County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, and basement storage common among Massachusetts and Connecticut spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Merrimack and Hillsborough County logistics — especially winter delivery. Suburban cul-de-sac deliveries frequently require shuttle trucks when full-size vans cannot navigate tight turnarounds. Reeds Ferry and fringe driveways may need long carries and ice-and-snow accessorials. Harsh New Hampshire winters add driveway staging challenges, heated-truck considerations, and rescheduling risk on hillside fringe deliveries — confirm your carrier\'s winter protocols in writing. School-district and corporate closing clusters (May–September) compress carrier availability on Everett Turnpike — book early and confirm delivery spread windows.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Hampshire-bound shipments from Massachusetts, New York, Connecticut, and California.',
@@ -118,7 +118,7 @@ export const merrimackNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Merrimack corridor',
       paragraphs: [
-        'Hillsborough County is the primary jurisdiction for Merrimack town (ZIP 03054), Nashua, Manchester, and Amherst-area communities. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with cul-de-sac shuttle deliveries, suburban long carries, and winter driveway accessorial protocols.',
+        'Hillsborough County is the primary jurisdiction for Merrimack town (ZIP 03054), Nashua, Manchester, and Amherst-area communities. Our Hillsborough County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with cul-de-sac shuttle deliveries, suburban long carries, and winter driveway accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Merrimack and southern New Hampshire corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your cul-de-sac, colonial, or narrow suburban street requires it. Households still weighing New Hampshire corridors should cross-link to our Amherst guide for historic school-district village comparison, our Dover guide for Seacoast riverside living, our Hanover guide for Dartmouth academic-town living, our Lebanon guide for Upper Valley healthcare comparison, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03054.',
         'Strong school districts, no state income or sales tax, and Nashua–Manchester corridor employment shape neighborhood preferences across Merrimack. Families with school-age children often target Thorntons Ferry and Reeds Ferry for academics and suburban inventory. Tech and healthcare commuters frequently choose Everett Turnpike-adjacent neighborhoods for Nashua and Manchester access. Remote workers from California and Connecticut gravitate toward fringe inventory with tax-advantaged carrying costs and lot size. Wherever you land in Merrimack, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const merrimackNhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const merrimackNhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Merrimack?',
       answer:
-        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,700 to $12,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, cul-de-sac or suburban accessorials, season, and winter delivery conditions. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,700 to $12,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, cul-de-sac or suburban accessorials, season, and winter delivery conditions. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Merrimack compare to Nashua for moving costs?',

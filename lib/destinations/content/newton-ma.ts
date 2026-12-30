@@ -7,7 +7,7 @@ export const newtonMaContent: CityHubContent = {
     title:
       'Moving to Newton, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Newton in Middlesex County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite Garden City schools, Green Line villages, interconnected neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Newton in Middlesex County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Elite Garden City schools, Green Line villages, interconnected neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to newton ma',
       'newton ma movers',
@@ -109,7 +109,7 @@ export const newtonMaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Newton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Middlesex County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among remote-work relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Middlesex County and Newton village logistics. Waban and Oak Hill properties frequently require shuttle trucks on steep, narrow streets where 53-foot trailers cannot safely access. Newtonville and Nonantum village blocks may need long carries from street-level staging. September school-year closing clusters (May–September) compress carrier availability on Green Line corridor routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Massachusetts-bound shipments from New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const newtonMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Newton corridor',
       paragraphs: [
-        'Middlesex County is the primary jurisdiction for Newton city (ZIP 02458), Cambridge, Somerville, Waltham, Lexington, Framingham, and Malden. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, village street deliveries, and Green Line corridor accessorial protocols.',
+        'Middlesex County is the primary jurisdiction for Newton city (ZIP 02458), Cambridge, Somerville, Waltham, Lexington, Framingham, and Malden. Our Middlesex County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with hillside shuttle staging, village street deliveries, and Green Line corridor accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the Greater Boston corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your hillside property, village colonial, or estate driveway requires it. Households still weighing Greater Boston suburbs should cross-link to our Cambridge guide for innovation-hub comparison, our Brookline guide for urban-suburban prestige, our Lexington guide for historic-town academics, our Waltham guide for Route 128 tech employment, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02458.',
         'Route 128 biotech hiring, Longwood Medical spillover, and New York-New Jersey school-district demand shape neighborhood preferences across Newton\'s villages. Healthcare and life-sciences professionals often target Auburndale and West Newton for T access. New York and New Jersey spillover buyers frequently choose Newton Centre and Newtonville for walkable village cores. Families prioritizing top school districts gravitate toward Waban and Chestnut Hill inventory. Wherever you land in Newton\'s interconnected villages, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const newtonMaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const newtonMaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Newton?',
       answer:
-        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or village accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or village accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Newton compare to Brookline for moving costs?',

@@ -7,7 +7,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     title:
       'Moving to Auburn & Opelika, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Auburn, Opelika, or Lee County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Auburn University, manufacturing growth, strong schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Auburn, Opelika, or Lee County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Auburn University, manufacturing growth, strong schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to auburn al',
       'auburn opelika movers',
@@ -28,7 +28,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     'Auburn and Opelika form one of Alabama\'s most dynamic dual-city corridors — Auburn University\'s SEC campus energy, Opelika\'s revitalized historic downtown, Kia and supplier manufacturing growth along the I-85 spine, and Lee County schools that consistently outperform peer university metros draw Georgia, Florida, Texas, Tennessee, and California households seeking college-town culture with manufacturing-job stability. Tiger Walk traditions, Toomer\'s Corner weekends, and Opelika\'s Rail District breweries give the corridor a lifestyle blend rare for a market this size. Our independent directory lets you compare FMCSA-licensed interstate movers serving Auburn, Opelika, and greater Lee County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Auburn, Opelika, and Lee County rank among the fastest-growing university-manufacturing inbound markets in East Alabama for 2026. Whether you are relocating from Georgia, Florida, Texas, Tennessee, or California for Auburn University faculty roles, Kia supplier engineering, Opelika healthcare employment, or a deliberately affordable community with strong schools and SEC sports culture, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Auburn, Opelika, Auburn University campus-adjacent neighborhoods, and surrounding Lee County communities including Notasulga and Smiths Station spillover along the I-85 corridor. Interstate shipments into the Auburn–Opelika market often involve August academic-calendar turnover peaks, summer humidity loading windows, new-build subdivision shuttle requirements, and I-85 routing from Atlanta and Montgomery origins — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Auburn–Opelika delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-85 corridors into Lee County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Auburn deliveries into campus-adjacent bungalows with narrow staircases, Opelika historic-district homes with limited street parking, and new Smiths Station subdivisions with unfinished streets each create different accessorial profiles — disclose them early.',
         'Ask about college-town and dual-city logistics. Late July through August compresses delivery windows as thousands of university-area leases turn over simultaneously — book early and confirm spread dates in your bill of lading. Off-campus rentals and multi-unit buildings near Auburn\'s campus often need landlord coordination and elevator reservations. Opelika\'s expanding master-planned communities may prohibit 53-foot trailers, requiring shuttle trucks from I-85 frontage staging areas. Summer humidity in Alabama can limit loading hours — confirm early-morning crew scheduling. Manufacturing relocations tied to Kia supplier start dates may involve tight windows; get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alabama-bound shipments.',
@@ -117,7 +117,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Auburn–Opelika corridor',
       paragraphs: [
-        'Lee County is the primary jurisdiction for Auburn, Opelika, Notasulga, and Smiths Station — the full Auburn–Opelika dual-city market and its I-85 manufacturing spillover. Many commuters and university hires compare delivery logistics between Auburn\'s campus-adjacent neighborhoods and Opelika\'s historic downtown or Rail District redevelopment when finalizing an address. Our Lee County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with university-area turnover and historic-district access.',
+        'Lee County is the primary jurisdiction for Auburn, Opelika, Notasulga, and Smiths Station — the full Auburn–Opelika dual-city market and its I-85 manufacturing spillover. Many commuters and university hires compare delivery logistics between Auburn\'s campus-adjacent neighborhoods and Opelika\'s historic downtown or Rail District redevelopment when finalizing an address. Our Lee County directory lists local and regional movers with public registration records where available and county cost guides, including teams experienced with university-area turnover and historic-district access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Georgia, Florida, Texas, Tennessee, and California into East Alabama on I-85 and connecting interstates. Pair a reputable interstate linehaul carrier with a Lee County local crew for final-mile shuttle service when your Opelika historic property or Auburn campus-adjacent rental requires it. Compare Auburn & Opelika against Hoover for Birmingham-metro affluence, Huntsville for Rocket City aerospace jobs, and Madison for premier North Alabama family suburbs — all linked from /moving-to/alabama.',
       ],
     },
@@ -149,12 +149,12 @@ export const auburnOpelikaAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,400 comparing four FMCSA-verified carriers on the same inventory for our Auburn faculty relocation. The campus-adjacent long carry and August delivery window were quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
+        'We saved $1,400 comparing four carriers’ FMCSA records on the same inventory for our Auburn faculty relocation. The campus-adjacent long carry and August delivery window were quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
       name: 'Dr. Elena & Tom R.',
       detail: 'University relocation from Georgia to Auburn · August 2026',
     },
@@ -212,7 +212,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Auburn or Opelika?',
       answer:
-        'From Georgia, Florida, Texas, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, campus or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Georgia, Florida, Texas, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, campus or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Alabama?',

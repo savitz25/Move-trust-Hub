@@ -7,7 +7,7 @@ export const vinelandNjContent: CityHubContent = {
     title:
       'Moving to Vineland, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Vineland in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable South Jersey living, spacious lots, farm-to-table dining. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Vineland in Cumberland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable South Jersey living, spacious lots, farm-to-table dining. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to vineland nj',
       'vineland nj movers',
@@ -109,7 +109,7 @@ export const vinelandNjContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Vineland delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on South Jersey corridors into Cumberland County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, barn contents, and home-office setups common among rural relocations and Philadelphia spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Cumberland County and Vineland logistics. Rural-acreage properties on gravel driveways may require shuttle trucks from the nearest paved road. Agricultural outbuildings and detached barns add inventory volume that phone estimates miss. Landis Avenue historic properties may involve downtown parking constraints. Route 55 summer corridor congestion affects delivery scheduling May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Jersey-bound shipments.',
@@ -118,7 +118,7 @@ export const vinelandNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Vineland corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Vineland (ZIP 08360), Millville, Bridgeton, and the greater South Jersey agricultural corridor. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Philadelphia corridor deliveries, rural shuttle protocols, and agricultural-property staging requirements.',
+        'Cumberland County is the primary jurisdiction for Vineland (ZIP 08360), Millville, Bridgeton, and the greater South Jersey agricultural corridor. Our Cumberland County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Philadelphia corridor deliveries, rural shuttle protocols, and agricultural-property staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Pennsylvania, New York, Florida, and California into the South Jersey corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your rural property, gravel driveway, or agricultural outbuilding access requires it. Households still weighing New Jersey corridors should cross-link to our Princeton guide for Central Jersey comparison, our Bayonne guide for NYC-metro alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 08360.',
         'Vineland\'s Inspira Medical Center campus, Landis Avenue commercial revitalization, and Cumberland County\'s position as South Jersey\'s affordable space anchor shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Philadelphia commuters frequently choose Vineland subdivisions with Route 55 access. Agricultural lifestyle buyers cluster in rural northern Cumberland acreage. Wherever you land in Cumberland County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const vinelandNjContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const vinelandNjContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Vineland?',
       answer:
-        'From Pennsylvania, New Jersey, New York, Florida, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pennsylvania, New Jersey, New York, Florida, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Vineland compare to Millville for moving costs?',

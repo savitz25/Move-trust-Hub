@@ -1,3 +1,4 @@
+import { matchedFmcsaCarrierRecord, storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { associationIntegrity, associationAllowsMc, type AssociationIntegrity } from '../fmcsa/association-integrity';
 import { distinctiveTokens, matchSourceName, NAME_CANDIDATE_LIMIT, NAME_RETRIEVAL_LIMIT, type NameEvidence } from './name';
 import 'server-only';
@@ -12,11 +13,15 @@ import { planMoveRequest, MoveRequestError, type MoveRequestInput } from './plan
 import { identifierVariants, normalizeStoredIdentifier } from './identifier';
 import { officialMcDigits, searchedMcAcceptsCompany, usdotsForOfficialMc } from '@/lib/fmcsa/mc-identity';
 import { buildSaferLookupUrl } from '../verify-dot/fmcsa';
-import { extractStateCodeFromHeadquarters } from '../directory/coverage-filter';
+import { extractCityFromHeadquarters, extractStateCodeFromHeadquarters } from '../directory/coverage-filter';
+import { recordedCitiesMatch } from '../geo/place-spelling';
 import {
   getServiceRoleSupabaseTarget,
   isSupabaseAdminConfigured,
 } from '@/lib/supabase/config';
+import { credentialStatusLabel, CREDENTIAL_COUNT_GROUPS } from '@/lib/credentials/credential-currency';
+import { readFloridaRegistrationCounts } from '@/lib/intelligence/florida-registration-counts';
+import { FL_FDACS_CREDENTIAL_NOUN, floridaRegistrationCurrency } from '@/lib/state-hhg/fl/profile-presentation';
 import { isIndexablePublication } from '@/lib/provider/publication';
 import type { PublicationState } from '@/lib/provider/types';
 import {
@@ -26,9 +31,41 @@ import {
 } from '@/lib/intelligence/home-classify';
 import { authorityLabel, researchRole } from '@/lib/company/research-profile';
 import { formatAuthorityStatus } from '@/lib/fmcsa/carrier-fields';
+import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
+import { saferHhgAuditForRow } from '@/lib/fmcsa/safer-hhg-audit-20261223';
+import { fmcsaRawBelongsToCanonicalUsdot } from '@/lib/companies/public-display-name';
+import { IDENTITY_HOLD_USDOT_MATCH, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
+import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 
 const INTERNAL_PUBLICATION_STATES = 'REVIEW_REQUIRED,INACTIVE,INGESTED,CLASSIFIED';
 const VISIBLE_OR = `publication_state.is.null,publication_state.not.in.(${INTERNAL_PUBLICATION_STATES})`;
+const HELD_USDOT_OR = `usdot_number.is.null,usdot_number.eq.,usdot_number.not.match."${IDENTITY_HOLD_USDOT_MATCH}"`;
+const ASK_HIDDEN_PUBLICATION = new Set(['REVIEW_REQUIRED', 'INACTIVE', 'INGESTED', 'CLASSIFIED']);
+
+export function isAskListRowVisible(row: {
+  publication_state?: string | null;
+  usdot_number?: string | null;
+}): boolean {
+  if (row.publication_state && ASK_HIDDEN_PUBLICATION.has(row.publication_state)) return false;
+  return !isIdentityHeldUsdot(row.usdot_number);
+}
+
+/** Publication and identity holds apply before the page slice and the total. */
+export function pageAskIdentities<T extends { id: string; name?: string | null; publication_state?: string | null; usdot_number?: string | null }>(
+  ids: string[],
+  rows: T[],
+  page: number,
+  pageSize: number,
+): { rows: T[]; total: number } {
+  const visible = new Map(
+    rows.filter((row) => ids.includes(row.id) && isAskListRowVisible(row)).map((row) => [row.id, row]),
+  );
+  const ordered = [...visible.values()].sort(
+    (a, b) => (a.name ?? '').localeCompare(b.name ?? '') || a.id.localeCompare(b.id),
+  );
+  const from = Math.max(0, page - 1) * pageSize;
+  return { rows: ordered.slice(from, from + pageSize), total: ordered.length };
+}
 
 export type AskCard = {
   identifierIntegrity?: AssociationIntegrity;
@@ -133,6 +170,7 @@ type CompanyRow = {
   entity_type: string | null;
   headquarters: string | null;
   authority_active: boolean | null;
+  out_of_service?: boolean | null;
   fmcsa_last_checked: string | null;
   publication_state: string | null;
   fmcsa_legal_name: string | null;
@@ -141,10 +179,12 @@ type CompanyRow = {
   fmcsa_complaints?: number | null;
   complaints_last_12m?: number | null;
   fmcsa_raw?: Record<string, unknown> | null;
+  service_scope?: string | null;
+  fmcsa_safety_rating?: string | null;
 };
 
 const COMPANY_COLS =
-  'id, name, slug, usdot_number, mc_number, entity_type, headquarters, authority_active, fmcsa_last_checked, publication_state, fmcsa_legal_name, data_hash';
+  'id, name, slug, usdot_number, mc_number, entity_type, headquarters, authority_active, out_of_service, fmcsa_last_checked, publication_state, fmcsa_legal_name, data_hash, fmcsa_raw, service_scope, fmcsa_safety_rating';
 
 function roleTypes(role?: string, includeDual = true): string[] {
   if (role === 'carrier_broker') return [...DIRECTORY_DUAL_ENTITY_TYPES];
@@ -160,45 +200,105 @@ function roleTypes(role?: string, includeDual = true): string[] {
 
 function hqPattern(state: string): string { return `%, ${state}%`; }
 
+/**
+ * Operating-authority text from the matched FMCSA record only (001F). A stored
+ * `authority_active = true` is never shown as current authority: the directory and profile
+ * contract (lib/fmcsa/interstate-authority.ts) does not accept it, so Ask does not either.
+ */
 function operatingAuthorityFromRow(row: CompanyRow): string | null {
-  if (row.fmcsa_raw && typeof row.fmcsa_raw === 'object') {
-    const nested =
-      (row.fmcsa_raw.carrier as Record<string, unknown> | undefined) ??
-      ((row.fmcsa_raw.content as Record<string, unknown> | undefined)?.carrier as Record<string, unknown> | undefined) ??
-      row.fmcsa_raw;
-    const formatted = formatAuthorityStatus(nested) ?? formatAuthorityStatus(row.fmcsa_raw);
+  const record = matchedFmcsaCarrierRecord(row.fmcsa_raw, row.usdot_number);
+  if (record) {
+    const formatted = formatAuthorityStatus(record);
     if (formatted) return formatted;
   }
-  if (row.authority_active === true) return 'Current authority recorded (boolean flag only; Common/Contract/Broker text not stored on this row)';
-  if (row.authority_active === false) return 'Authority not current in stored evidence';
+  if (storedAuthorityActive(row) === false) return 'Authority not current in stored evidence';
   return null;
 }
 
 
+function resolvedAuthorityActive(row: CompanyRow): boolean | null {
+  return evidenceFromAskRow(row).authorityActive;
+}
+
+function matchesResolvedAuthority(row: CompanyRow, current: ParsedMoveAsk['query']['authorityCurrent']): boolean {
+  if (current !== true && current !== 'not_current') return true;
+  const resolved = resolvedAuthorityActive(row);
+  if (resolved !== true && resolved !== false) return false;
+  return current === true ? resolved === true : resolved === false;
+}
+
+/** Same SAFER household-goods audit rule as the directory (MOVE-GOOGLE-SEO-RECOVERY-001 item 2). */
+function askRowAuditFields(row: CompanyRow) {
+  const audit = fmcsaRawBelongsToCanonicalUsdot(row.fmcsa_raw, row.usdot_number)
+    ? saferHhgAuditForRow({
+        usdot: row.usdot_number,
+        fmcsaRaw: row.fmcsa_raw,
+        name: row.name,
+        fmcsaLegalName: row.fmcsa_legal_name,
+      })
+    : null;
+  return {
+    saferHhgAuditCategory: audit?.category ?? null,
+    saferHhgAuditOutOfService: audit?.outOfService ?? null,
+    saferHhgAuditLookedUpAt: audit?.lookedUpAt ?? null,
+    saferHhgAuditUsdotStatus: audit?.usdotStatus ?? null,
+  };
+}
+
+function evidenceFromAskRow(row: CompanyRow) {
+  const rawMatches = fmcsaRawBelongsToCanonicalUsdot(row.fmcsa_raw, row.usdot_number);
+  return resolveRegulatoryEvidence({
+    id: row.id,
+    name: row.name,
+    usdotNumber: row.usdot_number,
+    mcNumber: row.mc_number,
+    fmcsaLegalName: row.fmcsa_legal_name,
+    dbaName: row.sourceDba ?? null,
+    entityType: row.entity_type,
+    serviceScope:
+      row.service_scope === 'intrastate' || row.service_scope === 'interstate'
+        ? row.service_scope
+        : null,
+    // The stored flag counts only through the matched FMCSA record.
+    authorityActive: storedAuthorityActive(row),
+    outOfService: row.out_of_service ?? null,
+    fmcsaLastChecked: row.fmcsa_last_checked,
+    fmcsaSafetyRating: row.fmcsa_safety_rating,
+    fmcsaRaw: rawMatches ? row.fmcsa_raw ?? null : null,
+    ...askRowAuditFields(row),
+  });
+}
+
 function cardFromCompany(row: CompanyRow, why: string, extra?: Partial<AskCard>): AskCard {
   const integrity=associationIntegrity({id:row.id,usdot:row.usdot_number,mc:row.mc_number,checkedAt:row.fmcsa_last_checked,fingerprint:row.data_hash});
+  const evidence = evidenceFromAskRow(row);
   const company = {
-    entityType: row.entity_type ?? '',
+    entityType: evidence.entityType ?? row.entity_type ?? '',
     services: [] as import('@/types').ServiceType[],
-    authorityActive: row.authority_active,
+    authorityActive: evidence.authorityActive,
     name: row.name,
-    fmcsaLegalName: row.fmcsa_legal_name,
+    fmcsaLegalName: evidence.legalName ?? row.fmcsa_legal_name,
+    usdotNumber: row.usdot_number ?? '',
+    fmcsaRaw: row.fmcsa_raw ?? null,
+    // authorityLabel re-resolves: give it the same audit and check date.
+    fmcsaLastChecked: row.fmcsa_last_checked ?? null,
+    ...askRowAuditFields(row),
   };
-  const role = researchRole(company);
+  const role = evidence.role === 'Unknown' ? researchRole(company) : evidence.role;
   const pub = (row.publication_state ?? 'PUBLISHABLE') as PublicationState;
   const indexable = !row.publication_state || isIndexablePublication(pub);
   return {
     entityId: row.id,
     displayName: row.name,
-    legalName: row.fmcsa_legal_name,
-    dba: row.sourceDba ?? null,
-    usdot: row.usdot_number,
-    mc: row.mc_number,
+    legalName: evidence.legalName ?? row.fmcsa_legal_name,
+    dba: evidence.dbaName ?? row.sourceDba ?? null,
+    usdot: evidence.usdot ?? row.usdot_number,
+    mc: integrity ? null : evidence.mcDigits || row.mc_number,
     role,
     fmcsaStatus: authorityLabel(company),
     headquarters: row.headquarters,
     floridaIm: null,
-    operatingAuthority: operatingAuthorityFromRow(row),
+    operatingAuthority: evidence.operatingAuthorityText ?? operatingAuthorityFromRow(row),
     href: indexable && row.slug ? `/companies/${row.slug}` : null,
     publicationNote: indexable
       ? null
@@ -206,10 +306,20 @@ function cardFromCompany(row: CompanyRow, why: string, extra?: Partial<AskCard>)
     whyMatched: why,
     complaintsNote: null,
     sourceLastChecked: row.fmcsa_last_checked ?? null,
-    officialAsOf: null,
+    officialAsOf: evidence.citeSnapshot ? evidence.evidenceAsOf : null,
     ...extra,
     ...(integrity ? {mc:null,identifierIntegrity:integrity,officialVerificationUrl:integrity.officialUrl??undefined} : {}),
   };
+}
+
+/** Missing FMCSA complaint evidence is Not available. A column default of 0 is not a stored count. */
+function complaintsNoteForAsk(row: CompanyRow, evidenceFamily: string | undefined): string | null {
+  if (evidenceFamily !== 'complaint') return null;
+  const count = directoryComplaintEvidence(row.fmcsa_raw)?.count;
+  if (typeof count !== 'number' || !Number.isFinite(count)) {
+    return 'FMCSA complaints: Not available.';
+  }
+  return `FMCSA complaints: ${count}. These are not findings of wrongdoing.`;
 }
 
 export async function executeMoveAsk(raw: string, page = 1): Promise<MoveAskResult> {
@@ -270,12 +380,13 @@ async function lookupName(parsed: ParsedMoveAsk, started: number): Promise<MoveA
   }
   let rows: CompanyRow[] = [];
   if (ids.length) {
-    const response = await db().from('companies').select(`${COMPANY_COLS},sourceDba:fmcsa_raw->>dbaName`).or(VISIBLE_OR).in('id', ids).limit(NAME_RETRIEVAL_LIMIT * 2);
+    const response = await db().from('companies').select(`${COMPANY_COLS},sourceDba:fmcsa_raw->>dbaName`).or(VISIBLE_OR).or(HELD_USDOT_OR).in('id', ids).limit(NAME_RETRIEVAL_LIMIT * 2);
     if (!Array.isArray(response.data)) throw new Error('Name identity source unavailable');
     rows = response.data as CompanyRow[];
   }
   const candidates = new Map<string, {row: CompanyRow; evidence: NameEvidence}>();
   for (const row of rows) {
+    if (isIdentityHeldUsdot(row.usdot_number)) continue;
     if (!ids.includes(row.id) || !row.name || ['REVIEW_REQUIRED','INACTIVE','INGESTED','CLASSIFIED'].includes(row.publication_state ?? '')) throw new Error('Name publication invariant failed');
     const evidence = matchSourceName(name, row);
     if (!evidence) continue; // RPC recall is deliberately broader than a justified name match.
@@ -299,8 +410,8 @@ async function lookupName(parsed: ParsedMoveAsk, started: number): Promise<MoveA
     const row = ordered[0]!.row;
     for (const c of q.constraints ?? []) {
       if (!['state','role','authority'].includes(c.field)) continue;
-      const known = c.field === 'state' ? Boolean(extractStateCodeFromHeadquarters(row.headquarters ?? '')) : c.field === 'authority' ? typeof row.authority_active === 'boolean' && Boolean(normalizeStoredIdentifier(row.usdot_number,'usdot') || normalizeStoredIdentifier(row.mc_number,'mc')) : researchRole({entityType:row.entity_type,services:[]}) !== 'Unknown';
-      const matches = c.field === 'state' ? extractStateCodeFromHeadquarters(row.headquarters ?? '') === c.value : c.field === 'authority' ? row.authority_active === (c.value === 'current') : roleTypes(c.value,true).some(type => type.toLowerCase() === (row.entity_type ?? '').toLowerCase());
+      const known = c.field === 'state' ? Boolean(extractStateCodeFromHeadquarters(row.headquarters ?? '')) : c.field === 'authority' ? typeof resolvedAuthorityActive(row) === 'boolean' && Boolean(normalizeStoredIdentifier(row.usdot_number,'usdot') || normalizeStoredIdentifier(row.mc_number,'mc')) : researchRole({entityType:row.entity_type,services:[]}) !== 'Unknown';
+      const matches = c.field === 'state' ? extractStateCodeFromHeadquarters(row.headquarters ?? '') === c.value : c.field === 'authority' ? resolvedAuthorityActive(row) === (c.value === 'current') : roleTypes(c.value,true).some(type => type.toLowerCase() === (row.entity_type ?? '').toLowerCase());
       c.outcome = !known ? 'NEEDS_CLARIFICATION' : matches ? 'APPLIED' : 'CONFLICT';
       c.detail = !known ? 'The stored identity has no evidence for this condition.' : matches ? 'The stored public identity supports this condition; no service territory or license approval is inferred.' : 'The name identity remains visible, but its stored evidence does not agree with this filter.';
     }
@@ -324,15 +435,15 @@ async function lookupName(parsed: ParsedMoveAsk, started: number): Promise<MoveA
 async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise<MoveAskResult> {
   const ids = parsed.query.identifiers ?? [{ ...parsed.query.identifier!, normalization: [] }];
   const select = `${COMPANY_COLS}, fmcsa_raw${parsed.query.evidenceFamily === 'complaint' ? ', fmcsa_complaints, complaints_last_12m' : ''}`;
-  let query = db().from('companies').select(select, { count: 'exact' }).or(VISIBLE_OR);
+  let query = db().from('companies').select(select, { count: 'exact' }).or(VISIBLE_OR).or(HELD_USDOT_OR);
   for (const id of ids) query = query.in(id.type === 'usdot' ? 'usdot_number' : 'mc_number', identifierVariants(id));
   const { data, count } = await query.order('name', { ascending: true }).order('id', { ascending: true }).range((parsed.query.page - 1) * MOVE_ASK_PAGE_SIZE, parsed.query.page * MOVE_ASK_PAGE_SIZE);
-  let rows = [...new Map(((data ?? []) as CompanyRow[]).map((row) => [row.id, row])).values()];
+  let rows = [...new Map(((data ?? []) as CompanyRow[]).map((row) => [row.id, row])).values()].filter((row) => isAskListRowVisible(row));
   const mcId = ids.find((id) => id.type === 'mc');
   if (mcId) {
     const dots = usdotsForOfficialMc(mcId.value);
     if (dots.length) {
-      const extra = await db().from('companies').select(select).or(VISIBLE_OR).in('usdot_number', dots);
+      const extra = await db().from('companies').select(select).or(VISIBLE_OR).or(HELD_USDOT_OR).in('usdot_number', dots);
       for (const row of (extra.data ?? []) as CompanyRow[]) {
         if (row?.id && !rows.some((existing) => existing.id === row.id)) rows.push(row);
       }
@@ -360,12 +471,11 @@ async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise
     const labels = fields.map((f) => `${f.field === 'usdot_number' ? 'USDOT' : 'MC'} ${f.returned}`).join(' and ');
     const id = ids[0]!;
     const why = `Exact identifier match: the published directory identity records ${labels}. ${ids.length > 1 ? 'Both identifiers are recorded on this same identity. ' : ''}Identifier equality does not establish service territory, authority eligibility or a recommendation.`;
-    const complaint = row.fmcsa_complaints ?? row.complaints_last_12m;
     return cardFromCompany(row, why, {
       ...(official?.length ? { mc: official.join(', ') } : {}),
       matchEvidence: { method: 'exact_identifier', fields, normalization: ids.flatMap((v) => v.normalization) },
       officialVerificationUrl: buildSaferLookupUrl({ type: id.type === 'usdot' ? 'DOT' : 'MC', value: id.value, display: labels }),
-      complaintsNote: parsed.query.evidenceFamily === 'complaint' ? complaint == null ? 'No stored complaint observation is available. Missing is not no complaints or a clean record.' : `Stored complaint observations: ${complaint}. These are not findings of wrongdoing.` : null,
+      complaintsNote: complaintsNoteForAsk(row, parsed.query.evidenceFamily),
     });
   });
   for (const constraint of parsed.query.constraints ?? []) {
@@ -380,7 +490,7 @@ async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise
       constraint.detail = 'The requested MC association is under review; company evidence cannot satisfy this condition through that disputed relationship.';
       continue;
     }
-    const satisfied = rows.every((row) => constraint.field === 'authority' ? row.authority_active === (constraint.value === 'current') : constraint.field === 'recorded headquarters state' ? extractStateCodeFromHeadquarters(row.headquarters ?? '') === constraint.value : roleTypes(constraint.value, true).includes(row.entity_type ?? ''));
+    const satisfied = rows.every((row) => constraint.field === 'authority' ? resolvedAuthorityActive(row) === (constraint.value === 'current') : constraint.field === 'recorded headquarters state' ? extractStateCodeFromHeadquarters(row.headquarters ?? '') === constraint.value : roleTypes(constraint.value, true).includes(row.entity_type ?? ''));
     constraint.outcome = satisfied ? 'APPLIED' : 'CONFLICT';
     constraint.detail = satisfied ? 'The stored identity evidence satisfies this criterion.' : 'The exact identity was resolved, but its stored evidence does not establish this criterion.';
   }
@@ -399,14 +509,19 @@ async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise
 async function counts(parsed: ParsedMoveAsk, started: number): Promise<MoveAskResult> {
   const q = parsed.query;
   if (q.aggregateMetric === 'florida_im_active' || q.floridaIm) {
-    const n = await countIm();
-    return finish(parsed, [], n, started, 'FDACS IM registration rows', [
-      {
-        label: 'Active Florida Intrastate Mover registrations',
-        value: n,
+    const { movers } = await readFloridaRegistrationCounts(db());
+    return finish(
+      parsed,
+      [],
+      movers.total,
+      started,
+      'FDACS IM registration rows',
+      CREDENTIAL_COUNT_GROUPS.map((group) => ({
+        label: `Florida Intrastate Mover registrations: ${group.label}`,
+        value: movers[group.key],
         grain: 'registration row — not unique published profiles',
-      },
-    ]);
+      })),
+    );
   }
   if (q.mode === 'comparison' && q.jurisdiction && q.compareJurisdiction) {
     const a = await countRole(q.role ?? 'carrier', q.jurisdiction.state, true);
@@ -432,24 +547,18 @@ async function counts(parsed: ParsedMoveAsk, started: number): Promise<MoveAskRe
   ]);
 }
 
-async function countIm(): Promise<number> {
-  const { count } = await db()
-    .from('provider_state_authority')
-    .select('id', { count: 'exact', head: true })
-    .eq('state_code', 'FL')
-    .eq('authority_type', 'intrastate_mover_registration')
-    .eq('status', 'active');
-  return count ?? 0;
-}
-
 async function countTypes(types: string[], state?: string, current?: boolean): Promise<number> {
-  let query = db().from('companies').select(state ? 'id, headquarters' : 'id', { count: 'exact', head: !state }).or(VISIBLE_OR).in('entity_type', types);
-  if (state) query = query.ilike('headquarters', hqPattern(state)).order('id', { ascending: true }).limit(1000);
-  if (current !== undefined) query = query.eq('authority_active', current);
+  const resolveCurrent = current !== undefined;
+  let query = db().from('companies').select(resolveCurrent || state ? COMPANY_COLS : 'id', { count: 'exact', head: !state && !resolveCurrent }).or(VISIBLE_OR).or(HELD_USDOT_OR).in('entity_type', types);
+  if (state || resolveCurrent) query = query.order('id', { ascending: true }).limit(1000);
+  if (state) query = query.ilike('headquarters', hqPattern(state));
   const { data, count } = await query;
-  if (!state) return count ?? 0;
+  if (!state && !resolveCurrent) return count ?? 0;
   const rows = await collectHeadquartersRows(query, data, count);
-  return new Set(rows.filter((row) => extractStateCodeFromHeadquarters(row.headquarters ?? '') === state).map((row) => row.id)).size;
+  return new Set(rows.filter((row) =>
+    (!state || extractStateCodeFromHeadquarters(row.headquarters ?? '') === state) &&
+    (current === undefined || matchesResolvedAuthority(row, current ? true : 'not_current'))
+  ).map((row) => row.id)).size;
 }
 
 /** Supabase caps one response at 1,000 rows. Preserve larger supported state
@@ -475,25 +584,32 @@ async function listCompanies(parsed: ParsedMoveAsk, started: number): Promise<Mo
   const from = (page - 1) * MOVE_ASK_PAGE_SIZE;
   const to = from + MOVE_ASK_PAGE_SIZE - 1;
   const types = roleTypes(q.role, q.includeDualRole);
+  const clientFilter = Boolean(q.jurisdiction?.state || q.recordedCity || q.authorityCurrent === true || q.authorityCurrent === 'not_current');
   let query = db()
     .from('companies')
     .select(COMPANY_COLS, { count: 'exact' })
     .or(VISIBLE_OR)
+    .or(HELD_USDOT_OR)
     .order('name', { ascending: true })
     .order('usdot_number', { ascending: true })
     .order('id', { ascending: true })
-    .range(from, to);
+    .range(clientFilter ? 0 : from, clientFilter ? 999 : to);
   if (q.role) query = query.in('entity_type', types);
-  if (q.jurisdiction?.state) query = query.ilike('headquarters', hqPattern(q.jurisdiction.state)).range(0, 999);
-  if (q.authorityCurrent === true) query = query.eq('authority_active', true);
-  if (q.authorityCurrent === 'not_current') query = query.eq('authority_active', false);
+  if (q.jurisdiction?.state) query = query.ilike('headquarters', hqPattern(q.jurisdiction.state));
   const { data, count } = await query;
-  const sourceRows = q.jurisdiction?.state ? await collectHeadquartersRows(query, data, count) : (data ?? []) as CompanyRow[];
-  const candidates = sourceRows.filter((row) => !q.jurisdiction?.state || extractStateCodeFromHeadquarters(row.headquarters ?? '') === q.jurisdiction.state);
-  const rows = q.jurisdiction?.state ? candidates.slice(from, to + 1) : candidates;
-  const geo = q.jurisdiction
-    ? `lists ${q.jurisdiction.state} as its recorded company address / headquarters state (not service territory)`
-    : 'is in the current indexed FMCSA directory extract';
+  const sourceRows = clientFilter ? await collectHeadquartersRows(query, data, count) : (data ?? []) as CompanyRow[];
+  const candidates = sourceRows.filter((row) =>
+    isAskListRowVisible(row) &&
+    (!q.jurisdiction?.state || extractStateCodeFromHeadquarters(row.headquarters ?? '') === q.jurisdiction.state) &&
+    (!q.recordedCity || recordedCitiesMatch(q.recordedCity, extractCityFromHeadquarters(row.headquarters ?? ''))) &&
+    matchesResolvedAuthority(row, q.authorityCurrent)
+  );
+  const rows = clientFilter ? candidates.slice(from, to + 1) : candidates;
+  const geo = q.recordedCity && q.jurisdiction?.state
+    ? `records ${q.recordedCity}, ${q.jurisdiction.state} as its company address / headquarters (not service territory)`
+    : q.jurisdiction
+      ? `lists ${q.jurisdiction.state} as its recorded company address / headquarters state (not service territory)`
+      : 'is in the current indexed FMCSA directory extract';
   const results = rows.map((row) => {
     const role = researchRole({ entityType: row.entity_type, services: [] });
     return cardFromCompany(
@@ -504,11 +620,25 @@ async function listCompanies(parsed: ParsedMoveAsk, started: number): Promise<Mo
   return finish(
     parsed,
     results,
-    q.jurisdiction?.state ? candidates.length : count ?? results.length,
+    clientFilter ? candidates.length : count ?? results.length,
     started,
-    q.jurisdiction
-      ? `recorded headquarters state = ${q.jurisdiction.state}`
-      : 'FMCSA directory profiles',
+    q.recordedCity && q.jurisdiction?.state
+      ? `recorded headquarters city = ${q.recordedCity}, ${q.jurisdiction.state}`
+      : q.jurisdiction
+        ? `recorded headquarters state = ${q.jurisdiction.state}`
+        : 'FMCSA directory profiles',
+  );
+}
+
+function floridaRegistrationStatus(row: {
+  status: string | null;
+  expiration_date: string | null;
+  retrieved_at: string | null;
+}): string {
+  return credentialStatusLabel(
+    floridaRegistrationCurrency(row),
+    FL_FDACS_CREDENTIAL_NOUN,
+    row.status,
   );
 }
 
@@ -518,7 +648,7 @@ async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<Mo
   const to = from + MOVE_ASK_PAGE_SIZE - 1;
   const { data, count } = await db()
     .from('provider_state_authority')
-    .select('id, authority_number, status, company_id, verification_state, retrieved_at, legal_name, source', { count: 'exact' })
+    .select('id, authority_number, status, company_id, verification_state, expiration_date, retrieved_at, legal_name, source', { count: 'exact' })
     .eq('state_code', 'FL')
     .eq('authority_type', 'intrastate_mover_registration')
     .eq('status', 'active')
@@ -530,6 +660,7 @@ async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<Mo
     status: string | null;
     company_id: string | null;
     verification_state: string | null;
+    expiration_date: string | null;
     retrieved_at: string | null;
     legal_name: string | null;
     source: string | null;
@@ -542,7 +673,7 @@ async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<Mo
     usdot: null,
     mc: null,
     role: 'Florida Intrastate Mover registration',
-    fmcsaStatus: row.status,
+    fmcsaStatus: floridaRegistrationStatus(row),
     headquarters: null,
     floridaIm: row.authority_number,
     operatingAuthority: null,
@@ -552,10 +683,10 @@ async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<Mo
         ? 'Linked to a company via VERIFIED company_id — not a name merge.'
         : 'Registration grain. Not a published FMCSA interstate profile. Unlinked rows are not federal identities.',
     whyMatched:
-      'This row matches because FDACS stores it as an active Intrastate Mover registration. That is not federal interstate household-goods authority and not service territory.',
+      'This row matches because FDACS listed it as an active Intrastate Mover registration when it was last checked. That is not federal interstate household-goods authority and not service territory.',
     complaintsNote: null,
   }));
-  return finish(parsed, results, count ?? results.length, started, 'FDACS Intrastate Mover registration rows');
+  return finish(parsed, results, count ?? results.length, started, 'FDACS Intrastate Mover registration rows recorded as active when last checked; each card shows whether its term has ended');
 }
 
 async function listOverlap(parsed: ParsedMoveAsk, started: number): Promise<MoveAskResult> {
@@ -573,24 +704,20 @@ async function listOverlap(parsed: ParsedMoveAsk, started: number): Promise<Move
   if (!ids.length) {
     return finish(parsed, [], 0, started, 'VERIFIED FMCSA + FDACS overlap (none in current extract)');
   }
-  const page = parsed.query.page;
-  const from = (page - 1) * MOVE_ASK_PAGE_SIZE;
-  const slice = ids.slice(from, from + MOVE_ASK_PAGE_SIZE);
   const { data: companies } = await db()
     .from('companies')
     .select(COMPANY_COLS)
-    .in('id', slice)
-    .or(VISIBLE_OR)
-    .order('name', { ascending: true });
+    .in('id', ids);
+  const paged = pageAskIdentities(ids, (companies ?? []) as CompanyRow[], parsed.query.page, MOVE_ASK_PAGE_SIZE);
   const imByCompany = new Map(links.map((l) => [l.company_id, l.authority_number]));
-  const results = ((companies ?? []) as CompanyRow[]).map((row) =>
+  const results = paged.rows.map((row) =>
     cardFromCompany(
       row,
       `This company matches because a VERIFIED company_id link connects an active FDACS Intrastate Mover registration (${imByCompany.get(row.id) ?? 'IM'}) to this FMCSA identity. The link is not a name merge and does not mean the company only serves Florida.`,
       { floridaIm: imByCompany.get(row.id) ?? null },
     ),
   );
-  return finish(parsed, results, ids.length, started, 'VERIFIED company_id overlap only');
+  return finish(parsed, results, paged.total, started, 'VERIFIED company_id overlap only');
 }
 
 function emptyBase(parsed: ParsedMoveAsk, started: number): MoveAskResult {
@@ -628,7 +755,12 @@ function finish(
   grain: string,
   counts: AskCountRow[] = [],
 ): MoveAskResult {
+  const visible = results.filter((row) => !isIdentityHeldUsdot(row.usdot));
+  const dropped = results.length - visible.length;
   const page = parsed.query.page;
+  const nextTotal = Math.max(0, total - dropped);
+  results = visible;
+  total = nextTotal;
   return {
     contract: MOVE_ASK_CONTRACT,
     queryText: parsed.raw,
@@ -686,6 +818,7 @@ export function publicAskPayload(result: MoveAskResult) {
       executor: result.parsed.query.executor,
       identifier: result.parsed.query.identifier,
       jurisdiction: result.parsed.query.jurisdiction,
+      recordedCity: result.parsed.query.recordedCity,
       failReason: associationFailure ? 'The stored MC association is under review. No company association is confirmed for the submitted MC or pair. Continue on MoveTrustHub to inspect the stored candidate and corroborated USDOT.' : result.parsed.query.failReason,
       alternatives: result.parsed.query.alternatives,
       definitionId: result.parsed.query.definitionId,

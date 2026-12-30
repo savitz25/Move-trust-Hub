@@ -7,7 +7,7 @@ export const richmondKyContent: CityHubContent = {
     title:
       'Moving to Richmond, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Richmond in Madison County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth EKU commuter bargain, Lake Reba lifestyle, Lexington spillover value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Richmond in Madison County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-growth EKU commuter bargain, Lake Reba lifestyle, Lexington spillover value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to richmond ky',
       'richmond ky movers',
@@ -109,7 +109,7 @@ export const richmondKyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Richmond delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-75, I-64, and Bluegrass Parkway routes into Madison County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, academic library collections, and patio furniture common among university relocations and Ohio spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Madison County and Richmond corridor logistics. EKU campus-area streets frequently require parking permits, move-day time windows, and coordination with university housing offices that can add scheduling complexity. Lake Reba and Richmond downtown historic districts often need shuttle trucks when 53-foot trailers cannot navigate tight turns or low tree canopy. Summer university housing turnover (May–August) compresses carrier availability along I-75 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kentucky-bound shipments from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida.',
@@ -118,7 +118,7 @@ export const richmondKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Richmond corridor',
       paragraphs: [
-        'Madison County is the primary jurisdiction for Richmond (ZIP 40475), Berea, and surrounding eastern Kentucky Bluegrass communities. Our Madison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with EKU campus-area move-day coordination, Lake Reba cul-de-sac protocols, and Richmond downtown historic street shuttle staging.',
+        'Madison County is the primary jurisdiction for Richmond (ZIP 40475), Berea, and surrounding eastern Kentucky Bluegrass communities. Our Madison County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with EKU campus-area move-day coordination, Lake Reba cul-de-sac protocols, and Richmond downtown historic street shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Madison County. Pair a reputable interstate linehaul carrier with a Madison County local crew for final-mile shuttle service when your EKU corridor address, Lake Reba cul-de-sac, or Richmond downtown historic street requires it. Households still weighing Kentucky destinations should cross-link to our Lexington guide for horse-country and UK research comparison, our Georgetown guide for Toyota manufacturing stability, our Paducah guide for UNESCO Creative City arts culture, our Louisville guide for metro cultural density, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40475.',
         'EKU employment, Lexington spillover demand, and Lake Reba lifestyle culture shape neighborhood preferences across Richmond. University faculty and staff often target the EKU campus corridor and Lake Reba spillover for employment proximity and recreation access. Ohio and Indiana spillover buyers frequently choose Richmond downtown colonials for walkable character at lower per-square-foot costs than Cincinnati suburbs. Families prioritizing lake-and-trail living gravitate toward Lake Reba while preserving Lexington commute feasibility. Wherever you land in Richmond, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,12 +167,12 @@ export const richmondKyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const richmondKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Richmond?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lake Reba or EKU corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lake Reba or EKU corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Richmond compare to Lexington for moving costs?',

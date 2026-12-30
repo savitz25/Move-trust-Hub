@@ -7,7 +7,7 @@ export const sacramentoCaContent: CityHubContent = {
     title:
       'Moving to Sacramento, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sacramento or Greater Sacramento? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, tech & government jobs, American River lifestyle, more affordable than coastal CA. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sacramento or Greater Sacramento? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. State capital, tech & government jobs, American River lifestyle, more affordable than coastal CA. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sacramento ca',
       'sacramento movers',
@@ -29,7 +29,7 @@ export const sacramentoCaContent: CityHubContent = {
     'Sacramento anchors California\'s capital region — state-government employment, growing Bay Area tech spillover, a family-friendly American River lifestyle, and housing costs that remain meaningfully lower than San Francisco, San Jose, or Los Angeles while keeping you inside California\'s job market and climate. Elk Grove, Roseville, Folsom, and Davis suburbs absorb spillover buyers who want schools, master-planned communities, and Sierra foothill access without coastal premiums. Our independent directory lets you compare FMCSA-licensed interstate movers serving Sacramento County and the greater I-80 and I-5 corridors. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Sacramento and Greater Sacramento rank among the fastest-growing intrastate inbound destinations in California for 2026 — absorbing Bay Area households priced out of Peninsula and East Bay markets, Texas and Arizona families seeking California wages at inland price points, and Pacific Northwest remote workers who want river-city living with Tahoe and Gold Country weekend access. Whether you are relocating on a state-agency transfer, a Intel or Apple corridor vendor role, or a family move from Los Angeles seeking four-season proximity without coastal fog, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Sacramento, Midtown, Land Park, Natomas, and surrounding Sacramento County communities — with corridor context for Placer County deliveries in Roseville and Rocklin and shared I-80 lanes into Folsom and El Dorado Hills. Interstate and intrastate shipments into the capital region often involve Bay Area-to-Central Valley lane congestion, summer Delta heat loading windows, downtown high-rise elevator reservations, and new-build subdivision shuttle requirements in Elk Grove and West Sacramento — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -112,7 +112,7 @@ export const sacramentoCaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate or intrastate mover for a Sacramento delivery',
       paragraphs: [
-        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. For Bay Area-to-Sacramento and other pure California intrastate moves, verify the carrier\'s California Public Utilities Commission authority in addition to federal credentials. Move Trust Hub surfaces FMCSA data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. For Bay Area-to-Sacramento and other pure California intrastate moves, verify the carrier\'s California Public Utilities Commission authority in addition to federal credentials. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-80 and I-5 corridors into Sacramento County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Downtown Sacramento lofts near the Capitol, Midtown bungalows with mature street trees, and Elk Grove master-planned HOAs each create different accessorial profiles — disclose them early.',
         'Ask about Sacramento logistics and Central Valley accessorials. New construction streets in Elk Grove, Natomas, and Folsom may prohibit 53-foot trailers, requiring shuttle trucks from staging areas along I-80, I-5, or Highway 50 frontage roads. Downtown high-rises and mid-rise condos need elevator reservations and building certificate-of-insurance paperwork. Sacramento\'s summer heat from June through August routinely pushes loading crews toward early-morning windows when truck interiors exceed safe working temperatures — this is a legitimate scheduling constraint that should appear in your estimate. Wildfire season (late summer through fall) may affect northern corridor delivery windows from Pacific Northwest origins — confirm contingency language in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Sacramento-bound shipments — especially on high-volume Bay Area intrastate lanes where broker competition is intense.',
@@ -123,10 +123,10 @@ export const sacramentoCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Sacramento metro',
       paragraphs: [
-        'Sacramento County is the primary jurisdiction for the city of Sacramento, Elk Grove, Citrus Heights, Rancho Cordova, Folsom, and Galt — the urban core and immediate suburbs along the American and Sacramento rivers. Placer County immediately northeast covers Roseville, Rocklin, Lincoln, and Auburn — communities many Bay Area spillover buyers target for newer housing stock and top-rated schools. Yolo County across the Sacramento River includes Davis and West Sacramento, popular with university households and state-agency commuters. Our Sacramento County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Sacramento County is the primary jurisdiction for the city of Sacramento, Elk Grove, Citrus Heights, Rancho Cordova, Folsom, and Galt — the urban core and immediate suburbs along the American and Sacramento rivers. Placer County immediately northeast covers Roseville, Rocklin, Lincoln, and Auburn — communities many Bay Area spillover buyers target for newer housing stock and top-rated schools. Yolo County across the Sacramento River includes Davis and West Sacramento, popular with university households and state-agency commuters. Our Sacramento County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Washington, and intrastate California into Sacramento County on I-80 and I-5. Pair a reputable interstate linehaul carrier with a Sacramento County local crew for final-mile shuttle service when your Elk Grove subdivision, Folsom new-build, or downtown high-rise requires it. Compare Sacramento against Stockton for port-logistics Delta affordability, Modesto for Stanislaus County Bay Area spillover value, Fresno for deeper Central Valley family living, and the Inland Empire for Southern California logistics employment — all linked from /moving-to/california.',
         'Sacramento County coverage — the city core plus spillover into Placer and Yolo counties — shapes how local mover directories organize service areas. A carrier licensed and rated for downtown Sacramento deliveries may not be the best fit for a Roseville HOA community requiring shuttle staging, and vice versa. Use our Sacramento County local mover directory at /local-movers/california/sacramento to research county FMCSA and complaint records, then layer interstate quote comparison on top when your origin crosses state lines. Default calculator prefill uses ZIP 95814 for downtown Sacramento; update to your exact destination ZIP in Elk Grove, Roseville, or Davis for the most accurate cost baseline.',
-        'Planning timeline matters for Sacramento-bound relocations in 2026. Bay Area intrastate moves during peak season (May–September) should be booked six to ten weeks ahead — carrier capacity on I-80 fills faster than many households expect for a seemingly regional move. Texas and Arizona interstate origins need eight to twelve weeks of lead time for guaranteed summer delivery windows. State-agency and legislative-session relocations cluster around August and January transitions, compressing crew availability in Natomas and downtown corridors. October through April offers the best combination of pricing flexibility and weather reliability for shipments originating from northern states crossing Donner Pass. Build your inventory with our free calculator first, then compare trusted movers in our directory so every carrier prices the same cubic footage.',
+        'Planning timeline matters for Sacramento-bound relocations in 2026. Bay Area intrastate moves during peak season (May–September) should be booked six to ten weeks ahead — carrier capacity on I-80 fills faster than many households expect for a seemingly regional move. Texas and Arizona interstate origins need eight to twelve weeks of lead time for guaranteed summer delivery windows. State-agency and legislative-session relocations cluster around August and January transitions, compressing crew availability in Natomas and downtown corridors. October through April offers the best combination of pricing flexibility and weather reliability for shipments originating from northern states crossing Donner Pass. Build your inventory with our free calculator first, then compare listed movers in our directory so every carrier prices the same cubic footage.',
       ],
     },
   ],
@@ -163,12 +163,12 @@ export const sacramentoCaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -190,7 +190,7 @@ export const sacramentoCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our Bay Area-to-Sacramento intrastate move from Fremont saved us over $900,000 in housing costs — and comparing four FMCSA-verified carriers on identical inventory saved another $1,400 on the move itself. The Roseville HOA shuttle fee was quoted upfront.',
+        'Our Bay Area-to-Sacramento intrastate move from Fremont saved us over $900,000 in housing costs — and comparing four carriers’ FMCSA records on identical inventory saved another $1,400 on the move itself. The Roseville HOA shuttle fee was quoted upfront.',
       name: 'Priya & Alex N.',
       detail: 'Intra-California relocation from Fremont to Roseville · June 2026',
     },
@@ -226,7 +226,7 @@ export const sacramentoCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sacramento?',
       answer:
-        'From Bay Area and Los Angeles intrastate origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $4,500 to $7,200 for full-service transport in 2026. From Texas, Arizona, and Washington interstate origins, the same volume typically ranges from $7,200 to $9,800. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Bay Area and Los Angeles intrastate origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $4,500 to $7,200 for full-service transport in 2026. From Texas, Arizona, and Washington interstate origins, the same volume typically ranges from $7,200 to $9,800. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to California?',

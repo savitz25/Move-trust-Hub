@@ -18,7 +18,7 @@ export const exampleMarketContent: CityHubContent = {
     title:
       'Moving to {City}, {ST} ({Year}) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to {City}? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. No lead fees. No paid placements.',
+      'Planning a move to {City}? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. No lead fees. No paid placements.',
     keywords: [
       'moving to {city} {st}',
       '{city} movers',

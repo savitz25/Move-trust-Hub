@@ -7,7 +7,7 @@ export const bangorMeContent: CityHubContent = {
     title:
       'Moving to Bangor, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bangor in Penobscot County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Central Maine hub, affordable housing, nature access, stable economy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bangor in Penobscot County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Central Maine hub, affordable housing, nature access, stable economy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bangor me',
       'bangor maine movers',
@@ -109,7 +109,7 @@ export const bangorMeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bangor delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Penobscot County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, outdoor recreation gear, and patio furniture common among nature-forward relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Penobscot County and Bangor logistics. Downtown walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks. Suburban colonials often need driveway long carries and winter weather planning. Summer closing clusters (May–September) compress carrier availability on I-95 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Maine-bound shipments from Massachusetts, New York, New Hampshire, and beyond.',
@@ -118,7 +118,7 @@ export const bangorMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bangor corridor',
       paragraphs: [
-        'Penobscot County is the primary jurisdiction for Bangor city (ZIP 04401) and surrounding central Maine communities. Our Penobscot County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
+        'Penobscot County is the primary jurisdiction for Bangor city (ZIP 04401) and surrounding central Maine communities. Our Penobscot County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Bangor central Maine corridor. Pair a reputable interstate linehaul carrier with a Penobscot County local crew for final-mile shuttle service when your walk-up, narrow driveway, or suburban cul-de-sac requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Lewiston guide for Bates College affordable corridors, our Auburn guide for manufacturing growth corridors, our Brunswick guide for college-town living, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04401.',
         'Northern Light healthcare hiring, stable manufacturing demand, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Bangor. Healthcare professionals often target Bangor Gardens and West Side for hospital proximity. Families frequently choose suburban colonials with school-district value. Nature-forward buyers gravitate toward riverfront and trail-adjacent inventory. Wherever you land in Bangor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,12 +182,12 @@ export const bangorMeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const bangorMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bangor?',
       answer:
-        'From Massachusetts, New York, New Hampshire, Vermont, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or driveway accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, New Hampshire, Vermont, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or driveway accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bangor compare to Portland for moving costs?',

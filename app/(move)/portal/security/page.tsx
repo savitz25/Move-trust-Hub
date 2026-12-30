@@ -42,7 +42,7 @@ export default async function PortalSecurityPage({
         <h2 className="mt-3 text-xl font-semibold">Security</h2>
         <p className="mt-1 text-sm text-muted-foreground">
           Password and two-factor authentication for your Verified Mover Portal account (
-          {session.email ?? 'signed in'}).
+          <span className="ph-no-capture" data-ph-mask="">{session.email ?? 'signed in'}</span>).
         </p>
       </div>
 

@@ -7,7 +7,7 @@ export const twinFallsIdContent: CityHubContent = {
     title:
       'Moving to Twin Falls, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Twin Falls or the greater Magic Valley corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Twin Falls or the greater Magic Valley corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to twin falls id',
       'twin falls movers',
@@ -28,7 +28,7 @@ export const twinFallsIdContent: CityHubContent = {
     'Twin Falls continues to attract families and professionals drawn by affordable Snake River Canyon living, Shoshone Falls access, food-production and manufacturing job growth, and outdoor recreation across southern Idaho\'s Magic Valley. Our independent directory lets you compare FMCSA-licensed interstate movers serving Twin Falls, Jerome, and Cassia counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Twin Falls and the surrounding Magic Valley corridor rank among the most value-driven inbound markets in Idaho for 2026. Whether you are relocating from California, Washington, Oregon, or Utah for a food-production role, remote work, or affordable family living, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Twin Falls, Jerome, Burley, and agricultural-residential communities across Twin Falls, Jerome, and Cassia counties. Interstate shipments into southern Idaho often involve I-84 corridor scheduling, canyon-edge accessorials near the Snake River, and summer agricultural logistics — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -108,7 +108,7 @@ export const twinFallsIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Twin Falls delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-84 western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Magic Valley-specific logistics. Canyon-rim homes near Perrine Bridge, Centennial Waterfront, and Snake River Canyon overlooks may require long carries, stair fees, or smaller equipment that cannot navigate narrow rim roads. Agricultural properties in Jerome and Cassia counties can involve soft-driveway or equipment-shed access. Summer heat may affect morning-only delivery preferences — confirm scheduling in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates protect you when your inventory is accurate and complete.',
@@ -118,7 +118,7 @@ export const twinFallsIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Magic Valley',
       paragraphs: [
         'Twin Falls County is the primary jurisdiction for Twin Falls, Kimberly, Filer, and Hansen. Jerome County covers Jerome, Hazelton, and I-84 corridor industrial-residential communities. Cassia County includes Burley, Oakley, and agricultural towns along US-30 toward the Utah border.',
-        'Our county directories list 5–10 vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Utah into southern Idaho via I-84.',
+        'Our county directories list 5–10 checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Utah into southern Idaho via I-84.',
         'If your destination is a canyon-rim custom home or rural agricultural property, confirm whether your carrier has experience with Snake River accessorials and whether local storage is available near Twin Falls if your closing date shifts. Magic Valley specialists understand valley logistics — generic national brokers sometimes underestimate canyon long-carry and driveway access costs.',
       ],
     },
@@ -127,22 +127,22 @@ export const twinFallsIdContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Twin Falls',
       description:
-        'Neighborhoods, canyon-property timing, I-84 corridor prep, and a printable mover-vetting checklist.',
-      href: '/insurance/resources/guides/moving-to-twin-falls-2026',
+        'Neighborhoods, canyon-property timing, I-84 corridor prep, and a printable checklist for checking movers.',
+      href: 'https://www.insurancetrusthub.com/resources/guides/moving-to-twin-falls-2026',
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Twin Falls County local movers',
-      description: '10 vetted companies with ratings, services, and Twin Falls cost data.',
+      description: '10 checked companies with ratings, services, and Twin Falls cost data.',
       href: '/local-movers/idaho/twin-falls',
     },
     {
@@ -169,7 +169,7 @@ export const twinFallsIdContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,100 comparing four FMCSA-verified carriers on identical inventory. The canyon long-carry was quoted upfront — no delivery-day surprises at our rim property.',
+        'We saved $2,100 comparing four carriers’ FMCSA records on identical inventory. The canyon long-carry was quoted upfront — no delivery-day surprises at our rim property.',
       name: 'Jason & Amanda B.',
       detail: 'Relocated from California to Twin Falls · August 2026',
     },
@@ -205,7 +205,7 @@ export const twinFallsIdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Twin Falls?',
       answer:
-        'From California, Washington, Oregon, and Utah origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canyon accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Oregon, and Utah origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canyon accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Idaho?',

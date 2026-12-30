@@ -2,23 +2,48 @@ import 'server-only';
 
 import { resolveCompanyFromList } from '@/lib/directory/slug-resolution';
 import { seedCompanies } from '@/data/seed-companies';
+import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 import { isSupabaseConfigured } from '@/lib/supabase/config';
 import { getCompanyByCarrierFromDb } from '@/lib/supabase/queries/companies';
 import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
 import type { FmcsaPreview } from '@/lib/verify-dot/fmcsa';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import type { Company } from '@/types';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+import { quoteCheckRoleFromCompany, type QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
+
+function censusText(raw: Record<string, unknown> | null | undefined, keys: string[]): string | undefined {
+  if (!raw) return undefined;
+  for (const key of keys) {
+    const value = raw[key];
+    if (value == null) continue;
+    const text = String(value).trim();
+    if (text) return text;
+  }
+  return undefined;
+}
 
 function companyToPreview(company: Company): FmcsaPreview {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
+  const raw = company.fmcsaRaw ?? null;
+  const inactive = evidence.interstateHhgAuthority === 'inactive';
+  const allowedToOperate = censusText(raw, ['allowedToOperate', 'allowToOperate']);
   return {
-    legalName: company.name,
-    dbaName: undefined,
+    legalName: evidence.legalName || company.name,
+    dbaName: evidence.dbaName ?? undefined,
     identifierIntegrity: company.identifierIntegrity,
     physicalAddress: company.headquarters || undefined,
-    safetyRating: company.fmcsaSafetyRating,
-    allowedToOperate: company.identifierIntegrity ? undefined : company.isVerified ? 'Y' : undefined,
-    usdot: normalizeUsdot(company.usdotNumber) || undefined,
-    mcNumber: normalizeMc(company.mcNumber) || undefined,
+    safetyRating: evidence.safetyRating,
+    allowedToOperate: company.identifierIntegrity ? undefined : allowedToOperate,
+    usdotStatus: inactive ? 'INACTIVE' : company.usdotStatus ?? undefined,
+    usdot: evidence.usdot || normalizeUsdot(company.usdotNumber) || undefined,
+    mcNumber: evidence.mcDigits ? normalizeMc(evidence.mcDigits) || undefined : undefined,
+    entityType: evidence.entityType ?? undefined,
+    authorityStatus: evidence.operatingAuthorityText ?? evidence.authorityStatusText,
+    storedAuthorityAsOf: company.fmcsaLastChecked ?? undefined,
+    powerUnits: evidence.powerUnits ?? undefined,
+    outOfService: company.outOfService ? 'Yes' : undefined,
     source: 'directory',
   };
 }
@@ -56,24 +81,41 @@ export async function findCompanyByCarrierNumber(
   preview: FmcsaPreview | null;
   slug?: string;
   name?: string;
+  directoryRole?: QuoteCheckDirectoryRole | null;
+  complaintsLast12m?: number | null;
+  complaintsLast36m?: number | null;
+  authorityStatus?: string;
 }> {
   const fromDb = await getCompanyByCarrierFromDb(parsed, legalNameHint);
+  if (fromDb && !isContainedPublicCompany(fromDb)) return { preview: null };
   if (fromDb) {
+    const preview = companyToPreview(fromDb);
     return {
       slug: fromDb.slug,
       name: fromDb.name,
-      preview: companyToPreview(fromDb),
+      preview,
+      directoryRole: quoteCheckRoleFromCompany(fromDb),
+      complaintsLast12m: fromDb.complaintsLast12m ?? null,
+      complaintsLast36m: fromDb.complaintsLast36m ?? null,
+      authorityStatus: preview.authorityStatus,
     };
   }
 
-  const fromList = isSupabaseConfigured()
-    ? undefined
-    : companyFromListMatch(seedCompanies, parsed);
-  if (!fromList) return { preview: null };
+  // Sample companies answer only in explicit seed mode, never because the database is missing.
+  const fromList =
+    !isSupabaseConfigured() && seedDataEnabled()
+      ? companyFromListMatch(seedCompanies, parsed)
+      : undefined;
+  if (!fromList || !isContainedPublicCompany(fromList)) return { preview: null };
 
+  const preview = companyToPreview(fromList);
   return {
     slug: fromList.slug,
     name: fromList.name,
-    preview: companyToPreview(fromList),
+    preview,
+    directoryRole: quoteCheckRoleFromCompany(fromList),
+    complaintsLast12m: fromList.complaintsLast12m ?? null,
+    complaintsLast36m: fromList.complaintsLast36m ?? null,
+    authorityStatus: preview.authorityStatus,
   };
 }
