@@ -22,7 +22,7 @@ import { applyAutoTransportGoogleEnrichment } from '@/lib/auto-transport/apply-g
 import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
 import { displayUsdotNumber } from '@/lib/trust/license-verification';
-import { applyShopperBrand } from '@/lib/companies/shopper-brand';
+import { applyShopperBrand, resolveDirectOrShopperBrand } from '@/lib/companies/shopper-brand';
 import { omitUnsourcedSeedFields } from '@/lib/companies/omit-unsourced-seed';
 import { normalizeCompanyUsdot } from '@/lib/utils/company-slug';
 import { isApiComparePublishable } from '@/lib/provider/api-publication';
@@ -130,7 +130,9 @@ export const getCompanyBySlugAsync = cache(async function getCompanyBySlugAsync(
   const requested = (slug || '').trim();
   if (!requested) return undefined;
 
-  const fromDb = await getCompanyBySlugOrUsdotFromDb(requested);
+  const fromDb = await resolveDirectOrShopperBrand(requested, (key) =>
+    getCompanyBySlugOrUsdotFromDb(key)
+  );
   // Profile routes: serve any resolvable published row. Displayability is for directory chrome.
   if (fromDb) {
     const merged = mergeDbWithSeedCatalog(fromDb, requested);

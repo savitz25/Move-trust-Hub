@@ -8,11 +8,12 @@ import {
 import { estimateWeight, getMoveRecommendation } from '@/lib/moving-calculator/estimates';
 import { groupInventoryByRoom } from '@/lib/moving-calculator/group-inventory';
 import { generateInventoryPdfBase64 } from '@/lib/moving-calculator/pdf-export';
-import type { Company } from '@/types';
+import { applyShopperBrand, resolveDirectOrShopperBrand } from '@/lib/companies/shopper-brand';
 import {
   resolveShortlistMovers,
   verifiedShortlistNames,
-} from './route';
+} from '@/lib/save-my-move/verified-shortlist';
+import type { Company } from '@/types';
 
 const CALLER_ECHO = 'Caller Echo Van Lines';
 const LIVE_NAME = 'Live Harbor Movers';
@@ -55,6 +56,10 @@ test('held and unpublished slugs stay out of the email and the PDF', async () =>
   const routeSource = readFileSync(new URL('./route.ts', import.meta.url), 'utf8');
   assert.equal(routeSource.includes('body.shortlistNames'), false);
   assert.equal(routeSource.includes('emptyShortlistMoverCard'), false);
+  const exported = [...routeSource.matchAll(/^export\s+(?:async\s+)?(?:function|const)\s+(\w+)/gm)].map(
+    (match) => match[1]
+  );
+  assert.deepEqual(exported, ['runtime', 'POST']);
 
   const live = company({
     id: 'live',
@@ -151,4 +156,178 @@ test('held and unpublished slugs stay out of the email and the PDF', async () =>
   }
   assert.match(html, /\/companies\/live-harbor/);
   assert.match(pdf, /\/companies\/live-harbor/);
+});
+
+const MAYFLOWER_LEGAL = 'AERO MAYFLOWER TRANSIT COMPANY LLC';
+const NAVL_LEGAL = 'NORTH AMERICAN VAN LINES LLC';
+const MAYFLOWER_BRAND = 'Mayflower';
+const NAVL_BRAND = 'North American Van Lines';
+const HELD_MAYFLOWER = 'Held Mayflower Shell';
+const HELD_NAVL = 'Held North American Shell';
+
+function brandRow(
+  slug: string,
+  name: string,
+  usdotNumber: string,
+  publicationState: Company['publicationState']
+): Company {
+  return company({ id: slug, slug, name, usdotNumber, publicationState });
+}
+
+function brandLoad(rows: Map<string, Company>) {
+  return async (slug: string) => {
+    const row = await resolveDirectOrShopperBrand(slug, async (key) => rows.get(key) ?? null);
+    if (!row) return null;
+    return applyShopperBrand(row);
+  };
+}
+
+function surfaces(cards: Awaited<ReturnType<typeof resolveShortlistMovers>>) {
+  const inventory = [
+    { id: 'box', name: 'Medium box', volume: 3, quantity: 2, room: 'Living room' },
+  ];
+  const groupedByRoom = groupInventoryByRoom(inventory);
+  const totalVolume = 6;
+  const recommendation = getMoveRecommendation(totalVolume);
+  const shortlistNames = verifiedShortlistNames(cards);
+  const emailData = {
+    recipientName: 'Taylor',
+    inventoryName: 'Offline inventory',
+    totalVolume,
+    totalWeight: estimateWeight(totalVolume),
+    totalItems: 2,
+    truckSize: recommendation.truck,
+    moveSizeLabel: recommendation.label,
+    movers: recommendation.movers,
+    duration: recommendation.duration,
+    groupedByRoom,
+    pdfAttached: true,
+    shortlistNames,
+    shortlistMovers: cards,
+  };
+  return {
+    shortlistNames,
+    html: buildInventoryReportEmailHtml(emailData),
+    text: buildInventoryReportEmailText(emailData),
+    pdf: Buffer.from(
+      generateInventoryPdfBase64({
+        inventory,
+        groupedByRoom,
+        totalVolume,
+        totalItems: 2,
+        shortlistMovers: cards,
+        inventoryName: 'Offline inventory',
+      }),
+      'base64'
+    ).toString('latin1'),
+  };
+}
+
+test('shopper brand slugs resolve into the email and PDF', async () => {
+  const rows = new Map<string, Company>([
+    ['dot-125563', brandRow('dot-125563', MAYFLOWER_LEGAL, '125563', 'PUBLISHABLE')],
+    ['dot-70851', brandRow('dot-70851', NAVL_LEGAL, '70851', 'PUBLISHABLE')],
+  ]);
+  const cards = await resolveShortlistMovers(
+    ['mayflower-transit', 'north-american-van-lines'],
+    { loadCompany: brandLoad(rows), loadPhones: async () => new Map() }
+  );
+  assert.deepEqual(
+    cards.map((card) => card.slug),
+    ['mayflower-transit', 'north-american-van-lines']
+  );
+  const rendered = surfaces(cards);
+  assert.deepEqual(rendered.shortlistNames, [MAYFLOWER_BRAND, NAVL_BRAND]);
+  for (const surface of [rendered.html, rendered.text, rendered.pdf]) {
+    assert.match(surface, new RegExp(MAYFLOWER_BRAND));
+    assert.match(surface, new RegExp(NAVL_BRAND));
+    assert.match(surface, /\/companies\/mayflower-transit/);
+    assert.match(surface, /\/companies\/north-american-van-lines/);
+    assert.equal(surface.includes(MAYFLOWER_LEGAL), false);
+    assert.equal(surface.includes(NAVL_LEGAL), false);
+    assert.equal(surface.includes(CALLER_ECHO), false);
+  }
+});
+
+test('shopper brand slugs stay out of the email and PDF when held or unpublished', async () => {
+  const unpublished = new Map<string, Company>([
+    ['dot-125563', brandRow('dot-125563', MAYFLOWER_LEGAL, '125563', 'REVIEW_REQUIRED')],
+    ['dot-70851', brandRow('dot-70851', NAVL_LEGAL, '70851', 'REVIEW_REQUIRED')],
+  ]);
+  assert.equal(
+    (await resolveDirectOrShopperBrand('mayflower-transit', async (key) => unpublished.get(key) ?? null))
+      ?.usdotNumber,
+    '125563'
+  );
+  assert.equal(
+    (await resolveDirectOrShopperBrand('north-american-van-lines', async (key) => unpublished.get(key) ?? null))
+      ?.usdotNumber,
+    '70851'
+  );
+  const unpublishedCards = await resolveShortlistMovers(
+    ['mayflower-transit', 'north-american-van-lines'],
+    { loadCompany: brandLoad(unpublished), loadPhones: async () => new Map() }
+  );
+  assert.deepEqual(unpublishedCards, []);
+  const unpublishedSurfaces = surfaces(unpublishedCards);
+  for (const surface of [unpublishedSurfaces.html, unpublishedSurfaces.text, unpublishedSurfaces.pdf]) {
+    assert.equal(surface.includes(MAYFLOWER_BRAND), false);
+    assert.equal(surface.includes(NAVL_BRAND), false);
+    assert.equal(surface.includes(MAYFLOWER_LEGAL), false);
+    assert.equal(surface.includes(NAVL_LEGAL), false);
+    assert.equal(surface.includes('/companies/mayflower-transit'), false);
+    assert.equal(surface.includes('/companies/north-american-van-lines'), false);
+  }
+
+  const heldDirect = new Map<string, Company>([
+    ['mayflower-transit', brandRow('mayflower-transit', HELD_MAYFLOWER, '72029', 'PUBLISHABLE')],
+    [
+      'north-american-van-lines',
+      brandRow('north-american-van-lines', HELD_NAVL, '173472', 'PUBLISHABLE'),
+    ],
+    ['dot-125563', brandRow('dot-125563', MAYFLOWER_LEGAL, '125563', 'PUBLISHABLE')],
+    ['dot-70851', brandRow('dot-70851', NAVL_LEGAL, '70851', 'PUBLISHABLE')],
+  ]);
+  const heldCards = await resolveShortlistMovers(
+    ['mayflower-transit', 'north-american-van-lines'],
+    { loadCompany: brandLoad(heldDirect), loadPhones: async () => new Map() }
+  );
+  assert.deepEqual(heldCards, []);
+  const heldSurfaces = surfaces(heldCards);
+  for (const surface of [heldSurfaces.html, heldSurfaces.text, heldSurfaces.pdf]) {
+    assert.equal(surface.includes(HELD_MAYFLOWER), false);
+    assert.equal(surface.includes(HELD_NAVL), false);
+    assert.equal(surface.includes(MAYFLOWER_BRAND), false);
+    assert.equal(surface.includes(NAVL_BRAND), false);
+    assert.equal(surface.includes('/companies/mayflower-transit'), false);
+    assert.equal(surface.includes('/companies/north-american-van-lines'), false);
+  }
+
+  const mismatched = new Map<string, Company>([
+    ['dot-125563', brandRow('dot-125563', HELD_MAYFLOWER, '72029', 'PUBLISHABLE')],
+    ['dot-70851', brandRow('dot-70851', HELD_NAVL, '173472', 'PUBLISHABLE')],
+  ]);
+  assert.equal(
+    await resolveDirectOrShopperBrand('mayflower-transit', async (key) => mismatched.get(key) ?? null),
+    undefined
+  );
+  assert.equal(
+    await resolveDirectOrShopperBrand(
+      'north-american-van-lines',
+      async (key) => mismatched.get(key) ?? null
+    ),
+    undefined
+  );
+  const mismatchedCards = await resolveShortlistMovers(
+    ['mayflower-transit', 'north-american-van-lines'],
+    { loadCompany: brandLoad(mismatched), loadPhones: async () => new Map() }
+  );
+  assert.deepEqual(mismatchedCards, []);
+  const mismatchedSurfaces = surfaces(mismatchedCards);
+  for (const surface of [mismatchedSurfaces.html, mismatchedSurfaces.text, mismatchedSurfaces.pdf]) {
+    assert.equal(surface.includes(HELD_MAYFLOWER), false);
+    assert.equal(surface.includes(HELD_NAVL), false);
+    assert.equal(surface.includes(MAYFLOWER_BRAND), false);
+    assert.equal(surface.includes(NAVL_BRAND), false);
+  }
 });
