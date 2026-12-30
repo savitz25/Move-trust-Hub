@@ -28,6 +28,8 @@ import { clearQuoteCheckOnAccountExit, handleMoveAuthIdentity } from '@/lib/my-m
 import { cloudListMatchesTab, uploadStopped } from '@/lib/my-move-plan/account-upload';
 import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
+  ACTIVE_PLAN_ID_KEY,
+  PLAN_LIBRARY_KEY,
   archiveLocalPlan,
   buildPlanName,
   deleteLocalPlan,
@@ -49,7 +51,7 @@ import {
   saveDevicePlanAfterAccount,
 } from '@/lib/my-move-plan/account-write-order';
 import { localPlansToInsert } from '@/lib/my-move-plan/plan-sync';
-import { loadMyMovePlan, MOVE_VIEWER_EVENT, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { loadMyMovePlan, MOVE_VIEWER_EVENT, MY_MOVE_PLAN_EVENT, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { planWorkspaceHref } from '@/lib/my-move-plan/return-path';
 import {
   archiveCloudMovePlanAction,
@@ -69,6 +71,21 @@ type Props = {
   /** Optional: notify parent when plan count is known (for layout hierarchy). */
   onPlanCount?: (count: number) => void;
 };
+
+function planCardsMatch(prev: MovePlanRecord[], next: MovePlanRecord[]): boolean {
+  if (prev.length !== next.length) return false;
+  return prev.every((record, index) => {
+    const other = next[index];
+    return record.id === other.id
+      && record.archived === other.archived
+      && record.name === other.name
+      && JSON.stringify(record.plan.shortlist) === JSON.stringify(other.plan.shortlist)
+      && JSON.stringify(record.plan.inventory) === JSON.stringify(other.plan.inventory)
+      && record.plan.fromPlace?.label === other.plan.fromPlace?.label
+      && record.plan.toPlace?.label === other.plan.toPlace?.label
+      && record.plan.drivingMiles === other.plan.drivingMiles;
+  });
+}
 
 export function MyMoveReports({ compact = false, onPlanCount }: Props) {
   const router = useRouter();
@@ -91,6 +108,39 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
     refresh();
     setHydrated(true);
   }, [refresh]);
+
+  // Re-read the library when the wizard saves. Read-only: do not snapshot or write,
+  // or the plan-changed event would fire again.
+  useEffect(() => {
+    let cancelled = false;
+    const readLibrary = () => {
+      // The plan event also reloads the open workspace. Update the card after
+      // that save finishes, and never write the library from this listener.
+      queueMicrotask(() => {
+        if (cancelled) return;
+        const next = listLocalPlans({ includeArchived: showArchived });
+        setPlans((prev) => (planCardsMatch(prev, next) ? prev : next));
+      });
+    };
+    const onStorage = (event: StorageEvent) => {
+      if (
+        event.key !== null &&
+        event.key !== PLAN_LIBRARY_KEY &&
+        event.key !== ACTIVE_PLAN_ID_KEY &&
+        !event.key.startsWith(`${PLAN_LIBRARY_KEY}::`)
+      ) {
+        return;
+      }
+      readLibrary();
+    };
+    window.addEventListener(MY_MOVE_PLAN_EVENT, readLibrary);
+    window.addEventListener('storage', onStorage);
+    return () => {
+      cancelled = true;
+      window.removeEventListener(MY_MOVE_PLAN_EVENT, readLibrary);
+      window.removeEventListener('storage', onStorage);
+    };
+  }, [showArchived]);
 
   useEffect(() => {
     const onViewer = () => {
