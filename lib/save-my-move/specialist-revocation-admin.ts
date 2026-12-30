@@ -2,7 +2,11 @@ import "server-only";
 
 import { randomUUID } from "node:crypto";
 
+import { createServerClient } from "@supabase/ssr";
+import type { EmailOtpType } from "@supabase/supabase-js";
+
 import { createAdminClient } from "@/lib/supabase/admin";
+import { getSupabaseAnonKey, getSupabaseUrl } from "@/lib/supabase/config";
 import { provisionSpecialist } from "@/lib/save-my-move/provision-specialist";
 import {
   appMetadataWriteForGoTrueMerge,
@@ -17,6 +21,7 @@ import {
   tombstoneConsumeDecision,
 } from "@/lib/save-my-move/linked-account-deletion";
 import type { ProductionConsumePorts } from "@/lib/save-my-move/specialist-identity-production";
+import type { ConsumeSessionIssuePorts, SessionCookie } from "@/lib/save-my-move/specialist-identity-session";
 
 const PRODUCTION_MOVE_AUDIENCE = "https://www.movetrusthub.com";
 
@@ -51,7 +56,10 @@ type Admin = {
   rpc: (fn: string, args: Record<string, unknown>) => Promise<{ data?: unknown; error: { message?: string; code?: string } | null }>;
   auth: {
     admin: {
-      getUserById: (id: string) => Promise<{ data: { user: { app_metadata?: Record<string, unknown> } | null }; error: { message?: string } | null }>;
+      getUserById: (id: string) => Promise<{
+        data: { user: { id?: string; email?: string; app_metadata?: Record<string, unknown> } | null };
+        error: { message?: string } | null;
+      }>;
       updateUserById: (id: string, attrs: { app_metadata: Record<string, unknown> }) => Promise<{ error: { message?: string } | null }>;
       createUser: (attrs: {
         email: string;
@@ -59,6 +67,13 @@ type Admin = {
         app_metadata: Record<string, unknown>;
       }) => Promise<{ data: { user: { id: string } | null }; error: { message?: string; code?: string } | null }>;
       deleteUser: (id: string) => Promise<{ error: { message?: string } | null }>;
+      generateLink: (attrs: {
+        type: "magiclink";
+        email: string;
+      }) => Promise<{
+        data: { user?: { id?: string; app_metadata?: Record<string, unknown> } | null; properties?: { hashed_token?: string; verification_type?: string } } | null;
+        error: { message?: string } | null;
+      }>;
     };
   };
 };
@@ -278,7 +293,7 @@ export function productionConsumePorts(): ProductionConsumePorts {
             const created = await admin.auth.admin.createUser({
               email,
               email_confirm: true,
-              app_metadata: { mth_provision_ask_sub: subject },
+              app_metadata: { mth_provision_ask_sub: subject, session_generation: 0 },
             });
             if (created.error || !created.data.user?.id) {
               const message = created.error?.message ?? "";
@@ -319,6 +334,106 @@ export function productionConsumePorts(): ProductionConsumePorts {
       if (error?.code === "23505") return "replay";
       if (error || !Array.isArray(data) || data.length !== 1) return "error";
       return "new";
+    },
+  };
+}
+
+/**
+ * Standard GoTrue generateLink + verifyOtp session after a successful redeem.
+ * Revoked and tombstoned links are refused here so cookies are never set.
+ */
+export function productionSessionIssuePorts(): ConsumeSessionIssuePorts {
+  const admin = createAdminClient() as unknown as Admin;
+  return {
+    async loadActiveLink(askSub) {
+      const subject = await lookupNormalized(
+        admin,
+        "consumer_identity_tombstones",
+        "ask_sub_key",
+        "ask_sub",
+        askSub,
+      );
+      if (subject.error) {
+        if (!isMissingDbRelation(subject.error, "consumer_identity_tombstones") && !isMissingIdentityColumn(subject.error)) {
+          return { ok: false, reason: "error" };
+        }
+      } else if (subject.data) {
+        return { ok: false, reason: "tombstoned" };
+      }
+      const found = await admin.from("consumer_identity_links")
+        .select("ask_sub, move_user_id, method, session_generation, revoked_at")
+        .eq("ask_sub", askSub)
+        .maybeSingle();
+      if (found.error) return { ok: false, reason: "error" };
+      if (!found.data || typeof found.data !== "object") return { ok: false, reason: "missing" };
+      const row = found.data as Record<string, unknown>;
+      if (typeof row.revoked_at === "string" && row.revoked_at.length > 0) {
+        return { ok: false, reason: "revoked" };
+      }
+      const moveUserId = typeof row.move_user_id === "string" ? row.move_user_id : "";
+      const sessionGeneration = typeof row.session_generation === "number"
+        ? row.session_generation
+        : Number(row.session_generation);
+      if (!moveUserId || !Number.isInteger(sessionGeneration)) return { ok: false, reason: "error" };
+      const user = await admin.auth.admin.getUserById(moveUserId);
+      if (user.error || !user.data.user) return { ok: false, reason: "error" };
+      return {
+        ok: true,
+        link: {
+          moveUserId,
+          sessionGeneration,
+          appMetadata: user.data.user.app_metadata ?? {},
+        },
+      };
+    },
+    async writeAppMetadata(moveUserId, metadata) {
+      const { error } = await admin.auth.admin.updateUserById(moveUserId, {
+        app_metadata: appMetadataWriteForGoTrueMerge(metadata),
+      });
+      return error ? "error" : "ok";
+    },
+    async mintAndVerify({ moveUserId, sessionGeneration }) {
+      const url = getSupabaseUrl();
+      const anon = getSupabaseAnonKey();
+      if (!url || !anon) return { ok: false };
+      const user = await admin.auth.admin.getUserById(moveUserId);
+      const email = user.data.user?.email;
+      if (user.error || !email) return { ok: false };
+      const minted = await admin.auth.admin.generateLink({ type: "magiclink", email });
+      const tokenHash = minted.data?.properties?.hashed_token;
+      const verificationType = minted.data?.properties?.verification_type || "magiclink";
+      if (minted.error || !tokenHash) return { ok: false };
+      const cookies: SessionCookie[] = [];
+      const supabase = createServerClient(url, anon, {
+        cookies: {
+          getAll: () => [],
+          setAll(cookiesToSet) {
+            for (const cookie of cookiesToSet) {
+              cookies.push({
+                name: cookie.name,
+                value: cookie.value,
+                options: cookie.options as Record<string, unknown> | undefined,
+              });
+            }
+          },
+        },
+      });
+      const type = verificationType as EmailOtpType;
+      let verified = await supabase.auth.verifyOtp({ type, token_hash: tokenHash });
+      if (verified.error && type !== "email") {
+        verified = await supabase.auth.verifyOtp({ type: "email", token_hash: tokenHash });
+      }
+      if (verified.error) return { ok: false };
+      const sessionUser = (await supabase.auth.getUser()).data.user ?? verified.data.user;
+      if (!sessionUser || sessionUser.id !== moveUserId) return { ok: false };
+      const raw = sessionUser.app_metadata?.session_generation;
+      const claimed = typeof raw === "number" && Number.isInteger(raw)
+        ? raw
+        : typeof raw === "string" && /^[0-9]+$/.test(raw)
+          ? Number(raw)
+          : null;
+      if (claimed !== sessionGeneration) return { ok: false };
+      return { ok: true, cookies, userId: sessionUser.id, sessionGeneration };
     },
   };
 }

@@ -264,9 +264,13 @@ test("production redeem provisions through the existing flow and does not read a
   assert.match(consume, /mth_auth_email_exists/);
   assert.match(consume, /mth_acquire_provision_lease/);
   assert.match(consume, /mth_link_new_specialist_account/);
+  assert.match(consume, /session_generation: 0/);
+  assert.match(consume, /productionSessionIssuePorts/);
+  assert.match(consume, /generateLink/);
   assert.doesNotMatch(consume, /from\(["']auth\.users["']\)/);
   assert.doesNotMatch(consume, /SELECT[\s\S]{0,80}auth\.users/i);
   const route = readFileSync(new URL("../../app/api/specialist-identity/consume/route.ts", import.meta.url), "utf8");
   assert.equal(route.includes("Date.now()"), true);
   assert.equal(route.includes("centralSessionExpiresAt"), false);
+  assert.equal(route.includes("issueConsumeSession"), true);
 });

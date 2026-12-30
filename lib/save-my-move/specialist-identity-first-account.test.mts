@@ -5,9 +5,9 @@
 import assert from "node:assert/strict";
 import { execFileSync, spawn, spawnSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { delimiter, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
 import pg from "pg";
@@ -64,13 +64,53 @@ TO service_role;
 
 type PgClient = pg.Client;
 
-function postgresBin(): string {
+function pgName(name: string): string {
+  return process.platform === "win32" ? `${name}.exe` : name;
+}
+
+function dirHasPostgres(dir: string): boolean {
+  return existsSync(join(dir, pgName("initdb"))) && existsSync(join(dir, pgName("pg_ctl")));
+}
+
+function locatePostgresBin(): string | null {
+  for (const dir of (process.env.PATH ?? "").split(delimiter)) {
+    if (dir && dirHasPostgres(dir)) return dir;
+  }
+  if (process.platform !== "win32") {
+    try {
+      if (existsSync("/usr/lib/postgresql")) {
+        for (const version of readdirSync("/usr/lib/postgresql").sort().reverse()) {
+          const dir = `/usr/lib/postgresql/${version}/bin`;
+          if (dirHasPostgres(dir)) return dir;
+        }
+      }
+    } catch {
+      // No Debian/Ubuntu clustered layout.
+    }
+    for (const version of ["17", "16", "15"]) {
+      for (const dir of [
+        `/usr/pgsql-${version}/bin`,
+        `/opt/homebrew/opt/postgresql@${version}/bin`,
+        `/usr/local/opt/postgresql@${version}/bin`,
+      ]) {
+        if (dirHasPostgres(dir)) return dir;
+      }
+    }
+    for (const dir of ["/opt/homebrew/opt/postgresql/bin", "/usr/local/opt/postgresql/bin"]) {
+      if (dirHasPostgres(dir)) return dir;
+    }
+  }
   for (const version of ["17", "16", "15"]) {
     const dir = `C:\\Program Files\\PostgreSQL\\${version}\\bin`;
-    if (existsSync(join(dir, "initdb.exe"))) return dir;
+    if (dirHasPostgres(dir)) return dir;
   }
-  throw new Error("local_postgres_bin_missing");
+  return null;
 }
+
+const POSTGRES_BIN = locatePostgresBin();
+const POSTGRES_SKIP = POSTGRES_BIN
+  ? false
+  : "local postgres binaries not found on PATH, /usr/lib/postgresql/*/bin, or C:\\Program Files\\PostgreSQL";
 
 function localEnv(): NodeJS.ProcessEnv {
   const env = { ...process.env };
@@ -96,9 +136,9 @@ function run(bin: string, args: string[], env: NodeJS.ProcessEnv): Promise<void>
   });
 }
 
-function connect(database: string): PgClient {
+function connect(database: string, socketDir: string | null): PgClient {
   return new pg.Client({
-    host: "127.0.0.1",
+    host: socketDir ?? "127.0.0.1",
     port: PORT,
     user: "postgres",
     database,
@@ -184,14 +224,16 @@ function specialistDeps(service: PgClient, admin: PgClient, email: string): Prov
   };
 }
 
-test("first-time continuation satisfies the real identity constraints on disposable local postgres", { timeout: 180_000 }, async () => {
-  const bin = postgresBin();
+test("first-time continuation satisfies the real identity constraints on disposable local postgres", { timeout: 180_000, skip: POSTGRES_SKIP }, async () => {
+  const bin = POSTGRES_BIN;
+  if (!bin) return;
   const env = localEnv();
   const dataDir = mkdtempSync(join(tmpdir(), "mth-gate4-"));
+  const socketDir = process.platform === "win32" ? null : dataDir;
   const clients: PgClient[] = [];
   let started = false;
   const open = async (database: string) => {
-    const client = connect(database);
+    const client = connect(database, socketDir);
     clients.push(client);
     await client.connect();
     await client.query("SET statement_timeout = '20s'");
@@ -199,10 +241,13 @@ test("first-time continuation satisfies the real identity constraints on disposa
     return client;
   };
   try {
-    await run(join(bin, "initdb.exe"), ["-D", dataDir, "-U", "postgres", "-A", "trust", "--encoding=UTF8"], env);
-    const hbaPath = join(dataDir, "pg_hba.conf");
-    writeFileSync(hbaPath, readFileSync(hbaPath, "utf8").replace(/^(host\s+\S+\s+\S+\s+\S+\s+)\S+/gm, "$1trust"));
-    await run(join(bin, "pg_ctl.exe"), ["-D", dataDir, "-l", join(dataDir, "server.log"), "-w", "-t", "30", "start", "-o", `-p ${PORT} -h 127.0.0.1`], env);
+    await run(join(bin, pgName("initdb")), ["-D", dataDir, "-U", "postgres", "-A", "trust", "--encoding=UTF8"], env);
+    writeFileSync(
+      join(dataDir, "pg_hba.conf"),
+      ["local all all trust", "host all all 127.0.0.1/32 trust", "host all all ::1/128 trust"].join("\n") + "\n",
+    );
+    const listen = socketDir ? `-p ${PORT} -k "${socketDir}"` : `-p ${PORT} -h 127.0.0.1`;
+    await run(join(bin, pgName("pg_ctl")), ["-D", dataDir, "-l", join(dataDir, "server.log"), "-w", "-t", "30", "start", "-o", listen], env);
     started = true;
 
     const adminDb = await open("postgres");
@@ -365,8 +410,17 @@ test("first-time continuation satisfies the real identity constraints on disposa
       }
     }));
     if (started) {
-      spawnSync(join(bin, "pg_ctl.exe"), ["-D", dataDir, "-m", "fast", "-w", "stop"], { env, stdio: "ignore" });
+      spawnSync(join(bin, pgName("pg_ctl")), ["-D", dataDir, "-m", "fast", "-w", "stop"], { env, stdio: "ignore" });
     }
     rmSync(dataDir, { recursive: true, force: true });
+  }
+});
+
+test("missing local postgres binaries skip with an explicit locator reason", () => {
+  assert.equal(POSTGRES_SKIP === false || typeof POSTGRES_SKIP === "string", true);
+  if (typeof POSTGRES_SKIP === "string") {
+    assert.match(POSTGRES_SKIP, /PATH/);
+    assert.match(POSTGRES_SKIP, /usr\/lib\/postgresql/);
+    assert.equal(POSTGRES_SKIP.includes("local_postgres_bin_missing"), false);
   }
 });
