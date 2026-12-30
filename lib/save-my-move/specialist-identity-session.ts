@@ -64,6 +64,91 @@ function authCookiesFrom(cookies: SessionCookie[]): SessionCookie[] {
   return cookies.filter((cookie) => allowed.has(cookie.name) && cookie.value.length > 0);
 }
 
+/** Unchunked `sb-<ref>-auth-token` and chunked `.0`, `.1`, … variants. */
+const AUTH_TOKEN_COOKIE = /^sb-[^-]+-auth-token(?:\.\d+)?$/;
+const AUTH_CODE_VERIFIER_COOKIE = /^sb-[^-]+-auth-token-code-verifier$/;
+
+export const EXPIRE_CONSUME_AUTH_COOKIE = {
+  path: "/",
+  maxAge: 0,
+  httpOnly: true,
+  sameSite: "lax" as const,
+  secure: true,
+};
+
+export function isConsumeAuthCookieName(name: string): boolean {
+  return AUTH_TOKEN_COOKIE.test(name) || AUTH_CODE_VERIFIER_COOKIE.test(name);
+}
+
+export function requestCookieNames(cookieHeader: string | null | undefined): string[] {
+  if (!cookieHeader) return [];
+  return cookieHeader
+    .split(";")
+    .map((part) => part.trim().split("=")[0] ?? "")
+    .filter((name) => name.length > 0);
+}
+
+export function leftoverConsumeAuthCookieNames(
+  incomingNames: readonly string[],
+  issuedNames: readonly string[],
+): string[] {
+  const keep = new Set(issuedNames);
+  const seen = new Set<string>();
+  const leftover: string[] = [];
+  for (const name of incomingNames) {
+    if (!isConsumeAuthCookieName(name) || keep.has(name) || seen.has(name)) continue;
+    seen.add(name);
+    leftover.push(name);
+  }
+  return leftover;
+}
+
+export function serializeConsumeSetCookie(cookie: SessionCookie): string {
+  const options = cookie.options ?? {};
+  const sameSiteRaw = options.sameSite;
+  const sameSite =
+    sameSiteRaw === true
+      ? "strict"
+      : sameSiteRaw === false
+        ? undefined
+        : ((sameSiteRaw as "lax" | "strict" | "none" | undefined) ?? "lax");
+  const parts = [`${cookie.name}=${cookie.value}`];
+  parts.push(`Path=${typeof options.path === "string" ? options.path : "/"}`);
+  if (sameSite) parts.push(`SameSite=${sameSite}`);
+  if (options.secure !== false) parts.push("Secure");
+  if (options.httpOnly !== false) parts.push("HttpOnly");
+  if (typeof options.maxAge === "number") parts.push(`Max-Age=${options.maxAge}`);
+  return parts.join("; ");
+}
+
+/**
+ * Cookies to attach on a consume response. Failure and proof statuses
+ * return an empty list so leftover Account A cookies stay untouched.
+ * On 200, leftover `sb-*-auth-token*` names that are not in the new
+ * session are expired so unchunked/chunked replacements cannot bleed.
+ */
+export function consumeSetCookies(input: {
+  status: number;
+  incomingNames: readonly string[];
+  issued: ConsumeSessionIssueResult;
+}): SessionCookie[] {
+  if (input.status !== 200 || !input.issued.issued) return [];
+  const issued = authCookiesFrom(input.issued.cookies);
+  if (issued.length === 0) return [];
+  const leftovers = leftoverConsumeAuthCookieNames(
+    input.incomingNames,
+    issued.map((cookie) => cookie.name),
+  );
+  return [
+    ...issued,
+    ...leftovers.map((name) => ({
+      name,
+      value: "",
+      options: { ...EXPIRE_CONSUME_AUTH_COOKIE },
+    })),
+  ];
+}
+
 export async function issueConsumeSession(
   redeem: { status: number; body: Record<string, unknown> },
   ports: ConsumeSessionIssuePorts,

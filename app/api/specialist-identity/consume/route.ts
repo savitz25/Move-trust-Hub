@@ -1,6 +1,10 @@
 import { NextResponse } from 'next/server';
 
-import { supabaseAuthCookieNames } from '@/lib/supabase/auth-cookies';
+import {
+  consumeSetCookies,
+  issueConsumeSession,
+  requestCookieNames,
+} from '@/lib/save-my-move/specialist-identity-session';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -54,15 +58,17 @@ export async function POST(request: Request) {
     if (result.status !== 200) {
       return json(result.body, result.status);
     }
-    const { issueConsumeSession } = await import('@/lib/save-my-move/specialist-identity-session');
     const issued = await issueConsumeSession(result, productionSessionIssuePorts());
     if (!issued.issued) {
       return json({ ok: false, reason: 'session_unavailable' }, 503);
     }
     const response = json(result.body, 200);
-    for (const name of supabaseAuthCookieNames(issued.cookies.map((cookie) => cookie.name))) {
-      const cookie = issued.cookies.find((item) => item.name === name);
-      if (cookie) applyCookie(response, cookie.name, cookie.value, cookie.options);
+    for (const cookie of consumeSetCookies({
+      status: 200,
+      incomingNames: requestCookieNames(request.headers.get('cookie')),
+      issued,
+    })) {
+      applyCookie(response, cookie.name, cookie.value, cookie.options);
     }
     return response;
   } catch {
