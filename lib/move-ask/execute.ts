@@ -241,6 +241,7 @@ function askRowAuditFields(row: CompanyRow) {
     saferHhgAuditCategory: audit?.category ?? null,
     saferHhgAuditOutOfService: audit?.outOfService ?? null,
     saferHhgAuditLookedUpAt: audit?.lookedUpAt ?? null,
+    saferHhgAuditUsdotStatus: audit?.usdotStatus ?? null,
   };
 }
 

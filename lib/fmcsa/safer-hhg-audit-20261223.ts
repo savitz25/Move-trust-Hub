@@ -56,6 +56,7 @@ export function bundledSaferHhgAudit(usdot: string | null | undefined): SaferHhg
     usdot: key,
     lookedUpAt,
     saferDataAsOf,
+    usdotStatus: usdotStatus && usdotStatus !== 'None' ? usdotStatus : null,
   };
 }
 

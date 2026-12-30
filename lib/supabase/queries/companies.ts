@@ -234,7 +234,13 @@ function saferHhgAuditFields(
   usdot: string | null | undefined,
   rawMatchesCanonical: boolean,
   listing?: { name?: string | null; fmcsaLegalName?: string | null }
-): Pick<Company, 'saferHhgAuditCategory' | 'saferHhgAuditOutOfService' | 'saferHhgAuditLookedUpAt'> {
+): Pick<
+  Company,
+  | 'saferHhgAuditCategory'
+  | 'saferHhgAuditOutOfService'
+  | 'saferHhgAuditLookedUpAt'
+  | 'saferHhgAuditUsdotStatus'
+> {
   // No stored audit: the bundled Dec 23 SAFER audit, for this USDOT's own business only
   // (MOVE-GOOGLE-SEO-RECOVERY-001).
   const audit = saferHhgAuditForRow({ usdot, fmcsaRaw: raw, ...listing });
@@ -244,12 +250,14 @@ function saferHhgAuditFields(
       saferHhgAuditCategory: SAFER_HHG_AUDIT_UNVERIFIED,
       saferHhgAuditOutOfService: false,
       saferHhgAuditLookedUpAt: null,
+      saferHhgAuditUsdotStatus: null,
     };
   }
   return {
     saferHhgAuditCategory: audit?.category ?? null,
     saferHhgAuditOutOfService: audit?.outOfService === true,
     saferHhgAuditLookedUpAt: audit?.lookedUpAt ?? audit?.saferDataAsOf ?? null,
+    saferHhgAuditUsdotStatus: audit?.usdotStatus ?? null,
   };
 }
 

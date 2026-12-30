@@ -32,6 +32,23 @@ export const AUTO_TRANSPORT_PROFILE_REDIRECTS: readonly AutoTransportProfileRedi
 
 const REDIRECTED = new Set(AUTO_TRANSPORT_PROFILE_REDIRECTS.map((row) => row.slug));
 
+/**
+ * Deferred name-only matches. Their pages returned HTTP 500 in production; they are not
+ * redirected (no verified identity) and not listed. The route answers 404, noindex, instead.
+ */
+export const UNRESOLVED_AUTO_TRANSPORT_SLUGS: readonly string[] = [
+  'mercury-auto-transport',
+  'nexus-auto-transport',
+  'roadrunner-auto-transport',
+  'uship',
+];
+
+const UNRESOLVED = new Set(UNRESOLVED_AUTO_TRANSPORT_SLUGS);
+
+export function isUnresolvedAutoTransportSlug(slug: string | null | undefined): boolean {
+  return UNRESOLVED.has((slug || '').trim().toLowerCase());
+}
+
 export function isRedirectedAutoTransportSlug(slug: string | null | undefined): boolean {
   return REDIRECTED.has((slug || '').trim().toLowerCase());
 }

@@ -212,6 +212,7 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
         ? directory.saferHhgAuditOutOfService === true
         : undefined,
     saferHhgAuditLookedUpAt: directory.saferHhgAuditLookedUpAt ?? null,
+    saferHhgAuditUsdotStatus: directory.saferHhgAuditUsdotStatus ?? null,
     // The live row is a matched record, whatever the catalog side says.
     catalogListingOnly: undefined,
     publicationState:

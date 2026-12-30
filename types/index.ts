@@ -142,6 +142,8 @@ export interface Company {
   saferHhgAuditOutOfService?: boolean;
   /** When the SAFER HHG audit looked this USDOT up (its own retrieval time). */
   saferHhgAuditLookedUpAt?: string | null;
+  /** SAFER USDOT status the audit recorded. Server-side; not in the public payload. */
+  saferHhgAuditUsdotStatus?: string | null;
   /** false when the stored record had no coverage value and `coverage` is a display default. */
   coverageListed?: boolean;
   bbbRating: 'A+' | 'A' | 'A-' | 'B+' | 'B' | 'B-' | 'C+' | 'C' | 'C-' | 'D+' | 'D' | 'D-' | 'F' | 'NR';

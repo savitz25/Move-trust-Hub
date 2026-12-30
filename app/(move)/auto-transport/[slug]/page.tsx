@@ -28,6 +28,7 @@ import { ArrowLeft, ExternalLink, ShieldCheck } from 'lucide-react';
 import { formatCompanyTenureLine } from '@/lib/directory/normalize-company';
 import { regulatoryCopyForProvider } from '@/lib/provider/copy';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
+import { isUnresolvedAutoTransportSlug } from '@/lib/seo/auto-transport-profile-redirects';
 
 
 interface Props {
@@ -36,6 +37,10 @@ interface Props {
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
+  // Deferred unresolved pages: a deliberate 404, noindex, before any data load.
+  if (isUnresolvedAutoTransportSlug(slug)) {
+    return { title: 'Company Not Found', robots: { index: false, follow: true } };
+  }
   const company = await getAutoTransportBySlugAsync(slug);
   if (!company) return { title: 'Company Not Found' };
 
@@ -55,6 +60,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function AutoTransportProfilePage({ params }: Props) {
   const { slug } = await params;
+  if (isUnresolvedAutoTransportSlug(slug)) notFound();
   const company = await getAutoTransportBySlugAsync(slug);
 
   if (!company) notFound();

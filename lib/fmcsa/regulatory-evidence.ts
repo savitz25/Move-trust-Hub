@@ -77,6 +77,13 @@ export type RegulatoryEvidence = {
   interstateHhgAuthorityDetail: string;
   /** Service-coverage copy the SAFER audit requires, or null to keep the stored coverage. */
   saferAuditCoverage: string | null;
+  /**
+   * Out-of-service and USDOT status under the evidence that governs. The stored values, unless a
+   * fresh identity-matched SAFER audit reports the USDOT ACTIVE with no order (clears a
+   * superseded flag) or reports an out-of-service order (sets it).
+   */
+  outOfService: boolean | null;
+  usdotStatus: Company['usdotStatus'];
   serviceScope: Company['serviceScope'];
   authorityActive: boolean | null;
   authorityStatusText: string;
@@ -128,6 +135,8 @@ export type RegulatoryEvidenceInput = {
   saferHhgAuditCategory?: string | null;
   saferHhgAuditOutOfService?: boolean | null;
   saferHhgAuditLookedUpAt?: string | null;
+  /** SAFER USDOT status the audit recorded (server-side). */
+  saferHhgAuditUsdotStatus?: string | null;
 };
 
 export const SAFER_AUDIT_COVERAGE = {
@@ -140,6 +149,8 @@ export const SAFER_AUDIT_COVERAGE = {
 type SaferAuditDecision = {
   category: string;
   outOfService: boolean;
+  /** SAFER explicitly reported the USDOT ACTIVE, with no out-of-service order. */
+  reportsActive: boolean;
   checkedLabel: string;
 };
 
@@ -154,9 +165,12 @@ function freshSaferAudit(input: RegulatoryEvidenceInput): SaferAuditDecision | n
   if (Number.isNaN(lookedUp)) return null;
   const checked = input.fmcsaLastChecked ? Date.parse(input.fmcsaLastChecked) : NaN;
   if (!Number.isNaN(checked) && checked > lookedUp) return null;
+  const outOfService = input.saferHhgAuditOutOfService === true;
   return {
     category,
-    outOfService: input.saferHhgAuditOutOfService === true,
+    outOfService,
+    reportsActive:
+      !outOfService && /^active$/i.test((input.saferHhgAuditUsdotStatus ?? '').trim()),
     checkedLabel: formatObservedDay(input.saferHhgAuditLookedUpAt) ?? 'an unrecorded date',
   };
 }
@@ -714,6 +728,22 @@ export function resolveRegulatoryEvidence(
   const audit = snapshot ? null : freshSaferAudit(input);
   let auditDetail: string | null = null;
   let saferAuditCoverage: string | null = null;
+  let outOfService: boolean | null =
+    input.outOfService === true || input.outOfService === false ? input.outOfService : null;
+  let governedUsdotStatus = (stringOrNull(input.usdotStatus)?.toUpperCase() ?? null) as Company['usdotStatus'];
+  if (audit?.outOfService) {
+    outOfService = true;
+    governedUsdotStatus = 'OUT OF SERVICE';
+  } else if (audit?.reportsActive) {
+    // Dated, identity-matched SAFER evidence newer than the stored check: a stored
+    // out-of-service flag or status it contradicts is superseded. Authority is not granted here.
+    if (outOfService === true && authorityStatusText === 'Out-of-service order reported') {
+      authorityStatusText = 'Authority status unknown';
+      if (authorityActive === false) authorityActive = null;
+    }
+    outOfService = false;
+    governedUsdotStatus = 'ACTIVE';
+  }
   if (audit) {
     const checked = `SAFER household-goods check, ${audit.checkedLabel}`;
     const clearInactiveHeadline = () => {
@@ -847,6 +877,8 @@ export function resolveRegulatoryEvidence(
     interstateHhgAuthorityLabel,
     interstateHhgAuthorityDetail,
     saferAuditCoverage,
+    outOfService,
+    usdotStatus: interstateHhg === 'inactive' ? 'INACTIVE' : governedUsdotStatus,
     serviceScope,
     authorityActive,
     authorityStatusText,
@@ -907,6 +939,7 @@ export function resolveRegulatoryEvidenceFromCompany(
     saferHhgAuditCategory: company.saferHhgAuditCategory,
     saferHhgAuditOutOfService: company.saferHhgAuditOutOfService,
     saferHhgAuditLookedUpAt: company.saferHhgAuditLookedUpAt,
+    saferHhgAuditUsdotStatus: company.saferHhgAuditUsdotStatus,
   });
   const precomputed = company.interstateHhgAuthority;
   if (
@@ -959,8 +992,9 @@ export function applyRegulatoryEvidenceToCompany<T extends Company>(company: T):
     fmcsaSafetyRating: evidence.safetyRating,
     // The resolver's answer, unknown included. A stored flag never fills it in.
     authorityActive: evidence.authorityActive,
-    usdotStatus:
-      evidence.interstateHhgAuthority === 'inactive' ? 'INACTIVE' : company.usdotStatus,
+    usdotStatus: evidence.usdotStatus ?? company.usdotStatus,
+    // The governing evidence's out-of-service answer; a superseded stored flag is not kept.
+    outOfService: evidence.outOfService ?? company.outOfService,
     interstateHhgAuthority: evidence.interstateHhgAuthority,
     coverage: coverageCopyForRegulatoryEvidence(company.coverage, evidence) as T['coverage'],
     powerUnits: evidence.powerUnits ?? company.powerUnits ?? null,

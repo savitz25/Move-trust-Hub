@@ -30,7 +30,10 @@ import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
 import { isIndexDeskNoindexCityHub } from '@/lib/seo/moving-to-index-desk';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
 import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
-import { isRedirectedAutoTransportSlug } from '@/lib/seo/auto-transport-profile-redirects';
+import {
+  isRedirectedAutoTransportSlug,
+  isUnresolvedAutoTransportSlug,
+} from '@/lib/seo/auto-transport-profile-redirects';
 import { readProfileSitemapRows, type ProfileSitemapPage } from '@/lib/seo/profile-sitemap-rows';
 import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 
@@ -243,9 +246,15 @@ async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
       priority: getCityHubSitemapPriority(market.priority, market.slug),
     }));
 
-  // Redirected duplicates (MOVE-GOOGLE-SEO-RECOVERY-001) are not listed: a sitemap URL must resolve.
+  // Redirected duplicates and deferred unresolved pages (MOVE-GOOGLE-SEO-RECOVERY-001) are not
+  // listed: a sitemap URL must resolve.
   const autoTransportPages = autoTransportCompanies
-    .filter((company) => isSeoIndexableCompany(company) && !isRedirectedAutoTransportSlug(company.slug))
+    .filter(
+      (company) =>
+        isSeoIndexableCompany(company) &&
+        !isRedirectedAutoTransportSlug(company.slug) &&
+        !isUnresolvedAutoTransportSlug(company.slug)
+    )
     .map((company) => ({
     url: `${SITE}/auto-transport/${company.slug}`,
     lastModified: new Date(company.lastUpdated),
