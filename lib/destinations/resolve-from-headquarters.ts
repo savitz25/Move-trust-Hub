@@ -1,4 +1,4 @@
-import { countyAliasesForCity } from '@/lib/destinations/city-county-aliases';
+import { countiesForCity } from '@/lib/destinations/counties-for-city';
 import {
   extractAddressCityCandidates,
   normalizeHeadquartersInput,
@@ -8,7 +8,6 @@ import {
 import { markets } from '@/lib/destinations/markets';
 import { parseCountyKey } from '@/lib/destinations/county-keys';
 import { normalizePlace, parseHeadquarters } from '@/lib/fmcsa/refresh/parse-headquarters';
-import { getCountiesForState } from '@/lib/local-movers/geography/index';
 import { localStates } from '@/lib/local-movers/states';
 
 export type ResolvedDestinationAssignment = {
@@ -54,29 +53,6 @@ function detectMarketCitiesInText(stateCode: string, text: string): string[] {
   }
 
   return [...new Set(found)];
-}
-
-function countiesForCity(stateSlug: string, city: string | null): string[] {
-  if (!city) return [];
-  const normalizedCity = normalizePlace(city);
-  if (!normalizedCity) return [];
-
-  const fromSeatOrName = getCountiesForState(stateSlug)
-    .filter((county) => {
-      const seat = county.seat ? normalizePlace(county.seat) : '';
-      const countyName = normalizePlace(county.name);
-      return (
-        seat === normalizedCity ||
-        seat.includes(normalizedCity) ||
-        normalizedCity.includes(seat) ||
-        countyName.includes(normalizedCity) ||
-        normalizedCity.includes(countyName)
-      );
-    })
-    .map((county) => county.slug);
-
-  const fromAliases = countyAliasesForCity(stateSlug, city);
-  return [...new Set([...fromSeatOrName, ...fromAliases])];
 }
 
 function marketSlugsForCountyKey(countyKey: string, city: string | null, stateCode: string): string[] {

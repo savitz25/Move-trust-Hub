@@ -4,6 +4,8 @@
  */
 
 import { companyResolvesAsLocalMover } from '@/lib/companies/is-local-mover';
+import { countiesForCity } from '@/lib/destinations/counties-for-city';
+import { normalizeHeadquartersInput } from '@/lib/destinations/headquarters-input';
 import { normalizeRecordedCity, recordedCitiesMatch } from '@/lib/geo/place-spelling';
 import type { Company, DirectoryCoverageFilter, Region } from '@/types';
 
@@ -227,6 +229,39 @@ export function companyServesState(company: Company, stateCode: string): boolean
 }
 
 /**
+ * Counties of the company's recorded headquarters city in `stateCode` (FMCSA physical address
+ * first). Empty when the headquarters is in another state or the city is not resolved.
+ */
+export function companyHeadquartersCountySlugs(
+  company: Pick<Company, 'headquarters' | 'fmcsaRaw'>,
+  stateCode: string
+): string[] {
+  const code = stateCode.trim().toUpperCase();
+  const stateSlug = stateCodeToSlug(code);
+  if (!stateSlug) return [];
+  const { parsed } = normalizeHeadquartersInput({
+    headquarters: company.headquarters,
+    fmcsaRaw: company.fmcsaRaw ?? null,
+  });
+  if (parsed.state !== code) return [];
+  return countiesForCity(stateSlug, parsed.city);
+}
+
+/** Resolves a company's headquarters to county slugs in one state. */
+export type HeadquartersCountyResolver = (
+  company: Pick<Company, 'headquarters' | 'fmcsaRaw'>,
+  stateCode: string
+) => string[];
+
+export type CoverageMatchOptions = {
+  /**
+   * County lookup for locals with no county list. Defaults to the county seat / name / alias
+   * match; the server directory passes the full headquarters resolver (adds market cities).
+   */
+  headquartersCounties?: HeadquartersCountyResolver;
+};
+
+/**
  * County-level match (mirrors county local-mover pages).
  * Prefer explicit coverage_counties / destination assignments — do not flood
  * results with every national carrier when a county is selected.
@@ -234,7 +269,8 @@ export function companyServesState(company: Company, stateCode: string): boolean
 export function companyServesAnyCounty(
   company: Company,
   stateCode: string,
-  countySlugs: string[]
+  countySlugs: string[],
+  options?: CoverageMatchOptions
 ): boolean {
   const code = stateCode.trim().toUpperCase();
   const stateSlug = stateCodeToSlug(code);
@@ -247,9 +283,11 @@ export function companyServesAnyCounty(
     return true;
   }
 
-  // Local with no county list yet: HQ in state is a soft match (same as county page lag).
+  // Local with no county list yet: match only when its recorded headquarters city lies in a
+  // selected county. HQ anywhere in the state is not a county match.
   if (companyIsLocal(company) && counties.length === 0) {
-    return companyServesState(company, code);
+    const resolve = options?.headquartersCounties ?? companyHeadquartersCountySlugs;
+    return resolve(company, code).some((slug) => want.has(slug));
   }
 
   // Interstate without assignment to this county: exclude (county page does not list them all).
@@ -263,7 +301,7 @@ export function companyServesAnyCounty(
 export function companyGeoPriorityScore(
   company: Company,
   filter: DirectoryCoverageFilter,
-  options?: { prioritizeLocalMovers?: boolean }
+  options?: { prioritizeLocalMovers?: boolean } & CoverageMatchOptions
 ): number {
   if (filter.mode !== 'state' || !filter.stateCode) return 0;
 
@@ -272,7 +310,7 @@ export function companyGeoPriorityScore(
   const counties = filter.countySlugs ?? [];
   const hasCountyFilter = counties.length > 0;
   const inCounty =
-    hasCountyFilter && companyServesAnyCounty(company, filter.stateCode, counties);
+    hasCountyFilter && companyServesAnyCounty(company, filter.stateCode, counties, options);
   const inState = companyServesState(company, filter.stateCode);
 
   if (!inState && !inCounty) return 0;
@@ -339,6 +377,12 @@ export function normalizeCoverageFilter(
     .map((s) => s.trim().toLowerCase())
     .filter(Boolean);
 
+  // The Regional coverage filter is retired: region labels are not source-backed service
+  // territory. Old ?coverage=regional links and stored filters fall back to Any.
+  if (fromFilter?.mode === 'regional') {
+    return { mode: 'any' };
+  }
+
   // Explicit structured filter wins when mode is set
   if (fromFilter?.mode && fromFilter.mode !== 'any') {
     return {
@@ -382,11 +426,8 @@ export function normalizeCoverageFilter(
   if (lower === 'national' || lower === 'nationwide' || NATIONAL_COVERAGE_LABELS.has(c as never)) {
     return { mode: 'national' };
   }
-  if (lower === 'regional' || lower === 'region' || c === 'Regional') {
-    return { mode: 'regional', region: 'South' };
-  }
-  if (REGIONAL_COVERAGE_OPTIONS.some((r) => r === c)) {
-    return { mode: 'regional', region: c as Region };
+  if (lower === 'regional' || lower === 'region' || REGIONAL_COVERAGE_OPTIONS.some((r) => r === c)) {
+    return { mode: 'any' };
   }
   // state code like CA or state name
   const asCode = c.length === 2 ? c.toUpperCase() : null;
@@ -404,24 +445,23 @@ export function normalizeCoverageFilter(
 
 export function companyMatchesCoverageFilter(
   company: Company,
-  filter: DirectoryCoverageFilter
+  filter: DirectoryCoverageFilter,
+  options?: CoverageMatchOptions
 ): boolean {
   switch (filter.mode) {
     case 'any':
       return true;
     case 'national':
       return companyIsNational(company);
-    case 'regional': {
-      const region = filter.region;
-      if (!region) return !companyIsLocal(company) && isRegionalCoverageLabel(company.coverage);
-      return companyMatchesRegion(company, region);
-    }
+    case 'regional':
+      // Retired filter (normalizeCoverageFilter maps it to Any).
+      return true;
     case 'state': {
       const code = filter.stateCode;
       if (!code) return true;
       const counties = filter.countySlugs ?? [];
       if (counties.length > 0) {
-        return companyServesAnyCounty(company, code, counties);
+        return companyServesAnyCounty(company, code, counties, options);
       }
       return companyServesState(company, code);
     }

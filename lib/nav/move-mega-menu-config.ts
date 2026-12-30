@@ -71,9 +71,9 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
             description: 'Normalize assumptions, not just price',
           },
           {
-            label: 'How we vet movers',
+            label: 'How we research movers',
             href: '/about/methodology',
-            description: 'Scores, sources, and review policy',
+            description: 'Sources, limits, and review policy',
           },
           {
             label: 'Popular route guides',
@@ -148,9 +148,9 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
             description: 'Check USDOT / MC before you shortlist',
           },
           {
-            label: 'Reputation & services',
+            label: 'Records & services',
             href: '/about/methodology',
-            description: 'How ratings and services are presented',
+            description: 'How public records and services are presented',
           },
         ],
       },

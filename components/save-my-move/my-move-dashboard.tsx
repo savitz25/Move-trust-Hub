@@ -50,6 +50,7 @@ import {
   updateLocalSavedMoverNotes,
   type LocalSavedMover,
 } from '@/lib/save-my-move/local-shortlist';
+import { liveNameView, recordLiveNames, type LiveNameCache } from '@/lib/save-my-move/live-name-cache';
 import { clearAccountPartition } from '@/lib/save-my-move/device-partition';
 import { useCompareStore } from '@/store/compare-store';
 import { trackPdfDownloaded } from '@/components/ga-events';
@@ -61,17 +62,15 @@ const HIDDEN_SAVED =
 
 function useLivePublicNames(slugs: string[]) {
   const key = slugs.join('\n');
-  const [result, setResult] = useState<{
-    key: string;
-    names: Record<string, string>;
-    status: 'pending' | 'ready' | 'failed';
-  }>({ key: '', names: EMPTY_NAMES, status: 'ready' });
+  // Answers persist across list changes: removing one saved mover must not send the remaining
+  // rows back to "checking" (or hide them) while the shortlist refetches every name.
+  const [cache, setCache] = useState<LiveNameCache>({});
+  const [failedKey, setFailedKey] = useState<string | null>(null);
+  const view = useMemo(() => liveNameView(key ? key.split('\n') : [], cache), [key, cache]);
+  const missingKey = view.missing.join('\n');
   useEffect(() => {
-    const needed = key ? key.split('\n') : [];
-    if (needed.length === 0) {
-      setResult({ key, names: EMPTY_NAMES, status: 'ready' });
-      return;
-    }
+    const needed = missingKey ? missingKey.split('\n') : [];
+    if (needed.length === 0) return;
     let cancelled = false;
     const run = async () => {
       const found: Record<string, string> = {};
@@ -92,21 +91,21 @@ function useLivePublicNames(slugs: string[]) {
     };
     run().then(
       (found) => {
-        if (!cancelled) setResult({ key, names: found, status: 'ready' });
+        if (cancelled) return;
+        setFailedKey(null);
+        setCache((prev) => recordLiveNames(prev, needed, found));
       },
       () => {
-        if (!cancelled) setResult({ key, names: EMPTY_NAMES, status: 'failed' });
+        if (!cancelled) setFailedKey(missingKey);
       },
     );
     return () => {
       cancelled = true;
     };
-  }, [key]);
-  const current = result.key === key;
-  return {
-    names: current ? result.names : EMPTY_NAMES,
-    status: current ? result.status : key ? 'pending' : 'ready',
-  } as const;
+  }, [missingKey]);
+  const status: 'pending' | 'ready' | 'failed' =
+    view.missing.length === 0 ? 'ready' : failedKey === missingKey ? 'failed' : 'pending';
+  return { names: view.names, status } as const;
 }
 
 type Props = {
@@ -420,7 +419,7 @@ export function MyMoveDashboard({
           {localMovers.map((mover) => {
             const companyName = confirmedDeviceName(mover.companySlug);
             return (
-            <li key={mover.companySlug} className="flex items-center justify-between gap-4 rounded-xl border p-4">
+            <li key={`${mover.origin ?? 'guest'}:${mover.companySlug}`} className="flex items-center justify-between gap-4 rounded-xl border p-4">
               <span className="min-w-0">
                 {companyName ? (
                   <Link href={`/companies/${mover.companySlug}`} className="font-medium hover:underline">
@@ -439,6 +438,8 @@ export function MyMoveDashboard({
                   try {
                     removeLocalSavedMover(mover.companySlug);
                     markMoverUnsaved(mover.companySlug);
+                    // Re-read storage now so the row leaves this render, not on the next event.
+                    setLocalMovers(listLocalSavedMovers());
                     setLocalMoversTick((n) => n + 1);
                     toast.success('Removed from this device');
                   } catch {
@@ -950,6 +951,7 @@ export function MyMoveDashboard({
                         if (String(id).startsWith('local:')) {
                           const origin = id.includes(':account:') ? 'account' : 'guest';
                           removeLocalSavedMover(mover.company_slug, origin);
+                          setLocalMovers(listLocalSavedMovers());
                           setLocalMoversTick((n) => n + 1);
                           toast.success('Removed from this device');
                           return;
@@ -974,6 +976,7 @@ export function MyMoveDashboard({
                             if (String(mover.id).startsWith('local:')) {
                               const origin = mover.id.includes(':account:') ? 'account' : 'guest';
                               removeLocalSavedMover(mover.company_slug, origin);
+                              setLocalMovers(listLocalSavedMovers());
                               setLocalMoversTick((n) => n + 1);
                               toast.success('Removed from this device');
                               return;

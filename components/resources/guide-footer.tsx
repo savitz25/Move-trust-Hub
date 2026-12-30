@@ -43,16 +43,19 @@ export function RelatedGuides({ slugs }: { slugs?: string[] | null }) {
 export function GuideFooter({
   relatedSlugs,
   prefilledNotes,
+  showReviewLink = true,
 }: {
   /** Optional — empty/missing is safe (no related block). */
   relatedSlugs?: string[] | null;
   prefilledNotes?: string;
+  /** False on guides that do not identify a specific mover, such as route guides. */
+  showReviewLink?: boolean;
 } = {}) {
   return (
     <>
       <RelatedGuides slugs={relatedSlugs} />
       <div className="not-prose mt-8">
-        <TrustToolsBar />
+        <TrustToolsBar showReviewLink={showReviewLink} />
       </div>
       <GuideCta prefilledNotes={prefilledNotes} />
     </>

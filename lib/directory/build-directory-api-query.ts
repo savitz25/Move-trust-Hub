@@ -85,15 +85,12 @@ function parseCoverageFilterFromParams(
     });
   }
 
-  if (modeRaw === 'national' || modeRaw === 'regional' || modeRaw === 'any') {
-    return {
-      mode: modeRaw,
-      region:
-        (firstParam(searchParams.coverageRegion) as DirectoryCoverageFilter['region']) ||
-        null,
-      stateCode: null,
-      countySlugs: [],
-    };
+  // Regional coverage is retired; old links fall back to Any.
+  if (modeRaw === 'regional' || modeRaw === 'any') {
+    return { mode: 'any' };
+  }
+  if (modeRaw === 'national') {
+    return { mode: 'national', region: null, stateCode: null, countySlugs: [] };
   }
 
   return normalizeCoverageFilter({
@@ -167,14 +164,12 @@ function appendCoverageParams(
   const cf = normalizeCoverageFilter(filters);
   if (cf.mode === 'any') return;
 
-  // Canonical mode token: coverage=state|national|regional
+  if (cf.mode === 'regional') return;
+
+  // Canonical mode token: coverage=state|national
   params.set('coverage', cf.mode);
   params.set('coverageMode', cf.mode);
 
-  if (cf.mode === 'regional' && cf.region) {
-    params.set('coverageRegion', cf.region);
-    return;
-  }
   if (cf.mode === 'national') {
     return;
   }

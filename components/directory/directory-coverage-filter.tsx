@@ -1,34 +1,34 @@
 'use client';
 
 import { useMemo } from 'react';
+import { Loader2 } from 'lucide-react';
 import { Select } from '@/components/ui/select';
-import {
-  REGIONAL_COVERAGE_OPTIONS,
-  stateCodeToSlug,
-} from '@/lib/directory/coverage-filter';
+import { stateCodeToSlug } from '@/lib/directory/coverage-filter';
 import { getCountiesForState } from '@/lib/local-movers/geography/index';
 import { US_STATES } from '@/lib/verify-dot/us-states';
-import type { DirectoryCoverageFilter, Region } from '@/types';
+import type { DirectoryCoverageFilter } from '@/types';
 import { cn } from '@/lib/utils';
 
 type Props = {
   value: DirectoryCoverageFilter;
   onChange: (next: DirectoryCoverageFilter) => void;
   className?: string;
+  /** True while the directory is fetching results for the current filter. */
+  busy?: boolean;
 };
 
 const MODES: Array<{ id: DirectoryCoverageFilter['mode']; label: string }> = [
   { id: 'any', label: 'Any' },
   { id: 'national', label: 'National' },
-  { id: 'regional', label: 'Regional' },
   { id: 'state', label: 'State / County' },
 ];
 
 /**
- * Coverage filter: Any · National · Regional · State / County (multi-select counties).
+ * Coverage filter: Any · National · State / County (multi-select counties).
+ * Regional was retired: region labels are not source-backed service territory.
  * Segmented chips for mode so the control is always obvious in the directory UI.
  */
-export function DirectoryCoverageFilterControl({ value, onChange, className }: Props) {
+export function DirectoryCoverageFilterControl({ value, onChange, className, busy = false }: Props) {
   const counties = useMemo(() => {
     if (value.mode !== 'state' || !value.stateCode) return [];
     const slug = stateCodeToSlug(value.stateCode);
@@ -43,8 +43,6 @@ export function DirectoryCoverageFilterControl({ value, onChange, className }: P
   function setMode(mode: DirectoryCoverageFilter['mode']) {
     if (mode === 'any') onChange({ mode: 'any' });
     else if (mode === 'national') onChange({ mode: 'national' });
-    else if (mode === 'regional')
-      onChange({ mode: 'regional', region: value.region || 'South' });
     else
       onChange({
         mode: 'state',
@@ -85,7 +83,16 @@ export function DirectoryCoverageFilterControl({ value, onChange, className }: P
         <div className="text-xs font-semibold tracking-wide text-foreground">
           COVERAGE
         </div>
-        {value.mode === 'state' && value.stateCode ? (
+        {busy ? (
+          <span
+            className="inline-flex items-center gap-1.5 text-[11px] font-medium text-primary"
+            role="status"
+            data-testid="directory-coverage-loading"
+          >
+            <Loader2 className="h-3 w-3 animate-spin" aria-hidden />
+            Updating results…
+          </span>
+        ) : value.mode === 'state' && value.stateCode ? (
           <span className="text-[11px] text-muted-foreground">
             {value.stateCode}
             {selectedCounties.size > 0
@@ -121,31 +128,6 @@ export function DirectoryCoverageFilterControl({ value, onChange, className }: P
           );
         })}
       </div>
-
-      {value.mode === 'regional' ? (
-        <div className="space-y-1.5 max-w-md">
-          <label className="text-[11px] font-medium text-muted-foreground" htmlFor="coverage-region">
-            Region
-          </label>
-          <Select
-            id="coverage-region"
-            value={value.region || 'South'}
-            onChange={(e) =>
-              onChange({
-                mode: 'regional',
-                region: e.target.value as Region,
-              })
-            }
-            aria-label="Region"
-          >
-            {REGIONAL_COVERAGE_OPTIONS.map((r) => (
-              <option key={r} value={r}>
-                {r}
-              </option>
-            ))}
-          </Select>
-        </div>
-      ) : null}
 
       {value.mode === 'state' ? (
         <div className="space-y-3">

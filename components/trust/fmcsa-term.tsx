@@ -39,7 +39,7 @@ export function FmcsaTerm({
         title="What is FMCSA?"
         description={description}
         learnMoreHref={showVetLink ? HOW_WE_VET_HREF : FMCSA_GUIDE_HREF}
-        learnMoreLabel={showVetLink ? 'See how we check movers →' : 'FMCSA guide →'}
+        learnMoreLabel={showVetLink ? 'See how we research movers →' : 'FMCSA guide →'}
         triggerLabel="What does FMCSA mean?"
       />
     </span>
@@ -53,7 +53,7 @@ export function FmcsaVerifiedExplainer({ className }: { className?: string }) {
       title="FMCSA record checked"
       description={FMCSA_VERIFIED_TOOLTIP}
       learnMoreHref={HOW_WE_VET_HREF}
-      learnMoreLabel="See how we check movers →"
+      learnMoreLabel="See how we research movers →"
       triggerLabel="About this FMCSA record check"
       className={className}
     />

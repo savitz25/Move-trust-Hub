@@ -7,6 +7,7 @@ import {
   extractStateCodeFromHeadquarters,
   extractCityFromHeadquarters,
   recordedCitiesMatch,
+  type CoverageMatchOptions,
 } from '@/lib/directory/coverage-filter';
 import { applyScopeToCompanies, type DirectorySearchScope } from '@/lib/directory/search-scope';
 import { scoreCompanySearch } from '@/lib/directory/search-scoring';
@@ -92,7 +93,8 @@ function compareBySort(
 /** Pure client-safe filter/sort — no Supabase or seed imports. */
 export function filterCompanies(
   companies: Company[],
-  filters: DirectoryFilterInput
+  filters: DirectoryFilterInput,
+  coverageOptions?: CoverageMatchOptions
 ): Company[] {
   let result = applyScopeToCompanies(
     companies.filter((company) => !isIdentityHeldCompany(company)),
@@ -155,7 +157,7 @@ export function filterCompanies(
   });
 
   if (coverageFilter.mode !== 'any') {
-    result = result.filter((c) => companyMatchesCoverageFilter(c, coverageFilter));
+    result = result.filter((c) => companyMatchesCoverageFilter(c, coverageFilter, coverageOptions));
   }
 
   // Default /companies browse stays interstate-focused unless the user:
@@ -207,9 +209,11 @@ export function filterCompanies(
 
   result.sort((a, b) => {
     const geoA = companyGeoPriorityScore(a, coverageFilter, {
+      ...coverageOptions,
       prioritizeLocalMovers: prioritizeLocals,
     });
     const geoB = companyGeoPriorityScore(b, coverageFilter, {
+      ...coverageOptions,
       prioritizeLocalMovers: prioritizeLocals,
     });
     if (geoB !== geoA) return geoB - geoA;
