@@ -46,6 +46,11 @@ import {
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
 import { formatUsd } from '@/lib/move-quote-check/format-money';
+import {
+  assessEstimateDocument,
+  buildEstimateFacts,
+  type DocumentRead,
+} from '@/lib/move-quote-check/report-facts';
 import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import { saveCompareHandoffA } from '@/lib/move-quote-check/compare-engine';
 import {
@@ -57,7 +62,6 @@ import {
   trackQuoteCheckCopyQuestions,
   trackQuoteCheckInventoryCompareShown,
   trackQuoteCheckInventoryMismatchMaterial,
-  trackQuoteCheckInventoryReviewClick,
   trackQuoteCheckPasteUsed,
   trackQuoteCheckPrefillApplied,
   trackQuoteCheckProfileMatchClick,
@@ -160,6 +164,8 @@ export function MoveQuoteCheckClient() {
   const directoryRoleRef = useRef<QuoteCheckDirectoryRole | null>(null);
   const directoryRecordRef = useRef<QuoteCheckDirectoryRecord | null>(null);
   const inventoryConfirmationRef = useRef<InventoryConfirmation>('pending');
+  const documentReadRef = useRef<DocumentRead>('manual');
+  const uploadReadRef = useRef<DocumentRead | null>(null);
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
@@ -170,6 +176,7 @@ export function MoveQuoteCheckClient() {
     setInventoryConfirmation(confirmation);
     inventoryConfirmationRef.current = confirmation;
     const draft = loadQuoteCheckDraft();
+    if (draft?.documentRead) documentReadRef.current = draft.documentRead;
     const stepIds = new Set(STEPS.map((item) => item.id));
     if (draft && stepIds.has(draft.step as StepId)) {
       const restored = { ...DEFAULT_ANSWERS, ...draft.answers };
@@ -182,6 +189,7 @@ export function MoveQuoteCheckClient() {
             userInventory: inv,
             useUserInventory: Boolean(inv),
             inventoryConfirmation: confirmation,
+            documentRead: documentReadRef.current,
           })
         );
         void restoreSavedQuoteCheckReport(restored, inv, confirmation);
@@ -192,7 +200,11 @@ export function MoveQuoteCheckClient() {
 
   useEffect(() => {
     if (!hydrated) return;
-    saveQuoteCheckDraft({ step, answers });
+    saveQuoteCheckDraft({
+      step,
+      answers,
+      documentRead: documentReadRef.current,
+    });
   }, [hydrated, step, answers]);
 
   useEffect(() => {
@@ -205,6 +217,8 @@ export function MoveQuoteCheckClient() {
       setFieldSources({});
       setDirectoryMatch(null);
       setSaveMsg(null);
+      documentReadRef.current = 'manual';
+      uploadReadRef.current = null;
       scoredAnswersRef.current = null;
       directoryRoleRef.current = null;
       directoryRecordRef.current = null;
@@ -267,7 +281,13 @@ export function MoveQuoteCheckClient() {
     fileName: string;
     quality: string;
   }) {
-    setPasteText(result.text.slice(0, 50_000));
+    const text = result.text.slice(0, 50_000);
+    if (text.trim()) {
+      setPasteText(text);
+      uploadReadRef.current = null;
+    } else if (result.quality === 'failed' || result.quality === 'low') {
+      uploadReadRef.current = 'unreadable';
+    }
     setUploadSourceLabel(result.fileName);
     applySuggestions(result.suggestions, result.notices, 'upload');
   }
@@ -285,6 +305,7 @@ export function MoveQuoteCheckClient() {
       inventoryConfirmation: confirmation,
       directoryRole,
       directoryRecord,
+      documentRead: documentReadRef.current,
     });
   }
 
@@ -333,6 +354,11 @@ export function MoveQuoteCheckClient() {
       setAnswers(working);
       setPasteNotices(resolved.notices);
       setFieldSources((prev) => ({ ...prev, ...resolved.sources }));
+    }
+    if (pasteText.trim()) {
+      documentReadRef.current = assessEstimateDocument(pasteText).read;
+    } else if (uploadReadRef.current) {
+      documentReadRef.current = uploadReadRef.current;
     }
     const inv = loadUserInventoryTotals();
     const confirmation = defaultInventoryConfirmation(inv);
@@ -452,6 +478,11 @@ export function MoveQuoteCheckClient() {
     }));
   }, [report]);
 
+  const estimateFacts = useMemo(
+    () => buildEstimateFacts(answers, fieldSources),
+    [answers, fieldSources]
+  );
+
   return (
     <div className="mx-auto min-w-0 max-w-2xl overflow-x-hidden" data-tool="move-quote-check">
       {/* Progress */}
@@ -549,6 +580,7 @@ export function MoveQuoteCheckClient() {
             onClear={() => {
               setUploadSourceLabel(null);
               setPasteNotices([]);
+              uploadReadRef.current = null;
             }}
           />
           <div className="relative py-2 text-center text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
@@ -913,6 +945,58 @@ export function MoveQuoteCheckClient() {
                 legal review, not a price score, and not a scam verdict.
               </p>
             ) : null}
+            <h3 className="mt-5 text-sm font-semibold">What was read from this estimate</h3>
+            <p className="mt-1 text-xs text-muted-foreground">
+              Extracted lines come from the paste or upload. Entered lines are what you typed.
+              Not read means that term was missing or could not be read. A blank is not a zero
+              and not a complete quote. Estimate line items are not copied into Inventory.
+            </p>
+            <dl className="mt-3 grid gap-2 sm:grid-cols-2 text-sm">
+              {estimateFacts.map((fact) => (
+                <div key={fact.id} className="rounded-lg border bg-muted/30 px-3 py-2">
+                  <dt className="text-xs text-muted-foreground">{fact.label}</dt>
+                  <dd className="font-semibold">{fact.value}</dd>
+                  <dd className="text-[11px] uppercase tracking-wide text-muted-foreground">
+                    {fact.status === 'extracted'
+                      ? 'Extracted'
+                      : fact.status === 'entered'
+                        ? 'Entered by you'
+                        : 'Not read'}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <div className="mt-4 flex flex-wrap gap-2">
+              <Button type="button" onClick={saveSummary}>
+                <BookmarkPlus className="mr-1.5 h-4 w-4" aria-hidden />
+                Save to My Move
+              </Button>
+              <Button type="button" variant="outline" asChild>
+                <Link
+                  href="/tools/move-quote-check/compare"
+                  onClick={() => saveCompareHandoffA(answers)}
+                >
+                  Compare a second estimate
+                </Link>
+              </Button>
+            </div>
+            {saveMsg ? <p className="mt-2 text-xs text-muted-foreground">{saveMsg}</p> : null}
+            {report.questions.length ? (
+              <div className="mt-5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h3 className="text-sm font-semibold">Ask before you pay a deposit</h3>
+                  <Button type="button" size="sm" variant="outline" onClick={copyQuestions}>
+                    <ClipboardCopy className="mr-1.5 h-3.5 w-3.5" aria-hidden />
+                    {copied ? 'Copied' : 'Copy questions'}
+                  </Button>
+                </div>
+                <ol className="mt-2 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
+                  {report.questions.map((question) => (
+                    <li key={question}>{question}</li>
+                  ))}
+                </ol>
+              </div>
+            ) : null}
             <dl className="mt-4 grid gap-2 sm:grid-cols-3 text-sm">
               <div className="rounded-lg border bg-muted/30 px-3 py-2">
                 <dt className="text-xs text-muted-foreground">Estimate type</dt>
@@ -1025,7 +1109,7 @@ export function MoveQuoteCheckClient() {
                   No, don't compare
                 </Button>
                 <Button type="button" size="sm" variant="outline" asChild>
-                  <Link href="/moving-calculator">Update inventory</Link>
+                  <Link href="/moving-calculator">Update your saved inventory</Link>
                 </Button>
               </div>
             </div>
@@ -1117,15 +1201,6 @@ export function MoveQuoteCheckClient() {
                               : 'Comparison unavailable'}
               </p>
               <ul className="mt-3 space-y-1.5 text-sm">
-                <li>
-                  <Link
-                    href="/moving-calculator"
-                    className="font-semibold text-primary hover:underline"
-                    onClick={() => trackQuoteCheckInventoryReviewClick()}
-                  >
-                    Review / update inventory
-                  </Link>
-                </li>
                 <li>
                   <button
                     type="button"
@@ -1227,17 +1302,12 @@ export function MoveQuoteCheckClient() {
                 </Link>
               </li>
               <li>
-                <Link href="/moving-calculator" className="font-semibold text-primary hover:underline">
-                  Review inventory
-                </Link>
-              </li>
-              <li>
                 <Link
                   href="/tools/move-quote-check/compare"
                   className="font-semibold text-primary hover:underline"
                   onClick={() => saveCompareHandoffA(answers)}
                 >
-                  Compare with another estimate
+                  Compare a second estimate
                 </Link>
               </li>
               <li>
@@ -1248,6 +1318,8 @@ export function MoveQuoteCheckClient() {
                     setReport(null);
                     setDirectoryMatch(null);
                     setSaveMsg(null);
+                    documentReadRef.current = 'manual';
+                    uploadReadRef.current = null;
                     setStep('paste');
                   }}
                 >
@@ -1295,6 +1367,8 @@ export function MoveQuoteCheckClient() {
                 setPasteNotices([]);
                 setDirectoryMatch(null);
                 setSaveMsg(null);
+                documentReadRef.current = 'manual';
+                uploadReadRef.current = null;
                 setStep('start');
               }}
             >

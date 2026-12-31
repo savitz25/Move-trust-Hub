@@ -567,6 +567,87 @@ function moneyCandidates(text: string): number[] {
   return out;
 }
 
+const FVP_TERM = /\bfull\s+value\s+protection\b|\bfvp\b/i;
+const RELEASED_TERM = /\breleased\s+value(?:\s+protection)?\b|\b60\s*¢\b|\b\.60\s*per\s*pound\b/i;
+const VALUATION_CONDITIONAL_MARK = /\b(?:unless|if|provided that|only if)\b/i;
+
+function valuationClauseSelects(clause: string, term: RegExp): boolean {
+  if (!clause || !term.test(clause)) return false;
+  if (FVP_TERM.test(clause) && RELEASED_TERM.test(clause) && /\bor\b/i.test(clause)) return false;
+  const negated = new RegExp(
+    String.raw`\b(?:not|never)\b(?:\s+\w+){0,3}\s+(?:selected|elected|chosen)\b(?:\s+\w+){0,4}\s+(?:${term.source})\b|\b(?:${term.source})\b(?:\s+\w+){0,4}\s+\b(?:not|never)\b(?:\s+\w+){0,3}\s+(?:selected|elected|chosen)\b`,
+    'i'
+  );
+  if (negated.test(clause)) return false;
+
+  const active = new RegExp(
+    String.raw`\b(?:selects|elects|chooses|selected|elected|chose|has selected|has elected|have selected|have elected)\s+(?:the\s+)?(?:${term.source})\b`,
+    'gi'
+  );
+  let match: RegExpExecArray | null;
+  while ((match = active.exec(clause))) {
+    const before = clause.slice(Math.max(0, match.index - 24), match.index);
+    if (/\b(?:not|never|no|n't)\s+$/i.test(before)) continue;
+    if (/\b(?:may|might|could|can|would)\b(?:\s+\w+){0,2}\s+$/i.test(before)) continue;
+    return true;
+  }
+
+  const passive = new RegExp(
+    String.raw`\b(?:${term.source})\b(?:\s+\([^)]*\))?\s+(?:is|was|are|were|has been|have been)\s+(?:selected|elected|chosen|in effect)\b`,
+    'i'
+  );
+  if (passive.test(clause)) return true;
+
+  const declared = new RegExp(
+    String.raw`\b(?:valuation|coverage)\s*[:\-]\s*(?:${term.source})\b`,
+    'i'
+  );
+  if (
+    declared.test(clause) &&
+    !/\b(?:optional|available|offered|may|might|could|can|would|unless|if)\b/i.test(clause)
+  ) {
+    return true;
+  }
+
+  const inForce = new RegExp(
+    String.raw`(?:${term.source})(?:\s+[\w$.,']+){0,14}\s+(?:applies|is included|are included|included|in effect)\b`,
+    'i'
+  );
+  const stated = clause.match(inForce);
+  return stated != null && !/\b(?:not|never|may|might|could|can|would|if|unless|optional)\b/i.test(stated[0]);
+}
+
+function sentenceSelectsValuation(sentence: string, term: RegExp): boolean {
+  const conditional = VALUATION_CONDITIONAL_MARK.test(sentence);
+  const main = sentence.split(VALUATION_CONDITIONAL_MARK)[0] ?? '';
+  if (!conditional && valuationClauseSelects(main, term)) return true;
+  if (!conditional) return false;
+  const inForce = new RegExp(
+    String.raw`(?:${term.source})(?:\s+[\w$.,']+){0,14}\s+(?:applies|is included|are included|included|in effect)\b`,
+    'i'
+  );
+  const stated = main.match(inForce);
+  return stated != null && !/\b(?:not|never|may|might|could|can|would|if|unless|optional)\b/i.test(stated[0]);
+}
+
+/**
+ * Selected valuation only. Coverage counts when the sentence states that it is
+ * selected or in force. Conditional, optional, and negated wording stays unknown.
+ * "Released value applies unless Full Value Protection is selected" stays released.
+ */
+export function readValuationChoice(text: string): ValuationType | null {
+  let fullSelected = false;
+  let releasedSelected = false;
+  for (const sentence of sentences(text)) {
+    if (sentenceSelectsValuation(sentence, FVP_TERM)) fullSelected = true;
+    if (sentenceSelectsValuation(sentence, RELEASED_TERM)) releasedSelected = true;
+  }
+  if (fullSelected && releasedSelected) return null;
+  if (fullSelected) return 'full_value';
+  if (releasedSelected) return 'released';
+  return null;
+}
+
 /**
  * Scan pasted estimate text for high-confidence prefills.
  */
@@ -662,23 +743,24 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     });
   }
 
-  // Valuation
-  if (/\bfull\s+value\s+protection\b|\bfvp\b/i.test(text)) {
+  // Valuation. A conditional mention is not a selected option.
+  const valuation = readValuationChoice(text);
+  if (valuation === 'full_value') {
     suggestions.push({
       field: 'valuation',
       value: 'full_value' satisfies ValuationType,
-      note: 'Full Value Protection wording found',
+      note: 'Full Value Protection is selected on the estimate',
       confidence: 'high',
     });
-    notices.push('Full Value Protection wording');
-  } else if (/\breleased\s+value\b|\b60\s*¢\b|\b\.60\s*per\s*pound\b/i.test(text)) {
+    notices.push('Full Value Protection selected');
+  } else if (valuation === 'released') {
     suggestions.push({
       field: 'valuation',
       value: 'released' satisfies ValuationType,
-      note: 'Released value wording found',
+      note: 'Released value applies on the estimate',
       confidence: 'high',
     });
-    notices.push('Released value wording');
+    notices.push('Released value applies');
   }
 
   // Subject to change / blanks
@@ -1008,9 +1090,10 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     });
   }
 
-  // Company name — first line-ish with Moving/Movers/Van
+  // Company name — one line containing Moving, Movers, Van Lines, Relocation, or Transport.
+  // The name stops at the line end so the next sentence is not treated as the company.
   const companyLine = text.match(
-    /(?:^|\n)\s*([A-Z][A-Za-z0-9&.'\-\s]{2,60}(?:Moving|Movers|Van\s+Lines|Relocation|Transport)[A-Za-z0-9&.'\-\s]{0,40})/
+    /(?:^|\n)[ \t]*([A-Z][A-Za-z0-9&.'\-]*(?:[ \t]+[A-Za-z0-9&.'\-]+){0,6}[ \t]+(?:Moving|Movers|Van[ \t]+Lines|Relocation|Transport)(?:[ \t]+(?:Services|Service|Company|Co|LLC|Inc|Lines|Group|Corp|Ltd)\.?){0,3})/
   );
   if (companyLine) {
     const name = companyLine[1].replace(/\s+/g, ' ').trim().slice(0, 80);

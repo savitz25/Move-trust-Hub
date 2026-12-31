@@ -5,7 +5,7 @@
 
 import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import type { QuoteCheckAnswers } from '@/lib/move-quote-check/types';
-import { formatUsd } from '@/lib/move-quote-check/format-money';
+import { formatUsd, parseQuoteMoney } from '@/lib/move-quote-check/format-money';
 import {
   compareInventoryToEstimate,
   defaultInventoryConfirmation,
@@ -15,9 +15,7 @@ import {
 } from '@/lib/move-quote-check/inventory-compare';
 
 function parseMoney(raw: string): number | null {
-  const n = Number(String(raw).replace(/[,$]/g, '').trim());
-  if (!Number.isFinite(n) || n < 0) return null;
-  return n;
+  return parseQuoteMoney(raw);
 }
 
 function parsePositive(raw: string): number | null {
@@ -113,7 +111,7 @@ function labelDeposit(a: QuoteCheckAnswers): string {
   const d = parseMoney(a.depositAmount);
   const method =
     a.paymentMethod === 'not_sure' ? '' : ` · ${a.paymentMethod.replace('_', ' ')}`;
-  if (d == null) return a.depositTiming === 'none' ? 'None' : `Timing: ${a.depositTiming}${method}`;
+  if (d == null) return a.depositTiming === 'none' ? 'None' : 'Not stated';
   return `${formatUsd(d)}${method}`;
 }
 
@@ -189,11 +187,10 @@ function depositParts(answers: QuoteCheckAnswers): {
 } {
   const dollars = parseMoney(answers.depositAmount);
   const total = parseMoney(answers.estimatedTotal);
-  const pct =
-    dollars != null && total != null && total > 0 ? Math.round((dollars / total) * 100) : null;
+  if (dollars == null) return { dollars: null, pct: null, label: 'Not stated' };
+  const pct = total != null && total > 0 ? Math.round((dollars / total) * 100) : null;
   const pctText = pct != null ? `${pct}%` : 'percent not stated';
-  const dollarText = dollars != null ? formatUsd(dollars) : 'amount not stated';
-  return { dollars, pct, label: `${pctText} (${dollarText})` };
+  return { dollars, pct, label: `${pctText} (${formatUsd(dollars)})` };
 }
 
 function paymentRiskLabel(method: QuoteCheckAnswers['paymentMethod']): string {
@@ -318,8 +315,8 @@ export function compareTwoEstimates(
   push(
     'price',
     'Sticker total',
-    priceA != null ? formatUsd(priceA) : '—',
-    priceB != null ? formatUsd(priceB) : '—',
+    priceA != null ? formatUsd(priceA) : 'Not stated',
+    priceB != null ? formatUsd(priceB) : 'Not stated',
     { material: false }
   );
   push(
@@ -733,9 +730,11 @@ export function buildCompareTradeoffParagraph(
       `A asks for ${formatUsd(depA.dollars)} up front${depA.pct != null ? ` (${depA.pct}%)` : ''}. B asks for ${formatUsd(depB.dollars)} up front${depB.pct != null ? ` (${depB.pct}%)` : ''}.`
     );
   }
-  sentences.push(
-    `A collects that deposit by ${paymentWords(a.paymentMethod)}. B collects that deposit by ${paymentWords(b.paymentMethod)}. Cash, wire, or instant transfer is paid before the move and is harder to dispute. A card charge leaves more payment-dispute leverage with the card issuer. That difference is upfront risk and dispute leverage. It is not a federal payment cap.`
-  );
+  if (depA.dollars != null || depB.dollars != null) {
+    sentences.push(
+      `A collects that deposit by ${paymentWords(a.paymentMethod)}. B collects that deposit by ${paymentWords(b.paymentMethod)}. Cash, wire, or instant transfer is paid before the move and is harder to dispute. A card charge leaves more payment-dispute leverage with the card issuer. That difference is upfront risk and dispute leverage. It is not a federal payment cap.`
+    );
+  }
   sentences.push(
     roleSentence('A', effectiveCompanyRole(a.companyRole, roles?.directoryRoleA))
   );

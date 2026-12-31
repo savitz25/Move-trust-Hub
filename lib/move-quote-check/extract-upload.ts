@@ -4,7 +4,7 @@
  *
  * Strategy:
  * - .txt / plain text: direct read
- * - PDF: lightweight binary text harvest (text-layer PDFs); no permanent storage
+ * - PDF: on-device PDF.js text. No upload, no CDN worker, and no external OCR.
  * - Images: optional best-effort browser OCR via dynamic CDN Tesseract when available;
  *   otherwise low-confidence fallback to guided mode
  */
@@ -31,8 +31,18 @@ export type UploadExtractResult = {
   parse: PasteParseResult | null;
 };
 
+/** One byte per character. TextDecoder('latin1') is windows-1252 and corrupts 0x80–0x9F. */
+function bytesToBinaryString(bytes: Uint8Array): string {
+  let out = '';
+  const chunk = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunk) {
+    out += String.fromCharCode(...bytes.subarray(i, i + chunk));
+  }
+  return out;
+}
+
 function decodeLatin1(buf: ArrayBuffer): string {
-  return new TextDecoder('latin1').decode(buf);
+  return bytesToBinaryString(new Uint8Array(buf));
 }
 
 /** Unescape basic PDF literal string escapes. */
@@ -47,57 +57,196 @@ function unescapePdfString(s: string): string {
     .replace(/\\(\d{1,3})/g, (_, oct) => String.fromCharCode(parseInt(oct, 8)));
 }
 
-/**
- * Harvest readable text from a PDF binary without external deps.
- * Works best on text-layer PDFs (not pure image scans).
- */
-export function extractTextFromPdfBinary(buf: ArrayBuffer): string {
-  const raw = decodeLatin1(buf);
-  const chunks: string[] = [];
+function decodePdfBytes(text: string): string {
+  if (text.length >= 2 && text.charCodeAt(0) === 0xfe && text.charCodeAt(1) === 0xff) {
+    let out = '';
+    for (let i = 2; i + 1 < text.length; i += 2) {
+      out += String.fromCharCode((text.charCodeAt(i) << 8) | text.charCodeAt(i + 1));
+    }
+    return out.trim();
+  }
+  return text.trim();
+}
 
-  // (literal) Tj  or  (literal) '
-  const literalRe = /\((?:\\.|[^\\)]){2,200}\)\s*(?:Tj|TJ|')/g;
-  let m: RegExpExecArray | null;
-  while ((m = literalRe.exec(raw)) !== null) {
-    const inner = m[0].replace(/\)\s*(?:Tj|TJ|')\s*$/, '').slice(1);
-    const t = unescapePdfString(inner).trim();
-    if (t.length >= 2 && /[A-Za-z0-9$]/.test(t)) chunks.push(t);
+function decodePdfLiteral(inner: string): string {
+  return decodePdfBytes(unescapePdfString(inner));
+}
+
+function decodePdfHex(hex: string): string {
+  const clean = hex.replace(/[^0-9A-Fa-f]/g, '');
+  if (clean.length < 2) return '';
+  const bytes: number[] = [];
+  const even = clean.length - (clean.length % 2);
+  for (let i = 0; i < even; i += 2) bytes.push(parseInt(clean.slice(i, i + 2), 16));
+  return decodePdfBytes(String.fromCharCode(...bytes));
+}
+
+function acceptPdfChunk(text: string): boolean {
+  return text.length >= 2 && /[A-Za-z0-9$]/.test(text);
+}
+
+/** Text-showing operators only. Compressed bytes are not scraped as words. */
+function collectPdfOperators(raw: string): string[] {
+  const chunks: string[] = [];
+  const literalRe = /\((?:\\.|[^\\)]){2,400}\)\s*(?:Tj|')/g;
+  let match: RegExpExecArray | null;
+  while ((match = literalRe.exec(raw)) !== null) {
+    const inner = match[0].replace(/\)\s*(?:Tj|')\s*$/, '').slice(1);
+    const text = decodePdfLiteral(inner);
+    if (acceptPdfChunk(text)) chunks.push(text);
   }
 
-  // TJ arrays: [(Hello) -10 (World)] TJ
-  const tjArrayRe = /\[((?:[^\[\]]|\([^\)]*\)){2,800})\]\s*TJ/g;
-  while ((m = tjArrayRe.exec(raw)) !== null) {
-    const parts = m[1].match(/\((?:\\.|[^\\)])*\)/g);
-    if (!parts) continue;
-    const line = parts
-      .map((p) => unescapePdfString(p.slice(1, -1)))
-      .join('')
-      .trim();
+  const hexRe = /<([0-9A-Fa-f\s]{4,800})>\s*(?:Tj|')/g;
+  while ((match = hexRe.exec(raw)) !== null) {
+    const text = decodePdfHex(match[1]);
+    if (acceptPdfChunk(text)) chunks.push(text);
+  }
+
+  const tjArrayRe = /\[((?:[^\[\]]|\([^\)]*\)){2,1200})\]\s*TJ/g;
+  while ((match = tjArrayRe.exec(raw)) !== null) {
+    const parts: string[] = [];
+    const pieceRe = /\((?:\\.|[^\\)])*\)|<([0-9A-Fa-f\s]*)>/g;
+    let piece: RegExpExecArray | null;
+    while ((piece = pieceRe.exec(match[1])) !== null) {
+      parts.push(
+        piece[0].startsWith('(')
+          ? decodePdfLiteral(piece[0].slice(1, -1))
+          : decodePdfHex(piece[1] ?? '')
+      );
+    }
+    const line = parts.join('').trim();
     if (line.length >= 2) chunks.push(line);
   }
+  return chunks;
+}
 
-  // Stream text that looks like ASCII lines (last resort)
-  if (chunks.length < 5) {
-    const streamRe = /stream\r?\n([\s\S]{20,50000}?)\r?\nendstream/g;
-    while ((m = streamRe.exec(raw)) !== null) {
-      const body = m[1];
-      // Prefer Flate-decoded streams only if already plain-ish
-      if (body.includes('/Filter')) continue;
-      const ascii = body.replace(/[^\x09\x0A\x0D\x20-\x7E]/g, ' ');
-      const words = ascii.match(/[A-Za-z0-9][A-Za-z0-9$.,\-\/# ]{3,}/g);
-      if (words) chunks.push(...words.slice(0, 200));
-    }
-  }
-
-  // De-dupe consecutive identical chunks
+function joinPdfChunks(chunks: string[]): string {
   const out: string[] = [];
-  for (const c of chunks) {
-    if (out[out.length - 1] === c) continue;
-    out.push(c);
+  for (const chunk of chunks) {
+    if (out[out.length - 1] === chunk) continue;
+    out.push(chunk);
   }
   // Separate text operators stay on one line when the PDF has no newline.
   // Escaped newlines inside a string are kept for the label parser.
   return preserveExtractedLineBreaks(out.join(' '));
+}
+
+/**
+ * Uncompressed text operators only. Existing synthetic tests use this path.
+ * Product uploads use extractPdfText.
+ */
+export function extractTextFromPdfBinary(buf: ArrayBuffer): string {
+  return joinPdfChunks(collectPdfOperators(decodeLatin1(buf)));
+}
+
+const PDF_MAX_PAGES = 12;
+const PDF_MAX_OUTPUT_CHARS = 50_000;
+const PDF_TIME_LIMIT_MS = 8_000;
+
+type PdfTextItem = { str?: string; hasEOL?: boolean };
+
+type PdfDoc = {
+  numPages: number;
+  getPage: (pageNumber: number) => Promise<{ getTextContent: () => Promise<{ items: unknown[] }> }>;
+  cleanup?: () => void;
+};
+
+type PdfLoadingTask = {
+  promise: Promise<PdfDoc>;
+  destroy: () => Promise<void> | void;
+};
+
+type PdfjsModule = {
+  getDocument: (src: Record<string, unknown>) => PdfLoadingTask;
+  GlobalWorkerOptions?: { workerSrc: string };
+};
+
+async function loadPdfjs(): Promise<PdfjsModule> {
+  return (await import('pdfjs-dist/legacy/build/pdf.mjs')) as PdfjsModule;
+}
+
+function pdfBytes(buf: ArrayBuffer): Uint8Array {
+  const data = new Uint8Array(buf.byteLength);
+  data.set(new Uint8Array(buf));
+  return data;
+}
+
+/** On-device text. The file stays in this process. A failure returns no text. */
+async function readPdfDocument(buf: ArrayBuffer, disableWorker: boolean): Promise<string> {
+  const pdfjs = await loadPdfjs();
+  if (!disableWorker && pdfjs.GlobalWorkerOptions) {
+    pdfjs.GlobalWorkerOptions.workerSrc = new URL(
+      '../../node_modules/pdfjs-dist/legacy/build/pdf.worker.min.mjs',
+      import.meta.url
+    ).toString();
+  }
+  const loadingTask = pdfjs.getDocument({
+    data: pdfBytes(buf),
+    disableWorker,
+    isEvalSupported: false,
+    disableAutoFetch: true,
+    disableStream: true,
+    useSystemFonts: false,
+  });
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const timeout = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => {
+      Promise.resolve(loadingTask.destroy()).catch(() => undefined);
+      reject(new Error('pdf-time-limit'));
+    }, PDF_TIME_LIMIT_MS);
+  });
+  try {
+    const doc = await Promise.race([loadingTask.promise, timeout]);
+    const pageCount = Math.min(doc.numPages || 0, PDF_MAX_PAGES);
+    const lines: string[] = [];
+    let used = 0;
+    for (let pageNumber = 1; pageNumber <= pageCount; pageNumber += 1) {
+      const page = await Promise.race([doc.getPage(pageNumber), timeout]);
+      const content = await Promise.race([page.getTextContent(), timeout]);
+      let line = '';
+      for (const raw of content.items) {
+        const item = raw as PdfTextItem;
+        if (typeof item?.str !== 'string' || !item.str) continue;
+        const next = item.str.slice(0, Math.max(0, PDF_MAX_OUTPUT_CHARS - used));
+        if (!next) break;
+        line += next;
+        used += next.length;
+        if (item.hasEOL) line += '\n';
+        if (used >= PDF_MAX_OUTPUT_CHARS) break;
+      }
+      lines.push(line);
+      if (used >= PDF_MAX_OUTPUT_CHARS) break;
+    }
+    if (typeof doc.cleanup === 'function') doc.cleanup();
+    return preserveExtractedLineBreaks(lines.join('\n')).slice(0, PDF_MAX_OUTPUT_CHARS);
+  } finally {
+    if (timer) clearTimeout(timer);
+    Promise.resolve(loadingTask.destroy()).catch(() => undefined);
+  }
+}
+
+/**
+ * Product PDF text. PDF.js runs locally. Nothing is uploaded.
+ * Unreadable, timed-out, and oversized files return an empty string.
+ */
+export async function extractPdfText(buf: ArrayBuffer): Promise<string> {
+  if (!buf || buf.byteLength === 0 || buf.byteLength > UPLOAD_MAX_BYTES) return '';
+  // Node has no browser worker. The browser must not retry on the main thread.
+  const disableWorker = typeof window === 'undefined';
+  try {
+    return await readPdfDocument(buf, disableWorker);
+  } catch {
+    return '';
+  }
+}
+
+/** Letters and words, not a long run of decoded noise. */
+export function extractedTextIsReadable(text: string): boolean {
+  const trimmed = text.replace(/\s+/g, ' ').trim();
+  if (!trimmed) return false;
+  const letters = trimmed.match(/[A-Za-z]/g)?.length ?? 0;
+  if (letters < 8 || letters / trimmed.length < 0.2) return false;
+  return (trimmed.match(/\b[A-Za-z]{2,}\b/g) ?? []).length >= 2;
 }
 
 /** Keep line breaks. Collapse spaces and tabs on each line. */
@@ -118,7 +267,8 @@ export function collapseExtractedLines(text: string): string {
 }
 
 function qualityFromText(text: string, suggestionCount: number): UploadExtractQuality {
-  if (text.length < 40 && suggestionCount === 0) return 'failed';
+  if (!extractedTextIsReadable(text)) return 'failed';
+  if (suggestionCount === 0) return 'low';
   if (text.length < 80 && suggestionCount < 2) return 'low';
   if (suggestionCount >= 3 || text.length >= 400) return 'high';
   if (suggestionCount >= 1 || text.length >= 120) return 'medium';
@@ -196,7 +346,7 @@ export async function extractEstimateFromFile(file: File): Promise<UploadExtract
     // PDF
     if (type === 'application/pdf' || lowerName.endsWith('.pdf')) {
       const buf = await file.arrayBuffer();
-      const text = extractTextFromPdfBinary(buf);
+      const text = await extractPdfText(buf);
       const parse = parseEstimatePasteText(text || ' ');
       const quality = qualityFromText(text, parse.suggestions.length);
       if (quality === 'failed' || quality === 'low') {

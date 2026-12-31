@@ -18,14 +18,13 @@ import {
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
 import type { AnswersWithClauses } from '@/lib/move-quote-check/paste-parse';
-import { formatUsd } from '@/lib/move-quote-check/format-money';
+import { formatUsd, parseQuoteMoney } from '@/lib/move-quote-check/format-money';
 import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
+import { applyDocumentTone, type DocumentRead } from '@/lib/move-quote-check/report-facts';
 import { LBS_PER_CU_FT } from '@/lib/moving-calculator/estimates';
 
 function parseMoney(raw: string): number | null {
-  const n = Number(String(raw).replace(/[,$]/g, '').trim());
-  if (!Number.isFinite(n) || n < 0) return null;
-  return n;
+  return parseQuoteMoney(raw);
 }
 
 function digitsOnly(raw: string): string {
@@ -58,6 +57,8 @@ export type EvaluateQuoteCheckOptions = {
   directoryRole?: QuoteCheckDirectoryRole | null;
   /** Public FMCSA facts from an exact USDOT or MC match. Omitted before lookup. */
   directoryRecord?: QuoteCheckDirectoryRecord | null;
+  /** How much of a pasted or uploaded estimate could be read. Manual forms stay normal. */
+  documentRead?: DocumentRead;
 };
 
 export type QuoteCheckDirectoryRecord = {
@@ -903,6 +904,10 @@ export function evaluateQuoteCheck(
     summaryBody =
       'Your answers suggest fewer structural gaps — still verify USDOT authority, read valuation and accessorials, and keep copies. Completeness is not an endorsement.';
   }
+
+  const toned = applyDocumentTone(summaryHeadline, summaryBody, options?.documentRead, answers);
+  summaryHeadline = toned.summaryHeadline;
+  summaryBody = toned.summaryBody;
 
   const questions = buildQuestions(answers, findings, usdot, inventoryComparison.status);
   const verifyDotHref = usdot.length >= 5 ? `/verify-dot?q=${encodeURIComponent(usdot)}` : null;
