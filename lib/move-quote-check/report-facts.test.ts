@@ -98,7 +98,8 @@ test('an incomplete estimate marks unread terms and does not look complete', () 
   assert.equal(quoteReportTone('incomplete', resolved.answers), 'partial');
   assert.equal(fact(resolved, 'company').status, 'extracted');
   assert.equal(fact(resolved, 'estimateType').value, 'Binding');
-  assert.equal(fact(resolved, 'total').value, 'Not read');
+  assert.equal(fact(resolved, 'total').value, 'Not stated');
+  assert.equal(fact(resolved, 'deposit').value, 'Not stated');
   assert.equal(fact(resolved, 'total').status, 'missing');
   assert.equal(fact(resolved, 'deposit').status, 'missing');
   assert.equal(fact(resolved, 'cubicFeet').status, 'missing');
@@ -123,9 +124,13 @@ test('a signature-only PDF is not a complete quote', () => {
   assert.match(text, /Customer signature/i);
   assert.equal(assessEstimateDocument(text).read, 'unreadable');
   const resolved = resolveAnswersForAnalysis(DEFAULT_ANSWERS, text);
-  for (const id of ['company', 'total', 'deposit', 'cubicFeet', 'weight', 'payment'] as const) {
+  for (const id of ['company', 'cubicFeet', 'weight', 'payment'] as const) {
     assert.equal(fact(resolved, id).status, 'missing');
     assert.equal(fact(resolved, id).value, 'Not read');
+  }
+  for (const id of ['total', 'deposit'] as const) {
+    assert.equal(fact(resolved, id).status, 'missing');
+    assert.equal(fact(resolved, id).value, 'Not stated');
   }
   const report = evaluateQuoteCheck(resolved.answers, {
     useUserInventory: false,

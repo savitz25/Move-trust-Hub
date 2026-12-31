@@ -1,15 +1,17 @@
 import assert from 'node:assert/strict';
-import { deflateSync } from 'node:zlib';
 import { test } from 'node:test';
 import { compareTwoEstimates } from './compare-engine';
+import { saveCompareSummary } from './compare-save';
 import {
   extractEstimateFromFile,
   extractPdfText,
   extractTextFromPdfBinary,
   extractedTextIsReadable,
 } from './extract-upload';
+import { parseQuoteMoney } from './format-money';
 import { saveQuoteCheckSummary } from './local-report-store';
 import { readValuationChoice, resolveAnswersForAnalysis } from './paste-parse';
+import { buildEstimateFacts } from './report-facts';
 import { evaluateQuoteCheck } from './rules';
 import { DEFAULT_ANSWERS } from './types';
 import { mergeQuoteCheckIntoPlan } from '../my-move-plan/connect';
@@ -19,20 +21,12 @@ const RELEASED_UNLESS =
 const AMBIGUOUS = 'Valuation options: Full Value Protection or Released Value Protection. Estimate total: $4,200.';
 const SELECTED_FVP = 'Shipper selects Full Value Protection with a $500 deductible. Estimate total: $4,200.';
 const OFFER_ONLY = 'Full Value Protection is available upon request. Estimate total: $4,200. USDOT 3999999.';
+const MAY_SELECTED = 'Full Value Protection may be selected. Estimate total: $4,200.';
+const MAY_ELECTED = 'Full Value Protection may be elected at booking. Estimate total: $4,200.';
+const OPTIONAL_FVP = 'Valuation: Full Value Protection (optional). Estimate total: $4,200.';
 
 function bufferOf(text: string): ArrayBuffer {
   const bytes = new TextEncoder().encode(text);
-  return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
-}
-
-function flatePdf(content: string): ArrayBuffer {
-  const compressed = deflateSync(Buffer.from(content, 'latin1'));
-  const header = Buffer.from(
-    `%PDF-1.4\n1 0 obj\n<< /Length ${compressed.length} /Filter /FlateDecode >>\nstream\n`,
-    'latin1'
-  );
-  const footer = Buffer.from('\nendstream\nendobj\n', 'latin1');
-  const bytes = Buffer.concat([header, compressed, footer]);
   return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
 }
 
@@ -59,52 +53,14 @@ test('uncompressed and hex-encoded PDF text stay readable', async () => {
   assert.match(hex, /Estimate total: \$6,000/);
 });
 
-test('LibreOffice-style FlateDecode text is extracted', async () => {
-  const content = [
-    'BT',
-    '(Acme Relocation Services) Tj',
-    '(Non-binding estimate.) Tj',
-    '(Estimate total: $6,000) Tj',
-    '(Deposit: $1,200) Tj',
-    'ET',
-  ].join('\n');
-  const text = await extractPdfText(flatePdf(content));
-  assert.match(text, /Acme Relocation Services/);
-  assert.match(text, /Estimate total: \$6,000/);
-  assert.match(text, /Deposit: \$1,200/);
-  const result = await upload(flatePdf(content), 'libreoffice-estimate.pdf');
-  assert.equal(result.ok, true);
-  assert.equal(result.quality === 'failed', false);
-  assert.match(result.text, /\$6,000/);
-});
-
-test('PyMuPDF-style compressed hex text is extracted', async () => {
-  const content = [
-    'BT',
-    '<41636D652052656C6F636174696F6E205365727669636573> Tj',
-    '<4E6F6E2D62696E64696E6720657374696D6174652E> Tj',
-    '<457374696D61746520746F74616C3A2024362C303030> Tj',
-    'ET',
-  ].join('\n');
-  const text = await extractPdfText(flatePdf(content));
-  assert.match(text, /Acme Relocation Services/);
-  assert.match(text, /Non-binding estimate/);
-  assert.match(text, /Estimate total: \$6,000/);
-  const result = await upload(flatePdf(content), 'pymupdf-estimate.pdf');
-  assert.equal(result.ok, true);
-  assert.match(result.text, /Acme Relocation Services/);
-});
-
-test('a signature-only PDF is read as text and is not a successful estimate', async () => {
-  const content = '(Customer signature) Tj\n(Date ________) Tj\n(Print name) Tj\n(Carrier signature) Tj\n';
-  const uncompressed = extractTextFromPdfBinary(bufferOf(content));
-  assert.match(uncompressed, /Customer signature/);
-  const compressed = await extractPdfText(flatePdf(content));
-  assert.match(compressed, /Customer signature/);
-  const result = await upload(flatePdf(content), 'signature-only.pdf');
+test('a PDF fragment that is not a document fails honestly', async () => {
+  const fragment = bufferOf('(Customer signature) Tj\n(Date ________) Tj\n');
+  const text = await extractPdfText(fragment);
+  assert.equal(text, '');
+  const result = await upload(fragment, 'not-a-document.pdf');
   assert.equal(result.ok, false);
-  assert.equal(extractedTextIsReadable(result.text), true);
-  assert.equal(result.quality === 'high' || result.quality === 'medium', false);
+  assert.equal(result.quality, 'failed');
+  assert.match(result.message, /couldn.t read enough text/i);
 });
 
 test('an image-only PDF does not report a successful extraction', async () => {
@@ -129,6 +85,18 @@ test('conditional Full Value Protection is not confirmed coverage', () => {
   assert.equal(readValuationChoice(AMBIGUOUS), null);
   assert.equal(readValuationChoice(SELECTED_FVP), 'full_value');
   assert.equal(readValuationChoice(OFFER_ONLY), null);
+  assert.equal(readValuationChoice(MAY_SELECTED), null);
+  assert.equal(readValuationChoice(MAY_ELECTED), null);
+  assert.equal(readValuationChoice(OPTIONAL_FVP), null);
+  for (const sentence of [MAY_SELECTED, MAY_ELECTED, OPTIONAL_FVP]) {
+    const resolved = resolveAnswersForAnalysis(DEFAULT_ANSWERS, sentence);
+    assert.equal(resolved.answers.valuation, 'unclear');
+    const report = evaluateQuoteCheck(resolved.answers, { useUserInventory: false });
+    assert.equal(report.findings.some((finding) => finding.id === 'val-fvp'), false);
+    assert.equal(report.findings.some((finding) => finding.id === 'val-unclear'), true);
+    const compared = compareTwoEstimates(resolved.answers, DEFAULT_ANSWERS);
+    assert.equal(compared.matrix.find((item) => item.id === 'valuation')?.valueA, 'Unclear');
+  }
 
   const released = resolveAnswersForAnalysis(DEFAULT_ANSWERS, RELEASED_UNLESS);
   assert.equal(released.answers.valuation, 'released');
@@ -182,4 +150,83 @@ test('conditional Full Value Protection is not confirmed coverage', () => {
       ?.valueA,
     'Full Value Protection'
   );
+});
+
+test('a blank price is not zero and an explicit zero stays zero', () => {
+  assert.equal(parseQuoteMoney(''), null);
+  assert.equal(parseQuoteMoney('   '), null);
+  assert.equal(parseQuoteMoney('$0'), 0);
+  assert.equal(parseQuoteMoney('0'), 0);
+  assert.equal(parseQuoteMoney('$5,200'), 5200);
+
+  const missingFacts = buildEstimateFacts(DEFAULT_ANSWERS, {});
+  assert.equal(missingFacts.find((fact) => fact.id === 'total')?.value, 'Not stated');
+  assert.equal(missingFacts.find((fact) => fact.id === 'deposit')?.value, 'Not stated');
+  const zeroFacts = buildEstimateFacts(
+    { ...DEFAULT_ANSWERS, estimatedTotal: '$0', depositAmount: '0' },
+    {}
+  );
+  assert.equal(zeroFacts.find((fact) => fact.id === 'total')?.value, '$0');
+  assert.equal(zeroFacts.find((fact) => fact.id === 'deposit')?.value, '$0');
+
+  const blank = { ...DEFAULT_ANSWERS, companyName: 'Blank Estimate', estimatedTotal: '', depositAmount: '' };
+  const priced = {
+    ...DEFAULT_ANSWERS,
+    companyName: 'Priced Estimate',
+    estimatedTotal: '5200',
+    depositAmount: '520',
+    estimateCubicFeet: '1100',
+  };
+  const compared = compareTwoEstimates(blank, priced);
+  assert.equal(compared.price.priceA, null);
+  assert.equal(compared.price.priceB, 5200);
+  assert.equal(compared.price.absDiff, null);
+  assert.equal(compared.price.lowerSticker, 'unknown');
+  assert.equal(compared.matrix.find((row) => row.id === 'price')?.valueA, 'Not stated');
+  assert.equal(compared.matrix.find((row) => row.id === 'deposit')?.valueA, 'Not stated');
+  assert.equal(
+    compared.callouts.some((callout) => callout.id === 'sticker-only' || callout.id === 'cheaper-less-volume'),
+    false
+  );
+  assert.doesNotMatch(compared.tradeoffSummary, /Estimate A is/);
+  assert.doesNotMatch(compared.tradeoffSummary, /up front/);
+  assert.doesNotMatch(compared.tradeoffSummary, /implies/);
+
+  const savedQuote = saveQuoteCheckSummary({
+    estimateType: blank.estimateType,
+    estimateTypeLabel: 'Unclear',
+    summaryHeadline: 'Missing price',
+    findingIds: [],
+    findingTitles: [],
+    estimatedTotal: blank.estimatedTotal.trim() || undefined,
+    depositAmount: blank.depositAmount.trim() || undefined,
+  });
+  assert.equal(savedQuote.estimatedTotal, undefined);
+  assert.equal(savedQuote.depositAmount, undefined);
+
+  const savedCompare = saveCompareSummary({
+    companyA: blank.companyName,
+    companyB: priced.companyName,
+    priceA: compared.price.priceA != null ? String(compared.price.priceA) : undefined,
+    priceB: compared.price.priceB != null ? String(compared.price.priceB) : undefined,
+    calloutTitles: compared.callouts.map((callout) => callout.title),
+  });
+  assert.equal(savedCompare.priceA, undefined);
+  assert.equal(savedCompare.priceB, '5200');
+  assert.equal(savedCompare.calloutTitles.some((title) => /lower on sticker|cheaper/i.test(title)), false);
+
+  const explicitZero = compareTwoEstimates(
+    { ...DEFAULT_ANSWERS, companyName: 'Zero Estimate', estimatedTotal: '0', depositAmount: '0' },
+    priced
+  );
+  assert.equal(explicitZero.price.priceA, 0);
+  assert.equal(explicitZero.matrix.find((row) => row.id === 'price')?.valueA, '$0');
+  assert.equal(explicitZero.matrix.find((row) => row.id === 'deposit')?.valueA, '$0');
+  assert.notEqual(explicitZero.price.lowerSticker, 'unknown');
+
+  const none = compareTwoEstimates(
+    { ...DEFAULT_ANSWERS, depositTiming: 'none', depositAmount: '' },
+    DEFAULT_ANSWERS
+  );
+  assert.equal(none.matrix.find((row) => row.id === 'deposit')?.valueA, 'None');
 });

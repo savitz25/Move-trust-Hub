@@ -18,15 +18,13 @@ import {
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
 import type { AnswersWithClauses } from '@/lib/move-quote-check/paste-parse';
-import { formatUsd } from '@/lib/move-quote-check/format-money';
+import { formatUsd, parseQuoteMoney } from '@/lib/move-quote-check/format-money';
 import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import { applyDocumentTone, type DocumentRead } from '@/lib/move-quote-check/report-facts';
 import { LBS_PER_CU_FT } from '@/lib/moving-calculator/estimates';
 
 function parseMoney(raw: string): number | null {
-  const n = Number(String(raw).replace(/[,$]/g, '').trim());
-  if (!Number.isFinite(n) || n < 0) return null;
-  return n;
+  return parseQuoteMoney(raw);
 }
 
 function digitsOnly(raw: string): string {

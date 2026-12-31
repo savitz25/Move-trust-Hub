@@ -570,7 +570,7 @@ function moneyCandidates(text: string): number[] {
 const FVP_TERM = /\bfull\s+value\s+protection\b|\bfvp\b/i;
 const RELEASED_TERM = /\breleased\s+value(?:\s+protection)?\b|\b60\s*¢\b|\b\.60\s*per\s*pound\b/i;
 const VALUATION_CONDITIONAL =
-  /\b(?:unless|if you|if the (?:customer|shipper)|provided that|only if|may elect|may select|you may|is available|is offered|available upon|option to|option for|can be selected)\b/i;
+  /\b(?:unless|if you|if the (?:customer|shipper)|provided that|only if|may be selected|may be elected|may elect|may select|you may|is available|is offered|available upon|option to|option for|can be selected|optional)\b/i;
 
 function valuationHits(text: string, term: RegExp): Array<{ index: number; length: number }> {
   const flags = term.flags.includes('g') ? term.flags : `${term.flags}g`;

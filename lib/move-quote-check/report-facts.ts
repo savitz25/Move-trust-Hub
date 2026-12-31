@@ -3,7 +3,7 @@
  * Line items are not imported into the calculator, so this module does not
  * build an inventory handoff.
  */
-import { formatUsd } from '@/lib/move-quote-check/format-money';
+import { formatUsd, parseQuoteMoney } from '@/lib/move-quote-check/format-money';
 import { parseEstimatePasteText } from '@/lib/move-quote-check/paste-parse';
 import type { QuoteCheckAnswers } from '@/lib/move-quote-check/types';
 
@@ -86,10 +86,7 @@ export function assessEstimateDocument(text: string): {
 }
 
 function money(raw: string): number | null {
-  const cleaned = String(raw).replace(/[,$]/g, '').trim();
-  if (!cleaned) return null;
-  const n = Number(cleaned);
-  return Number.isFinite(n) && n >= 0 ? n : null;
+  return parseQuoteMoney(raw);
 }
 
 function statusFor(extracted: boolean, present: boolean): FactStatus {
@@ -210,7 +207,7 @@ export function buildEstimateFacts(
   const deposit = money(answers.depositAmount);
   const depositText =
     deposit == null
-      ? 'Not read'
+      ? 'Not stated'
       : total != null && total > 0
         ? `${formatUsd(deposit)} (${Math.round((deposit / total) * 100)}% of the total)`
         : formatUsd(deposit);
@@ -229,7 +226,7 @@ export function buildEstimateFacts(
     {
       id: 'total',
       label: 'Total price',
-      value: total == null ? 'Not read' : formatUsd(total),
+      value: total == null ? 'Not stated' : formatUsd(total),
       present: total != null,
       extracted: Boolean(sources.estimatedTotal),
     },

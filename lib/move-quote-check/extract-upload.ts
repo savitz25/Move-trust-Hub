@@ -4,7 +4,7 @@
  *
  * Strategy:
  * - .txt / plain text: direct read
- * - PDF: local text operators, including FlateDecode. No upload and no external OCR.
+ * - PDF: on-device PDF.js text. No upload, no CDN worker, and no external OCR.
  * - Images: optional best-effort browser OCR via dynamic CDN Tesseract when available;
  *   otherwise low-confidence fallback to guided mode
  */
@@ -56,15 +56,6 @@ function unescapePdfString(s: string): string {
     .replace(/\\\\/g, '\\')
     .replace(/\\(\d{1,3})/g, (_, oct) => String.fromCharCode(parseInt(oct, 8)));
 }
-
-const FLATE_HEAD =
-  /\/Filter\s*(?:\/FlateDecode|\[\s*\/FlateDecode\s*\])[\s\S]{0,600}?stream\r?\n/g;
-const MAX_FLATE_SCAN = 24;
-const MAX_FLATE_STREAMS = 8;
-const MAX_FLATE_BYTES = 1_000_000;
-const MAX_INFLATED_BYTES = 2_000_000;
-
-type FlateSpan = { dict: string; start: number; end: number };
 
 function decodePdfBytes(text: string): string {
   if (text.length >= 2 && text.charCodeAt(0) === 0xfe && text.charCodeAt(1) === 0xff) {
@@ -140,103 +131,113 @@ function joinPdfChunks(chunks: string[]): string {
   return preserveExtractedLineBreaks(out.join(' '));
 }
 
-function flateSpans(raw: string): FlateSpan[] {
-  const spans: FlateSpan[] = [];
-  const re = new RegExp(FLATE_HEAD.source, 'g');
-  let match: RegExpExecArray | null;
-  while ((match = re.exec(raw)) !== null) {
-    const start = match.index + match[0].length;
-    const marker = raw.indexOf('endstream', start);
-    if (marker < start) break;
-    let end = marker;
-    if (raw.slice(end - 2, end) === '\r\n') end -= 2;
-    else if (raw[end - 1] === '\n' || raw[end - 1] === '\r') end -= 1;
-    if (end - start > 0 && end - start <= MAX_FLATE_BYTES && spans.length < MAX_FLATE_SCAN) {
-      let dictStart = match.index;
-      const objAt = raw.lastIndexOf('obj', match.index);
-      if (objAt >= 0 && match.index - objAt <= 1500) dictStart = objAt;
-      spans.push({ dict: raw.slice(dictStart, start), start, end });
-    }
-    re.lastIndex = marker + 'endstream'.length;
-  }
-  return spans;
-}
-
-function flateStreamIsImage(dict: string): boolean {
-  return /\/(?:Subtype\s*\/Image|DCTDecode|JPXDecode|CCITTFaxDecode|Predictor\s*(?:[2-9]|1[0-5])\b)/.test(
-    dict
-  );
-}
-
-/** Font programs and metadata are compressed too. They are not estimate text. */
-function flateStreamSkip(dict: string): boolean {
-  if (flateStreamIsImage(dict)) return true;
-  return /\/(?:Subtype\s*\/(?:Type1C|CIDFontType0C|CIDFontType2|OpenType|TrueType|Type1|Font)|FontFile\d?|Subtype\s*\/XML|Type\s*\/Metadata)\b/.test(
-    dict
-  );
-}
-
-async function inflateOne(
-  bytes: Uint8Array,
-  format: 'deflate' | 'deflate-raw'
-): Promise<Uint8Array | null> {
-  try {
-    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream(format));
-    const inflated = new Uint8Array(await new Response(stream).arrayBuffer());
-    if (inflated.length === 0 || inflated.length > MAX_INFLATED_BYTES) return null;
-    return inflated;
-  } catch {
-    return null;
-  }
-}
-
-async function inflateFlate(payload: string): Promise<string | null> {
-  if (typeof DecompressionStream !== 'function' || payload.length < 2) return null;
-  const bytes = new Uint8Array(payload.length);
-  for (let i = 0; i < payload.length; i++) bytes[i] = payload.charCodeAt(i) & 0xff;
-  for (const format of ['deflate', 'deflate-raw'] as const) {
-    const inflated = await inflateOne(bytes, format);
-    if (!inflated) continue;
-    const text = bytesToBinaryString(inflated);
-    if (collectPdfOperators(text).length > 0) return text;
-  }
-  return null;
-}
-
 /**
- * Harvest text operators from a PDF binary.
- * Uncompressed literals and hex strings are read here. FlateDecode streams
- * are read by extractPdfText. Compressed bytes are never treated as words.
+ * Uncompressed text operators only. Existing synthetic tests use this path.
+ * Product uploads use extractPdfText.
  */
 export function extractTextFromPdfBinary(buf: ArrayBuffer): string {
   return joinPdfChunks(collectPdfOperators(decodeLatin1(buf)));
 }
 
+const PDF_MAX_PAGES = 12;
+const PDF_MAX_OUTPUT_CHARS = 50_000;
+const PDF_TIME_LIMIT_MS = 8_000;
+
+type PdfTextItem = { str?: string; hasEOL?: boolean };
+
+type PdfDoc = {
+  numPages: number;
+  getPage: (pageNumber: number) => Promise<{ getTextContent: () => Promise<{ items: unknown[] }> }>;
+  cleanup?: () => void;
+};
+
+type PdfLoadingTask = {
+  promise: Promise<PdfDoc>;
+  destroy: () => Promise<void> | void;
+};
+
+type PdfjsModule = {
+  getDocument: (src: Record<string, unknown>) => PdfLoadingTask;
+  GlobalWorkerOptions?: { workerSrc: string };
+};
+
+async function loadPdfjs(): Promise<PdfjsModule> {
+  return (await import('pdfjs-dist/legacy/build/pdf.mjs')) as PdfjsModule;
+}
+
+function pdfBytes(buf: ArrayBuffer): Uint8Array {
+  const data = new Uint8Array(buf.byteLength);
+  data.set(new Uint8Array(buf));
+  return data;
+}
+
+/** On-device text. The file stays in this process. A failure returns no text. */
+async function readPdfDocument(buf: ArrayBuffer, disableWorker: boolean): Promise<string> {
+  const pdfjs = await loadPdfjs();
+  if (!disableWorker && pdfjs.GlobalWorkerOptions) {
+    pdfjs.GlobalWorkerOptions.workerSrc = new URL(
+      '../../node_modules/pdfjs-dist/legacy/build/pdf.worker.min.mjs',
+      import.meta.url
+    ).toString();
+  }
+  const loadingTask = pdfjs.getDocument({
+    data: pdfBytes(buf),
+    disableWorker,
+    isEvalSupported: false,
+    disableAutoFetch: true,
+    disableStream: true,
+    useSystemFonts: false,
+  });
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const timeout = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => {
+      Promise.resolve(loadingTask.destroy()).catch(() => undefined);
+      reject(new Error('pdf-time-limit'));
+    }, PDF_TIME_LIMIT_MS);
+  });
+  try {
+    const doc = await Promise.race([loadingTask.promise, timeout]);
+    const pageCount = Math.min(doc.numPages || 0, PDF_MAX_PAGES);
+    const lines: string[] = [];
+    let used = 0;
+    for (let pageNumber = 1; pageNumber <= pageCount; pageNumber += 1) {
+      const page = await Promise.race([doc.getPage(pageNumber), timeout]);
+      const content = await Promise.race([page.getTextContent(), timeout]);
+      let line = '';
+      for (const raw of content.items) {
+        const item = raw as PdfTextItem;
+        if (typeof item?.str !== 'string' || !item.str) continue;
+        const next = item.str.slice(0, Math.max(0, PDF_MAX_OUTPUT_CHARS - used));
+        if (!next) break;
+        line += next;
+        used += next.length;
+        if (item.hasEOL) line += '\n';
+        if (used >= PDF_MAX_OUTPUT_CHARS) break;
+      }
+      lines.push(line);
+      if (used >= PDF_MAX_OUTPUT_CHARS) break;
+    }
+    if (typeof doc.cleanup === 'function') doc.cleanup();
+    return preserveExtractedLineBreaks(lines.join('\n')).slice(0, PDF_MAX_OUTPUT_CHARS);
+  } finally {
+    if (timer) clearTimeout(timer);
+    Promise.resolve(loadingTask.destroy()).catch(() => undefined);
+  }
+}
+
 /**
- * Local PDF text, including standard FlateDecode streams.
- * Nothing is uploaded. A stream that does not inflate into text operators is ignored.
+ * Product PDF text. PDF.js runs locally. Nothing is uploaded.
+ * Unreadable, timed-out, and oversized files return an empty string.
  */
 export async function extractPdfText(buf: ArrayBuffer): Promise<string> {
-  const raw = decodeLatin1(buf);
-  const spans = flateSpans(raw).filter((span) => !flateStreamSkip(span.dict));
-  let visible = raw;
-  if (spans.length > 0) {
-    const chars = raw.split('');
-    for (const span of spans) {
-      for (let i = span.start; i < span.end; i++) chars[i] = ' ';
-    }
-    visible = chars.join('');
+  if (!buf || buf.byteLength === 0 || buf.byteLength > UPLOAD_MAX_BYTES) return '';
+  // Node has no browser worker. The browser must not retry on the main thread.
+  const disableWorker = typeof window === 'undefined';
+  try {
+    return await readPdfDocument(buf, disableWorker);
+  } catch {
+    return '';
   }
-  const chunks = collectPdfOperators(visible);
-  let inflatedCount = 0;
-  for (const span of spans) {
-    if (inflatedCount >= MAX_FLATE_STREAMS) break;
-    inflatedCount += 1;
-    const inflated = await inflateFlate(raw.slice(span.start, span.end));
-    if (!inflated) continue;
-    chunks.push(...collectPdfOperators(inflated));
-  }
-  return joinPdfChunks(chunks);
 }
 
 /** Letters and words, not a long run of decoded noise. */
