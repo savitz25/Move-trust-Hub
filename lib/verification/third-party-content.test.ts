@@ -68,10 +68,12 @@ test('contact details prefer FMCSA records and skip Google address and phone', (
   assert.doesNotMatch(contact.physicalAddress ?? '', /Dock Street/);
   assert.equal(contact.website, null);
   assert.equal(contact.email, null);
+  assert.equal(contact.businessSuppliedPhone, null);
 });
 
 test('contact does not keep stored phone or street that may have come from Places', () => {
   const contact = contactCompanyFromHeldRecords({
+    id: 'usdot-1111111',
     name: 'Harbor Gate Movers',
     headquarters: 'Savannah, GA',
     physicalAddress: '10 Dock Street, Savannah, GA 31401',
@@ -82,5 +84,32 @@ test('contact does not keep stored phone or street that may have come from Place
     googleData: null,
   });
   assert.equal(contact.phone, null);
+  assert.equal(contact.website, null);
+  assert.equal(contact.businessSuppliedPhone, null);
   assert.equal(contact.physicalAddress, 'Savannah, GA');
+  assert.equal(contact.email, null);
+});
+
+test("usdot-4252412 shows the founder-approved FMCSA contact and business-supplied phone", () => {
+  const contact = contactCompanyFromHeldRecords({
+    id: 'usdot-4252412',
+    name: "Al's Professional Moving LLC",
+    headquarters: 'Corona, CA',
+    physicalAddress: '1 Places Street, Corona, CA 92881',
+    phone: '(555) 010-0199',
+    website: 'https://maps.google.example/place',
+    email: 'places@example.com',
+    fmcsaRaw: null,
+    googleData: {
+      phone: '(555) 010-0199',
+      formatted_address: '1 Places Street, Corona, CA 92881',
+    },
+  });
+  assert.equal(contact.phone, '(951) 454-2903');
+  assert.equal(contact.physicalAddress, '2438 SWEET RAIN WAY, CORONA, CA 92881');
+  assert.equal(contact.website, 'https://alsprofessionalmoving.com/');
+  assert.equal(contact.businessSuppliedPhone, '(800) 949-2139');
+  assert.equal(contact.email, null);
+  assert.equal(contact.phone?.includes('555'), false);
+  assert.equal(contact.website?.includes('google'), false);
 });
