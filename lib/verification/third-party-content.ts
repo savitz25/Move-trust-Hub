@@ -1,6 +1,5 @@
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
 import type { GooglePlacesData } from '@/lib/verification/types';
-import type { Company } from '@/types';
 
 /**
  * MOVE-THIRD-PARTY-DATA-001
@@ -80,11 +79,51 @@ export function bbbCompanySearchUrl(companyName: string): string {
 }
 
 /**
- * Address and phone from FMCSA records plus the company website.
+ * Founder-approved contact that did not come from Google Places.
+ * Keyed by `companies.id`. Stored `phone` and `website` columns stay unused
+ * for every other row, because those columns can still hold historical Places
+ * values (MOVE-THIRD-PARTY-DATA-001 / MOVE-GOOGLE-COMPLIANCE-001B).
+ *
+ * GO MTH-ADD-ALS-PROF-4252412-PHONE. Al's Professional Moving LLC was added
+ * by hand with `fmcsa_raw` null. The street, primary phone, and website were
+ * verified on FMCSA SAFER, CA BHGS, and the company site. The 800 number is
+ * business-supplied from that site and is not an FMCSA phone.
+ */
+export type VerifiedNonPlacesContactOverride = {
+  physicalAddress: string;
+  phone: string;
+  website: string;
+  businessSuppliedPhone: string;
+};
+
+export const VERIFIED_NON_PLACES_CONTACT_OVERRIDES: Readonly<
+  Record<string, VerifiedNonPlacesContactOverride>
+> = {
+  'usdot-4252412': {
+    physicalAddress: '2438 SWEET RAIN WAY, CORONA, CA 92881',
+    phone: '(951) 454-2903',
+    website: 'https://alsprofessionalmoving.com/',
+    businessSuppliedPhone: '(800) 949-2139',
+  },
+};
+
+export type HeldContact = {
+  name: string;
+  physicalAddress: string | null;
+  headquarters: string | null;
+  phone: string | null;
+  email: string | null;
+  website: string | null;
+  businessSuppliedPhone: string | null;
+};
+
+/**
+ * Address and phone from FMCSA records plus a founder-approved website.
  * Stored phone/street columns may already hold Places values from mapRow,
  * so they are not used as a fallback.
  */
 export function contactCompanyFromHeldRecords(company: {
+  id?: string | null;
   name: string;
   fmcsaRaw?: unknown;
   physicalAddress?: string | null;
@@ -93,14 +132,17 @@ export function contactCompanyFromHeldRecords(company: {
   email?: string | null;
   website?: string | null;
   googleData?: { phone?: string | null; formatted_address?: string | null } | null;
-}): Pick<Company, 'name' | 'physicalAddress' | 'headquarters' | 'phone' | 'email' | 'website'> {
+}): HeldContact {
   const fmcsa = extractContactFromFmcsaRaw(company.fmcsaRaw);
+  const override = VERIFIED_NON_PLACES_CONTACT_OVERRIDES[company.id?.trim() ?? ''];
   return {
     name: company.name,
-    physicalAddress: fmcsa.physicalAddress || company.headquarters?.trim() || null,
+    physicalAddress:
+      override?.physicalAddress || fmcsa.physicalAddress || company.headquarters?.trim() || null,
     headquarters: company.headquarters ?? null,
-    phone: fmcsa.phone || null,
+    phone: override?.phone || fmcsa.phone || null,
     email: null,
-    website: null,
+    website: override?.website ?? null,
+    businessSuppliedPhone: override?.businessSuppliedPhone ?? null,
   };
 }

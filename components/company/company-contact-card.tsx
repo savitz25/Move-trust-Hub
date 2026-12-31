@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
 import { Building2, Globe, Mail, MapPin, Phone } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import type { Company } from '@/types';
 import {
   formatWebsiteDisplayLabel,
   normalizeCompanyWebsiteUrl,
@@ -9,10 +8,15 @@ import {
 import { cn } from '@/lib/utils';
 
 type Props = {
-  company: Pick<
-    Company,
-    'name' | 'physicalAddress' | 'headquarters' | 'phone' | 'email' | 'website'
-  >;
+  company: {
+    name: string;
+    physicalAddress?: string | null;
+    headquarters?: string | null;
+    phone?: string | null;
+    email?: string | null;
+    website?: string | null;
+    businessSuppliedPhone?: string | null;
+  };
   className?: string;
   sourceNote?: string;
   phoneSourceLabel?: string;
@@ -59,6 +63,7 @@ export function CompanyContactCard({
   const address =
     company.physicalAddress?.trim() || company.headquarters?.trim() || null;
   const phone = company.phone?.trim() || null;
+  const businessSuppliedPhone = company.businessSuppliedPhone?.trim() || null;
   const email = company.email?.trim() || null;
   const website = company.website?.trim() || null;
 
@@ -68,6 +73,7 @@ export function CompanyContactCard({
     label: string;
     value: string;
     href?: string;
+    plainLabel?: boolean;
   }> = [];
 
   rows.push({
@@ -92,6 +98,16 @@ export function CompanyContactCard({
       label: 'Phone',
       value: formatPhoneDisplay(phone),
       href: `tel:${telHref(phone)}`,
+    });
+  }
+  if (businessSuppliedPhone) {
+    rows.push({
+      key: 'business-supplied-phone',
+      icon: <Phone className="h-4 w-4 shrink-0 text-primary" aria-hidden />,
+      label: 'Business-supplied phone',
+      value: formatPhoneDisplay(businessSuppliedPhone),
+      href: `tel:${telHref(businessSuppliedPhone)}`,
+      plainLabel: true,
     });
   }
   if (email) {
@@ -133,7 +149,13 @@ export function CompanyContactCard({
             <li key={row.key} className="flex items-start gap-3 text-sm">
               <span className="mt-0.5">{row.icon}</span>
               <div className="min-w-0 flex-1">
-                <div className="text-[0.65rem] font-semibold uppercase tracking-wide text-muted-foreground">
+                <div
+                  className={
+                    row.plainLabel
+                      ? 'text-sm text-muted-foreground'
+                      : 'text-[0.65rem] font-semibold uppercase tracking-wide text-muted-foreground'
+                  }
+                >
                   {row.label}
                 </div>
                 {row.href ? (
@@ -160,7 +182,7 @@ export function CompanyContactCard({
             {address && addressSourceLabel ? <li>{addressSourceLabel}</li> : null}
           </ul>
         ) : null}
-        {!phone && !email && !website ? (
+        {!phone && !email && !website && !businessSuppliedPhone ? (
           <p className="mt-3 text-xs text-muted-foreground">
             Limited contact details on file — verify on the company&apos;s official site before
             booking.
