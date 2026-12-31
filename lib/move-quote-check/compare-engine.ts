@@ -6,6 +6,7 @@
 import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import type { QuoteCheckAnswers } from '@/lib/move-quote-check/types';
 import { formatUsd, parseQuoteMoney } from '@/lib/move-quote-check/format-money';
+import { VALUATION_NOT_CONFIRMED } from '@/lib/move-quote-check/rules';
 import {
   compareInventoryToEstimate,
   defaultInventoryConfirmation,
@@ -76,9 +77,9 @@ function labelYesNo(v: QuoteCheckAnswers['packingIncluded']): string {
 }
 
 function labelValuation(v: QuoteCheckAnswers['valuation']): string {
-  if (v === 'released') return 'Released value';
-  if (v === 'full_value') return 'Full Value Protection';
-  return 'Unclear';
+  if (v === 'released') return 'You entered Released value — not verified coverage';
+  if (v === 'full_value') return 'You entered Full Value Protection — not verified coverage';
+  return VALUATION_NOT_CONFIRMED;
 }
 
 function labelSurvey(v: QuoteCheckAnswers['surveyBasis']): string {

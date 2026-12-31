@@ -11,6 +11,7 @@ import {
 import { parseQuoteMoney } from './format-money';
 import { saveQuoteCheckSummary } from './local-report-store';
 import { readValuationChoice, resolveAnswersForAnalysis } from './paste-parse';
+import { VALUATION_NOT_CONFIRMED } from './rules';
 import { buildEstimateFacts } from './report-facts';
 import { evaluateQuoteCheck } from './rules';
 import { DEFAULT_ANSWERS } from './types';
@@ -107,24 +108,27 @@ test('conditional Full Value Protection is not confirmed coverage', () => {
     MIGHT_SELECTED,
     HAS_NOT_SELECTED,
     HAS_NOT_BEEN_SELECTED,
+    RELEASED_UNLESS,
+    SELECTED_FVP,
   ]) {
     const resolved = resolveAnswersForAnalysis(DEFAULT_ANSWERS, sentence);
-    assert.equal(resolved.answers.valuation, 'unclear');
+    assert.equal(resolved.answers.valuation, 'unclear', sentence);
     const report = evaluateQuoteCheck(resolved.answers, { useUserInventory: false });
     assert.equal(report.findings.some((finding) => finding.id === 'val-fvp'), false);
-    assert.equal(report.findings.some((finding) => finding.id === 'val-unclear'), true);
+    assert.equal(report.findings.some((finding) => finding.id === 'val-released'), false);
+    assert.equal(
+      report.findings.find((finding) => finding.id === 'val-unclear')?.title,
+      VALUATION_NOT_CONFIRMED
+    );
     const compared = compareTwoEstimates(resolved.answers, DEFAULT_ANSWERS);
-    assert.equal(compared.matrix.find((item) => item.id === 'valuation')?.valueA, 'Unclear');
+    assert.equal(
+      compared.matrix.find((item) => item.id === 'valuation')?.valueA,
+      VALUATION_NOT_CONFIRMED
+    );
   }
 
   const released = resolveAnswersForAnalysis(DEFAULT_ANSWERS, RELEASED_UNLESS);
-  assert.equal(released.answers.valuation, 'released');
   const releasedReport = evaluateQuoteCheck(released.answers, { useUserInventory: false });
-  assert.equal(releasedReport.findings.some((finding) => finding.id === 'val-fvp'), false);
-  assert.equal(releasedReport.findings.some((finding) => finding.id === 'val-released'), true);
-  const releasedTitles = releasedReport.findings.map((finding) => finding.title);
-  assert.equal(releasedTitles.some((title) => title === 'Full Value Protection indicated'), false);
-  assert.ok(releasedTitles.some((title) => /Released value protection indicated/.test(title)));
   const saved = saveQuoteCheckSummary({
     estimateType: released.answers.estimateType,
     estimateTypeLabel: releasedReport.estimateTypeLabel,
@@ -134,41 +138,34 @@ test('conditional Full Value Protection is not confirmed coverage', () => {
   });
   const plan = mergeQuoteCheckIntoPlan(null, saved);
   const storedTitles = plan.quoteChecks[0]?.findingTitles ?? [];
-  assert.equal(storedTitles.some((title) => title === 'Full Value Protection indicated'), false);
-  assert.ok(storedTitles.some((title) => title === 'Released value protection indicated'));
-  const compared = compareTwoEstimates(released.answers, {
-    ...DEFAULT_ANSWERS,
-    companyName: 'Second Estimate',
-    valuation: 'unclear',
+  assert.ok(storedTitles.includes(VALUATION_NOT_CONFIRMED));
+  assert.equal(storedTitles.some((title) => /indicated|confirmed coverage/i.test(title)), false);
+
+  const entered = { ...DEFAULT_ANSWERS, valuation: 'full_value' as const };
+  const enteredReport = evaluateQuoteCheck(entered, { useUserInventory: false });
+  const enteredFinding = enteredReport.findings.find((finding) => finding.id === 'val-fvp');
+  assert.equal(enteredFinding?.title, 'You entered Full Value Protection — not verified coverage');
+  assert.match(enteredFinding?.explanation ?? '', /Valuation coverage not confirmed — ask your mover/);
+  assert.doesNotMatch(enteredFinding?.title ?? '', /indicated/);
+  const enteredCompare = compareTwoEstimates(entered, DEFAULT_ANSWERS);
+  assert.equal(
+    enteredCompare.matrix.find((item) => item.id === 'valuation')?.valueA,
+    'You entered Full Value Protection — not verified coverage'
+  );
+  assert.equal(
+    enteredCompare.matrix.find((item) => item.id === 'valuation')?.valueB,
+    VALUATION_NOT_CONFIRMED
+  );
+  const enteredSaved = saveQuoteCheckSummary({
+    estimateType: entered.estimateType,
+    estimateTypeLabel: enteredReport.estimateTypeLabel,
+    summaryHeadline: enteredReport.summaryHeadline,
+    findingIds: enteredReport.findings.map((finding) => finding.id),
+    findingTitles: enteredReport.findings.map((finding) => finding.title).slice(0, 20),
   });
-  const row = compared.matrix.find((item) => item.id === 'valuation');
-  assert.equal(row?.valueA, 'Released value');
-  assert.notEqual(row?.valueA, 'Full Value Protection');
-  const valuationCallout = compared.callouts.find((callout) => callout.id === 'val-diff');
-  assert.equal(valuationCallout?.title, 'Valuation options differ');
-  assert.match(valuationCallout?.body ?? '', /A: Released value/);
-  assert.doesNotMatch(valuationCallout?.body ?? '', /A: Full Value Protection/);
-
-  const ambiguous = resolveAnswersForAnalysis(DEFAULT_ANSWERS, AMBIGUOUS);
-  assert.equal(ambiguous.answers.valuation, 'unclear');
-  const ambiguousReport = evaluateQuoteCheck(ambiguous.answers, { useUserInventory: false });
-  assert.equal(ambiguousReport.findings.some((finding) => finding.id === 'val-unclear'), true);
-  assert.equal(ambiguousReport.findings.some((finding) => finding.id === 'val-fvp'), false);
-  const ambiguousCompare = compareTwoEstimates(ambiguous.answers, DEFAULT_ANSWERS);
-  assert.equal(
-    ambiguousCompare.matrix.find((item) => item.id === 'valuation')?.valueA,
-    'Unclear'
-  );
-
-  const selected = resolveAnswersForAnalysis(DEFAULT_ANSWERS, SELECTED_FVP);
-  assert.equal(selected.answers.valuation, 'full_value');
-  const selectedReport = evaluateQuoteCheck(selected.answers, { useUserInventory: false });
-  assert.equal(selectedReport.findings.some((finding) => finding.id === 'val-fvp'), true);
-  assert.equal(
-    compareTwoEstimates(selected.answers, DEFAULT_ANSWERS).matrix.find((item) => item.id === 'valuation')
-      ?.valueA,
-    'Full Value Protection'
-  );
+  const enteredTitles = mergeQuoteCheckIntoPlan(null, enteredSaved).quoteChecks[0]?.findingTitles ?? [];
+  assert.ok(enteredTitles.includes('You entered Full Value Protection — not verified coverage'));
+  assert.equal(enteredTitles.some((title) => /indicated|confirmed coverage/i.test(title)), false);
 });
 
 test('a blank price is not zero and an explicit zero stays zero', () => {

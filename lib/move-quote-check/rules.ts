@@ -23,6 +23,8 @@ import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-r
 import { applyDocumentTone, type DocumentRead } from '@/lib/move-quote-check/report-facts';
 import { LBS_PER_CU_FT } from '@/lib/moving-calculator/estimates';
 
+export const VALUATION_NOT_CONFIRMED = 'Valuation coverage not confirmed — ask your mover.';
+
 function parseMoney(raw: string): number | null {
   return parseQuoteMoney(raw);
 }
@@ -738,32 +740,18 @@ export function evaluateQuoteCheck(
   }
 
   // —— F. Valuation ——
-  if (answers.valuation === 'released') {
+  // Pasted or uploaded text never sets this field. A non-default value is what the user entered.
+  if (answers.valuation === 'released' || answers.valuation === 'full_value') {
+    const entered = answers.valuation === 'released' ? 'Released value' : 'Full Value Protection';
     findings.push(
       finding({
-        id: 'val-released',
+        id: answers.valuation === 'released' ? 'val-released' : 'val-fvp',
         family: 'valuation',
         severity: 'review',
         status: 'needs_review',
-        title: 'Released value protection indicated',
-        explanation:
-          'Released value is a minimal protection option (historically discussed as a limited per-pound amount unless you declare higher value). It is usually inexpensive but may not cover replacement cost of household goods.',
-        action:
-          'Confirm the valuation declaration on the estimate/BOL and whether Full Value Protection was offered in writing.',
-        citation: 'FMCSA household goods valuation concepts — educational only.',
-      })
-    );
-  } else if (answers.valuation === 'full_value') {
-    findings.push(
-      finding({
-        id: 'val-fvp',
-        family: 'valuation',
-        severity: 'info',
-        status: 'present',
-        title: 'Full Value Protection indicated',
-        explanation:
-          'Full Value Protection generally provides broader coverage options for loss/damage subject to the contract, deductibles, and exceptions. Read the written terms carefully.',
-        action: 'Confirm deductible, declared value, and excluded items on the written agreement.',
+        title: `You entered ${entered} — not verified coverage`,
+        explanation: `${VALUATION_NOT_CONFIRMED} This is what you entered. It is not verified coverage.`,
+        action: 'Ask your mover which option is on the written estimate and bill of lading.',
         citation: 'FMCSA household goods valuation concepts — educational only.',
       })
     );
@@ -774,10 +762,9 @@ export function evaluateQuoteCheck(
         family: 'valuation',
         severity: 'review',
         status: 'missing_unclear',
-        title: 'Valuation / liability option unclear',
-        explanation:
-          'Valuation choice affects what happens if items are lost or damaged. If it is not selected clearly, you may default into limited protection without realizing it.',
-        action: 'Ask which valuation option is selected and get the selection on the signed documents.',
+        title: VALUATION_NOT_CONFIRMED,
+        explanation: VALUATION_NOT_CONFIRMED,
+        action: 'Ask your mover which valuation option is selected and get that selection in writing.',
         citation: 'FMCSA household goods valuation concepts — educational only.',
       })
     );
@@ -1027,7 +1014,7 @@ function buildQuestions(
       'What payment methods do you accept, when is each payment due, and what is your written refund/cancellation policy for the deposit?'
     );
   }
-  if (ids.has('val-unclear') || ids.has('val-released')) {
+  if (ids.has('val-unclear') || ids.has('val-released') || ids.has('val-fvp')) {
     qs.push(
       'Which valuation option is selected (Released Value vs Full Value Protection), and can you show the written selection and any deductible?'
     );
@@ -1167,10 +1154,10 @@ function buildSections(
   }
   agreeingBits.push(
     answers.valuation === 'released'
-      ? 'Valuation on the estimate is released value.'
+      ? `You entered Released value. ${VALUATION_NOT_CONFIRMED}`
       : answers.valuation === 'full_value'
-        ? 'Valuation on the estimate is full value protection.'
-        : 'Valuation is not stated.'
+        ? `You entered Full Value Protection. ${VALUATION_NOT_CONFIRMED}`
+        : VALUATION_NOT_CONFIRMED
   );
   agreeingBits.push(
     answers.serviceWindowPhrase.trim()
