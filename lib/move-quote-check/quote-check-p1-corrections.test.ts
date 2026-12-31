@@ -24,6 +24,14 @@ const OFFER_ONLY = 'Full Value Protection is available upon request. Estimate to
 const MAY_SELECTED = 'Full Value Protection may be selected. Estimate total: $4,200.';
 const MAY_ELECTED = 'Full Value Protection may be elected at booking. Estimate total: $4,200.';
 const OPTIONAL_FVP = 'Valuation: Full Value Protection (optional). Estimate total: $4,200.';
+const IF_SELECTED = 'Full Value Protection if selected.';
+const COULD_SELECTED = 'Full Value Protection could be selected.';
+const MIGHT_SELECTED = 'Full Value Protection might be selected.';
+const HAS_NOT_SELECTED = 'Shipper has not selected Full Value Protection.';
+const HAS_NOT_BEEN_SELECTED = 'Full Value Protection has not been selected.';
+const SELECTS_FVP = 'Shipper selects Full Value Protection.';
+const RELEASED_UNLESS_EXACT =
+  'Released Value Protection applies unless Full Value Protection is selected.';
 
 function bufferOf(text: string): ArrayBuffer {
   const bytes = new TextEncoder().encode(text);
@@ -88,7 +96,18 @@ test('conditional Full Value Protection is not confirmed coverage', () => {
   assert.equal(readValuationChoice(MAY_SELECTED), null);
   assert.equal(readValuationChoice(MAY_ELECTED), null);
   assert.equal(readValuationChoice(OPTIONAL_FVP), null);
-  for (const sentence of [MAY_SELECTED, MAY_ELECTED, OPTIONAL_FVP]) {
+  assert.equal(readValuationChoice(SELECTS_FVP), 'full_value');
+  assert.equal(readValuationChoice(RELEASED_UNLESS_EXACT), 'released');
+  for (const sentence of [
+    MAY_SELECTED,
+    MAY_ELECTED,
+    OPTIONAL_FVP,
+    IF_SELECTED,
+    COULD_SELECTED,
+    MIGHT_SELECTED,
+    HAS_NOT_SELECTED,
+    HAS_NOT_BEEN_SELECTED,
+  ]) {
     const resolved = resolveAnswersForAnalysis(DEFAULT_ANSWERS, sentence);
     assert.equal(resolved.answers.valuation, 'unclear');
     const report = evaluateQuoteCheck(resolved.answers, { useUserInventory: false });

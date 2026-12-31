@@ -569,54 +569,82 @@ function moneyCandidates(text: string): number[] {
 
 const FVP_TERM = /\bfull\s+value\s+protection\b|\bfvp\b/i;
 const RELEASED_TERM = /\breleased\s+value(?:\s+protection)?\b|\b60\s*¢\b|\b\.60\s*per\s*pound\b/i;
-const VALUATION_CONDITIONAL =
-  /\b(?:unless|if you|if the (?:customer|shipper)|provided that|only if|may be selected|may be elected|may elect|may select|you may|is available|is offered|available upon|option to|option for|can be selected|optional)\b/i;
+const VALUATION_CONDITIONAL_MARK = /\b(?:unless|if|provided that|only if)\b/i;
 
-function valuationHits(text: string, term: RegExp): Array<{ index: number; length: number }> {
-  const flags = term.flags.includes('g') ? term.flags : `${term.flags}g`;
-  const re = new RegExp(term.source, flags);
-  const hits: Array<{ index: number; length: number }> = [];
+function valuationClauseSelects(clause: string, term: RegExp): boolean {
+  if (!clause || !term.test(clause)) return false;
+  if (FVP_TERM.test(clause) && RELEASED_TERM.test(clause) && /\bor\b/i.test(clause)) return false;
+  const negated = new RegExp(
+    String.raw`\b(?:not|never)\b(?:\s+\w+){0,3}\s+(?:selected|elected|chosen)\b(?:\s+\w+){0,4}\s+(?:${term.source})\b|\b(?:${term.source})\b(?:\s+\w+){0,4}\s+\b(?:not|never)\b(?:\s+\w+){0,3}\s+(?:selected|elected|chosen)\b`,
+    'i'
+  );
+  if (negated.test(clause)) return false;
+
+  const active = new RegExp(
+    String.raw`\b(?:selects|elects|chooses|selected|elected|chose|has selected|has elected|have selected|have elected)\s+(?:the\s+)?(?:${term.source})\b`,
+    'gi'
+  );
   let match: RegExpExecArray | null;
-  while ((match = re.exec(text))) {
-    hits.push({ index: match.index, length: match[0].length });
-    if (match[0].length === 0) break;
+  while ((match = active.exec(clause))) {
+    const before = clause.slice(Math.max(0, match.index - 24), match.index);
+    if (/\b(?:not|never|no|n't)\s+$/i.test(before)) continue;
+    if (/\b(?:may|might|could|can|would)\b(?:\s+\w+){0,2}\s+$/i.test(before)) continue;
+    return true;
   }
-  return hits;
+
+  const passive = new RegExp(
+    String.raw`\b(?:${term.source})\b(?:\s+\([^)]*\))?\s+(?:is|was|are|were|has been|have been)\s+(?:selected|elected|chosen|in effect)\b`,
+    'i'
+  );
+  if (passive.test(clause)) return true;
+
+  const declared = new RegExp(
+    String.raw`\b(?:valuation|coverage)\s*[:\-]\s*(?:${term.source})\b`,
+    'i'
+  );
+  if (
+    declared.test(clause) &&
+    !/\b(?:optional|available|offered|may|might|could|can|would|unless|if)\b/i.test(clause)
+  ) {
+    return true;
+  }
+
+  const inForce = new RegExp(
+    String.raw`(?:${term.source})(?:\s+[\w$.,']+){0,14}\s+(?:applies|is included|are included|included|in effect)\b`,
+    'i'
+  );
+  const stated = clause.match(inForce);
+  return stated != null && !/\b(?:not|never|may|might|could|can|would|if|unless|optional)\b/i.test(stated[0]);
 }
 
-function valuationAffirmed(text: string, term: RegExp): boolean {
-  for (const hit of valuationHits(text, term)) {
-    const window = text.slice(Math.max(0, hit.index - 90), Math.min(text.length, hit.index + hit.length + 90));
-    if (VALUATION_CONDITIONAL.test(window)) continue;
-    if (
-      /\b(?:selected|elected|chosen|applies|in effect)\b/i.test(window) ||
-      /\b(?:selects|elects|chooses|has selected)\b/i.test(window) ||
-      new RegExp(`(?:valuation|coverage)\\s*[:\\-]\\s*(?:${term.source})`, 'i').test(window)
-    ) {
-      return true;
-    }
-  }
-  return false;
+function sentenceSelectsValuation(sentence: string, term: RegExp): boolean {
+  const conditional = VALUATION_CONDITIONAL_MARK.test(sentence);
+  const main = sentence.split(VALUATION_CONDITIONAL_MARK)[0] ?? '';
+  if (!conditional && valuationClauseSelects(main, term)) return true;
+  if (!conditional) return false;
+  const inForce = new RegExp(
+    String.raw`(?:${term.source})(?:\s+[\w$.,']+){0,14}\s+(?:applies|is included|are included|included|in effect)\b`,
+    'i'
+  );
+  const stated = main.match(inForce);
+  return stated != null && !/\b(?:not|never|may|might|could|can|would|if|unless|optional)\b/i.test(stated[0]);
 }
 
 /**
- * Selected valuation only. "Released value applies unless Full Value Protection
- * is selected" stays released. Mentioning both options without a choice stays unknown.
+ * Selected valuation only. Coverage counts when the sentence states that it is
+ * selected or in force. Conditional, optional, and negated wording stays unknown.
+ * "Released value applies unless Full Value Protection is selected" stays released.
  */
 export function readValuationChoice(text: string): ValuationType | null {
-  const flat = text.replace(/\s+/g, ' ');
-  const fullSelected = valuationAffirmed(flat, FVP_TERM);
-  const releasedSelected = valuationAffirmed(flat, RELEASED_TERM);
+  let fullSelected = false;
+  let releasedSelected = false;
+  for (const sentence of sentences(text)) {
+    if (sentenceSelectsValuation(sentence, FVP_TERM)) fullSelected = true;
+    if (sentenceSelectsValuation(sentence, RELEASED_TERM)) releasedSelected = true;
+  }
   if (fullSelected && releasedSelected) return null;
   if (fullSelected) return 'full_value';
   if (releasedSelected) return 'released';
-  const releasedApplies =
-    /\breleased\s+value(?:\s+protection)?\b[^.]{0,180}\b(?:applies|included|is included)\b/i.test(flat) ||
-    /\breleased\s+value(?:\s+protection)?\b[^.]{0,180}\bunless\b[^.]{0,100}\b(?:full\s+value\s+protection|\bfvp\b)\b/i.test(
-      flat
-    );
-  if (releasedApplies) return 'released';
-  if (RELEASED_TERM.test(flat) && !FVP_TERM.test(flat)) return 'released';
   return null;
 }
 
