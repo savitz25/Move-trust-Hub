@@ -11,6 +11,8 @@ import {
   ISOLATED_MOVE_BROWSER_SUPABASE_URL,
   isCanonicalSupabaseUrl,
   isForbiddenSupabaseUrl,
+  MOVE_QA_PROJECT_REF,
+  MOVE_QA_SUPABASE_URL,
 } from '@/lib/supabase/canonical-project';
 import { readSupabaseKeyClaims } from '@/lib/supabase/key-claims';
 
@@ -53,6 +55,16 @@ export function isIsolatedMoveBrowserAuthAdmitted(): boolean {
   return readEnv(process.env.NEXT_PUBLIC_SUPABASE_URL) === ISOLATED_MOVE_BROWSER_SUPABASE_URL;
 }
 
+/**
+ * Move QA project is admitted for service-role and public URL only outside
+ * production, only with MOVE_QA_SUPABASE_APPROVED=1, and only for that URL.
+ */
+export function isMoveQaSupabaseAdmitted(): boolean {
+  if (deploymentEnv() === 'production') return false;
+  if (process.env.MOVE_QA_SUPABASE_APPROVED !== '1') return false;
+  return readEnv(process.env.NEXT_PUBLIC_SUPABASE_URL) === MOVE_QA_SUPABASE_URL;
+}
+
 export function getSupabaseUrl(): string | undefined {
   const url = readEnv(process.env.NEXT_PUBLIC_SUPABASE_URL);
   if (!isValidSupabaseHttpUrl(url)) return undefined;
@@ -70,7 +82,15 @@ export function getSupabaseUrl(): string | undefined {
     return ISOLATED_MOVE_BROWSER_SUPABASE_URL;
   }
 
+  if (isMoveQaSupabaseAdmitted()) {
+    return MOVE_QA_SUPABASE_URL;
+  }
+
   if (extractSupabaseProjectRef(url) === ISOLATED_MOVE_BROWSER_PROJECT_REF) {
+    return undefined;
+  }
+
+  if (extractSupabaseProjectRef(url) === MOVE_QA_PROJECT_REF) {
     return undefined;
   }
 
@@ -116,7 +136,9 @@ export function getSupabaseServiceRoleKey(): string | undefined {
  * Service-role clients never follow the browser URL.
  * Isolated browser auth builds no service-role client: not the production
  * project, and not an isolated service-role credential.
- * Outside that admission, a production key stays on the production project.
+ * Admitted MOVE_QA (non-production only) may use that project's service-role
+ * key against the MOVE_QA URL. Cross-project keys stay refused.
+ * Outside those admissions, a production key stays on the production project.
  */
 export function getServiceRoleSupabaseTarget(): { url: string; key: string } | null {
   if (isIsolatedMoveBrowserAuthAdmitted()) return null;
@@ -125,6 +147,12 @@ export function getServiceRoleSupabaseTarget(): { url: string; key: string } | n
   const claims = readSupabaseKeyClaims(key);
   if (claims?.role && claims.role !== 'service_role') return null;
   if (claims?.ref === ISOLATED_MOVE_BROWSER_PROJECT_REF) return null;
+  if (isMoveQaSupabaseAdmitted()) {
+    if (claims?.role === 'service_role' && claims.ref === MOVE_QA_PROJECT_REF) {
+      return { url: MOVE_QA_SUPABASE_URL, key };
+    }
+    return null;
+  }
   if (claims?.ref && claims.ref !== CANONICAL_SUPABASE_PROJECT_REF) return null;
   if (claims?.ref === CANONICAL_SUPABASE_PROJECT_REF) {
     return { url: CANONICAL_SUPABASE_URL, key };
@@ -132,6 +160,7 @@ export function getServiceRoleSupabaseTarget(): { url: string; key: string } | n
 
   const publicRef = extractSupabaseProjectRef(readEnv(process.env.NEXT_PUBLIC_SUPABASE_URL));
   if (publicRef === ISOLATED_MOVE_BROWSER_PROJECT_REF) return null;
+  if (publicRef === MOVE_QA_PROJECT_REF) return null;
   let url: string | undefined;
   try {
     url = getSupabaseUrl();
@@ -139,6 +168,7 @@ export function getServiceRoleSupabaseTarget(): { url: string; key: string } | n
     return null;
   }
   if (!url || extractSupabaseProjectRef(url) === ISOLATED_MOVE_BROWSER_PROJECT_REF) return null;
+  if (extractSupabaseProjectRef(url) === MOVE_QA_PROJECT_REF) return null;
   return { url, key };
 }
 

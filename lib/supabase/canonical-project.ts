@@ -20,6 +20,8 @@ export const MOVE_QA_PROJECT_REF = 'kqawdozpvoemvwbusrkd';
 export const MOVE_QA_SUPABASE_URL = `https://${MOVE_QA_PROJECT_REF}.supabase.co`;
 export const MOVE_QA_AUTH_APPROVAL_ENV = 'NEXT_PUBLIC_MOVE_QA_AUTH_APPROVED';
 export const MOVE_QA_AUTH_ORIGIN_ENV = 'NEXT_PUBLIC_MOVE_QA_AUTH_ORIGIN';
+/** Server-only service-role admission. Never a NEXT_PUBLIC browser flag. */
+export const MOVE_QA_SUPABASE_APPROVAL_ENV = 'MOVE_QA_SUPABASE_APPROVED';
 /**
  * Proposed dual-hub loopback. The cleared R6 launchers do not fix this port.
  * Dashboard allowlisting waits for CoS/SUPASEC approval.
