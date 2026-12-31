@@ -21,7 +21,11 @@ import {
   type QuoteCheckFinding,
   type QuoteCheckReport,
 } from '@/lib/move-quote-check/types';
-import { evaluateQuoteCheck, type QuoteCheckDirectoryRecord } from '@/lib/move-quote-check/rules';
+import {
+  evaluateQuoteCheck,
+  VALUATION_NOT_CONFIRMED,
+  type QuoteCheckDirectoryRecord,
+} from '@/lib/move-quote-check/rules';
 import { questionIdForFinding } from '@/lib/move-quote-check/consumer-questions';
 import { fmcsaProfileHref, MOVE_PLAN_HREF } from '@/lib/move-quote-check/fmcsa-profile';
 import {
@@ -850,6 +854,9 @@ export function MoveQuoteCheckClient() {
             />
           </div>
           <p className="mt-4 text-sm font-medium">Valuation / liability option</p>
+          <p className="mt-1 text-xs text-muted-foreground">
+            {VALUATION_NOT_CONFIRMED} A choice here is what you entered, not verified coverage.
+          </p>
           <FieldHint source={fieldSources.valuation} />
           <div className="mt-2">
             <RadioGroup

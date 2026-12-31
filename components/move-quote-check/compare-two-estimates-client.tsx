@@ -47,6 +47,7 @@ import {
   trackCompareVerifyDotClick,
 } from '@/lib/move-quote-check/compare-analytics';
 import { saveCompareSummary } from '@/lib/move-quote-check/compare-save';
+import { VALUATION_NOT_CONFIRMED } from '@/lib/move-quote-check/rules';
 import { attachQuoteCheckToActivePlan } from '@/lib/my-move-plan/active-plan';
 import {
   matchQuoteCheckDirectory,
@@ -918,6 +919,9 @@ function EstimateEditor({
           { v: 'unclear', l: 'Unclear' },
         ]}
       />
+      <p className="text-xs text-muted-foreground">
+        {VALUATION_NOT_CONFIRMED} A choice here is what you entered, not verified coverage.
+      </p>
       <SelectRow
         label="Payment method"
         value={answers.paymentMethod}

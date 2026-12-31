@@ -743,25 +743,7 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     });
   }
 
-  // Valuation. A conditional mention is not a selected option.
-  const valuation = readValuationChoice(text);
-  if (valuation === 'full_value') {
-    suggestions.push({
-      field: 'valuation',
-      value: 'full_value' satisfies ValuationType,
-      note: 'Full Value Protection is selected on the estimate',
-      confidence: 'high',
-    });
-    notices.push('Full Value Protection selected');
-  } else if (valuation === 'released') {
-    suggestions.push({
-      field: 'valuation',
-      value: 'released' satisfies ValuationType,
-      note: 'Released value applies on the estimate',
-      confidence: 'high',
-    });
-    notices.push('Released value applies');
-  }
+  // Valuation text is not applied. Uploaded or pasted wording does not confirm coverage.
 
   // Subject to change / blanks
   if (

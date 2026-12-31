@@ -74,8 +74,10 @@ test('F1 full sample does not compare a leftover inventory', () => {
   const pay = report.findings.find((finding) => finding.id === 'pay-pressure');
   assert.equal(pay?.severity, 'high');
   assert.match(pay?.title ?? '', /Cash, wire, or instant-transfer/);
-  const released = report.findings.find((finding) => finding.id === 'val-released');
-  assert.equal(released?.severity, 'review');
+  const coverage = report.findings.find((finding) => finding.id === 'val-unclear');
+  assert.equal(coverage?.title, 'Valuation coverage not confirmed — ask your mover.');
+  assert.equal(coverage?.severity, 'review');
+  assert.equal(report.findings.some((finding) => finding.id === 'val-released' || finding.id === 'val-fvp'), false);
   const missing = report.findings.find((finding) => finding.id === 'id-missing-usdot');
   assert.equal(missing?.severity, 'high');
   const cap = report.findings.find((finding) => finding.id === 'est-110-context');
