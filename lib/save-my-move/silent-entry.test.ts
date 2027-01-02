@@ -27,6 +27,17 @@ const ready = {
   preserveGuest: false,
 };
 
+function classifiedReason(input: {
+  cookiePresent: boolean;
+  userPresent: boolean;
+  error?: unknown;
+  thrown?: unknown;
+}): string {
+  const result = classifyAuthSessionRead(input);
+  if (result.outcome === "continue") return "continue";
+  return result.reason;
+}
+
 test("silent-entry flag is exact true and defaults off", () => {
   assert.equal(silentEntryEnabled({}), false);
   assert.equal(silentEntryEnabled({ MOVE_ASK_SILENT_ENTRY_ENABLED: "TRUE" }), false);
@@ -154,7 +165,7 @@ test("expired, malformed, revoked, and missing cookies are signed out", () => {
     { message: "Token has expired" },
     { message: "Session expired" },
   ]) {
-    assert.equal(classifyAuthSessionRead({ cookiePresent: true, userPresent: false, error }).reason, "expired", JSON.stringify(error));
+    assert.equal(classifiedReason({ cookiePresent: true, userPresent: false, error }), "expired", JSON.stringify(error));
   }
   for (const error of [
     { code: "bad_jwt" },
@@ -165,7 +176,7 @@ test("expired, malformed, revoked, and missing cookies are signed out", () => {
     { message: "malformed token" },
     { status: 401, message: "unauthorized" },
   ]) {
-    assert.equal(classifyAuthSessionRead({ cookiePresent: true, userPresent: false, error }).reason, "malformed", JSON.stringify(error));
+    assert.equal(classifiedReason({ cookiePresent: true, userPresent: false, error }), "malformed", JSON.stringify(error));
   }
   for (const error of [
     { code: "session_not_found" },
@@ -175,7 +186,7 @@ test("expired, malformed, revoked, and missing cookies are signed out", () => {
     { message: "user not found" },
     { message: "token revoked" },
   ]) {
-    assert.equal(classifyAuthSessionRead({ cookiePresent: true, userPresent: false, error }).reason, "revoked", JSON.stringify(error));
+    assert.equal(classifiedReason({ cookiePresent: true, userPresent: false, error }), "revoked", JSON.stringify(error));
   }
   const signedOut = resolveSilentEntry({ ...ready, session: "signed-out", attemptCookie: "1" });
   assert.equal(signedOut.action, "ask-sign-in");
