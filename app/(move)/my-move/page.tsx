@@ -5,6 +5,7 @@ import { MyMoveDashboard } from '@/components/save-my-move/my-move-dashboard';
 import { AuthErrorToast } from '@/components/save-my-move/auth-error-toast';
 import { HandoffStatusBanner } from '@/components/save-my-move/handoff-status-banner';
 import { getAuthenticatedUser } from '@/lib/save-my-move/auth';
+import { myMoveLandingPath } from '@/lib/save-my-move/one-click-arrival';
 import { getMyMovePasswordStatus } from '@/lib/save-my-move/password';
 import { getMoveAccountActivity, getMyMoveDashboardData } from '@/actions/save-my-move';
 import { presentMoveAccountActivity, type MoveAccountCounts } from '@/lib/save-my-move/account-activity';
@@ -99,8 +100,13 @@ export default async function MyMovePage({ searchParams }: PageProps) {
 
   if (user && !demo) {
     const pw = await getMyMovePasswordStatus();
-    if (pw?.shouldOfferCreatePassword) {
-      redirect(`/my-move/create-password?next=${encodeURIComponent(myMovePathWithReturn(centralReturn, runtime))}`);
+    const landing = myMoveLandingPath({
+      appMetadata: user.app_metadata,
+      shouldOfferCreatePassword: pw?.shouldOfferCreatePassword === true,
+      nextPath: myMovePathWithReturn(centralReturn, runtime),
+    });
+    if (landing.startsWith('/my-move/create-password')) {
+      redirect(landing);
     }
     passwordEnabled = pw?.passwordEnabled ?? false;
 
