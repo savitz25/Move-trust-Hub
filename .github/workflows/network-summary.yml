@@ -1,0 +1,22 @@
+name: My TrustHub network summary endpoint
+
+# MTH-FINAL-004A: counts-only summary endpoint (default off). Synthetic keys only.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  network-summary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - name: Summary endpoint verification, replay, link, counts and wiring
+        run: npx --yes tsx --test lib/save-my-move/network-summary.test.mts
+      - name: Existing revoke and continuation suites still pass beside it
+        run: npx --yes tsx --test lib/save-my-move/specialist-revocation.test.mts lib/save-my-move/specialist-identity-handoff.test.mts
