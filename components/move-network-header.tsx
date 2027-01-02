@@ -3,59 +3,15 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState } from 'react';
-import { Menu, ShieldCheck, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { MoveBrandLockup } from '@/components/move-brand-lockup';
 import { MoveMegaMenu } from '@/components/nav/move-mega-menu';
-import { useMyTrustHubHref } from '@/components/my-trusthub/my-trusthub-origin';
+import { AccountHeaderChip } from '@/components/save-my-move/account-header-chip';
 import { MyMoveNavLink } from '@/components/save-my-move/my-move-nav-link';
+import { useSaveMyMove } from '@/components/save-my-move/save-my-move-context';
 import { SwitchHubMenu } from '@/components/switch-hub-menu';
+import { accountHeaderModel, accountIdentity } from '@/lib/save-my-move/account-header';
 import { MOVE_MEGA_NAV } from '@/lib/nav/move-mega-menu-config';
-
-/**
- * Always-on consumer account entry. My Move stays the local workspace.
- * This control is the only header account link, including when the
- * one-account presentation flag is already on, so the flag cannot add a
- * second account destination.
- */
-function MoveCanonicalAccountEntry({
-  variant,
-  onNavigate,
-}: {
-  variant: 'desktop' | 'mobile-header' | 'drawer';
-  onNavigate?: () => void;
-}) {
-  const href = useMyTrustHubHref('/my/sign-in');
-  const title = 'My TrustHub — sign in to your account';
-
-  if (variant === 'mobile-header') {
-    return (
-      <a href={href} className="th-btn-icon" aria-label="My TrustHub" title={title} data-mth-account-entry="sign-in">
-        <ShieldCheck className="h-5 w-5" aria-hidden="true" />
-      </a>
-    );
-  }
-
-  if (variant === 'drawer') {
-    return (
-      <a href={href} className="th-drawer-link" title={title} data-mth-account-entry="sign-in" onClick={onNavigate}>
-        <ShieldCheck className="mr-2 h-4 w-4" aria-hidden="true" />
-        My TrustHub
-      </a>
-    );
-  }
-
-  return (
-    <a
-      href={href}
-      className="th-btn-secondary shrink-0 whitespace-nowrap"
-      title={title}
-      data-mth-account-entry="sign-in"
-    >
-      <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
-      My TrustHub
-    </a>
-  );
-}
 
 /**
  * VISUAL-006 Move global product header — 69 / 65 / 57.
@@ -63,6 +19,13 @@ function MoveCanonicalAccountEntry({
  */
 export function MoveNetworkHeader() {
   const pathname = usePathname() || '/';
+  const session = useSaveMyMove();
+  const identity = accountIdentity(session.user);
+  const account = accountHeaderModel({
+    loading: session.loading,
+    name: identity.name,
+    email: identity.email,
+  });
   const [open, setOpen] = useState(false);
   const drawerId = useId();
   const menuRef = useRef<HTMLButtonElement>(null);
@@ -113,13 +76,13 @@ export function MoveNetworkHeader() {
 
         <div className="th-header-cluster">
           <div className="th-header-actions">
-            <MoveCanonicalAccountEntry variant="desktop" />
+            <AccountHeaderChip model={account} variant="full" />
             <MyMoveNavLink variant="desktop" className="th-btn-secondary shrink-0 whitespace-nowrap" />
             <SwitchHubMenu currentHubId="move" className="shrink-0" />
           </div>
 
           <div className="th-header-mobile-actions">
-            <MoveCanonicalAccountEntry variant="mobile-header" />
+            <AccountHeaderChip model={account} variant="mobile" />
             <MyMoveNavLink variant="mobile-header" />
             <button
               ref={menuRef}
@@ -196,7 +159,7 @@ export function MoveNetworkHeader() {
                 </Link>
               ))}
 
-              <MoveCanonicalAccountEntry variant="drawer" onNavigate={() => setOpen(false)} />
+              <AccountHeaderChip model={account} variant="drawer" onNavigate={() => setOpen(false)} />
               <Link prefetch={false} href="/my-move" className="th-drawer-link" onClick={() => setOpen(false)}>
                 My Move
               </Link>

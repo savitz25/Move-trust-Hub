@@ -1,4 +1,5 @@
 import { Suspense } from 'react';
+import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 import { MyMoveDashboard } from '@/components/save-my-move/my-move-dashboard';
@@ -17,6 +18,14 @@ import {
 import { ConnectedMoveWorkspace } from '@/components/my-move-plan/connected-workspace';
 import { ReturnToMyTrustHub } from '@/components/save-my-move/return-to-my-trusthub';
 import { centralReturnRuntime, myMovePathWithReturn, safeCentralReturn } from '@/lib/save-my-move/central-return';
+import { moveAskOneClickEnabled } from '@/lib/save-my-move/specialist-identity-handoff';
+import { productionLinkingStatus } from '@/lib/save-my-move/specialist-identity-production';
+import {
+  SILENT_ENTRY_ATTEMPT_COOKIE,
+  SILENT_ENTRY_ROUTE,
+  resolveSilentEntry,
+  silentEntryEnabled,
+} from '@/lib/save-my-move/silent-entry';
 
 const MY_MOVE_RESEARCH: ResearchNextLink[] = [
   {
@@ -94,6 +103,19 @@ export default async function MyMovePage({ searchParams }: PageProps) {
   const centralReturn = safeCentralReturn(firstQuery(params.mth_return), runtime);
 
   const user = await getAuthenticatedUser();
+  if (!user) {
+    const jar = await cookies();
+    const decision = resolveSilentEntry({
+      hasLocalSession: false,
+      silentEnabled: silentEntryEnabled(process.env),
+      sessionCheckReady: moveAskOneClickEnabled(process.env) && productionLinkingStatus(process.env).ok,
+      attemptCookie: jar.get(SILENT_ENTRY_ATTEMPT_COOKIE)?.value ?? null,
+      preserveGuest: demo,
+    });
+    if (decision.action !== 'render') {
+      redirect(SILENT_ENTRY_ROUTE);
+    }
+  }
   let initialData = null;
   let passwordEnabled = false;
   let accountActivity: MoveAccountCounts | null = null;
