@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 
-import { getAuthenticatedUser } from "@/lib/save-my-move/auth";
+import { readSilentEntrySession } from "@/lib/save-my-move/silent-entry-session";
 import { moveAskOneClickEnabled } from "@/lib/save-my-move/specialist-identity-handoff";
 import { productionLinkingStatus } from "@/lib/save-my-move/specialist-identity-production";
 import {
@@ -9,6 +9,7 @@ import {
   SILENT_ENTRY_ATTEMPT_MAX_AGE,
   resolveSilentEntry,
   silentEntryEnabled,
+  silentEntryRequestIsPrefetch,
   silentEntryRoutePlan,
 } from "@/lib/save-my-move/silent-entry";
 
@@ -16,10 +17,21 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request) {
-  const user = await getAuthenticatedUser();
+  if (silentEntryRequestIsPrefetch(request.headers)) {
+    return new NextResponse(null, {
+      status: 204,
+      headers: {
+        "Cache-Control": "no-store",
+        "Referrer-Policy": "no-referrer",
+        "X-Robots-Tag": "noindex",
+      },
+    });
+  }
+
+  const session = await readSilentEntrySession();
   const jar = await cookies();
   const decision = resolveSilentEntry({
-    hasLocalSession: Boolean(user),
+    session: session.state,
     silentEnabled: silentEntryEnabled(process.env),
     sessionCheckReady: moveAskOneClickEnabled(process.env) && productionLinkingStatus(process.env).ok,
     attemptCookie: jar.get(SILENT_ENTRY_ATTEMPT_COOKIE)?.value ?? null,
