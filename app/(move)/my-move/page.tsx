@@ -1,10 +1,10 @@
 import { Suspense } from 'react';
+import { cookies, headers } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 import { MyMoveDashboard } from '@/components/save-my-move/my-move-dashboard';
 import { AuthErrorToast } from '@/components/save-my-move/auth-error-toast';
 import { HandoffStatusBanner } from '@/components/save-my-move/handoff-status-banner';
-import { getAuthenticatedUser } from '@/lib/save-my-move/auth';
 import { myMoveLandingPath } from '@/lib/save-my-move/one-click-arrival';
 import { getMyMovePasswordStatus } from '@/lib/save-my-move/password';
 import { getMoveAccountActivity, getMyMoveDashboardData } from '@/actions/save-my-move';
@@ -17,6 +17,16 @@ import {
 import { ConnectedMoveWorkspace } from '@/components/my-move-plan/connected-workspace';
 import { ReturnToMyTrustHub } from '@/components/save-my-move/return-to-my-trusthub';
 import { centralReturnRuntime, myMovePathWithReturn, safeCentralReturn } from '@/lib/save-my-move/central-return';
+import { moveAskOneClickEnabled } from '@/lib/save-my-move/specialist-identity-handoff';
+import { productionLinkingStatus } from '@/lib/save-my-move/specialist-identity-production';
+import { readSilentEntrySession } from '@/lib/save-my-move/silent-entry-session';
+import {
+  SILENT_ENTRY_ATTEMPT_COOKIE,
+  SILENT_ENTRY_ROUTE,
+  resolveSilentEntry,
+  silentEntryEnabled,
+  silentEntryRequestIsPrefetch,
+} from '@/lib/save-my-move/silent-entry';
 
 const MY_MOVE_RESEARCH: ResearchNextLink[] = [
   {
@@ -93,7 +103,26 @@ export default async function MyMovePage({ searchParams }: PageProps) {
   const runtime = centralReturnRuntime();
   const centralReturn = safeCentralReturn(firstQuery(params.mth_return), runtime);
 
-  const user = await getAuthenticatedUser();
+  const prefetch = silentEntryRequestIsPrefetch(await headers());
+  let user: { id: string; email?: string | null; app_metadata?: unknown } | null = null;
+  if (!prefetch) {
+    const session = await readSilentEntrySession();
+    if (session.state !== 'verified') {
+      const jar = await cookies();
+      const decision = resolveSilentEntry({
+        session: session.state,
+        silentEnabled: silentEntryEnabled(process.env),
+        sessionCheckReady: moveAskOneClickEnabled(process.env) && productionLinkingStatus(process.env).ok,
+        attemptCookie: jar.get(SILENT_ENTRY_ATTEMPT_COOKIE)?.value ?? null,
+        preserveGuest: demo,
+      });
+      if (decision.action !== 'render') {
+        redirect(SILENT_ENTRY_ROUTE);
+      }
+    } else {
+      user = session.user;
+    }
+  }
   let initialData = null;
   let passwordEnabled = false;
   let accountActivity: MoveAccountCounts | null = null;
